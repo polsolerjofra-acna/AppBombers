@@ -81,6 +81,10 @@ import { QUESTIONS_EXTRA_MARADONA } from './questions_extra_maradona';
 import { QUESTIONS_EXTRA_SODOMA } from './questions_extra_sodoma';
 import { QUESTIONS_EXTRA_LIBERTYCITY } from './questions_extra_libertycity';
 import { QUESTIONS_EXTRA_VICECITY } from './questions_extra_vicecity';
+import { QUESTIONS_EXTRA_LLEIS_2 } from './questions_extra_lleis_2';
+import { QUESTIONS_EXTRA_TECNICA_2 } from './questions_extra_tecnica_2';
+import { QUESTIONS_EXTRA_OPERATIVA_A } from './questions_extra_operativa_a';
+import { QUESTIONS_EXTRA_OPERATIVA_B } from './questions_extra_operativa_b';
 
 const ALL_SIMULACRE_ACAD_QUESTIONS = [
   ...QUESTIONS_SIM_125,
@@ -129,7 +133,11 @@ const ALL_SIMULACRE_ACAD_QUESTIONS = [
   ...QUESTIONS_EXTRA_MARADONA,
   ...QUESTIONS_EXTRA_SODOMA,
   ...QUESTIONS_EXTRA_LIBERTYCITY,
-  ...QUESTIONS_EXTRA_VICECITY
+  ...QUESTIONS_EXTRA_VICECITY,
+  ...QUESTIONS_EXTRA_LLEIS_2,
+  ...QUESTIONS_EXTRA_TECNICA_2,
+  ...QUESTIONS_EXTRA_OPERATIVA_A,
+  ...QUESTIONS_EXTRA_OPERATIVA_B
 ].map((q, idx) => ({
   ...q,
   id: q.id || `sim-acad-${idx + 1}`
