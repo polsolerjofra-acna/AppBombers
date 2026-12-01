@@ -1671,6 +1671,57 @@ export default function DiagramContainer({ title, caption, diagramType, customSv
             </div>
           </div>
         );
+      case 't14_gnss_segments_satelits':
+        return (
+          <div className="space-y-3 text-xs">
+            {/* Els 3 Segments GNSS */}
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-2.5">
+              <div className="rounded-xl border-t-4 border-sky-600 border border-slate-200 dark:border-slate-700 bg-sky-50/60 dark:bg-sky-950/25 p-3 space-y-1">
+                <div className="font-extrabold text-sky-800 dark:text-sky-300">1. Segment Espacial</div>
+                <div className="text-[11px] text-slate-700 dark:text-slate-300 leading-snug">
+                  Constel·lació de satèl·lits en òrbita (GPS, Galileo, GLONASS, BeiDou). Emeten contínuament senyals de ràdio amb <strong>posició (efemèrides)</strong> i <strong>hora atòmica</strong>.
+                </div>
+              </div>
+              <div className="rounded-xl border-t-4 border-amber-500 border border-slate-200 dark:border-slate-700 bg-amber-50/60 dark:bg-amber-950/25 p-3 space-y-1">
+                <div className="font-extrabold text-amber-800 dark:text-amber-300">2. Segment de Control</div>
+                <div className="text-[11px] text-slate-700 dark:text-slate-300 leading-snug">
+                  Estacions terrestres de seguiment i control. Vigilen òrbites, <strong>corregeixen desviacions</strong>, actualitzen efemèrides i <strong>sincronitzen els rellotges</strong> dels satèl·lits.
+                </div>
+              </div>
+              <div className="rounded-xl border-t-4 border-emerald-600 border border-slate-200 dark:border-slate-700 bg-emerald-50/60 dark:bg-emerald-950/25 p-3 space-y-1">
+                <div className="font-extrabold text-emerald-800 dark:text-emerald-300">3. Segment d&apos;Usuari</div>
+                <div className="text-[11px] text-slate-700 dark:text-slate-300 leading-snug">
+                  Receptors GNSS (mòbil, GPS de mà, vehicle). <strong>Només REBEN senyal</strong> (no emeten res als satèl·lits!) i calculen la posició per <strong>trilateració</strong>.
+                </div>
+              </div>
+            </div>
+
+            {/* Quants satèl·lits es necessiten */}
+            <div className="rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900/70 p-3 space-y-2">
+              <div className="font-extrabold text-[11px] uppercase tracking-wide text-slate-800 dark:text-slate-200 text-center">
+                Quants satèl·lits es necessiten? (Trilateració)
+              </div>
+              <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 text-center text-[11px]">
+                <div className="rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 p-2">
+                  <div className="font-extrabold text-slate-900 dark:text-white">1 Satèl·lit</div>
+                  <div className="text-slate-600 dark:text-slate-300 text-[10.5px]">Superfície d&apos;una <strong>esfera</strong> (només distància)</div>
+                </div>
+                <div className="rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 p-2">
+                  <div className="font-extrabold text-slate-900 dark:text-white">2 Satèl·lits</div>
+                  <div className="text-slate-600 dark:text-slate-300 text-[10.5px]">Intersecció = un <strong>cercle</strong> a l&apos;espai</div>
+                </div>
+                <div className="rounded-lg bg-amber-100/80 dark:bg-amber-950/40 border border-amber-300 dark:border-amber-800 p-2">
+                  <div className="font-extrabold text-amber-900 dark:text-amber-300">3 Satèl·lits → 2D</div>
+                  <div className="text-amber-950 dark:text-amber-200 text-[10.5px]"><strong>Latitud + Longitud</strong> (sense altitud precisa)</div>
+                </div>
+                <div className="rounded-lg bg-emerald-600 text-white p-2 shadow-xs">
+                  <div className="font-extrabold">4 Satèl·lits → 3D!</div>
+                  <div className="text-emerald-50 text-[10.5px]"><strong>Lat + Lon + Altitud</strong> + correcció rellotge</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        );
       case 'gas_laws':
         return (
           <svg viewBox="0 0 680 260" className="w-full h-auto font-sans" role="img" aria-label="Lleis dels gasos Boyle Charles Gay-Lussac">

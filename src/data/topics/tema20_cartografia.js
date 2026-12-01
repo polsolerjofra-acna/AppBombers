@@ -107,6 +107,26 @@ export const tema20Cartografia = {
             ['6. Error intencionat', 'En zones de conflicte, el senyal es pot degradar deliberadament per a ús civil.']
           ],
           footnote: 'Recorda: la trilateració (no triangulació!) mesura distàncies a partir del temps de viatge del senyal de ràdio, i exigeix sincronització perfecta entre els rellotges dels satèl·lits i del receptor.'
+        },
+        {
+          type: 'table',
+          title: '4.1. Diferència entre els 3 Segments del GNSS i Nombre de Satèl·lits (2D vs 3D)',
+          subtitle: 'Què fa cada segment i per què calen 4 satèl·lits (no 3) per a una posició 3D',
+          headers: ['Element GNSS', 'Funció i característica clau'],
+          rows: [
+            ['Segment Espacial', 'Conjunt de satèl·lits en òrbita (ex. GPS / Galileo). Emeten contínuament senyals de ràdio amb la seva posició (efemèrides) i l’hora atòmica exacta.'],
+            ['Segment de Control (Terra)', 'Estacions terrestres de seguiment i control mestre. Vigilen les òrbites, corregeixen desviacions i sincronitzen els rellotges atòmics dels satèl·lits.'],
+            ['Segment d’Usuari', 'Receptors GNSS (GPS de mà, vehicle, mòbil). Són passius: NOMÉS reben senyals (no emeten cap senyal als satèl·lits) i calculen la posició per trilateració.'],
+            ['1 o 2 Satèl·lits', 'Insuficients per posicionar: 1 satèl·lit defineix una esfera de distància; 2 satèl·lits defineixen un cercle d’intersecció.'],
+            ['3 Satèl·lits (Posició 2D)', 'Només determinen una posició en 2D (latitud i longitud), assumint l’altitud i sense poder corregir el desfasament del rellotge intern del receptor.'],
+            ['4 Satèl·lits (Mínim 3D)', 'Mínim indispensable per a una posició 3D precisa (latitud, longitud i altitud): el 4t satèl·lit resol l’error/sincronització del rellotge del receptor.']
+          ]
+        },
+        {
+          type: 'diagram',
+          title: 'Esquema Visual: Els 3 Segments del GNSS i Trilateració (1, 2, 3 vs 4 Satèl·lits)',
+          diagramType: 't14_gnss_segments_satelits',
+          caption: 'Diferència funcional entre Segment Espacial, Control i Usuari, i evolució geomètrica d’1 a 4 satèl·lits.'
         }
       ]
     },
@@ -506,6 +526,19 @@ export const tema20Cartografia = {
       ],
       correctIndex: 0,
       explanation: 'Les 6 fonts d’error del GNSS són: propagació atmosfèrica (ionosfera/troposfera), geometria dels satèl·lits, ocultació del senyal, rebots (multicamí), errors del receptor (calibratge, programari o datum) i error intencionat en zones de conflicte.'
+    },
+    {
+      id: 't14-q22',
+      difficulty: 'Mitjà',
+      question: 'En l’arquitectura d’un sistema GNSS, quina funció correspon al Segment de Control i quina al Segment d’Usuari?',
+      options: [
+        'El Segment de Control són els satèl·lits en òrbita i el Segment d’Usuari són les estacions terrestres que els sincronitzen.',
+        'El Segment de Control (estacions terrestres) vigila les òrbites, corregeix desviacions i sincronitza rellotges; el Segment d’Usuari (receptors) només rep senyals sense emetre’n cap als satèl·lits.',
+        'El Segment d’Usuari emet un senyal de resposta cap als satèl·lits perquè el Segment Espacial calculi la seva posició.',
+        'El Segment de Control únicament comercialitza els receptors i el Segment d’Usuari regula la potència del senyal en zones de conflicte.'
+      ],
+      correctIndex: 1,
+      explanation: 'Els 3 segments són: Espacial (satèl·lits en òrbita), Control (estacions a terra que vigilen òrbites i sincronitzen rellotges) i Usuari (receptors passius que només reben senyal).'
     }
   ]
 };
