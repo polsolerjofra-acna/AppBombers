@@ -174,8 +174,54 @@ export const tema4IgualtatAssetjament = {
     },
     {
       pageNumber: 5,
-      shortLabel: 'Pàg. 5 · Resum I (Lleis i Glossari)',
-      title: '5. Resum Imprescindible (I): Lleis 19/2020, 17/2015 i Glossari Clau',
+      shortLabel: 'Pàg. 5 · Reserva Places i Òrgans',
+      title: '5. Reserva de Places (25%–40%), Mapa d\'Òrgans i Càrrega de la Prova',
+      subtitle: 'Acció positiva al Cos de Bombers, circuit complet d\'òrgans i inversió de la càrrega de la prova',
+      isSummary: false,
+      blocks: [
+        {
+          type: 'table',
+          title: '5.1. Acció Positiva i Reserva de Places en Cossos de Bombers (25%–40%)',
+          subtitle: 'Fonament jurídic combinat (Llei 19/2020 + Llei 17/2015 + Llei 5/1994) i càlcul en convocatòries',
+          headers: ['Aspecte', 'Contingut i criteri operatiu'],
+          rows: [
+            ['Forquilla legal de reserva', 'Mínim 25% – Màxim 40% de les places convocades per a dones en les convocatòries d\'accés al Cos de Bombers (en les convocatòries recents s\'aplica el topall del 40%).'],
+            ['Motivació jurídica (3 normes)', '• Llei 17/2015: legitima les accions positives temporals per corregir la subrepresentació històrica i cita expressament el Cos de Bombers a l\'art. 15.4.c (plans d\'igualtat cada 2 anys).\n• Llei 19/2020: empara les mesures d\'acció positiva proporcionades perquè no constitueixen discriminació.\n• Llei 5/1994 (Bombers, disposició addicional): habilita la reserva específica de places (25%–40%) en els processos selectius del cos.'],
+            ['Càlcul i adjudicació pràctica', 'El percentatge es calcula sobre el total de places de la convocatòria. Si una aspirant supera el procés per puntuació pròpia dins del torn general, també computa per assolir el percentatge; si queden places reservades sense cobrir per manca d\'aspirants aptes, s\'acumulen al torn general.'],
+            ['Límit temporal i paritat de tribunals', 'És una mesura temporal que cessa quan s\'assoleix l\'equilibri de representació. Paral·lelament, els tribunals qualificadors han de respectar la paritat (40%–60%, art. 16 Llei 17/2015).']
+          ],
+          footnote: 'No confonguis el 25%–40% de reserva de places per a dones a Bombers amb la paritat general de tribunals i òrgans (40%–60%).'
+        },
+        {
+          type: 'table',
+          title: '5.2. Mapa d\'Òrgans i Circuit de Comunicació en Polítiques d\'Igualtat',
+          subtitle: 'Qui promou, qui instrueix, qui assessora i qui rep les comunicacions',
+          headers: ['Òrgan / Canal', 'Àmbit i funció clau'],
+          rows: [
+            ['Institut Català de les Dones (ICD)', 'Impulsa, coordina i avalua les polítiques d\'igualtat efectiva de dones i homes (Llei 17/2015) i el desplegament dels plans d\'igualtat al sector públic.'],
+            ['Oficina d\'Igualtat de Tracte i No-discriminació', 'Òrgan de la Generalitat (Llei 19/2020) que promou la igualtat de tracte, rep denúncies externes, ofereix mediació/assessorament i impulsa expedients sancionadors.'],
+            ['Comissió d\'Igualtat i Unitats d\'Igualtat', 'Òrgans paritaris/departamentals que elaboren, negocien i fan el seguiment del Pla d\'Igualtat (cada 2 anys a Bombers) i proposen mesures preventives.'],
+            ['SGRH (Subdirecció General de Recursos Humans) i SPRL', 'La SGRH gestiona l\'execució de mesures organitzatives/disciplinàries i convocatòries; el Servei de Prevenció (SPRL) activa el primer contacte (5 dies hàbils) i mesures cautelars.'],
+            ['Bústia Ètica i Punts Liles', 'Canals segurs i confidencials de comunicació/atenció inicial (anònims o identificats) per alertar de conductes d\'assetjament o discriminació i derivar al circuit oficial.']
+          ]
+        },
+        {
+          type: 'table',
+          title: '5.3. Inversió de la Càrrega de la Prova: 19/2020 vs 17/2015',
+          subtitle: 'Diferència literal clau que pregunta el tribunal',
+          headers: ['Norma i article', 'Fórmula exacta i abast'],
+          rows: [
+            ['Llei 19/2020 (art. 22.4)', 'Exigeix «indicis RACIONALS i fonamentats» de discriminació. S\'aplica de manera general a qualsevol motiu de discriminació protegit per la llei; correspon a la part demandada provar l\'absència de discriminació.'],
+            ['Llei 17/2015 (art. 32.2.e)', 'Parla d\'«indicis fonamentats» (SENSE la paraula «racionals»). S\'aplica específicament en procediments per assetjament sexual o per raó de sexe.']
+          ],
+          footnote: 'Truc d\'examen: Llei 19/2020 = "indicis RACIONALS i fonamentats" (tot); Llei 17/2015 = "indicis fonamentats" (només sexual/sexe).'
+        }
+      ]
+    },
+    {
+      pageNumber: 6,
+      shortLabel: 'Pàg. 6 · Resum I (Lleis i Glossari)',
+      title: '6. Resum Imprescindible (I): Lleis 19/2020, 17/2015 i Glossari Clau',
       subtitle: 'Xifres, articles, definicions i límits constitucionals',
       isSummary: true,
       blocks: [
@@ -203,9 +249,9 @@ export const tema4IgualtatAssetjament = {
       ]
     },
     {
-      pageNumber: 6,
-      shortLabel: 'Pàg. 6 · Resum II (Protocol i Trampes)',
-      title: '6. Resum Imprescindible (II): Protocol 2023, Assetjaments i Regles Mnemotècniques',
+      pageNumber: 7,
+      shortLabel: 'Pàg. 7 · Resum II (Protocol i Trampes)',
+      title: '7. Resum Imprescindible (II): Protocol 2023, Assetjaments i Regles Mnemotècniques',
       subtitle: 'Terminis 5-15-10, jerarquia i diferències verbals',
       isSummary: true,
       blocks: [

@@ -132,8 +132,45 @@ export const tema5PoliticaLinguistica = {
     },
     {
       pageNumber: 5,
-      shortLabel: 'Pàg. 5 · Resum I (Arts. 1–12)',
-      title: '5. Resum Imprescindible (I): Principis i Administració',
+      shortLabel: 'Pàg. 5 · Mapa Articles 1–17 i Aranès',
+      title: '5. Mapa Comparatiu (arts. 1–17): Català, Castellà i Aranès + Casos Pràctics',
+      subtitle: 'Taula visual de síntesi per àmbits (institucional, toponímia, registres, notaris i justícia) i supòsits d\'examen',
+      isSummary: false,
+      blocks: [
+        {
+          type: 'table',
+          title: '5.1. Taula Visual de Síntesi: Català vs Castellà vs Aranès (Arts. 1–17)',
+          subtitle: 'Comparativa per àmbits d\'actuació (recorda que l\'art. 7 sobre l\'aranès està derogat per la Llei 35/2010)',
+          headers: ['Àmbit (Article)', 'Català', 'Castellà', 'Aranès (Occità a l\'Aran)'],
+          rows: [
+            ['Ús institucional (arts. 2, 3, 9)', 'Llengua pròpia: obligatòria cap endins i entre admins catalanes; "normalment" amb ciutadans; preferent per l\'Estat a Catalunya.', 'Llengua oficial: el ciutadà la pot escollir; escrits sense sol·licitud prèvia; notificacions si ho demana.', 'Art. 7 derogat per la Llei 35/2010 (que regula l\'oficialitat i ús preferent/institucional de l\'aranès a l\'Aran).'],
+            ['Publicació de normes (art. 8)', 'Lleis del Parlament al DOGC en edició simultània; disposicions generals i resolucions en català.', 'Edició simultània al DOGC de les lleis (versió castellana feta pel mateix Parlament); disposicions si escau.', 'Publicació a l\'Aran i traducció segons la normativa específica de l\'occità, aranès a l\'Aran (Llei 35/2010).'],
+            ['Toponímia (Llei 1/1998)', 'Forma oficial única en català a Catalunya (llevat de l\'Aran), fixada segons criteri de l\'IEC (art. 6).', 'No és forma oficial dels topònims de Catalunya (només en convivència històrica no oficial).', 'Els topònims de l\'Aran tenen com a única forma oficial l\'aranesa (regulada fora dels arts. 1–17 vigents).'],
+            ['Procés judicial (art. 13)', 'Actuacions i escrits plenament vàlids sense traducció prèvia (inclou tribunals eclesiàstics i arbitrals).', 'Actuacions i escrits plenament vàlids; traducció de testimonis sense perjudici, despesa ni suspensió.', 'Dret d\'ús davant òrgans judicials amb competència a l\'Aran en els termes de la Llei 35/2010 i LOPJ.'],
+            ['Documents notarials (art. 14)', 'Si no hi ha TRIA expressa dels atorgants → s\'atorga en català. Notari tradueix sense protocol·litzar.', 'Vàlid si les parts ho trien; si no hi ha ACORD entre atorgants → s\'atorga en TOTES DUES llengües.', 'A l\'Aran, dret a atorgar-los en aranès conforme al règim lingüístic propi de la Val d\'Aran.'],
+            ['Registres públics (art. 17)', 'L\'assentament s\'estén en la llengua del document presentat (català si el títol és en català).', 'L\'assentament segueix la llengua del document (castellà si és en castellà), llevat registres només administratius.', 'Assentaments dels documents atorgats en aranès segons el règim registral aplicable a l\'Aran.']
+          ],
+          footnote: 'Clau d\'examen: dins els arts. 1–17 de la Llei 1/1998, l\'art. 7 (aranès) figura DEROGAT per la Llei 35/2010.'
+        },
+        {
+          type: 'table',
+          title: '5.2. Casos Pràctics d\'Examen (Resolució pas a pas)',
+          subtitle: 'Supòsits típics de test sobre aplicació directa dels articles 8–17',
+          headers: ['Cas pràctic plantejat', 'Solució jurídica correcta (Llei 1/1998)'],
+          rows: [
+            ['1. Un ciutadà presenta una instància en castellà i demana rebre un informe o notificació en castellà.', 'Pot presentar l\'escrit en castellà SENSE sol·licitud prèvia (art. 10). Per rebre l\'informe o la notificació en castellà, SÍ que ho ha de demanar expressament; un cop demanat, l\'Administració l\'hi ha de lliurar en castellà (art. 9.1 i 10).'],
+            ['2. Dues parts signen una escriptura notarial: una vol català i l\'altra castellà (sense acord). Què fa el notari?', 'Sense ACORD entre atorgants → l\'escriptura s\'atorga en TOTES DUES llengües (art. 14). En canvi, si cap dels dos no hagués fet TRIA expressa, s\'hauria atorgat en CATALÀ.'],
+            ['3. Un notari ha de traduir un document públic del català al castellà. Ha de protocol·litzar la traducció?', 'NO. Segons l\'art. 14, els notaris i fedataris públics fan i lliuren la traducció sota la seva responsabilitat SENSE necessitat de protocol·litzar-la.'],
+            ['4. Es presenta al Registre de la Propietat una escriptura redactada en català i es demana certificació.', 'L\'assentament registral segueix la llengua del document presentat (català, art. 17), llevat que es tracti d\'un registre de caràcter únicament administratiu.'],
+            ['5. El Parlament aprova una llei: qui elabora la versió castellana per publicar-la al DOGC?', 'Es publiquen edicions simultànies en català i castellà al DOGC, i la versió castellana la fa el mateix PARLAMENT de Catalunya (art. 8.1), no el Govern de l\'Estat.']
+          ]
+        }
+      ]
+    },
+    {
+      pageNumber: 6,
+      shortLabel: 'Pàg. 6 · Resum I (Arts. 1–12)',
+      title: '6. Resum Imprescindible (I): Principis i Administració',
       subtitle: 'Arts. 1–11 en format taula ràpida',
       isSummary: true,
       blocks: [
@@ -156,9 +193,9 @@ export const tema5PoliticaLinguistica = {
       ]
     },
     {
-      pageNumber: 6,
-      shortLabel: 'Pàg. 6 · Resum II (Arts. 13–17)',
-      title: '6. Resum Imprescindible (II): Justícia, Notaris i Regles Mnemotècniques',
+      pageNumber: 7,
+      shortLabel: 'Pàg. 7 · Resum II (Arts. 13–17)',
+      title: '7. Resum Imprescindible (II): Justícia, Notaris i Regles Mnemotècniques',
       subtitle: 'Tancament del Tema 5',
       isSummary: true,
       blocks: [

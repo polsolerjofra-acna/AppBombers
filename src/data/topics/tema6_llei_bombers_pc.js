@@ -143,8 +143,49 @@ export const tema6LleiBombersPc = {
     },
     {
       pageNumber: 5,
-      shortLabel: 'Pàg. 5 · Resum I (Llei 5/1994)',
-      title: '5. Resum Imprescindible (I): Llei 5/1994 de Bombers',
+      shortLabel: 'Pàg. 5 · Faltes 5/94 vs Infraccions 4/97',
+      title: '5. Comparativa: Faltes (Llei 5/1994) vs Infraccions (Llei 4/97) i Escala de Suport',
+      subtitle: 'Règim disciplinari vs sancionador, DL 14/2025, Bombers Voluntaris i d\'Empresa',
+      isSummary: false,
+      blocks: [
+        {
+          type: 'text',
+          heading: '5.1 Trampa d\'examen: Faltes disciplinàries (Llei 5/1994) vs Infraccions administratives (Llei 4/1997)',
+          paragraphs: [
+            'Una de les confusions més habituals als exàmens d\'oposició és barrejar el règim disciplinari dels membres del Cos de Bombers (Llei 5/1994, arts. 41–45, que tipifica FALTES) amb el règim sancionador en matèria de protecció civil aplicable a ciutadans, empreses i titulars d\'activitats (Llei 4/1997, que tipifica INFRACCIONS).',
+            'A la Llei 5/1994 hi ha 7 faltes molt greus, 7 faltes greus i 3 faltes lleus; la instrucció dels expedients disciplinaris correspon sempre a la Direcció General. A la Llei 4/1997 hi ha 7 infraccions molt greus, 12 greus i 5 lleus; les sancions les imposen l\'Alcalde, el Conseller o el Govern.'
+          ]
+        },
+        {
+          type: 'table',
+          title: 'Comparativa directa: Faltes (Llei 5/1994) vs Infraccions (Llei 4/1997)',
+          subtitle: 'Subjectes, classificació, òrgan sancionador i exemples clau d\'examen',
+          headers: ['Criteri', 'Règim disciplinari · Llei 5/1994 (FALTES)', 'Règim sancionador · Llei 4/1997 (INFRACCIONS)'],
+          rows: [
+            ['Subjecte infractor', 'Membres del Cos de Bombers (règim estatutari intern)', 'Ciutadania, empreses, entitats o titulars d\'activitats amb plans'],
+            ['Tipologia i recompte', 'Faltes: 7 Molt greus · 7 Greus · 3 Lleus', 'Infraccions: 7 Molt greus · 12 Greus · 5 Lleus'],
+            ['Òrgan instructor / sancionador', 'Instrucció: sempre la Direcció General · Sanció: DG / Conseller', 'Alcalde (<20k: 2M; 20k-50k: 10M; >50k: 25M pta), Conseller (25M) o Govern (100M)'],
+            ['Exemples Molt Greus', 'Embriaguesa o consum de drogues; no acudir a crida d\'emergència estant en servei', 'Impedir requisa de béns; impedir O obstaculitzar una inspecció'],
+            ['Exemples Greus', 'Consumir alcohol en servei; no comparèixer estant lliure de servei amb ordre expressa', 'Obstaculitzar requisa de béns; no acudir a una mobilització real'],
+            ['Exemples Lleus', 'Portar malament l\'uniforme; no fer el relleu adequadament (sense gravetat)', 'No acudir a un simulacre; infraccions formals menors de plans o deures']
+          ],
+          footnote: 'Recorda: en Llei 5/1994 es parla sempre de FALTES (del bomber); en Llei 4/1997 es parla sempre d\'INFRACCIONS (de protecció civil).'
+        },
+        {
+          type: 'text',
+          heading: '5.2 Escala de Suport (DL 14/2025), Bombers Voluntaris i Bombers d\'Empresa',
+          paragraphs: [
+            'El Decret llei 14/2025 modifica l\'article 15 de la Llei 5/1994 per incorporar la 4a escala del Cos: l\'Escala de suport, integrada per les categories de TECOR, TEOV, EPAF (grup C2) i TELOG (C1/C2). S\'hi accedeix per concurs oposició lliure i NO permet promocionar a les altres escales (Superior, Executiva i Tècnica).',
+            'Els Bombers Voluntaris estan vinculats per nomenament (no són ni funcionaris ni personal laboral) i col·laboren altruistament en els parcs de bombers voluntaris. Els Bombers d\'Empresa són personal propi d\'establiments industrials o privats habilitats per l\'ISPC per actuar dins les seves instal·lacions.',
+            'Cap dels dos col·lectius (ni bombers voluntaris ni bombers d\'empresa) té la condició d\'agent de l\'autoritat, reservada als membres del Cos de Bombers de la Generalitat i dels serveis locals en acte de servei (o fora de servei acreditant-se en situació d\'urgència).'
+          ]
+        }
+      ]
+    },
+    {
+      pageNumber: 6,
+      shortLabel: 'Pàg. 6 · Resum I (Llei 5/1994)',
+      title: '6. Resum Imprescindible (I): Llei 5/1994 de Bombers',
       subtitle: 'Novetats DL 14/2025, escales, autoritat i faltes',
       isSummary: true,
       blocks: [
@@ -166,9 +207,9 @@ export const tema6LleiBombersPc = {
       ]
     },
     {
-      pageNumber: 6,
-      shortLabel: 'Pàg. 6 · Resum II (Llei 4/1997)',
-      title: '6. Resum Imprescindible (II): Llei 4/1997 de Protecció Civil',
+      pageNumber: 7,
+      shortLabel: 'Pàg. 7 · Resum II (Llei 4/1997)',
+      title: '7. Resum Imprescindible (II): Llei 4/1997 de Protecció Civil',
       subtitle: 'Autoritats, plans, òrgans i infraccions',
       isSummary: true,
       blocks: [

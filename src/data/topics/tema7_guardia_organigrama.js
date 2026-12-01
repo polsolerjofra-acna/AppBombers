@@ -190,8 +190,44 @@ export const tema7GuardiaOrganigrama = {
     },
     {
       pageNumber: 5,
-      shortLabel: 'Pàg. 5 · Resum I (D. 276/2016)',
-      title: '5. Resum Imprescindible (I): Guàrdies i Comandament (D. 276/2016)',
+      shortLabel: 'Pàg. 5 · Funcions Divisions i Grups Especials',
+      title: '5. Funcions de les Divisions, Grups Especialitzats i Dependències',
+      subtitle: 'GRAF, GEA (GRAE), GEM, Àrea Tècnica, Logística, Mitjans Aeris, SCB, USO i dependència orgànica vs funcional',
+      isSummary: false,
+      blocks: [
+        {
+          type: 'table',
+          title: '5.1. Funcions operatives dels grups especialitzats, àrees i divisions (SG Operativa)',
+          subtitle: 'Estructura consolidada vigent (Decret 12/2023 + Decret 16/2026)',
+          headers: ['Òrgan / Grup especialitzat', 'Divisió de pertinença', 'Funcions operatives i composició exacta'],
+          rows: [
+            ['Àrea GRAF (Grup d\'Actuacions Forestals)', 'Div. Emergències Climàtiques i GOE', 'Anàlisi del comportament del foc forestal, foc tècnic (cremes prescrites i contrafocs), maniobres d\'extinció forestal i planificació preventiva forestal.'],
+            ['Àrea GEA (Grup d\'Emergències Especials)', 'Div. Emergències Climàtiques i GOE', 'Inclou 2 unitats: Unitat de Muntanya (GRAE Muntanya + GRAE Caní per a recerca i rescat en muntanya/allaus) i Unitat Aquàtica (GRAE Subaquàtic per a rescats en aigües interiors/subaquàtiques).'],
+            ['Unitat GEM (Grup d\'Emergències Mèdiques)', 'Div. Emergències Climàtiques i GOE', 'Suport sanitari avançat en emergències, atenció mèdica al personal intervinent i assistència en rescats complexos. Format per personal laboral (metges i infermers).'],
+            ['Àrea Tècnica d\'Emergències (3 unitats)', 'Div. Operacions', 'Integra exactament 3 unitats: Unitat de Riscos Tecnològics (químics/NRBQ), Unitat de Col·lapses (estructures col·lapsades/USAR) i Unitat d\'Incendis Estructurals. NO hi ha Unitat d\'Accidents de Mobilitat!'],
+            ['Àrea de Logística (nova 2026)', 'Div. Planificació i Gestió', 'Creada pel Decret 16/2026: gestió logística, aprovisionament operatiu, suport material i sosteniment en grans emergències i desplegaments.'],
+            ['Àrea de Mitjans Aeris', 'Div. Coordinació d\'Emergències', 'Planificació, coordinació i operació dels mitjans aeris del Cos (helicòpters de rescat/comandament i mitjans d\'extinció forestal).'],
+            ['Àrea de Sala Central (SCB)', 'Div. Coordinació d\'Emergències', 'Coordinació operativa central de les emergències a Catalunya, activació del CCB, supervisió de la TRI i coordinació amb les Sales Territorials (SCT).'],
+            ['Unitat de Suport Operatiu (USO)', 'Div. Coordinació d\'Emergències', 'Suport tècnic, logístic i de comunicacions al comandament sobre el terreny (desplegament de centres de comandament avançat i telecomunicacions).']
+          ],
+          footnote: 'Recorda la trampa clàssica: l\'Àrea Tècnica d\'Emergències té 3 unitats (Riscos Tecnològics, Col·lapses, Incendis Estructurals) i NO té cap Unitat d\'Accidents de Mobilitat.'
+        },
+        {
+          type: 'text',
+          heading: '5.2 Dependència orgànica vs dependència funcional (trampa clàssica d\'organigrama)',
+          paragraphs: [
+            'En l\'organigrama de la DGPEIS cal distingir entre la dependència orgànica (de qui penja administrativament i jeràrquicament un òrgan o plaça) i la dependència funcional (qui en dirigeix l\'activitat operativa o tècnica en el dia a dia territorial).',
+            '• Les 7 Unitats de Prevenció: depenen ORGÀNICAMENT de la Subdirecció General Tècnica (concretament de l\'Àrea de Prevenció i Inspecció d\'Incendis), però depenen FUNCIONALMENT de la Regió d\'Emergències corresponent (Terres de l\'Ebre en té una pròpia; Pirineus depèn de la de Lleida).',
+            '• Les 6 Sales de Control Territorial (SCT): depenen OPERATIVAMENT (funcionalment en guàrdia) de l\'Àrea de Sala Central / Divisió de Coordinació d\'Emergències i FUNCIONALMENT de la Divisió corresponent en l\'estructura territorial (Terres de l\'Ebre es connecta a Tarragona i Pirineus a Lleida).',
+            '• Els Parcs de Bombers i les 19 Unitats Territorials: les Unitats Territorials inspeccionen els parcs, però els Parcs de Bombers depenen directament de l\'Àrea d\'Operacions de cada Regió d\'Emergències.'
+          ]
+        }
+      ]
+    },
+    {
+      pageNumber: 6,
+      shortLabel: 'Pàg. 6 · Resum I (D. 276/2016)',
+      title: '6. Resum Imprescindible (I): Guàrdies i Comandament (D. 276/2016)',
       subtitle: 'Posicions, habilitacions, centres i 5 nivells',
       isSummary: true,
       blocks: [
@@ -213,9 +249,9 @@ export const tema7GuardiaOrganigrama = {
       ]
     },
     {
-      pageNumber: 6,
-      shortLabel: 'Pàg. 6 · Resum II (Organigrama 2026)',
-      title: '6. Resum Imprescindible (II): Organigrama DGPEIS (2026)',
+      pageNumber: 7,
+      shortLabel: 'Pàg. 7 · Resum II (Organigrama 2026)',
+      title: '7. Resum Imprescindible (II): Organigrama DGPEIS (2026)',
       subtitle: 'Números màgics: 7-3 / 5-1 / 4-8-19-6-7',
       isSummary: true,
       blocks: [

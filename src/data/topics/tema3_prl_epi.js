@@ -154,9 +154,9 @@ export const tema3PrlEpi = {
     },
     {
       pageNumber: 4,
-      shortLabel: 'Pàg. 4 · Drets, Formació i Obligacions',
-      title: '4. Drets, Formació (art. 19), Emergències (art. 20) i Obligacions (art. 29)',
-      subtitle: 'Deures de l’empresari i del treballador, i detall dels 13 riscos mortals de Categoria III',
+      shortLabel: 'Pàg. 4 · Drets, Avisos i Jerarquia',
+      title: '4. Drets, Formació (art. 19), Emergències (art. 20) i Avisos',
+      subtitle: 'Deures de l’empresari i del treballador (arts. 14, 18, 19, 20 i 29 LPRL) i canals d’informació',
       isSummary: false,
       blocks: [
         {
@@ -170,14 +170,6 @@ export const tema3PrlEpi = {
             ['Art. 19 (Formació)', 'Formació teòrica i pràctica, suficient i adequada: al moment de contractar, en canvis de funcions o noves tecnologies. S’imparteix DINS la jornada (o descomptant el temps) i és gratuïta.'],
             ['Art. 20 (Mesures d’emergència)', 'Analitzar possibles emergències i designar personal per a primers auxilis, lluita contra incendis i evacuació; comprovar-ne periòdicament el funcionament i organitzar les relacions amb serveis externs.'],
             ['Art. 29 (Obligacions del treballador)', 'Vetllar per la pròpia seguretat i la de tercers; usar correctament eines, màquines i EPI; no anul·lar dispositius de seguretat; avisar de riscos immediats i cooperar. L’incompliment és falta laboral/disciplinària.']
-          ]
-        },
-        {
-          type: 'text',
-          heading: '4.2. Detall de la Categoria III (UE 2016/425) i Senyalització (RD 485/1997)',
-          paragraphs: [
-            'Els 13 riscos mortals o irreversibles de Categoria III inclouen: substàncies i mescles perilloses per a la salut, atmosferes amb manca d’oxigen, agents biològics nocius, radiacions ionitzants, ambients càlids ≥ 100 °C, ambients freds ≤ -50 °C, caigudes d’altura, descàrregues elèctriques i treballs en tensió, ofegament, talls per serres de cadena portàtils, raigs d’alta pressió, ferides de bala o arma blanca i sorolls nocius.',
-            'Senyalització (RD 485/1997): Prohibició = rodona, pictograma negre sobre blanc amb vora i banda vermella (≥ 35%); Advertència = triangular, groc amb vora negra (≥ 50%); Obligació (EPI) = rodona, blanc sobre blau (≥ 50%); Salvament/Emergència = rectangular/quadrada, blanc sobre verd (≥ 50%); Lluita contra incendis = rectangular/quadrada, blanc sobre vermell (≥ 50%).'
           ]
         },
         {
@@ -206,8 +198,52 @@ export const tema3PrlEpi = {
     },
     {
       pageNumber: 5,
-      shortLabel: 'Pàg. 5 · Resum I (LPRL)',
-      title: '5. Resum Imprescindible (I): Llei 31/1995 de Prevenció',
+      shortLabel: 'Pàg. 5 · Cat. III i Senyalització RD 485/97',
+      title: '5. Riscos Mortals Cat. III, Senyalització (RD 485/1997) i Arts. 24 i 45 LPRL',
+      subtitle: 'Els 13 riscos de Categoria III agrupats, senyals de seguretat, coordinació i Administració Pública',
+      isSummary: false,
+      blocks: [
+        {
+          type: 'table',
+          title: '5.1. Els 13 Riscos Mortals o Irreversibles de Categoria III (Regl. UE 2016/425)',
+          subtitle: 'Tots els EPI d’aquesta categoria requereixen examen UE de tipus + control periòdic (CE + 4 xifres)',
+          headers: ['Grup de risc', 'Riscos inclosos a l’Annex I del Reglament (UE) 2016/425'],
+          rows: [
+            ['Tèrmics (2)', 'Ambients càlids comparables a ≥ 100 °C · Ambients freds comparables a ≤ -50 °C.'],
+            ['Atmosfèrics i químics / biològics (3)', 'Substàncies i mescles perilloses per a la salut · Atmosferes amb manca d’oxigen · Agents biològics nocius.'],
+            ['Mecànics, caigudes i medi aquàtic (5)', 'Caigudes d’altura · Ofegament · Talls per serres de cadena portàtils · Raigs d’alta pressió · Ferides de bala o arma blanca.'],
+            ['Elèctrics, radiacions i acústics (3)', 'Descàrregues elèctriques i treballs en tensió · Radiacions ionitzants · Sorolls nocius.']
+          ],
+          footnote: 'Memoritza el total: 2 + 3 + 5 + 3 = 13 riscos mortals o amb conseqüències irreversibles (Categoria III).'
+        },
+        {
+          type: 'table',
+          title: '5.2. Senyalització de Seguretat i Salut al Treball (RD 485/1997)',
+          subtitle: 'Formes, colors, pictogrames i percentatges mínims de superfície del color de seguretat',
+          headers: ['Tipus de senyal', 'Forma geomètrica', 'Colors i pictograma', '% mínim del color'],
+          rows: [
+            ['Prohibició', 'Rodona', 'Pictograma negre sobre fons blanc, vora i banda transversal descendent d’esquerra a dreta vermella.', 'Vermell ≥ 35%'],
+            ['Advertència', 'Triangular', 'Pictograma negre sobre fons groc (o ataronjat) i vora negra.', 'Groc ≥ 50%'],
+            ['Obligació (EPI)', 'Rodona', 'Pictograma blanc sobre fons blau.', 'Blau ≥ 50%'],
+            ['Salvament / Emergència', 'Rectangular o quadrada', 'Pictograma blanc sobre fons verd.', 'Verd ≥ 50%'],
+            ['Lluita contra incendis', 'Rectangular o quadrada', 'Pictograma blanc sobre fons vermell.', 'Vermell ≥ 50%']
+          ],
+          footnote: 'Trampa clàssica: tots els senyals tenen un mínim del 50% de color de fons EXCEPTE el de prohibició, on el vermell cobreix com a mínim el 35%.'
+        },
+        {
+          type: 'text',
+          heading: '5.3. Coordinació d’activitats (art. 24) i Responsabilitats a l’Administració (art. 45)',
+          paragraphs: [
+            'Coordinació d’activitats empresarials (art. 24 LPRL i RD 171/2004): quan en un mateix centre de treball coincideixin treballadors de dues o més empreses o administracions, aquestes han de cooperar en l’aplicació de la normativa de prevenció, informar-se mútuament dels riscos i coordinar les mesures d’emergència i protecció.',
+            'Responsabilitats a l’Administració Pública (art. 45 LPRL): en l’àmbit de les Administracions públiques no s’imposen sancions econòmiques (multes) per infraccions en matèria de PRL. En lloc d’això, la Inspecció de Treball i Seguretat Social formula requeriments i imposa mesures correctores d’obligat compliment, sens perjudici de les responsabilitats disciplinàries, patrimonials o penals que puguin derivar-se.'
+          ]
+        }
+      ]
+    },
+    {
+      pageNumber: 6,
+      shortLabel: 'Pàg. 6 · Resum I (LPRL)',
+      title: '6. Resum Imprescindible (I): Llei 31/1995 de Prevenció',
       subtitle: 'Articles, terminis i escala de delegats',
       isSummary: true,
       blocks: [
@@ -235,9 +271,9 @@ export const tema3PrlEpi = {
       ]
     },
     {
-      pageNumber: 6,
-      shortLabel: 'Pàg. 6 · Resum II (EPI i UE)',
-      title: '6. Resum Imprescindible (II): EPI, UE 2016/425 i Guia INSST',
+      pageNumber: 7,
+      shortLabel: 'Pàg. 7 · Resum II (EPI i UE)',
+      title: '7. Resum Imprescindible (II): EPI, UE 2016/425 i Guia INSST',
       subtitle: 'Classificació per risc, RD 773/1997 i límits tècnics',
       isSummary: true,
       blocks: [

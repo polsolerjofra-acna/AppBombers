@@ -200,8 +200,60 @@ export const tema2FuncioPublica = {
     },
     {
       pageNumber: 5,
-      shortLabel: 'Pàg. 5 · Resum I (Dades Clau)',
-      title: '5. Resum Imprescindible (I): Divergències TU vs EBEP',
+      shortLabel: 'Pàg. 5 · Codi de Conducta i Carrera',
+      title: '5. Codi de Conducta, Segona Activitat, Grau Personal i Jubilació',
+      subtitle: 'Principis ètics i de conducta (arts. 52–54 EBEP vs art. 108 TU), carrera i modalitats de jubilació',
+      isSummary: false,
+      blocks: [
+        {
+          type: 'text',
+          heading: '5.1 Codi de conducta (arts. 52–54 EBEP) vs Deures del Text Únic (art. 108)',
+          paragraphs: [
+            'L\'article 52 de l\'EBEP estableix el Codi de Conducta dels empleats públics, integrat pels principis ètics (art. 53) i els principis de conducta (art. 54). Aquests principis informen la interpretació i l\'aplicació del règim disciplinari.',
+            'A Catalunya, l\'article 108 del Text Únic (DL 1/1997) recull els deures específics del personal funcionari: fidelitat a la Constitució i a l\'Estatut, respecte i obediència als superiors, tracte correcte al públic, sigil professional, compliment rigorós de la jornada i horari, i conservació adequada dels béns públics.'
+          ]
+        },
+        {
+          type: 'table',
+          title: 'Comparativa: Principis Ètics (art. 53 EBEP) vs Principis de Conducta (art. 54 EBEP)',
+          subtitle: 'No confonguis el bloc de valors morals/institucionals amb l\'actuació operativa diària',
+          headers: ['Aspecte', 'Principis Ètics (art. 53 EBEP)', 'Principis de Conducta (art. 54 EBEP)'],
+          rows: [
+            ['Naturalesa', 'Valors morals, integritat institucional i servei a l\'interès general.', 'Pautes concretes de comportament professional en el dia a dia.'],
+            ['Relació amb ciutadans i superiors', 'Objectivitat, neutralitat, imparcialitat, transparència, exemplaritat i igualtat.', 'Tracte amb atenció i respecte; obediència a ordres (llevat infracció manifesta de la llei).'],
+            ['Regals i favors', 'No acceptar tractes de favor o situacions de privilegi injustificat.', 'Rebutjar qualsevol regal, favor o servei més enllà dels usos habituals o de cortesia.'],
+            ['Gestió i mitjans', 'Eficàcia, economia, eficiència, austeritat i protecció del medi ambient.', 'Administrar recursos amb austeritat, guardar constància documental, formació contínua i PRL.']
+          ],
+          footnote: 'Clau d\'examen: l\'obediència deguda (art. 54.3 EBEP) té com a límit que l\'ordre constitueixi una infracció manifesta de l\'ordenament jurídic, cas en què s\'ha de comunicar als òrgans d\'inspecció.'
+        },
+        {
+          type: 'text',
+          heading: '5.2 Segona activitat (art. 41 TU) i consolidació del grau personal',
+          paragraphs: [
+            'Segona activitat (art. 41 Text Únic): els funcionaris que per raó d\'edat o disminució de la capacitat física o psíquica no puguin desenvolupar plenament les funcions operatives del seu cos o escala poden passar a segona activitat (llocs adaptats dins la mateixa Administració), mantenint les retribucions bàsiques i el grau personal consolidat.',
+            'Consolidació del grau personal: s\'adquireix per l\'exercici d\'un o més llocs del nivell corresponent durant 2 anys continuats o 3 anys amb interrupció. Si s\'accedeix a un lloc superior en més de 2 nivells, el grau personal consolidat puja de 2 en 2 nivells cada 2 anys de serveis continuats, sense poder superar mai el nivell màxim de l\'interval del grup.'
+          ]
+        },
+        {
+          type: 'table',
+          title: 'Modalitats de Jubilació (art. 67 EBEP) i Segona Activitat (art. 41 TU)',
+          subtitle: 'Edats, requisits i supòsits clau',
+          headers: ['Modalitat', 'Edat / Requisit principal', 'Característiques essencials'],
+          rows: [
+            ['Jubilació forçosa (art. 67.3 EBEP)', '65 anys (amb caràcter general)', 'Declarada d\'ofici en complir l\'edat legal.'],
+            ['Prolongació del servei actiu', 'Fins als 70 anys com a màxim', 'A sol·licitud de la persona interessada; l\'Administració resol motivadament segons necessitats del servei.'],
+            ['Jubilació voluntària', 'Segons règim de Seguretat Social aplicable', 'A instància del funcionari, acreditant els anys de cotització/serveis exigits (o coeficients reductors en cossos operatius).'],
+            ['Incapacitat permanent', 'Sense requisit d\'edat', 'Per declaració d\'incapacitat permanent total, absoluta o gran invalidesa que impedeixi el servei.'],
+            ['Segona activitat (art. 41 TU)', 'Edat o pèrdua de capacitat operativa', 'Destinació a llocs adequats a l\'experiència i capacitat, conservant retribucions bàsiques i grau personal.']
+          ],
+          footnote: 'Recorda: la jubilació (forçosa, voluntària o per incapacitat) és una de les causes de pèrdua de la condició de funcionari.'
+        }
+      ]
+    },
+    {
+      pageNumber: 6,
+      shortLabel: 'Pàg. 6 · Resum I (Dades Clau)',
+      title: '6. Resum Imprescindible (I): Divergències TU vs EBEP',
       subtitle: 'Les xifres exactes per no caure en cap trampa creuada',
       isSummary: true,
       blocks: [
@@ -230,9 +282,9 @@ export const tema2FuncioPublica = {
       ]
     },
     {
-      pageNumber: 6,
-      shortLabel: 'Pàg. 6 · Resum II (Permisos i Sancions)',
-      title: '6. Resum Imprescindible (II): Permisos, Incompatibilitats i Disciplina',
+      pageNumber: 7,
+      shortLabel: 'Pàg. 7 · Resum II (Permisos i Sancions)',
+      title: '7. Resum Imprescindible (II): Permisos, Incompatibilitats i Disciplina',
       subtitle: 'Totes les xifres finals del Tema 2',
       isSummary: true,
       blocks: [
