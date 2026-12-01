@@ -1719,6 +1719,9 @@ export default function DiagramContainer({ title, caption, diagramType, customSv
                   <div className="text-emerald-50 text-[10.5px]"><strong>Lat + Lon + Altitud</strong> + correcció rellotge</div>
                 </div>
               </div>
+              <div className="rounded-lg bg-rose-50 dark:bg-rose-950/35 border border-rose-200 dark:border-rose-800 px-3 py-1.5 text-[10.5px] font-bold text-rose-900 dark:text-rose-200 text-center">
+                ⚠️ TRAMPA D&apos;EXAMEN: El GPS / GNSS fa <strong>TRILATERACIÓ</strong> (calcula <strong>distàncies</strong> pel temps del senyal), <strong>NO triangulació</strong> (que mesura angles)!
+              </div>
             </div>
           </div>
         );

@@ -20,7 +20,8 @@ export const tema20Cartografia = {
     traps: [
       'Confondre el nombre de xifres a Catalunya: la coordenada X (Est-Oest) té sempre 6 xifres en metres (ex. 425.000 m), mentre que la Y (Nord-Sud, distància a l’Equador) té sempre 7 xifres (ex. 4.615.000 m)!',
       'En el mètode del rellotge analògic per trobar el Sud, abans cal passar l’hora oficial a HORA SOLAR (restant 2 hores a l’estiu i 1 hora a l’hivern)!',
-      'Al Codi SOC (ex. 22AP06), el quadrant vermell fa 5×5 km (2 números O→E + 2 lletres N→S) i es divideix en 25 quadrats petits d’1×1 km numerats del 01 al 25!'
+      'Al Codi SOC (ex. 22AP06), el quadrant vermell fa 5×5 km (2 números O→E + 2 lletres N→S) i es divideix en 25 quadrats petits d’1×1 km numerats del 01 al 25!',
+      'El GPS / GNSS calcula la posició per TRILATERACIÓ (distàncies mesurades pel temps del senyal de ràdio), MAI per triangulació (que mesura angles)!'
     ]
   },
   pages: [
