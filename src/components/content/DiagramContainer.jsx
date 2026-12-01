@@ -1617,6 +1617,60 @@ export default function DiagramContainer({ title, caption, diagramType, customSv
             </div>
           </div>
         );
+      case 't3_avisos_jerarquia_prl':
+        return (
+          <div className="space-y-3 text-xs">
+            {/* Qui avisa a qui segons el tipus de problema */}
+            <div className="rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900/70 p-3 space-y-2">
+              <div className="font-extrabold text-[11px] uppercase tracking-wide text-slate-900 dark:text-white">
+                Qui avisa a qui segons el tipus de problema (Llei 31/1995 + RD 773/1997)
+              </div>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-2 text-[11px]">
+                <div className="rounded-lg border-l-4 border-amber-500 bg-white dark:bg-slate-800 p-2.5">
+                  <div className="font-extrabold text-amber-800 dark:text-amber-300">1. Risc al lloc de treball (art. 29.2.4t LPRL)</div>
+                  <div className="text-slate-700 dark:text-slate-300 mt-0.5">
+                    <strong>Treballador</strong> → avisa immediatament el <strong>superior jeràrquic directe</strong> + <strong>treballadors designats / Servei de Prevenció</strong>.
+                  </div>
+                </div>
+                <div className="rounded-lg border-l-4 border-sky-600 bg-white dark:bg-slate-800 p-2.5">
+                  <div className="font-extrabold text-sky-800 dark:text-sky-300">2. Defecte o dany en un EPI (art. 10.c RD 773/97)</div>
+                  <div className="text-slate-700 dark:text-slate-300 mt-0.5">
+                    <strong>Treballador</strong> → informa immediatament el <strong>superior jeràrquic directe</strong> (si perd eficàcia protectora).
+                  </div>
+                </div>
+                <div className="rounded-lg border-l-4 border-red-600 bg-white dark:bg-slate-800 p-2.5">
+                  <div className="font-extrabold text-red-700 dark:text-red-400">3. Risc greu i imminent (art. 21 LPRL)</div>
+                  <div className="text-slate-700 dark:text-slate-300 mt-0.5">
+                    <strong>Empresa</strong> → avisa com més aviat millor els <strong>treballadors afectats</strong>.<br />
+                    Si no actua: <strong>Representants (majoria)</strong> paralitzen i avisen immediatament <strong>Empresa + Autoritat Laboral</strong> (24 h).
+                  </div>
+                </div>
+                <div className="rounded-lg border-l-4 border-purple-600 bg-white dark:bg-slate-800 p-2.5">
+                  <div className="font-extrabold text-purple-800 dark:text-purple-300">4. Accident o dany a la salut (art. 23.3 LPRL)</div>
+                  <div className="text-slate-700 dark:text-slate-300 mt-0.5">
+                    <strong>Empresa / Administració</strong> → notifica per escrit a l&apos;<strong>Autoritat Laboral</strong> (accidents amb baixa &gt; 1 dia o malalties).
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Jerarquia d'informació i participació */}
+            <div className="rounded-xl border border-blue-200 dark:border-blue-900/60 bg-blue-50/70 dark:bg-blue-950/25 p-3 space-y-2">
+              <div className="font-extrabold text-[11px] uppercase tracking-wide text-blue-900 dark:text-blue-200 text-center">
+                Jerarquia i Canals d&apos;Informació / Participació Preventiva
+              </div>
+              <div className="flex flex-wrap items-center justify-center gap-1.5 text-[10.5px] font-bold">
+                <span className="px-2.5 py-1.5 rounded-lg bg-slate-900 text-white">1. Empresa / Administració (Art. 18 informa i consulta)</span>
+                <span>⇄</span>
+                <span className="px-2.5 py-1.5 rounded-lg bg-sky-600 text-white">2. Servei Prevenció / Comandament directe</span>
+                <span>⇄</span>
+                <span className="px-2.5 py-1.5 rounded-lg bg-emerald-600 text-white">3. Delegats Prevenció (15d) &amp; Comitè (≥50, trimestral)</span>
+                <span>→</span>
+                <span className="px-2.5 py-1.5 rounded-lg bg-red-600 text-white">4. Autoritat Laboral / Inspecció Treball (Art. 44–45)</span>
+              </div>
+            </div>
+          </div>
+        );
       case 'gas_laws':
         return (
           <svg viewBox="0 0 680 260" className="w-full h-auto font-sans" role="img" aria-label="Lleis dels gasos Boyle Charles Gay-Lussac">

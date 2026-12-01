@@ -179,6 +179,28 @@ export const tema3PrlEpi = {
             'Els 13 riscos mortals o irreversibles de Categoria III inclouen: substàncies i mescles perilloses per a la salut, atmosferes amb manca d’oxigen, agents biològics nocius, radiacions ionitzants, ambients càlids ≥ 100 °C, ambients freds ≤ -50 °C, caigudes d’altura, descàrregues elèctriques i treballs en tensió, ofegament, talls per serres de cadena portàtils, raigs d’alta pressió, ferides de bala o arma blanca i sorolls nocius.',
             'Senyalització (RD 485/1997): Prohibició = rodona, pictograma negre sobre blanc amb vora i banda vermella (≥ 35%); Advertència = triangular, groc amb vora negra (≥ 50%); Obligació (EPI) = rodona, blanc sobre blau (≥ 50%); Salvament/Emergència = rectangular/quadrada, blanc sobre verd (≥ 50%); Lluita contra incendis = rectangular/quadrada, blanc sobre vermell (≥ 50%).'
           ]
+        },
+        {
+          type: 'table',
+          title: '4.3. Qui avisa a qui? Jerarquia i Canals d’Informació en PRL i EPI',
+          subtitle: 'Flux oficial d’avisos segons la Llei 31/1995 i el RD 773/1997',
+          headers: ['Situació / Problema', 'Qui avisa → A qui s’avisa i termini'],
+          rows: [
+            ['Risc general al lloc de treball (art. 29.2.4t LPRL)', 'El treballador → avisa immediatament al superior jeràrquic directe i als treballadors designats / Servei de Prevenció.'],
+            ['Defecte o dany en un EPI (art. 10.c RD 773/1997)', 'El treballador → informa immediatament al superior jeràrquic directe quan l’EPI perdi eficàcia protectora.'],
+            ['Risc greu i imminent (art. 21.1 LPRL)', 'L’empresari/Administració → informa com més aviat millor a tots els treballadors afectats i dona instruccions d’evacuació.'],
+            ['Paralització pels representants (art. 21.3 LPRL)', 'Delegats de prevenció / representants (majoria) → comuniquen immediatament a l’empresa i a l’Autoritat Laboral (resol en 24 h).'],
+            ['Paralització per Inspecció (art. 44 LPRL)', 'Inspector de Treball → ordena aturada immediata; empresa pot impugnar davant l’Autoritat Laboral en 3 dies hàbils (resol en 24 h).'],
+            ['Danys a la salut / Accidents (art. 23.3 LPRL)', 'L’empresari/Administració → notifica per escrit a l’Autoritat Laboral (accidents amb incapacitat > 1 dia).'],
+            ['Informació mèdica (art. 22 LPRL)', 'Vigilància de la salut → a l’empresa i comandaments NOMÉS arriba la conclusió d’aptitud (mai dades clíniques).']
+          ],
+          footnote: 'Jerarquia participativa interna: Treballador ↔ Superior jeràrquic / Servei de Prevenció ↔ Delegats de Prevenció (informes en 15 dies) i Comitè de Seguretat i Salut (≥ 50 treballadors, reunions trimestrals) → Autoritat Laboral / Inspecció de Treball (art. 45: a l’Administració imposa mesures correctores, no multes).'
+        },
+        {
+          type: 'diagram',
+          title: 'Esquema Visual: Qui avisa a qui i Jerarquia d’Informació en PRL i EPI',
+          diagramType: 't3_avisos_jerarquia_prl',
+          caption: 'Resum visual dels canals d’avís immediat (arts. 21, 23, 29 LPRL i art. 10 RD 773/1997) i l’escala de comunicació.'
         }
       ]
     },
