@@ -101,6 +101,12 @@ export const tema2FuncioPublica = {
             ['Llicència assumptes propis (art. 95 TU)', 'Màxim 6 mesos cada 2 anys sense cobrar (≠ 6 dies assumptes particulars EBEP 48.k)']
           ],
           footnote: 'Lactància (<12 mesos): 1 hora diària individual no transferible. Lliure disposició TU (96.2): +2 dies al 6è trienni (arriba a 8) i +1 per cada trienni des del 8è.'
+        },
+        {
+          type: 'diagram',
+          title: 'Esquema Visual: Retribucions, Carrera, Permisos i Ordre Il·legal',
+          diagramType: 't2_retribucions_permisos_esquema',
+          caption: 'Comparativa directa TU vs EBEP de retribucions bàsiques/complementàries i mapa ràpid de permisos.'
         }
       ]
     },
@@ -147,6 +153,12 @@ export const tema2FuncioPublica = {
           title: 'Truc Incompatibilitats: 30 – 35 – 40 – 45 – 50',
           trick: 'Com menys sou base té el grup (A → E), més percentatge pot sumar del segon lloc públic (puja de 5 en 5!).',
           example: 'Un bomber (Grup C1) té un límit del 40% si demana un segon lloc públic compatible (ex. docència universitària associada).'
+        },
+        {
+          type: 'diagram',
+          title: 'Esquema Visual: Situacions Administratives (8 vs 5), Excedències i Incompatibilitats',
+          diagramType: 't2_situacions_incompatibilitats_esquema',
+          caption: 'Les 5 situacions de l\'EBEP + les 3 exclusives del Text Únic, comparativa d\'excedències i escala 30%–50%.'
         }
       ]
     },
@@ -177,6 +189,12 @@ export const tema2FuncioPublica = {
             ['Lleu', '2 mesos', '6 mesos']
           ],
           footnote: 'Fixa\'t que s\'inverteixen els extrems! A més, a l\'EBEP (art. 97.1), les FALTES lleus prescriuen als 6 mesos, mentre que les SANCIONS per faltes lleus prescriuen a l\'1 any! Al TU/Decret 243/1995 tant faltes com sancions lleus prescriuen als 2 mesos.'
+        },
+        {
+          type: 'diagram',
+          title: 'Esquema Visual: Faltes, Sancions, Procediment i Prescripcions (6-2-2 vs 3-2-6)',
+          diagramType: 't2_disciplinari_flux_esquema',
+          caption: 'Classificació de faltes, flux d\'incoació/resolució del procediment ordinari i radar de prescripcions.'
         }
       ]
     },

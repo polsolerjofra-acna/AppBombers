@@ -1443,6 +1443,180 @@ export default function DiagramContainer({ title, caption, diagramType, customSv
             </div>
           </div>
         );
+      case 't2_retribucions_permisos_esquema':
+        return (
+          <div className="space-y-3 text-xs">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+              {/* Esquerra: Retribucions i Carrera */}
+              <div className="rounded-xl border border-indigo-200 dark:border-indigo-900/60 bg-indigo-50/50 dark:bg-indigo-950/20 p-3.5 space-y-2.5">
+                <div className="font-extrabold text-indigo-900 dark:text-indigo-200 uppercase tracking-wide text-[11px]">
+                  Estructura Retributiva i Carrera (TU vs EBEP)
+                </div>
+                <div className="grid grid-cols-2 gap-2 text-[11px]">
+                  <div className="rounded-lg bg-white dark:bg-slate-800 border border-indigo-200 dark:border-indigo-800 p-2">
+                    <div className="font-extrabold text-indigo-700 dark:text-indigo-300">Bàsiques · TU (3)</div>
+                    <div className="text-slate-600 dark:text-slate-300 mt-0.5">Sou + Triennis + <strong>Pagues extres</strong> (juny/des.)</div>
+                  </div>
+                  <div className="rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 p-2">
+                    <div className="font-extrabold text-slate-800 dark:text-slate-200">Bàsiques · EBEP (2)</div>
+                    <div className="text-slate-600 dark:text-slate-300 mt-0.5">Només <strong>Sou + Triennis</strong> (extres a banda)</div>
+                  </div>
+                </div>
+                <div className="rounded-lg bg-white dark:bg-slate-800 border border-indigo-200 dark:border-indigo-800 p-2.5 text-[11px]">
+                  <div className="font-extrabold text-indigo-800 dark:text-indigo-300">6 Complementàries (art. 103 TU)</div>
+                  <div className="text-slate-600 dark:text-slate-300 mt-1">
+                    Destinació · Específic (1/lloc) · Productivitat (públic) · Gratificacions · <strong>Variable (nocturnitat, festius, guàrdies)</strong> · Carrera
+                  </div>
+                </div>
+                <div className="rounded-lg bg-indigo-100/80 dark:bg-indigo-900/40 p-2 text-[10.5px] font-semibold text-indigo-950 dark:text-indigo-200">
+                  Promoció interna: <strong>2 anys</strong> antiguitat · Màx. 65% / Mín. 20% places · Medicina preventiva cada <strong>2 anys</strong> (art. 99 TU).
+                </div>
+              </div>
+
+              {/* Dreta: Mapa de Permisos */}
+              <div className="rounded-xl border border-emerald-200 dark:border-emerald-900/60 bg-emerald-50/50 dark:bg-emerald-950/20 p-3.5 space-y-2">
+                <div className="font-extrabold text-emerald-900 dark:text-emerald-200 uppercase tracking-wide text-[11px]">
+                  Mapa de Vacances i Permisos (EBEP 48–50 / TU 94–96)
+                </div>
+                <div className="space-y-1.5 text-[11px]">
+                  <div className="flex items-center justify-between rounded-lg bg-white dark:bg-slate-800 px-2.5 py-1.5 border border-emerald-200 dark:border-emerald-800">
+                    <span className="font-bold">Vacances</span>
+                    <span className="font-extrabold text-emerald-700 dark:text-emerald-300">TU: 1 mes | EBEP: 22 dies hàbils</span>
+                  </div>
+                  <div className="flex items-center justify-between rounded-lg bg-white dark:bg-slate-800 px-2.5 py-1.5 border border-emerald-200 dark:border-emerald-800">
+                    <span className="font-bold">Malaltia greu / Hosp. (48.a)</span>
+                    <span className="font-extrabold text-emerald-700 dark:text-emerald-300">5d (1r grau) / 4d (2n grau)</span>
+                  </div>
+                  <div className="flex items-center justify-between rounded-lg bg-white dark:bg-slate-800 px-2.5 py-1.5 border border-emerald-200 dark:border-emerald-800">
+                    <span className="font-bold">Defunció mateixa / dif. loc.</span>
+                    <span className="font-extrabold text-emerald-700 dark:text-emerald-300">3d-2d / 5d-4d hàbils</span>
+                  </div>
+                  <div className="flex items-center justify-between rounded-lg bg-white dark:bg-slate-800 px-2.5 py-1.5 border border-emerald-200 dark:border-emerald-800">
+                    <span className="font-bold">Naixement / Adopció (49)</span>
+                    <span className="font-extrabold text-emerald-700 dark:text-emerald-300">19 setm. (32 monoparental)</span>
+                  </div>
+                  <div className="flex items-center justify-between rounded-lg bg-amber-100/80 dark:bg-amber-950/50 px-2.5 py-1.5 border border-amber-300 dark:border-amber-800">
+                    <span className="font-bold">Assumptes propis vs partic.</span>
+                    <span className="font-extrabold text-amber-800 dark:text-amber-300">6m/2a sense sou ≠ 6 dies sou</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div className="rounded-xl border border-rose-200 dark:border-rose-900/60 bg-rose-50/70 dark:bg-rose-950/25 p-2.5 text-[11px] text-rose-950 dark:text-rose-200 text-center font-semibold">
+              <strong>Ordre il·legal:</strong> TU (108.b) → confirmació per escrit i s&apos;eleva al cap superior immediat (mai si és delicte) &nbsp;|&nbsp; EBEP (54) → «infracció manifesta» i comunicació a òrgans d&apos;inspecció.
+            </div>
+          </div>
+        );
+      case 't2_situacions_incompatibilitats_esquema':
+        return (
+          <div className="space-y-3 text-xs">
+            {/* 8 vs 5 Situacions */}
+            <div className="rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900/70 p-3 space-y-2">
+              <div className="font-extrabold text-[11px] uppercase tracking-wide text-slate-800 dark:text-slate-200">
+                Situacions Administratives: 5 Bàsiques (EBEP) + 3 Exclusives (Text Únic = 8)
+              </div>
+              <div className="flex flex-wrap gap-1.5 text-[10.5px] font-bold">
+                {['1. Servei actiu', '2. Serveis especials', '3. Servei altres AAPP', '4. Excedència', '5. Suspensió (d’ocupació al TU)'].map((s) => (
+                  <span key={s} className="px-2.5 py-1 rounded-lg bg-sky-600 text-white">{s}</span>
+                ))}
+                {['+6. Excedència forçosa', '+7. Exc. voluntària incentivada (5a)', '+8. Expectativa de destinació'].map((s) => (
+                  <span key={s} className="px-2.5 py-1 rounded-lg bg-amber-500 text-slate-950">{s}</span>
+                ))}
+              </div>
+            </div>
+
+            {/* Excedències i Suspensió */}
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 text-[11px]">
+              <div className="rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 p-2.5">
+                <div className="font-extrabold text-slate-900 dark:text-white">Exc. Interès Particular (TU)</div>
+                <div className="text-slate-600 dark:text-slate-300 mt-1">Exigeix <strong>5a previs</strong> + <strong>2a permanència</strong>. Sense sou, sense còmput ni reserva.</div>
+              </div>
+              <div className="rounded-xl border border-emerald-200 dark:border-emerald-800 bg-emerald-50/50 dark:bg-emerald-950/25 p-2.5">
+                <div className="font-extrabold text-emerald-800 dark:text-emerald-300">Exc. Cura Familiars</div>
+                <div className="text-slate-700 dark:text-slate-300 mt-1"><strong>0a previs</strong> · Màx <strong>3 anys</strong> · Computa tot · Reserva lloc <strong>2 anys</strong> (3r any mateix nivell/loc.).</div>
+              </div>
+              <div className="rounded-xl border border-rose-200 dark:border-rose-800 bg-rose-50/50 dark:bg-rose-950/25 p-2.5">
+                <div className="font-extrabold text-rose-800 dark:text-rose-300">Suspensió de Funcions</div>
+                <div className="text-slate-700 dark:text-slate-300 mt-1">Provisional: <strong>3m + 3m</strong> (greus/molt greus). Ferma: màx <strong>6a</strong> (&gt;6m perd el lloc).</div>
+              </div>
+            </div>
+
+            {/* Escala Incompatibilitats */}
+            <div className="rounded-xl border border-purple-200 dark:border-purple-900/60 bg-purple-50/50 dark:bg-purple-950/20 p-3 space-y-2">
+              <div className="font-extrabold text-[11px] uppercase tracking-wide text-purple-900 dark:text-purple-200">
+                Llei 21/1987 Incompatibilitats · Límit 2n Lloc Públic i Activitat Privada
+              </div>
+              <div className="grid grid-cols-5 gap-1.5 text-center text-[11px] font-extrabold">
+                {[
+                  { g: 'Grup A', p: '30%', c: 'bg-purple-700 text-white' },
+                  { g: 'Grup B', p: '35%', c: 'bg-purple-600 text-white' },
+                  { g: 'Grup C (Bombers)', p: '40%', c: 'bg-red-600 text-white ring-2 ring-amber-400' },
+                  { g: 'Grup D', p: '45%', c: 'bg-purple-500 text-white' },
+                  { g: 'Grup E', p: '50%', c: 'bg-purple-400 text-slate-950' }
+                ].map((item) => (
+                  <div key={item.g} className={`rounded-lg py-1.5 px-1 ${item.c}`}>
+                    <div className="text-[10px] opacity-90">{item.g}</div>
+                    <div className="text-sm">{item.p}</div>
+                  </div>
+                ))}
+              </div>
+              <div className="text-[10.5px] text-purple-950 dark:text-purple-200 text-center font-semibold">
+                Privada: jornada ≤ 50% · capital ≤ 10% · prohibició 2 anys · cursos ≤ 75 h/any · <strong>Silenci = NEGATIU</strong> · Autoritza Funció Pública
+              </div>
+            </div>
+          </div>
+        );
+      case 't2_disciplinari_flux_esquema':
+        return (
+          <div className="space-y-3 text-xs">
+            {/* Faltes i Sancions */}
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
+              <div className="rounded-xl border-t-4 border-emerald-500 border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 p-3 space-y-1">
+                <div className="font-extrabold text-emerald-700 dark:text-emerald-400">Falta LLEU</div>
+                <div className="text-[11px] text-slate-600 dark:text-slate-300">• 1 dia d&apos;absència injustificada</div>
+                <div className="text-[11px] text-slate-600 dark:text-slate-300">• Suspensió: <strong>≤ 15 dies</strong></div>
+                <div className="text-[11px] font-bold text-emerald-800 dark:text-emerald-300">• Proc. Sumari (5 + 5 + 3 dies)</div>
+              </div>
+              <div className="rounded-xl border-t-4 border-amber-500 border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 p-3 space-y-1">
+                <div className="font-extrabold text-amber-700 dark:text-amber-400">Falta GREU</div>
+                <div className="text-[11px] text-slate-600 dark:text-slate-300">• 10h/mes o 3a absència en 3 mesos</div>
+                <div className="text-[11px] text-slate-600 dark:text-slate-300">• Suspensió: <strong>&gt; 15 dies fins 1 any</strong></div>
+                <div className="text-[11px] font-bold text-amber-800 dark:text-amber-300">• Proc. Ordinari (màx. 6 mesos)</div>
+              </div>
+              <div className="rounded-xl border-t-4 border-red-600 border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 p-3 space-y-1">
+                <div className="font-extrabold text-red-700 dark:text-red-400">Falta MOLT GREU</div>
+                <div className="text-[11px] text-slate-600 dark:text-slate-300">• 16 TU / 15 D.243 / 17 EBEP (o 3 greus/1a)</div>
+                <div className="text-[11px] text-slate-600 dark:text-slate-300">• Suspensió: <strong>&gt; 1a fins &lt; 6a</strong> o Separació</div>
+                <div className="text-[11px] font-bold text-red-800 dark:text-red-300">• Imposa la sanció: el Conseller</div>
+              </div>
+            </div>
+
+            {/* Flux Procediment Ordinari */}
+            <div className="rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900/70 p-2.5 flex flex-wrap items-center justify-center gap-2 text-[11px] font-bold text-slate-800 dark:text-slate-200">
+              <span className="uppercase text-slate-500">Proc. Ordinari (≤ 6m):</span>
+              <span className="px-2.5 py-1 rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700">Incoa: Secretari General</span>
+              <span>→</span>
+              <span className="px-2.5 py-1 rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700">Instrucció + Proposta</span>
+              <span>→</span>
+              <span className="px-2.5 py-1 rounded-lg bg-red-600 text-white">Molt greus resol: Conseller</span>
+            </div>
+
+            {/* Radar Prescripció 6-2-2 vs 3-2-6 */}
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-[11px]">
+              <div className="rounded-xl border border-blue-200 dark:border-blue-900/60 bg-blue-50/70 dark:bg-blue-950/25 p-3 text-center">
+                <div className="font-extrabold text-blue-900 dark:text-blue-200 mb-1">Text Únic / Decret 243/1995 (6 – 2 – 2)</div>
+                <div className="font-bold text-slate-800 dark:text-slate-200">Molt greu: <strong>6 anys</strong> · Greu: <strong>2 anys</strong> · Lleu: <strong>2 mesos</strong></div>
+                <div className="text-[10px] text-slate-600 dark:text-slate-400 mt-0.5">(Mateixos terminis per a faltes i sancions)</div>
+              </div>
+              <div className="rounded-xl border border-orange-200 dark:border-orange-900/60 bg-orange-50/70 dark:bg-orange-950/25 p-3 text-center">
+                <div className="font-extrabold text-orange-900 dark:text-orange-200 mb-1">EBEP art. 97 (3 – 2 – 6)</div>
+                <div className="font-bold text-slate-800 dark:text-slate-200">Molt greu: <strong>3 anys</strong> · Greu: <strong>2 anys</strong> · Lleu: <strong>6 mesos</strong></div>
+                <div className="text-[10px] text-orange-800 dark:text-orange-300 mt-0.5">Trampa: les SANCIONS per faltes lleus prescriuen a l&apos;<strong>1 any</strong>!</div>
+              </div>
+            </div>
+          </div>
+        );
       case 'gas_laws':
         return (
           <svg viewBox="0 0 680 260" className="w-full h-auto font-sans" role="img" aria-label="Lleis dels gasos Boyle Charles Gay-Lussac">
