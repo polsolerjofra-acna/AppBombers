@@ -88,10 +88,25 @@ export const tema20Cartografia = {
           headers: ['Concepte GNSS / Dron', 'Especificació Tècnica Oficial', 'Detall d’Examen'],
           rows: [
             ['Els 3 Segments GNSS', '1. Segment Espacial (satèl·lits) · 2. Segment de Control (estacions) · 3. Segment d’Usuari (receptors)', 'El receptor d’usuari només REP senyal (no emet res cap als satèl·lits!)'],
-            ['Mínim de Satèl·lits (Trilateració)', 'Mínim 4 satèl·lits visibles per obtenir posició 3D (Latitud, Longitud, Altitud + correcció rellotge)', 'Amb 3 satèl·lits només s’obté posició 2D sense altitud precisa'],
+            ['Mínim de Satèl·lits (Trilateració)', 'Mínim 4 satèl·lits visibles per obtenir posició 3D (Latitud, Longitud, Altitud + correcció rellotge)', 'Es calcula pel temps que triga el senyal de ràdio; cal sincronització perfecta dels rellotges satèl·lit-receptor'],
             ['Constel·lacions Mundials', 'GPS (EUA) · Galileo (Unió Europea) · GLONASS (Rússia) · BeiDou (Xina)', 'Sistemes regionals: QZSS (Japó) i NavIC / IRNSS (Índia)'],
             ['Funcions de Seguretat en Drons', 'RTH / RTL (Return To Home/Launch) i Geofence (tanca virtual)', 'RTH fa tornar el dron automàticament al punt d’enlairament si perd senyal o bateria']
           ]
+        },
+        {
+          type: 'table',
+          title: '4.2. Les 6 Fonts d’Error del GNSS (Molt preguntat a examen!)',
+          subtitle: 'Factors que degraden o desplacen la posició calculada pel receptor (MAN.GRAL.002)',
+          headers: ['Font d’error GNSS', 'Com afecta el senyal i la posició'],
+          rows: [
+            ['1. Errors de propagació atmosfèrica', 'Els senyals de ràdio es veuen afectats en travessar la ionosfera i la troposfera.'],
+            ['2. Geometria dels satèl·lits', 'L’angle amb què es reben els senyals influeix en la precisió: cal que els satèl·lits estiguin ben repartits per l’espai damunt nostre, i no tots al mateix costat o cap a l’horitzó.'],
+            ['3. Ocultació del senyal', 'Obstacles com edificis, barrancs o interiors (edificis, túnels, boscos densos...) bloquegen o debiliten el senyal.'],
+            ['4. Rebots (efecte multicamí)', 'Els senyals reboten en superfícies properes (edificis, parets de roca...) i arriben per camins més llargs; el receptor calcula una distància més gran i la posició queda desplaçada.'],
+            ['5. Errors del receptor', 'Calibratge, problemes de programari o ús d’un datum incorrecte que pot desplaçar la posició final.'],
+            ['6. Error intencionat', 'En zones de conflicte, el senyal es pot degradar deliberadament per a ús civil.']
+          ],
+          footnote: 'Recorda: la trilateració (no triangulació!) mesura distàncies a partir del temps de viatge del senyal de ràdio, i exigeix sincronització perfecta entre els rellotges dels satèl·lits i del receptor.'
         }
       ]
     },
@@ -187,7 +202,8 @@ export const tema20Cartografia = {
             ['Hora Solar i Rellotge', 'Estiu: Hora oficial - 2 h | Hivern: Hora oficial - 1 h', 'Agulla d’hores al Sol → bisectriu amb les 12 = SUD'],
             ['Orientació Nocturna', 'Estrella Polar = NORD (4× Ossa Major / bisectriu Cassiopea)', 'Lluna Creixent (D) = panxa OEST | Minvant (C) = panxa EST'],
             ['Indicis Naturals', 'Molsa i anells d’arbre més junts = NORD | Absis romànic = EST', 'Plaques solars = SUD | Declinació magnètica a Catalunya < 2°'],
-            ['GNSS i Drons', '3 segments (Espacial, Control, Usuari) · Mínim 4 satèl·lits per a 3D', 'GPS (EUA), Galileo (UE), GLONASS (Rússia), BeiDou (Xina) · Dron RTH/Geofence']
+            ['GNSS i Drons', '3 segments · Trilateració (temps senyal, mín. 4 satèl·lits 3D, rellotges sincronitzats)', 'GPS (EUA), Galileo (UE), GLONASS (Rússia), BeiDou (Xina) · Dron RTH/Geofence'],
+            ['6 Fonts d’Error GNSS', '1. Atmosfèrica (ionosfera/troposfera) · 2. Geometria · 3. Ocultació', '4. Rebots (multicamí) · 5. Receptor / datum · 6. Error intencionat (conflicte)']
           ]
         }
       ]
@@ -451,6 +467,45 @@ export const tema20Cartografia = {
       ],
       correctIndex: 1,
       explanation: 'Les corbes mestres es dibuixen cada 5 corbes de nivell normals. Amb una equidistància de 10 m, això correspon a cada 50 m de desnivell.'
+    },
+    {
+      id: 't14-q19',
+      difficulty: 'Mitjà',
+      question: 'Com calcula la posició un receptor GNSS i quin requisit temporal és indispensable perquè el càlcul sigui precís (MAN.GRAL.002)?',
+      options: [
+        'Per triangulació angular de 3 satèl·lits geostacionaris, sense necessitat de sincronitzar rellotges.',
+        'Per trilateració (mesurant distàncies a partir del temps que triga el senyal de ràdio des d’un mínim de 4 satèl·lits per a 3D), exigint que els rellotges dels satèl·lits i del receptor estiguin perfectament sincronitzats.',
+        'Per radar Doppler actiu emès pel receptor cap als satèl·lits, amb un mínim de 2 satèl·lits per a 3D.',
+        'Per trilateració amb un màxim de 3 satèl·lits en òrbita polar, compensant l’error amb el baròmetre intern.'
+      ],
+      correctIndex: 1,
+      explanation: 'El GNSS calcula la posició per trilateració (temps del senyal de ràdio, mínim 4 satèl·lits per a 3D) i requereix una sincronització perfecta entre els rellotges dels satèl·lits i del receptor.'
+    },
+    {
+      id: 't14-q20',
+      difficulty: 'Mitjà',
+      question: 'Què provoca l’efecte multicamí (rebots) en un receptor GNSS quan operem prop d’edificis o parets de roca?',
+      options: [
+        'El senyal arriba per camins més curts i el receptor aproxima la posició cap a la paret.',
+        'El senyal rebota en superfícies properes i arriba per camins més llargs; el receptor calcula una distància més gran a aquest satèl·lit i la posició queda desplaçada.',
+        'El senyal es bloqueja completament a la troposfera i el receptor canvia automàticament al datum ED50.',
+        'Els satèl·lits es concentren tots a l’horitzó i el receptor passa a calcular únicament l’altitud.'
+      ],
+      correctIndex: 1,
+      explanation: 'En l’efecte multicamí (rebots), el senyal arriba per camins més llargs i fa que el receptor calculi una distància superior a la real, desplaçant la posició calculada.'
+    },
+    {
+      id: 't14-q21',
+      difficulty: 'Mitjà',
+      question: 'Quina de les opcions següents recull exclusivament fonts d’error pròpies d’un sistema GNSS segons l’apartat 4.2 del manual?',
+      options: [
+        'Propagació atmosfèrica (ionosfera i troposfera), geometria dels satèl·lits, ocultació, efecte multicamí, errors del receptor (calibratge/datum) i error intencionat.',
+        'Declinació magnètica, convergència de meridians, equidistància de corbes i inversió tèrmica nocturna.',
+        'Únicament els errors de programari del receptor i la manca de cobertura de telefonia mòbil 4G/5G.',
+        'Només l’ocultació en túnels i la distorsió angular de la projecció cònica de Lambert.'
+      ],
+      correctIndex: 0,
+      explanation: 'Les 6 fonts d’error del GNSS són: propagació atmosfèrica (ionosfera/troposfera), geometria dels satèl·lits, ocultació del senyal, rebots (multicamí), errors del receptor (calibratge, programari o datum) i error intencionat en zones de conflicte.'
     }
   ]
 };
