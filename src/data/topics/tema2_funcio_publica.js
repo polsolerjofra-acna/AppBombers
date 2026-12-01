@@ -240,6 +240,19 @@ export const tema2FuncioPublica = {
           explanation:
             'Si et diuen "llicència per assumptes propis" del Text Únic (art. 95), és com demanar un permís llarg sense sou: màxim 6 MESOS cada 2 anys. Si et diuen "assumptes particulars" de l\'EBEP (art. 48.k), són els famosos 6 DIES lliures retribuïts a l\'any (més els addicionals per triennis).',
           takeaway: '6 MESOS sense cobrar (TU 95) ≠ 6 DIES cobrant (EBEP 48.k).'
+        },
+        {
+          type: 'table',
+          title: 'Fonts Oficials Verificades (BOE / DOGC · Portal Jurídic)',
+          subtitle: 'Textos consolidats oficials del Tema 2',
+          headers: ['Norma oficial', 'Identificador i Enllaç'],
+          rows: [
+            ['Text refós Funció Pública Catalunya (Decret legislatiu 1/1997, de 31 d\'octubre)', 'DOGC · portaljuridic.gencat.cat (TRLFP consolidat)'],
+            ['TREBEP (Reial decret legislatiu 5/2015, de 30 d\'octubre)', 'BOE-A-2015-11719 · boe.es/buscar/act.php?id=BOE-A-2015-11719'],
+            ['Llei 21/1987, de 26 de novembre (Incompatibilitats)', 'DOGC · portaljuridic.gencat.cat'],
+            ['Decret 243/1995, de 27 de juny (Règim disciplinari)', 'DOGC · portaljuridic.gencat.cat']
+          ],
+          footnote: 'Verificat amb els textos consolidats oficials del BOE i del Portal Jurídic de Catalunya.'
         }
       ]
     }

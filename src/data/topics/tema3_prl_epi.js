@@ -240,6 +240,18 @@ export const tema3PrlEpi = {
           explanation:
             'Per això la Unió Europea exigeix que als EPI de Categoria III no n\'hi hagi prou amb el segell "CE" del fabricant: un laboratori independent (organisme notificat) els vigila cada any i hi estampa el seu número de 4 xifres al costat del CE.',
           takeaway: 'Cat. I: risc mínim (≤ 50 °C). Cat. III: risc mortal (13 supòsits) → CE + 4 xifres.'
+        },
+        {
+          type: 'table',
+          title: 'Fonts Oficials Verificades (BOE / DOUE)',
+          subtitle: 'Textos consolidats oficials del Tema 3',
+          headers: ['Norma oficial', 'Identificador i Enllaç'],
+          rows: [
+            ['Llei 31/1995, de 8 de novembre, de Prevenció de Riscos Laborals', 'BOE-A-1995-24292 · boe.es/buscar/act.php?id=BOE-A-1995-24292'],
+            ['Reial decret 773/1997, de 30 de maig (Disposicions mínimes EPI)', 'BOE-A-1997-12735 · boe.es/buscar/act.php?id=BOE-A-1997-12735'],
+            ['Reglament (UE) 2016/425, de 9 de març de 2016 (Comercialització EPI)', 'DOUE L 81 · eur-lex.europa.eu']
+          ],
+          footnote: 'Verificat amb el text consolidat oficial del BOE (Llei 31/1995 i RD 773/1997).'
         }
       ]
     }

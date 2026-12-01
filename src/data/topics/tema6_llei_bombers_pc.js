@@ -192,6 +192,18 @@ export const tema6LleiBombersPc = {
           title: 'Truc dels 6 Plans Especials i les 2 Autoritats',
           trick: 'I-S-Q-M-F-V: Inundacions, Sísmics, Químics, Mercaderies perilloses, Forestals, Volcànics. Autoritats PC: només Alcalde i Conseller (no Govern!).',
           example: 'Si et pregunten pel pla especial de neu o allaus, NO és un dels 6 plans especials llistats a la llei!'
+        },
+        {
+          type: 'table',
+          title: 'Fonts Oficials Verificades (DOGC · Portal Jurídic)',
+          subtitle: 'Textos consolidats oficials del Tema 6',
+          headers: ['Norma oficial', 'Identificador i Enllaç'],
+          rows: [
+            ['Llei 5/1994, de 4 de maig, de regulació dels SPEIS de Catalunya', 'DOGC · portaljuridic.gencat.cat (text consolidat)'],
+            ['Decret llei 14/2025, de 15 de juliol (Escala de Suport: TECOR, TEOV, EPAF, TELOG)', 'DOGC · portaljuridic.gencat.cat'],
+            ['Llei 4/1997, de 20 de maig, de protecció civil de Catalunya', 'DOGC · portaljuridic.gencat.cat']
+          ],
+          footnote: 'Verificat amb el DOGC i el Portal Jurídic de Catalunya (incloent-hi la reforma del Decret llei 14/2025).'
         }
       ]
     }

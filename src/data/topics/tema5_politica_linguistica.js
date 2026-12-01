@@ -180,6 +180,17 @@ export const tema5PoliticaLinguistica = {
           title: 'Truc Art. 14: Acord = 2 / Tria = Català',
           trick: 'Si dues persones es barallen i no hi ha ACORD → reben còpia en les 2 llengües. Si ningú diu res (sense TRIA expressa) → surt en CATALÀ.',
           example: 'Un notari pot lliurar traducció sota la seva responsabilitat sense haver-la de protocol·litzar.'
+        },
+        {
+          type: 'table',
+          title: 'Fonts Oficials Verificades (DOGC / BOE)',
+          subtitle: 'Text consolidat oficial del Tema 5',
+          headers: ['Norma oficial', 'Identificador i Enllaç'],
+          rows: [
+            ['Llei 1/1998, de 7 de gener, de política lingüística (arts. 1–17)', 'DOGC · portaljuridic.gencat.cat (i BOE-A-1998-2989)'],
+            ['Estatut d\'Autonomia de Catalunya (art. 6 · llengua pròpia i oficialitat)', 'BOE-A-2006-13087 · boe.es/buscar/act.php?id=BOE-A-2006-13087']
+          ],
+          footnote: 'Verificat amb el text oficial consolidat de la Llei 1/1998 (DOGC / Portal Jurídic de Catalunya).'
         }
       ]
     }

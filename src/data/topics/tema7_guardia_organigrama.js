@@ -245,6 +245,18 @@ export const tema7GuardiaOrganigrama = {
           title: 'Regla 8 – 19 – 6 – 7',
           trick: '8 Regions (incl. Pirineus) · 19 Unitats Territorials (3+3+3 + 2+2+2+2+2) · 6 Sales (Ebre→Tgn, Pirineus→Lleida) · 7 Prevenció (només Pirineus→Lleida).',
           example: 'Si l\'examen diu "7 Regions" o "4 Àrees a la SG Tècnica", recorda que el text consolidat vigent (Decret 16/2026) fixa 8 Regions i 5 Àrees!'
+        },
+        {
+          type: 'table',
+          title: 'Fonts Oficials Verificades (DOGC · Portal Jurídic)',
+          subtitle: 'Textos consolidats oficials del Tema 7',
+          headers: ['Norma oficial', 'Identificador i Enllaç'],
+          rows: [
+            ['Decret 276/2016, de 19 de juliol (Guàrdies i sistema de comandament SPEIS)', 'DOGC núm. 7167 (21/07/2016) · portaljuridic.gencat.cat'],
+            ['Decret 12/2023, de 24 de gener (Reestructuració Departament d\'Interior)', 'DOGC · portaljuridic.gencat.cat'],
+            ['Decret 16/2026, de 3 de febrer (Modificació del Decret 12/2023 — 8 Regions, 5 SG)', 'DOGC (06/02/2026) · portaljuridic.gencat.cat']
+          ],
+          footnote: 'Verificat amb els textos oficials del DOGC i del Portal Jurídic de Catalunya.'
         }
       ]
     }

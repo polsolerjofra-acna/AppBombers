@@ -227,6 +227,18 @@ export const tema4IgualtatAssetjament = {
           title: 'Regla Mnemotècnica · 5 – 15 – 10 i Vexatori/Molest',
           trick: 'Protocol = 5 dies per trucar (contactar), 15 dies per escriure (informe), 10 dies per tancar (resolució). Tots dies HÀBILS! "Vexatori" només a la 19/2020; "Molest" a la 17/2015 i al Protocol.',
           example: 'Si l\'examen diu "5 dies naturals per contactar amb la víctima", és FALS: són dies hàbils!'
+        },
+        {
+          type: 'table',
+          title: 'Fonts Oficials Verificades (DOGC · Portal Jurídic)',
+          subtitle: 'Textos consolidats oficials del Tema 4',
+          headers: ['Norma oficial', 'Identificador i Enllaç'],
+          rows: [
+            ['Llei 19/2020, del 30 de desembre, d\'igualtat de tracte i no-discriminació', 'DOGC · portaljuridic.gencat.cat/ca/document-del-pjur/?documentId=890227'],
+            ['Llei 17/2015, del 21 de juliol, d\'igualtat efectiva de dones i homes', 'DOGC · portaljuridic.gencat.cat'],
+            ['Protocol per a la prevenció, detecció i actuació contra l\'assetjament (2023)', 'Acord Mesa 09/03/2023 · Ratificat Govern 28/03/2023']
+          ],
+          footnote: 'Verificat amb els textos consolidats del Portal Jurídic de Catalunya (DOGC).'
         }
       ]
     }

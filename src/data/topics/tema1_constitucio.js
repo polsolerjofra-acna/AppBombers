@@ -312,6 +312,18 @@ export const tema1Constitucio = {
           explanation:
             'El CONSELLER és el cap polític que decideix les regles i resol baralles dins casa (i en discuteix amb altres Consellers). El SECRETARI GENERAL és el "cap de personal" i segona autoritat que fa que tot rutlli per dins. El DIRECTOR GENERAL dirigeix un àmbit concret (com Bombers/DGPEIS) i cada any passa informe al Conseller.',
           takeaway: 'Només SG i DG són Alts Càrrecs. El Conseller és Òrgan Superior.'
+        },
+        {
+          type: 'table',
+          title: 'Fonts Oficials Verificades (BOE / DOGC · Portal Jurídic)',
+          subtitle: 'Textos consolidats oficials del Tema 1',
+          headers: ['Norma oficial', 'Identificador i Enllaç'],
+          rows: [
+            ['Constitució Espanyola (27/12/1978)', 'BOE-A-1978-31229 · boe.es/buscar/act.php?id=BOE-A-1978-31229'],
+            ['Estatut d\'Autonomia de Catalunya (LO 6/2006, de 19 de juliol)', 'BOE-A-2006-13087 · boe.es/buscar/act.php?id=BOE-A-2006-13087'],
+            ['Llei 13/1989, de 14 de desembre (Organització Administració Generalitat)', 'DOGC · portaljuridic.gencat.cat (text consolidat vigent)']
+          ],
+          footnote: 'Consulta sempre el text consolidat al BOE o al Portal Jurídic de Catalunya (DOGC) per verificar modificacions vigents.'
         }
       ]
     }
