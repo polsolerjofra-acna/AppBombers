@@ -1248,6 +1248,201 @@ export default function DiagramContainer({ title, caption, diagramType, customSv
             </div>
           </div>
         );
+      case 't7_guardia_comandament_flow':
+        return (
+          <div className="space-y-3 text-xs">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+              {/* Esquerra: 3 Centres de Coordinació */}
+              <div className="rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900/70 p-3.5 space-y-2.5">
+                <div className="font-extrabold text-slate-900 dark:text-white uppercase tracking-wide text-[11px] flex items-center justify-between">
+                  <span>3 Centres de Coordinació (art. 12)</span>
+                  <span className="px-2 py-0.5 rounded-full bg-slate-200 dark:bg-slate-800 text-[10px]">Espais físics</span>
+                </div>
+                <div className="rounded-lg border-l-4 border-red-600 bg-white dark:bg-slate-800 p-2.5 shadow-2xs">
+                  <div className="font-extrabold text-red-700 dark:text-red-400">1. SCB · Sala Central de Bombers</div>
+                  <div className="text-[11px] text-slate-600 dark:text-slate-300 mt-0.5">Cap coord.: <strong>Inspector habilitat</strong> · <strong>17 funcions</strong> · Activa el CCB i supervisa la TRI.</div>
+                </div>
+                <div className="rounded-lg border-l-4 border-amber-500 bg-white dark:bg-slate-800 p-2.5 shadow-2xs">
+                  <div className="font-extrabold text-amber-700 dark:text-amber-400">2. SCT · Sala de Control Territorial</div>
+                  <div className="text-[11px] text-slate-600 dark:text-slate-300 mt-0.5">Cap coord.: <strong>Inspector o Sotsinspector habilitat</strong> · <strong>Determina el nivell (art. 22)</strong>. Depèn operativament de Sala i funcionalment de Divisió.</div>
+                </div>
+                <div className="rounded-lg border-l-4 border-sky-600 bg-white dark:bg-slate-800 p-2.5 shadow-2xs">
+                  <div className="font-extrabold text-sky-700 dark:text-sky-400">3. Parcs de Bombers (SÍ són centres!)</div>
+                  <div className="text-[11px] text-slate-600 dark:text-slate-300 mt-0.5">Cap de torn: <strong>Sergent &gt; Caporal &gt; Bomber 1a</strong> (prelació/antiguitat) · <strong>8 funcions</strong> al parc.</div>
+                </div>
+              </div>
+
+              {/* Dreta: Escala dels 5 Nivells de Comandament */}
+              <div className="rounded-xl border border-orange-200 dark:border-orange-900/60 bg-orange-50/50 dark:bg-orange-950/20 p-3.5 space-y-2">
+                <div className="font-extrabold text-orange-900 dark:text-orange-200 uppercase tracking-wide text-[11px] flex items-center justify-between">
+                  <span>5 Nivells de Comandament (art. 21)</span>
+                  <span className="px-2 py-0.5 rounded-full bg-orange-200/80 dark:bg-orange-900 text-[10px]">Circular DG</span>
+                </div>
+                <div className="space-y-1.5 text-[11px]">
+                  <div className="flex items-center justify-between gap-2 rounded-lg bg-red-700 text-white px-2.5 py-1.5 font-bold">
+                    <span>Nivell 5 · SG Operatiu (Cap de Bombers)</span>
+                    <span className="text-[10px] bg-white/20 px-1.5 py-0.5 rounded">Localització · Insp.</span>
+                  </div>
+                  <div className="flex items-center justify-between gap-2 rounded-lg bg-red-600 text-white px-2.5 py-1.5 font-bold">
+                    <span>Nivell 4 · Cap Operatiu (9 funcions)</span>
+                    <span className="text-[10px] bg-white/20 px-1.5 py-0.5 rounded">Habil. SÍ · PAGI+Brífing</span>
+                  </div>
+                  <div className="flex items-center justify-between gap-2 rounded-lg bg-orange-500 text-white px-2.5 py-1.5 font-bold">
+                    <span>Nivell 3 · Cap Territorial (11 funcions)</span>
+                    <span className="text-[10px] bg-white/20 px-1.5 py-0.5 rounded">Habil. SÍ · PAGI+Brífing</span>
+                  </div>
+                  <div className="flex items-center justify-between gap-2 rounded-lg bg-amber-400 text-slate-950 px-2.5 py-1.5 font-bold">
+                    <span>Nivell 2 · Sotscap Territorial (9 funcions)</span>
+                    <span className="text-[10px] bg-black/10 px-1.5 py-0.5 rounded">Habil. SÍ · Només immediata</span>
+                  </div>
+                  <div className="flex items-center justify-between gap-2 rounded-lg bg-emerald-600 text-white px-2.5 py-1.5 font-bold">
+                    <span>Nivell 1 · Cap de Sortida (7 funcions)</span>
+                    <span className="text-[10px] bg-white/20 px-1.5 py-0.5 rounded">NO cal habilitació</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Flux inferior: Cadena de dades */}
+            <div className="rounded-xl border border-blue-200 dark:border-blue-900/60 bg-blue-50/70 dark:bg-blue-950/25 p-3 flex flex-wrap items-center justify-center gap-2 text-[11px] font-bold text-blue-950 dark:text-blue-200">
+              <span className="uppercase tracking-wider text-blue-700 dark:text-blue-300 mr-1">Flux de dades:</span>
+              <span className="px-2.5 py-1 rounded-lg bg-white dark:bg-slate-800 border border-blue-200 dark:border-blue-800">1. Cap de sortida recull</span>
+              <span>→</span>
+              <span className="px-2.5 py-1 rounded-lg bg-white dark:bg-slate-800 border border-blue-200 dark:border-blue-800">2. Sotscap en garanteix la recollida</span>
+              <span>→</span>
+              <span className="px-2.5 py-1 rounded-lg bg-white dark:bg-slate-800 border border-blue-200 dark:border-blue-800">3. Cap territorial les supervisa</span>
+            </div>
+          </div>
+        );
+      case 't7_territori_mapa_esquema':
+        return (
+          <div className="space-y-3 text-xs">
+            {/* Piràmide dels 4 nivells estructurals */}
+            <div className="rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900/70 p-3">
+              <div className="font-extrabold text-[11px] uppercase tracking-wide text-slate-700 dark:text-slate-300 mb-2 text-center">
+                4 Nivells Estructurals del Cos de Bombers
+              </div>
+              <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 text-center">
+                <div className="rounded-lg bg-red-600 text-white p-2">
+                  <div className="font-extrabold">1. Divisió / Regió</div>
+                  <div className="text-[10px] opacity-90">Funció Estratègica</div>
+                </div>
+                <div className="rounded-lg bg-orange-500 text-white p-2">
+                  <div className="font-extrabold">2. Àrea (Cent./Reg.)</div>
+                  <div className="text-[10px] opacity-90">Funció Tàctica</div>
+                </div>
+                <div className="rounded-lg bg-amber-400 text-slate-950 p-2">
+                  <div className="font-extrabold">3. Unitat (Cent./Reg.)</div>
+                  <div className="text-[10px] font-semibold">Funció Operativa</div>
+                </div>
+                <div className="rounded-lg bg-emerald-600 text-white p-2">
+                  <div className="font-extrabold">4. Grup / Parc</div>
+                  <div className="text-[10px] opacity-90">Funció d&apos;Execució</div>
+                </div>
+              </div>
+            </div>
+
+            {/* Mapa de les 8 Regions + Sales + Prevenció */}
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
+              {[
+                { name: 'Metro Nord', ut: '3 UT', sala: 'Sala pròpia', prev: 'Prevenció pròpia', badge: 'bg-sky-600' },
+                { name: 'Metro Sud', ut: '3 UT', sala: 'Sala pròpia', prev: 'Prevenció pròpia', badge: 'bg-sky-600' },
+                { name: 'Girona', ut: '3 UT', sala: 'Sala pròpia', prev: 'Prevenció pròpia', badge: 'bg-sky-600' },
+                { name: 'Cat. Central', ut: '2 UT', sala: 'Sala pròpia', prev: 'Prevenció pròpia', badge: 'bg-slate-700' },
+                { name: 'Tarragona', ut: '2 UT', sala: 'Sala (+ Ebre)', prev: 'Prevenció pròpia', badge: 'bg-slate-700' },
+                { name: 'Lleida', ut: '2 UT', sala: 'Sala (+ Pirineus)', prev: 'Prevenció (+ Pir.)', badge: 'bg-slate-700' },
+                { name: 'Terres de l’Ebre', ut: '2 UT', sala: '→ Sala Tarragona', prev: 'Sí té Prevenció!', badge: 'bg-amber-600' },
+                { name: 'Pirineus (2026)', ut: '2 UT', sala: '→ Sala Lleida', prev: '→ Prevenció Lleida', badge: 'bg-purple-600' }
+              ].map((reg) => (
+                <div key={reg.name} className="rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 p-2.5 space-y-1">
+                  <div className="flex items-center justify-between gap-1">
+                    <span className="font-extrabold text-slate-900 dark:text-white text-[11px]">{reg.name}</span>
+                    <span className={`text-[10px] font-extrabold text-white px-1.5 py-0.5 rounded ${reg.badge}`}>{reg.ut}</span>
+                  </div>
+                  <div className="text-[10px] text-slate-600 dark:text-slate-300">• {reg.sala}</div>
+                  <div className="text-[10px] text-slate-600 dark:text-slate-300">• {reg.prev}</div>
+                </div>
+              ))}
+            </div>
+
+            <div className="rounded-xl border border-rose-200 dark:border-rose-900/60 bg-rose-50/70 dark:bg-rose-950/25 p-2.5 text-[11px] text-rose-900 dark:text-rose-200 font-semibold text-center">
+              Clau d&apos;examen: Els <strong>Parcs de Bombers</strong> pengen de l&apos;<strong>Àrea d&apos;Operacions</strong> de la Regió, però les <strong>19 Unitats Territorials</strong> s&apos;encarreguen d&apos;inspeccionar-los!
+            </div>
+          </div>
+        );
+      case 't7_interior_funcions_esquema':
+        return (
+          <div className="space-y-3 text-xs">
+            {/* Nivell 1: Departament d'Interior */}
+            <div className="rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-900 text-white p-3 text-center space-y-1.5">
+              <div className="font-extrabold text-sm">DEPARTAMENT D&apos;INTERIOR I SEGURETAT PÚBLICA</div>
+              <div className="text-[11px] text-slate-300">
+                <strong>7 Òrgans</strong> (Secretaria General + 6 Direccions Generals, inclosa la <strong>DGPEIS</strong>) &nbsp;|&nbsp; <strong>3 Organismes Adscrits</strong>: SCT Trànsit · ISPC · CAT112
+              </div>
+            </div>
+
+            {/* Nivell 2: DGPEIS + Àrea Comunicació */}
+            <div className="rounded-xl border border-purple-300 dark:border-purple-800 bg-purple-50 dark:bg-purple-950/30 p-2.5 text-center">
+              <div className="font-extrabold text-purple-950 dark:text-purple-200">DGPEIS · Direcció General de Prevenció, Extinció d&apos;Incendis i Salvaments</div>
+              <div className="text-[11px] text-purple-800 dark:text-purple-300 mt-0.5">
+                Directe del DG: <strong>Àrea de Comunicació i Premsa</strong> (única àrea que penja directe del DG · vinculació laboral)
+              </div>
+            </div>
+
+            {/* Nivell 3: Les 5 Subdireccions i les seves funcions */}
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-2">
+              {[
+                {
+                  title: '1. SG Operativa',
+                  sub: 'Cap de Bombers (Insp. en Cap)',
+                  color: 'border-sky-500 bg-sky-50/70 dark:bg-sky-950/30',
+                  headColor: 'text-sky-800 dark:text-sky-300',
+                  items: ['4 Divisions centrals', '8 Regions d’Emergències', 'Direcció operativa de guàrdies i emergències (16 funcions)']
+                },
+                {
+                  title: '2. SG Tècnica',
+                  sub: '5 Àrees tècniques',
+                  color: 'border-rose-500 bg-rose-50/70 dark:bg-rose-950/30',
+                  headColor: 'text-rose-800 dark:text-rose-300',
+                  items: ['Equipaments i Vestuari', 'Tecnologia i Mobilitat', 'Infraestructures i Sostenib.', 'Prevenció (7 Unitats orgàn.)']
+                },
+                {
+                  title: '3. SG Contractació i Pressupost',
+                  sub: '2 Serveis',
+                  color: 'border-amber-500 bg-amber-50/70 dark:bg-amber-950/30',
+                  headColor: 'text-amber-800 dark:text-amber-300',
+                  items: ['Contractació pública', 'Gestió del patrimoni', 'Pressupost i subministraments']
+                },
+                {
+                  title: '4. SG Persones i Organització',
+                  sub: '5 Serveis',
+                  color: 'border-emerald-500 bg-emerald-50/70 dark:bg-emerald-950/30',
+                  headColor: 'text-emerald-800 dark:text-emerald-300',
+                  items: ['Selecció i convocatòries', 'Jornada, guàrdies i PRL', 'Organització, dades i cura']
+                },
+                {
+                  title: '5. SG Assumptes Jurídics',
+                  sub: 'NOVA Decret 16/2026',
+                  color: 'border-purple-500 bg-purple-50/70 dark:bg-purple-950/30',
+                  headColor: 'text-purple-800 dark:text-purple-300',
+                  items: ['Assessorament jurídic', 'Elaboració normativa', 'Recursos i resp. patrimonial', 'Relacions institucionals']
+                }
+              ].map((sg) => (
+                <div key={sg.title} className={`rounded-xl border-t-4 border border-slate-200 dark:border-slate-700 p-2.5 space-y-1.5 ${sg.color}`}>
+                  <div>
+                    <div className={`font-extrabold text-[11px] ${sg.headColor}`}>{sg.title}</div>
+                    <div className="text-[10px] font-bold text-slate-500 dark:text-slate-400">{sg.sub}</div>
+                  </div>
+                  <ul className="space-y-1 text-[10.5px] text-slate-700 dark:text-slate-300">
+                    {sg.items.map((it) => (
+                      <li key={it}>• {it}</li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
+          </div>
+        );
       case 'gas_laws':
         return (
           <svg viewBox="0 0 680 260" className="w-full h-auto font-sans" role="img" aria-label="Lleis dels gasos Boyle Charles Gay-Lussac">

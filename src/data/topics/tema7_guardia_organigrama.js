@@ -66,6 +66,12 @@ export const tema7GuardiaOrganigrama = {
         },
         {
           type: 'diagram',
+          title: 'Esquema Visual: 3 Centres de Coordinació, 5 Nivells de Comandament i Flux de Dades',
+          diagramType: 't7_guardia_comandament_flow',
+          caption: 'Relació directa entre els espais físics (SCB, SCT, Parcs), l\'escala jeràrquica del comandament i qui té PAGI o habilitació.'
+        },
+        {
+          type: 'diagram',
           title: 'Organigrama DGPEIS (2026) i 5 Nivells de Comandament (276/2016)',
           diagramType: 'interior_organigram',
           caption: 'Vista global de les 5 Subdireccions, les xifres territorials (8-19-6-7) i l\'escala dels 5 nivells.'
@@ -132,6 +138,12 @@ export const tema7GuardiaOrganigrama = {
             ['SG Tècnica (5 Àrees)', 'Equipaments Operatius, Tecnologia, Mobilitat Operativa, Infraestructures i Sostenibilitat, Prevenció i Inspecció d\'Incendis']
           ],
           footnote: 'Al text consolidat: 8 Regions (no 7), 16 funcions SG Operativa (no 13) i 5 àrees SG Tècnica (no 4).'
+        },
+        {
+          type: 'diagram',
+          title: 'Esquema Territorial: 4 Nivells Estructurals i Desplegament de les 8 Regions (8 · 19 · 6 · 7)',
+          diagramType: 't7_territori_mapa_esquema',
+          caption: 'Distribució exacta d\'Unitats Territorials, Sales Territorials i Unitats de Prevenció per cada Regió d\'Emergències.'
         }
       ]
     },
@@ -167,6 +179,12 @@ export const tema7GuardiaOrganigrama = {
             ['PAGI i Brífings', 'Només tenen assignat PAGI i realitzen brífings les dues posicions superiors: Cap operatiu (9 funcions) i Cap territorial (11 funcions).'],
             ['Suplència del Cap de Bombers', 'El Subdirector General Operatiu fa guàrdia en modalitat de localització; el seu suplent obligatori ha de ser inspector habilitat com a cap operatiu.']
           ]
+        },
+        {
+          type: 'diagram',
+          title: 'Mapa Funcional: Departament d\'Interior (7+3) i Funcions de les 5 Subdireccions de la DGPEIS',
+          diagramType: 't7_interior_funcions_esquema',
+          caption: 'Visió jeràrquica i funcional de què fa cada Subdirecció General segons el text consolidat (Decret 12/2023 + Decret 16/2026).'
         }
       ]
     },
