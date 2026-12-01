@@ -27,7 +27,8 @@ import {
   subscribePrivateProgress,
   saveCloudProgress,
   subscribeGroupProfiles,
-  fetchDailyQuestions
+  fetchDailyQuestions,
+  fetchPersonalizedQuestions
 } from './services/firebaseSync';
 
 const APP_CLIENT_VERSION = '2026.11.20.2';
@@ -135,6 +136,7 @@ export default function App() {
   const [navHistory, setNavHistory] = useState([]);
   const [calcInitialMode, setCalcInitialMode] = useState('all'); // 'all' | 'friday'
   const [dailyQuestionsByTopic, setDailyQuestionsByTopic] = useState({});
+  const [personalizedQuestions, setPersonalizedQuestions] = useState([]);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [cloudUser, setCloudUser] = useState(null);
   const [deferredInstallPrompt, setDeferredInstallPrompt] = useState(null);
@@ -481,7 +483,23 @@ export default function App() {
 
   const currentTopic = TOPICS.find((t) => t.id === selectedTopicId) || TOPICS[0];
 
-  // Carrega preguntes generades diàriament per al tema actual si l'usuari està autenticat
+  // Carrega preguntes generades diàriament per al tema actual i les personalitzades d'errades si l'usuari està autenticat
+  useEffect(() => {
+    if (!cloudUser?.uid) {
+      setPersonalizedQuestions([]);
+      return;
+    }
+    let cancelled = false;
+    fetchPersonalizedQuestions(cloudUser.uid).then((list) => {
+      if (!cancelled && Array.isArray(list)) {
+        setPersonalizedQuestions(list);
+      }
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [cloudUser?.uid]);
+
   useEffect(() => {
     if (!cloudUser || !currentTopic?.id) return;
     let cancelled = false;
@@ -1073,6 +1091,7 @@ export default function App() {
               userMistakes={progress.quizResults?.__mistakes || {}}
               quizResults={progress.quizResults || {}}
               topicRounds={progress.topicRounds || {}}
+              personalizedQuestions={personalizedQuestions}
               onClearMistake={clearUserMistake}
               onRecordQuestionOutcome={recordQuestionOutcome}
               onSaveQuizScore={saveQuizScore}
@@ -1103,6 +1122,7 @@ export default function App() {
               userMistakes={progress.quizResults?.__mistakes || {}}
               quizResults={progress.quizResults || {}}
               topicRounds={progress.topicRounds || {}}
+              personalizedQuestions={personalizedQuestions}
               onClearMistake={clearUserMistake}
               onOpenOfficialManual={(topicNum, searchQuery = '') => {
                 setManualOverlayTarget({ topicNumber: topicNum, searchQuery, _ts: Date.now() });

@@ -288,6 +288,7 @@ export default function PracticeTestView({
   userMistakes = {},
   quizResults = {},
   topicRounds = {},
+  personalizedQuestions = [],
   onClearMistake = null,
   onRecordQuestionOutcome = null,
   onSaveQuizScore = null,
@@ -544,7 +545,7 @@ export default function PracticeTestView({
     const allowExtension = targetMode === 'simulacre' ? false : includeExtension;
     const lastAskedMap = loadJsonSet(LAST_ASKED_KEY);
 
-    const qs = buildWeightedExamQuestions(
+    let qs = buildWeightedExamQuestions(
       topics,
       targetIds,
       count,
@@ -556,6 +557,39 @@ export default function PracticeTestView({
       targetMode === 'practice' ? quizResults : null,
       targetMode === 'practice' ? topicRounds : null
     ).map(shufflePracticeQuestionOptions);
+
+    // Injecta un màxim controlat (~15%, màx 3 preguntes, màx 1 per tema) de preguntes personalitzades
+    // sobre conceptes fallats que toquen avui per la regla de l'oblit, sense saturar la varietat del test
+    if (targetMode === 'practice' && Array.isArray(personalizedQuestions) && personalizedQuestions.length > 0 && count >= 5) {
+      const todayISO = new Date().toISOString().split('T')[0];
+      const maxPers = Math.min(3, Math.max(1, Math.floor(count * 0.15)));
+      const targetIdSet = new Set(targetIds);
+      const usedTopics = new Set();
+      const eligiblePers = shuffleArray(personalizedQuestions).filter((pq) => {
+        if (!pq?.id || !pq?.question || correctBankMap[pq.id]) return false;
+        const tObj = topics.find((t) => t.id === pq.topicId || t.number === pq.topic);
+        if (!tObj || !targetIdSet.has(tObj.id)) return false;
+        const srcMistake = pq.conceptSourceId ? userMistakes[pq.conceptSourceId] : null;
+        if (srcMistake?.nextReviewAt && srcMistake.nextReviewAt > todayISO) return false;
+        if (!srcMistake && pq.nextReviewAt && pq.nextReviewAt > todayISO) return false;
+        if (usedTopics.has(tObj.id)) return false;
+        usedTopics.add(tObj.id);
+        return true;
+      }).slice(0, maxPers).map((pq) => {
+        const tObj = topics.find((t) => t.id === pq.topicId || t.number === pq.topic);
+        return shufflePracticeQuestionOptions({
+          ...pq,
+          _topicId: tObj.id,
+          _topicNumber: tObj.number,
+          _topicTitle: tObj.title
+        });
+      });
+
+      if (eligiblePers.length > 0) {
+        const keepRegular = Math.max(0, count - eligiblePers.length);
+        qs = shuffleArray([...qs.slice(0, keepRegular), ...eligiblePers]);
+      }
+    }
     const now = Date.now();
     const updatedAsked = { ...lastAskedMap };
     qs.forEach((q, idx) => {
@@ -736,7 +770,11 @@ export default function PracticeTestView({
     }
 
     if (onRecordQuestionOutcome) {
-      onRecordQuestionOutcome(q._topicId, q._topicNumber, q, chosen === q.correctIndex);
+      const isOk = chosen === q.correctIndex;
+      onRecordQuestionOutcome(q._topicId, q._topicNumber, q, isOk);
+      if (q.isPersonalizedConcept && q.conceptSourceId && userMistakes?.[q.conceptSourceId]) {
+        onRecordQuestionOutcome(q._topicId, q._topicNumber, userMistakes[q.conceptSourceId], isOk);
+      }
     }
   };
 

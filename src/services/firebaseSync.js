@@ -200,6 +200,22 @@ export async function fetchDailyQuestions(topicId) {
   }
 }
 
+export async function fetchPersonalizedQuestions(uid) {
+  const fb = ensureFirebase();
+  if (!fb || !uid) return [];
+  try {
+    const ref = doc(fb.db, 'studyProfiles', uid, 'private', 'personalizedQuestions');
+    const snap = await getDoc(ref);
+    if (!snap.exists()) return [];
+    const data = snap.data() || {};
+    return Array.isArray(data.items)
+      ? data.items.filter((q) => q && q.question && Array.isArray(q.options) && q.options.length === 4)
+      : [];
+  } catch {
+    return [];
+  }
+}
+
 export async function saveDailyReviewSubmission(user, dateISO, answers, correctCount, totalQuestions) {
   const fb = ensureFirebase();
   if (!fb || !user?.uid || !dateISO) return;
