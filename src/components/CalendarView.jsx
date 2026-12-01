@@ -219,6 +219,31 @@ export default function CalendarView({
       (spacedMap[a.id]?.nextReviewAt || '').localeCompare(spacedMap[b.id]?.nextReviewAt || '')
     );
 
+  // Anàlisi dels temes que falten per entrar a la roda de repassos (els 34 temes)
+  const topicsNotInWheel = topics.filter((t) => !spacedMap[t.id]?.nextReviewAt);
+  const inWheelCount = topics.length - topicsNotInWheel.length;
+  const todayPendingCount = getReviewsForDate(todayISO).length + getPlannedForDate(todayISO).length;
+  const dailyWheelProposals = (() => {
+    if (selectedDate !== todayISO || todayPendingCount >= 3) return [];
+    const needed = Math.max(1, 3 - todayPendingCount);
+    const notDoneToday = topicsNotInWheel.filter((t) => !isDoneOnDate(t.id, todayISO));
+    if (notDoneToday.length > 0) {
+      const daySeed = Number(todayISO.replace(/-/g, '')) % notDoneToday.length;
+      const rotated = [...notDoneToday.slice(daySeed), ...notDoneToday.slice(0, daySeed)];
+      return rotated.slice(0, needed).map((t) => ({ topic: t, reason: 'Falta entrar a la roda' }));
+    }
+    if (todayPendingCount === 0 && activeSpacedTopics.length > 0) {
+      return activeSpacedTopics
+        .filter((t) => !isDoneOnDate(t.id, todayISO))
+        .slice(0, 2)
+        .map((t) => ({
+          topic: t,
+          reason: `Avançar repàs (${spacedMap[t.id]?.nextReviewAt || ''})`
+        }));
+    }
+    return [];
+  })();
+
   const handleCompleteRoundClick = (topic) => {
     const prevRounds = topicRounds[topic.id] || 0;
     const nextRounds = prevRounds + 1;
@@ -594,6 +619,79 @@ export default function CalendarView({
                 </div>
               );
             })}
+            {selectedDate === todayISO && (topicsNotInWheel.length > 0 || dailyWheelProposals.length > 0) && (
+              <div className="rounded-2xl border border-indigo-200 dark:border-indigo-900/60 bg-indigo-50/60 dark:bg-indigo-950/25 p-3.5 space-y-2.5">
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <div className="text-[11px] font-extrabold uppercase tracking-wider text-indigo-800 dark:text-indigo-300">
+                    Roda dels 34 Temes: {inWheelCount}/34 a la roda ({topicsNotInWheel.length} pendents d&apos;entrar)
+                  </div>
+                  <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-indigo-100 dark:bg-indigo-900/60 text-indigo-800 dark:text-indigo-200">
+                    {Math.round((inWheelCount / topics.length) * 100)}%
+                  </span>
+                </div>
+
+                {dailyWheelProposals.length > 0 && (
+                  <div className="space-y-1.5">
+                    <div className="text-[11px] font-bold text-slate-700 dark:text-slate-300">
+                      Proposta d&apos;avui (per mantenir ritme i incorporar tots els temes):
+                    </div>
+                    {dailyWheelProposals.map(({ topic, reason }) => (
+                      <div
+                        key={`prop-${topic.id}`}
+                        className="flex flex-wrap items-center justify-between gap-2 rounded-xl bg-white dark:bg-slate-900 border border-indigo-100 dark:border-indigo-900/50 px-3 py-2"
+                      >
+                        <button
+                          type="button"
+                          onClick={() => onOpenTopic(topic.id, 'manual')}
+                          className="text-left text-xs font-extrabold text-indigo-800 dark:text-indigo-300 hover:underline"
+                        >
+                          Tema {topic.number} · {topic.title} →
+                          <span className="ml-1.5 text-[10px] font-semibold text-slate-500">({reason})</span>
+                        </button>
+                        <div className="flex items-center gap-1.5">
+                          <button
+                            type="button"
+                            onClick={() => onScheduleTopic(todayISO, topic.id)}
+                            className="px-2 py-1 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-[10.5px] font-extrabold"
+                          >
+                            + Afegir a avui
+                          </button>
+                          <button
+                            type="button"
+                            onClick={() => handleMarkReviewedWithConfirm(topic)}
+                            className="px-2 py-1 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-[10.5px] font-extrabold"
+                          >
+                            Entrar a roda ✓
+                          </button>
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                )}
+
+                {topicsNotInWheel.length > 0 && (
+                  <div className="pt-1">
+                    <div className="text-[10px] font-bold text-slate-500 dark:text-slate-400 mb-1">
+                      Falten per entrar a la roda:
+                    </div>
+                    <div className="flex flex-wrap gap-1 max-h-20 overflow-y-auto">
+                      {topicsNotInWheel.map((t) => (
+                        <button
+                          key={`missing-${t.id}`}
+                          type="button"
+                          onClick={() => onOpenTopic(t.id, 'manual')}
+                          className="px-1.5 py-0.5 rounded-md bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-[10px] font-bold text-slate-700 dark:text-slate-300 hover:border-indigo-400"
+                          title={`Obrir Tema ${t.number}: ${t.title}`}
+                        >
+                          T{t.number}
+                        </button>
+                      ))}
+                    </div>
+                  </div>
+                )}
+              </div>
+            )}
+
             {selectedDone.length > 0 && (
               <div className="rounded-2xl border border-emerald-200 dark:border-emerald-900/60 bg-emerald-50/70 dark:bg-emerald-950/25 p-3.5 space-y-2">
                 <div className="text-[11px] font-extrabold uppercase tracking-wider text-emerald-700 dark:text-emerald-300 flex items-center gap-1.5">
@@ -732,6 +830,79 @@ export default function CalendarView({
             <div className="text-[11px] text-slate-500 mt-0.5">
               {activeSpacedTopics.length}/{topics.length} temes en seguiment
             </div>
+            {selectedDate === todayISO && (topicsNotInWheel.length > 0 || dailyWheelProposals.length > 0) && (
+              <div className="rounded-2xl border border-indigo-200 dark:border-indigo-900/60 bg-indigo-50/60 dark:bg-indigo-950/25 p-3.5 space-y-2.5">
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <div className="text-[11px] font-extrabold uppercase tracking-wider text-indigo-800 dark:text-indigo-300">
+                    Roda dels 34 Temes: {inWheelCount}/34 a la roda ({topicsNotInWheel.length} pendents d&apos;entrar)
+                  </div>
+                  <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-indigo-100 dark:bg-indigo-900/60 text-indigo-800 dark:text-indigo-200">
+                    {Math.round((inWheelCount / topics.length) * 100)}%
+                  </span>
+                </div>
+
+                {dailyWheelProposals.length > 0 && (
+                  <div className="space-y-1.5">
+                    <div className="text-[11px] font-bold text-slate-700 dark:text-slate-300">
+                      Proposta d&apos;avui (per mantenir ritme i incorporar tots els temes):
+                    </div>
+                    {dailyWheelProposals.map(({ topic, reason }) => (
+                      <div
+                        key={`prop-${topic.id}`}
+                        className="flex flex-wrap items-center justify-between gap-2 rounded-xl bg-white dark:bg-slate-900 border border-indigo-100 dark:border-indigo-900/50 px-3 py-2"
+                      >
+                        <button
+                          type="button"
+                          onClick={() => onOpenTopic(topic.id, 'manual')}
+                          className="text-left text-xs font-extrabold text-indigo-800 dark:text-indigo-300 hover:underline"
+                        >
+                          Tema {topic.number} · {topic.title} →
+                          <span className="ml-1.5 text-[10px] font-semibold text-slate-500">({reason})</span>
+                        </button>
+                        <div className="flex items-center gap-1.5">
+                          <button
+                            type="button"
+                            onClick={() => onScheduleTopic(todayISO, topic.id)}
+                            className="px-2 py-1 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-[10.5px] font-extrabold"
+                          >
+                            + Afegir a avui
+                          </button>
+                          <button
+                            type="button"
+                            onClick={() => handleMarkReviewedWithConfirm(topic)}
+                            className="px-2 py-1 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-[10.5px] font-extrabold"
+                          >
+                            Entrar a roda ✓
+                          </button>
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                )}
+
+                {topicsNotInWheel.length > 0 && (
+                  <div className="pt-1">
+                    <div className="text-[10px] font-bold text-slate-500 dark:text-slate-400 mb-1">
+                      Falten per entrar a la roda:
+                    </div>
+                    <div className="flex flex-wrap gap-1 max-h-20 overflow-y-auto">
+                      {topicsNotInWheel.map((t) => (
+                        <button
+                          key={`missing-${t.id}`}
+                          type="button"
+                          onClick={() => onOpenTopic(t.id, 'manual')}
+                          className="px-1.5 py-0.5 rounded-md bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-[10px] font-bold text-slate-700 dark:text-slate-300 hover:border-indigo-400"
+                          title={`Obrir Tema ${t.number}: ${t.title}`}
+                        >
+                          T{t.number}
+                        </button>
+                      ))}
+                    </div>
+                  </div>
+                )}
+              </div>
+            )}
+
             {selectedDone.length > 0 && (
               <div className="rounded-2xl border border-emerald-200 dark:border-emerald-900/60 bg-emerald-50/70 dark:bg-emerald-950/25 p-3.5 space-y-2">
                 <div className="text-[11px] font-extrabold uppercase tracking-wider text-emerald-700 dark:text-emerald-300 flex items-center gap-1.5">

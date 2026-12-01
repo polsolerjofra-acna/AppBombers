@@ -155,6 +155,12 @@ export const tema1Constitucio = {
             ['Referèndum', 'Potestatiu (si ho demana 1/10 part d\'una Cambra en 15 dies)', 'OBLIGATORI sempre']
           ],
           footnote: 'No es pot iniciar una reforma constitucional en temps de guerra ni vigents els estats d\'alarma, excepció o setge (art. 169).'
+        },
+        {
+          type: 'diagram',
+          title: 'Esquema Visual: Òrgans Superiors vs Alts Càrrecs (Llei 13/1989) i Normes amb Rang de Llei',
+          diagramType: 't1_jerarquia_normes_organs_esquema',
+          caption: 'Jerarquia administrativa (art. 5 i 24 Llei 13/1989), Decret Llei vs Legislatiu i Reforma de l’EAC.'
         }
       ]
     },

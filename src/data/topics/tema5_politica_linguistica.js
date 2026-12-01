@@ -153,6 +153,12 @@ export const tema5PoliticaLinguistica = {
           footnote: 'Clau d\'examen: dins els arts. 1–17 de la Llei 1/1998, l\'art. 7 (aranès) figura DEROGAT per la Llei 35/2010.'
         },
         {
+          type: 'diagram',
+          title: 'Esquema Visual: Mapa Ràpid Llei 1/1998 (Arts. 1–17) i Casos Notarials/Registrals',
+          diagramType: 't5_llengua_regles_esquema',
+          caption: 'Regles literals d’ús institucional, DOGC, art. 14 notarial, art. 17 registres i derogació de l’art. 7.'
+        },
+        {
           type: 'table',
           title: '5.2. Casos Pràctics d\'Examen (Resolució pas a pas)',
           subtitle: 'Supòsits típics de test sobre aplicació directa dels articles 8–17',

@@ -1826,6 +1826,162 @@ export default function DiagramContainer({ title, caption, diagramType, customSv
             <text x="560" y="231" textAnchor="middle" fontSize="8.8" fontWeight="700" fill="#166534">«U» apunta cap a COTA BAIXA ▼</text>
           </svg>
         );
+      case 't6_bombers_escales_esquema':
+        return (
+          <div className="space-y-3 text-xs">
+            <div className="rounded-xl border border-red-200 dark:border-red-900/60 bg-red-50/50 dark:bg-red-950/20 p-3.5 space-y-2.5">
+              <div className="font-extrabold text-[11px] uppercase tracking-wide text-red-900 dark:text-red-200 text-center">
+                Estructura i Jerarquia del Cos de Bombers (Llei 5/1994 + DL 14/2025)
+              </div>
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2 text-[11px]">
+                <div className="rounded-xl border-t-4 border-red-600 bg-white dark:bg-slate-800 p-2.5 space-y-1">
+                  <div className="font-extrabold text-red-700 dark:text-red-400">1. Escala Superior (Grup A)</div>
+                  <div className="text-slate-600 dark:text-slate-300">• Inspector/a</div>
+                  <div className="text-slate-600 dark:text-slate-300">• Sotsinspector/a</div>
+                </div>
+                <div className="rounded-xl border-t-4 border-orange-500 bg-white dark:bg-slate-800 p-2.5 space-y-1">
+                  <div className="font-extrabold text-orange-700 dark:text-orange-400">2. Escala Executiva (Grup B)</div>
+                  <div className="text-slate-600 dark:text-slate-300">• Oficial/a</div>
+                </div>
+                <div className="rounded-xl border-t-4 border-sky-600 bg-white dark:bg-slate-800 p-2.5 space-y-1">
+                  <div className="font-extrabold text-sky-700 dark:text-sky-400">3. Escala Tècnica (Grup C1)</div>
+                  <div className="text-slate-600 dark:text-slate-300">• Sergent/a → Caporal/a</div>
+                  <div className="text-slate-600 dark:text-slate-300">• Bomber/a de 1a → Bomber/a</div>
+                </div>
+                <div className="rounded-xl border-t-4 border-purple-600 bg-purple-50/70 dark:bg-purple-950/30 p-2.5 space-y-1">
+                  <div className="font-extrabold text-purple-800 dark:text-purple-300">4. Escala de Suport (DL 14/2025)</div>
+                  <div className="text-slate-700 dark:text-slate-300">• TECOR · TEOV · EPAF (C2!) · TELOG</div>
+                  <div className="text-[10px] font-bold text-purple-700 dark:text-purple-300">⚠️ NO pot promocionar a les altres escales!</div>
+                </div>
+              </div>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-[10.5px] font-bold">
+                <div className="rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-3 py-2 text-slate-800 dark:text-slate-200">
+                  <strong>Voluntaris i d&apos;Empresa:</strong> Bombers Voluntaris (altruistes, sense relació laboral/funcionarial) · Bombers d&apos;Empresa (en empreses obligades o voluntàries).
+                </div>
+                <div className="rounded-lg bg-amber-50 dark:bg-amber-950/35 border border-amber-300 dark:border-amber-800 px-3 py-2 text-amber-900 dark:text-amber-200">
+                  <strong>Faltes Llei 5/94 (7 MG · 7 G · 3 L):</strong> Alcohol en servei = Greu; embriagar-se/drogues = Molt greu. Incoa sempre la Direcció General.
+                </div>
+              </div>
+            </div>
+          </div>
+        );
+      case 't6_proteccio_civil_esquema':
+        return (
+          <div className="space-y-3 text-xs">
+            <div className="rounded-xl border border-amber-200 dark:border-amber-900/60 bg-amber-50/40 dark:bg-amber-950/20 p-3.5 space-y-2.5">
+              <div className="font-extrabold text-[11px] uppercase tracking-wide text-amber-900 dark:text-amber-200 text-center">
+                Sistema de Protecció Civil de Catalunya (Llei 4/1997)
+              </div>
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-2 text-[11px]">
+                <div className="rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 p-2.5 space-y-1">
+                  <div className="font-extrabold text-red-700 dark:text-red-400">Autoritats i Comissions</div>
+                  <div>• <strong>Només 2 Autoritats:</strong> Alcalde i Conseller (el Govern NO és autoritat PC!).</div>
+                  <div>• <strong>Comissions:</strong> Catalunya (homologa), Municipal (&gt;50.000 hab. obligatòria, no homologa), Comarcal (facultativa).</div>
+                  <div>• <strong>CECAT:</strong> sense personalitat jurídica pròpia.</div>
+                </div>
+                <div className="rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 p-2.5 space-y-1">
+                  <div className="font-extrabold text-sky-700 dark:text-sky-400">3 Tipus de Plans (revisió 4 anys)</div>
+                  <div>• <strong>Territorials:</strong> PROCICAT, municipals, comarcals.</div>
+                  <div>• <strong>6 Especials (I-S-Q-M-F-V):</strong> Inundacions, Sísmics, Químics, Mercaderies perilloses, Forestals, Volcànics.</div>
+                  <div>• <strong>Autoprotecció:</strong> centres/activitats (simulacres escolars ≥ 1/any).</div>
+                </div>
+                <div className="rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 p-2.5 space-y-1">
+                  <div className="font-extrabold text-emerald-700 dark:text-emerald-400">Estructura d&apos;un Pla</div>
+                  <div>• <strong>Comitè d&apos;Emergència:</strong> Director + Consell Assessor + Gabinet Informació.</div>
+                  <div>• <strong>4 Grups d&apos;Actuació:</strong> Intervenció, Ordre, Sanitari, Logístic.</div>
+                  <div>• <strong>3 Infraestructures:</strong> CRA, CCO, CCA.</div>
+                </div>
+              </div>
+              <div className="rounded-lg bg-slate-900 text-white px-3 py-2 text-[10.5px] font-bold text-center">
+                Previsió (Mapa PC) ≠ Prevenció (evitar risc) &nbsp;|&nbsp; Evacuació s&apos;ORDENA ≠ Confinament es RECOMANA &nbsp;|&nbsp; Infraccions: Obstaculitzar requisa = Greu · Obstaculitzar inspecció = Molt greu
+              </div>
+            </div>
+          </div>
+        );
+      case 't1_jerarquia_normes_organs_esquema':
+        return (
+          <div className="space-y-3 text-xs">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-2.5">
+              <div className="rounded-xl border border-blue-200 dark:border-blue-900/60 bg-blue-50/50 dark:bg-blue-950/20 p-3 space-y-1.5">
+                <div className="font-extrabold text-[11px] uppercase text-blue-900 dark:text-blue-200">
+                  Llei 13/1989: Òrgans Superiors vs Alts Càrrecs
+                </div>
+                <div className="text-[11px] text-slate-700 dark:text-slate-300 space-y-1">
+                  <div>• <strong>5 Òrgans Superiors (art. 5):</strong> Govern, President, Conseller Primer, Consellers i Comissions del Govern.</div>
+                  <div>• <strong>2 Alts Càrrecs:</strong> Secretari General i Director General.</div>
+                  <div className="font-bold text-blue-800 dark:text-blue-300 pt-1">
+                    4 Nivells Actius (art. 24): Subdirecció General → Servei → Secció → Negociat
+                  </div>
+                </div>
+              </div>
+              <div className="rounded-xl border border-amber-200 dark:border-amber-900/60 bg-amber-50/50 dark:bg-amber-950/20 p-3 space-y-1.5">
+                <div className="font-extrabold text-[11px] uppercase text-amber-900 dark:text-amber-200">
+                  Normes amb Rang de Llei i Reforma EAC
+                </div>
+                <div className="text-[11px] text-slate-700 dark:text-slate-300 space-y-1">
+                  <div>• <strong>Llei Orgànica (art. 81):</strong> Majoria absoluta Congrés · <strong>Llei Ordinària:</strong> Majoria simple.</div>
+                  <div>• <strong>Decret Llei (art. 86):</strong> Urgència, Congrés convalida en <strong>30 dies</strong>. <strong>Decret Legislatiu:</strong> delegació prèvia Corts.</div>
+                  <div>• <strong>Reforma EAC:</strong> Art. 222 (Tít. I-II, 4 passes + consulta Corts) vs Art. 223 (resta, 3 passes sense consulta).</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        );
+      case 't4_igualtat_circuit_esquema':
+        return (
+          <div className="space-y-3 text-xs">
+            <div className="rounded-xl border border-purple-200 dark:border-purple-900/60 bg-purple-50/50 dark:bg-purple-950/20 p-3.5 space-y-2.5">
+              <div className="font-extrabold text-[11px] uppercase tracking-wide text-purple-900 dark:text-purple-200 text-center">
+                Circuit Protocol 2023 (Dies Hàbils), Òrgans i Reserva de Places
+              </div>
+              <div className="flex flex-wrap items-center justify-center gap-2 text-[11px] font-bold">
+                <span className="px-2.5 py-1.5 rounded-lg bg-purple-700 text-white">1. Comunicació (Bústia Ètica / Punts Liles / SGRH / Comissió)</span>
+                <span>→</span>
+                <span className="px-2.5 py-1.5 rounded-lg bg-amber-500 text-slate-950">2. Contacte víctima: ≤ 5 dies hàbils</span>
+                <span>→</span>
+                <span className="px-2.5 py-1.5 rounded-lg bg-sky-600 text-white">3. Informe: ≤ 15 dies hàbils</span>
+                <span>→</span>
+                <span className="px-2.5 py-1.5 rounded-lg bg-emerald-600 text-white">4. Resolució: ≤ 10 dies hàbils</span>
+              </div>
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 text-[10.5px]">
+                <div className="rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 p-2">
+                  <strong>Reserva Bombers:</strong> mínim <strong>25%</strong> – màxim <strong>40%</strong> en convocatòria (acció positiva).
+                </div>
+                <div className="rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 p-2">
+                  <strong>Òrgans promotors:</strong> Institut Català de les Dones (ICD) · Oficina d&apos;Igualtat de Tracte i No-discriminació.
+                </div>
+                <div className="rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 p-2">
+                  <strong>Càrrega prova:</strong> «Indicis racionals i fonamentats» (19/2020) vs «Indicis fonamentats» (17/2015).
+                </div>
+              </div>
+            </div>
+          </div>
+        );
+      case 't5_llengua_regles_esquema':
+        return (
+          <div className="space-y-3 text-xs">
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 text-[11px]">
+              <div className="rounded-xl border-t-4 border-red-600 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 p-2.5 space-y-1">
+                <div className="font-extrabold text-red-700 dark:text-red-400">Administració i DOGC</div>
+                <div>• Cap endins / entre admins: <strong>HAN d&apos;emprar</strong> el català.</div>
+                <div>• Amb ciutadans: <strong>NORMALMENT</strong> en català.</div>
+                <div>• Art. 8 DOGC: lleis en edicions simultànies (versió castellana = Parlament).</div>
+              </div>
+              <div className="rounded-xl border-t-4 border-sky-600 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 p-2.5 space-y-1">
+                <div className="font-extrabold text-sky-700 dark:text-sky-400">Art. 14 Notarial i Art. 17 Registres</div>
+                <div>• Sense ACORD entre atorgants → en <strong>TOTES DUES</strong> llengües.</div>
+                <div>• Sense TRIA expressa → en <strong>CATALÀ</strong>.</div>
+                <div>• Registres (17): assentament en la llengua del document.</div>
+              </div>
+              <div className="rounded-xl border-t-4 border-amber-500 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 p-2.5 space-y-1">
+                <div className="font-extrabold text-amber-700 dark:text-amber-400">Justícia i Aranès</div>
+                <div>• Art. 13: inclou tribunals eclesiàstics i arbitrals.</div>
+                <div>• Art. 15: xecs/pagarés almenys en català.</div>
+                <div>• Art. 7 (aranès): <strong>DEROGAT</strong> per la Llei 35/2010.</div>
+              </div>
+            </div>
+          </div>
+        );
       case 'gas_laws':
         return (
           <svg viewBox="0 0 680 260" className="w-full h-auto font-sans" role="img" aria-label="Lleis dels gasos Boyle Charles Gay-Lussac">

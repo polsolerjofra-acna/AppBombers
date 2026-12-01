@@ -215,6 +215,12 @@ export const tema4IgualtatAssetjament = {
             ['Llei 17/2015 (art. 32.2.e)', 'Parla d\'«indicis fonamentats» (SENSE la paraula «racionals»). S\'aplica específicament en procediments per assetjament sexual o per raó de sexe.']
           ],
           footnote: 'Truc d\'examen: Llei 19/2020 = "indicis RACIONALS i fonamentats" (tot); Llei 17/2015 = "indicis fonamentats" (només sexual/sexe).'
+        },
+        {
+          type: 'diagram',
+          title: 'Esquema Visual: Circuit Protocol 2023 (5–15–10 dies hàbils), Òrgans i Reserva 25%–40%',
+          diagramType: 't4_igualtat_circuit_esquema',
+          caption: 'Flux complet de comunicació i resolució d’assetjament, òrgans competents i regles de reserva de places.'
         }
       ]
     },

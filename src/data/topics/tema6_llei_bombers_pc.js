@@ -60,6 +60,12 @@ export const tema6LleiBombersPc = {
             ['De suport (DL 14/2025)', 'TECOR, TEOV, EPAF (grup C2!), TELOG (C1/C2)', 'Concurs oposició lliure · NO pot promocionar a les altres escales!']
           ],
           footnote: 'Art. 39–40 Segona activitat: tribunal de 3 metges (1 Departament, 1 interessat, 1 per sorteig CatSalut).'
+        },
+        {
+          type: 'diagram',
+          title: 'Esquema Visual: Escales, Categories, Suport (DL 14/2025) i Faltes (Llei 5/1994)',
+          diagramType: 't6_bombers_escales_esquema',
+          caption: 'Jerarquia completa del Cos de Bombers de la Generalitat i règim disciplinari.'
         }
       ]
     },
@@ -103,6 +109,12 @@ export const tema6LleiBombersPc = {
             'Només hi ha 2 autoritats de Protecció Civil: l\'Alcalde i el Conseller d\'Interior (el Govern NO és autoritat de Protecció Civil!). El CECAT no té personalitat jurídica pròpia. Comissions: de Catalunya (homologa plans), Municipal (obligatòria en municipis > 50.000 hab., NO homologa) i Comarcal (facultativa).',
             'L\'estructura d\'un pla consta de: Comitè d\'Emergència (Director + Consell Assessor + Gabinet d\'Informació), 4 Grups d\'actuació (Intervenció, Ordre, Sanitari, Logístic) i 3 infraestructures (CRA, CCO, CCA). Revisió cada 4 anys. Simulacres escolars ≥ 1 cop/any.'
           ]
+        },
+        {
+          type: 'diagram',
+          title: 'Esquema Visual: Sistema de Protecció Civil de Catalunya (Llei 4/1997)',
+          diagramType: 't6_proteccio_civil_esquema',
+          caption: 'Autoritats, Comissions, 3 tipus de Plans (6 Especials I-S-Q-M-F-V), 4 Grups d’Actuació i 3 Infraestructures.'
         },
         {
           type: 'table',
