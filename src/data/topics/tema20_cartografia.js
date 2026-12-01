@@ -178,10 +178,82 @@ export const tema20Cartografia = {
       blocks: [
         {
           type: 'text',
-          heading: '6.1–6.2. Funcionament d’un SIG i Aplicació Operativa en Emergències',
+          heading: '6.1–6.2. Què és un SIG, Components i Capes Vectorials vs Ràster',
           paragraphs: [
-            "Un Sistema d'Informació Geogràfica (SIG o GIS, com QGIS o ArcGIS utilitzats a les sales de control i a la Unitat de Comandament) és una eina informàtica que integra dades espacials georeferenciades amb bases de dades alfanumèriques (atributs com la capacitat d'un hidrant, titularitat d'un camí o perímetre d'un incendi).",
-            "Un SIG superposa múltiples CAPES temàtiques: capes vectorials (punts com hidrants o PAIF, línies com camins COE o línies elèctriques, i polígons com perímetres cremats o zones inundables) i capes ràster (ortofotomapes aeris i Models Digitals d'Elevacions MDE/MDT que permeten calcular pendents, conques visuals i simulacions de propagació del foc)."
+            "Un Sistema d'Informació Geogràfica (SIG o GIS, com QGIS o ArcGIS utilitzats a les sales de control i a la Unitat de Comandament / PMA) és una eina informàtica que integra dades espacials georeferenciades amb bases de dades alfanumèriques (atributs com la capacitat d'un hidrant, amplada d'un camí COE o titularitat d'un PAIF).",
+            "Un SIG s'estructura en 5 components (dades, programari, maquinari, mètodes i personal) i superposa dos grans tipus de capes sobre una base comuna (ETRS89 / UTM 31T):",
+            "• Capes VECTORIALS (geometria exacta + taula d'atributs): 1) Punts (hidrants, PAIF, PMA, punt de trobada Zulu Papa, víctimes); 2) Línies (xarxa de camins COE, línies elèctriques, rius, tracks GPX); 3) Polígons (perímetres d'incendi, sectors de treball, zones inundables, isocrones).",
+            "• Capes RÀSTER (matriu de píxels continus): Ortofotomapes aeris i Models Digitals d'Elevacions/Terreny (MDE/MDT), a partir dels quals el SIG calcula automàticament mapes de pendents (%), mapes d'orientacions (solana/obaga) i conques visuals."
+          ]
+        },
+        {
+          type: 'table',
+          title: '6.3. Funcions d’Anàlisi Espacial i Formats SIG Operatius',
+          subtitle: 'Eines clau per a PMA, Sala Central i equips de recerca/GRAF',
+          headers: ['Funció / Format SIG', 'Aplicació directa en emergències'],
+          rows: [
+            ['Àrees d’influència (Buffers)', 'Delimitar radis de seguretat (ex. zones NRBQ de 100 m / 500 m) o àrees de cobertura d’hidrants/PAIF.'],
+            ['Anàlisi de xarxes i Isocrones', 'Calcular rutes òptimes i temps d’arribada (isocrones) per a camions BRP/BUP segons la jerarquia de camins COE.'],
+            ['Conques visuals (Viewshed)', 'Determinar quines zones són visibles o queden en ombra des d’un punt de guaita, dron o repetidor RESCAT/TETRA.'],
+            ['Superposició de capes (Overlay)', 'Creuar el perímetre d’un incendi o zona inundable amb la capa de masies, línies elèctriques o població vulnerable.'],
+            ['Formats d’intercanvi habituals', 'GPX (tracks/waypoints de GPS i recerca) · KML/KMZ (Google Earth) · Shapefile (.shp) · GeoJSON · Serveis web WMS/WMTS (ICGC).']
+          ]
+        },
+        {
+          type: 'diagram',
+          title: 'Esquema Visual: Arquitectura per Capes d’un SIG Operatiu (Vectorial, Ràster i Anàlisi)',
+          diagramType: 't14_sig_capes_esquema',
+          caption: 'Integració de capes vectorials (punts, línies, polígons) i ràster (ortofoto, MDT) sobre base ETRS89 UTM 31T.'
+        }
+      ]
+    },
+    {
+      pageNumber: 5,
+      shortLabel: 'Pàg. 5 · Operativa de Camp: Rumb i Relleu',
+      title: '7. Operativa de Camp: Azimut, Contraazimut, Pendents i Lectura del Relleu',
+      subtitle: 'Càlcul ràpid de rumbs de tornada, pendents crítics i interpretació de corbes de nivell.',
+      blocks: [
+        {
+          type: 'text',
+          heading: '7.1. Azimut, Contraazimut (±180°) i Triangular una Posició',
+          paragraphs: [
+            "L'azimut és l'angle mesurat en sentit horari des del Nord (0° a 360°) cap a un objectiu. Per tornar pel mateix camí o projectar una visual inversa, calculem el contraazimut (azimut invers): si l'azimut és menor de 180°, hi sumem 180°; si és igual o major de 180°, hi restem 180° (ex. anada 60° → tornada 240°).",
+            "Intersecció inversa (triangulació sobre mapa): des d'un punt desconegut, prenem l'azimut cap a 2 o 3 referències visibles (ex. un cim i un campanar), calculem els seus contraazimuts i tracem les línies des d'aquestes referències al mapa; el punt on es tallen és la nostra posició."
+          ]
+        },
+        {
+          type: 'text',
+          heading: '7.2. Càlcul de Pendents (%) i Formes del Relleu',
+          paragraphs: [
+            "El pendent es calcula com Pendent (%) = (Desnivell Δh / Distància horitzontal d) × 100. Per exemple, pujar 25 m de desnivell en 100 m horitzontals equival a un pendent del 25% (a les pistes forestals, pendents > 15–20% comprometen vehicles pesants i pendents > 30% acceleren dràsticament el foc).",
+            "Interpretació ràpida de les corbes de nivell: 1) Vaguada o barranc: les corbes fan forma de «V» amb el vèrtex apuntant cap a les cotes ALTAS (per on baixa l'aigua; perill d'efecte xemeneia en incendis i riuades); 2) Carener o esperó: les corbes fan forma de «U» apuntant cap a les cotes BAIXES; 3) Coll: depressió entre dos cims que accelera el vent i canalitza el foc."
+          ]
+        },
+        {
+          type: 'diagram',
+          title: 'Dibuix Tècnic: Azimut/Contraazimut (±180°), Càlcul de Pendent (%) i Vaguada vs Carener',
+          diagramType: 't14_operativa_rumb_pendent_esquema',
+          caption: 'Guia visual per orientar-se al terreny, calcular desnivells i reconèixer barrancs i crestes sobre la COE.'
+        }
+      ]
+    },
+    {
+      pageNumber: 6,
+      shortLabel: 'Pàg. 6 · Operativa PMA, SOC i Recerca',
+      title: '8. Cartografia Aplicada al PMA, Recerques i Comunicació Operativa',
+      subtitle: 'Integració pràctica de Codi SOC, UTM, Camins COE, PAIF i SIG sobre el terreny.',
+      blocks: [
+        {
+          type: 'table',
+          title: '8.1. Flux Operatiu en Emergències: Del Despatx al Terreny',
+          subtitle: 'Com es combinen les eines cartogràfiques en una intervenció real',
+          headers: ['Fase operativa', 'Eina / Criteri cartogràfic aplicat'],
+          rows: [
+            ['1. Sortida i aproximació (Sala → Parc)', 'Assignació per Codi SOC (ex. 22AP06) + ruta per Camins COE (Primari ≥ 6 m, Secundari 3–5 m amb sobreamples cada 100–150 m, marxa enrere màx. 150 m).'],
+            ['2. Transmissió de posició (Ràdio / PMA)', 'Donar sempre Datum ETRS89 (evitant desfasament ~200 m amb ED50) i coordenada UTM Zona 31T (X 6 xifres, Y 7 xifres) o Codi SOC per rapidesa.'],
+            ['3. Abastiment d’aigua (Incendis)', 'Localització de PAIF (> 200 m³) a la COE i càlcul de temps/pendents fins a la línia de foc; verificació de símbol «T» per a càrrega d’helicòpters.'],
+            ['4. Recerca i Salvament (GRAE / PMA)', 'Recollida de tracks GPX de cada equip sobre ortofoto i MDT al SIG per detectar zones no batudes (buits de batuda) i assignar nous sectors.'],
+            ['5. Drons (RPAS) i Seguretat', 'Configuració de Geofence al perímetre del sector i RTH/RTL segur sobre cotes màximes del MDT per evitar col·lisions en retorn automàtic.']
           ]
         },
         {
@@ -205,9 +277,9 @@ export const tema20Cartografia = {
       ]
     },
     {
-      pageNumber: 5,
+      pageNumber: 7,
       isSummary: true,
-      shortLabel: 'Pàg. 5 · Resum 1/2',
+      shortLabel: 'Pàg. 7 · Resum 1/2',
       title: 'Resum Imprescindible d’Examen (1/2) — Cartografia, UTM i Orientació',
       subtitle: 'Síntesi d’alta densitat dels Capítols 2, 3 i 4 del manual MAN.GRAL.002.',
       blocks: [
@@ -230,9 +302,9 @@ export const tema20Cartografia = {
       ]
     },
     {
-      pageNumber: 6,
+      pageNumber: 8,
       isSummary: true,
-      shortLabel: 'Pàg. 6 · Resum 2/2',
+      shortLabel: 'Pàg. 8 · Resum 2/2',
       title: 'Resum Imprescindible d’Examen (2/2) — Cartografia Operativa COE, Camins, PAIF i SOC',
       subtitle: 'Síntesi d’alta densitat dels Capítols 5 i 6 del manual MAN.GRAL.002.',
       blocks: [
@@ -540,6 +612,32 @@ export const tema20Cartografia = {
       ],
       correctIndex: 1,
       explanation: 'Els 3 segments són: Espacial (satèl·lits en òrbita), Control (estacions a terra que vigilen òrbites i sincronitzen rellotges) i Usuari (receptors passius que només reben senyal).'
+    },
+    {
+      id: 't14-q23',
+      difficulty: 'Mitjà',
+      question: 'En un Sistema d’Informació Geogràfica (SIG) aplicat a emergències, quins elements corresponen a capes vectorials i quins a capes ràster?',
+      options: [
+        'Les capes vectorials són píxels continus com ortofotos i MDT; les ràster són punts, línies i polígons.',
+        'Les capes vectorials representen punts (hidrants/PAIF), línies (camins COE/tracks GPX) i polígons (perímetres); les ràster són matrius de píxels com ortofotos i Models Digitals del Terreny (MDT).',
+        'Un SIG només treballa amb capes vectorials en format GPX i mai admet ortofotos ni models d’elevacions.',
+        'Les conques visuals i els mapes de pendents només es poden generar sense MDT utilitzant únicament punts vectorials.'
+      ],
+      correctIndex: 1,
+      explanation: 'En un SIG, les capes vectorials usen punts, línies i polígons amb taules d’atributs, mentre que les ràster són matrius de píxels continus (ortofotos, MDE/MDT, pendents, orientacions).'
+    },
+    {
+      id: 't14-q24',
+      difficulty: 'Mitjà',
+      question: 'Si avancem amb un azimut de 75° cap a un punt d’aigua i volem tornar al punt d’origen seguint la direcció oposada exacta (contraazimut), quin angle hem de seguir?',
+      options: [
+        '105°',
+        '255°',
+        '180°',
+        '285°'
+      ],
+      correctIndex: 1,
+      explanation: 'El contraazimut es calcula sumant o restant 180° a l’azimut original: com que 75° < 180°, hi sumem 180° (75° + 180° = 255°).'
     }
   ]
 };

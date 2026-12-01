@@ -1725,6 +1725,107 @@ export default function DiagramContainer({ title, caption, diagramType, customSv
             </div>
           </div>
         );
+      case 't14_sig_capes_esquema':
+        return (
+          <div className="space-y-3 text-xs">
+            <div className="rounded-xl border border-indigo-200 dark:border-indigo-900/60 bg-indigo-50/50 dark:bg-indigo-950/20 p-3.5 space-y-2.5">
+              <div className="font-extrabold text-[11px] uppercase tracking-wide text-indigo-900 dark:text-indigo-200 text-center">
+                Arquitectura per Capes d&apos;un SIG / GIS Operatiu (QGIS · ArcGIS · PMA)
+              </div>
+
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-2.5">
+                {/* Capes Vectorials */}
+                <div className="rounded-xl border border-sky-200 dark:border-sky-800 bg-white dark:bg-slate-800 p-3 space-y-1.5">
+                  <div className="font-extrabold text-sky-700 dark:text-sky-300">1. Capes Vectorials (Geometria + Atributs)</div>
+                  <div className="text-[11px] space-y-1 text-slate-700 dark:text-slate-300">
+                    <div>• <strong className="text-red-600 dark:text-red-400">Punts:</strong> hidrants, PAIF, PMA, punt trobada (ZP), víctimes.</div>
+                    <div>• <strong className="text-amber-600 dark:text-amber-400">Línies:</strong> camins COE (1r/2n/3r), línies elèctriques, rius, <em>tracks</em> GPX.</div>
+                    <div>• <strong className="text-emerald-600 dark:text-emerald-400">Polígons:</strong> perímetre cremat, sectors, zones inundables, isocrones.</div>
+                  </div>
+                </div>
+
+                {/* Capes Ràster */}
+                <div className="rounded-xl border border-amber-200 dark:border-amber-800 bg-white dark:bg-slate-800 p-3 space-y-1.5">
+                  <div className="font-extrabold text-amber-700 dark:text-amber-300">2. Capes Ràster (Matriu de Píxels)</div>
+                  <div className="text-[11px] space-y-1 text-slate-700 dark:text-slate-300">
+                    <div>• <strong>Ortofoto aèria / Satèl·lit:</strong> imatge real georeferenciada (cobertura vegetal, edificis).</div>
+                    <div>• <strong>MDE / MDT (Elevacions):</strong> cotes del terreny per generar automàticament:</div>
+                    <div className="pl-2 text-[10.5px]">↳ Mapes de <strong>pendents (%)</strong>, <strong>orientacions</strong> (solana/obaga) i <strong>conques visuals</strong>.</div>
+                  </div>
+                </div>
+              </div>
+
+              {/* Base + Sortides operatives */}
+              <div className="grid grid-cols-1 sm:grid-cols-4 gap-2 text-center text-[10.5px] font-bold">
+                <div className="rounded-lg bg-slate-800 text-white p-2">
+                  Base comuna: <strong>ETRS89 / UTM 31T</strong>
+                </div>
+                <div className="rounded-lg bg-sky-600 text-white p-2">
+                  <strong>Buffers:</strong> radis NRBQ / abast d&apos;hidrants
+                </div>
+                <div className="rounded-lg bg-emerald-600 text-white p-2">
+                  <strong>Isocrones:</strong> rutes i temps d&apos;arribada BRP
+                </div>
+                <div className="rounded-lg bg-purple-600 text-white p-2">
+                  <strong>Formats:</strong> GPX · KML · SHP · GeoJSON · WMS
+                </div>
+              </div>
+            </div>
+          </div>
+        );
+      case 't14_operativa_rumb_pendent_esquema':
+        return (
+          <svg viewBox="0 0 680 270" className="w-full h-auto font-sans" role="img" aria-label="Esquema operatiu de rumb, contraazimut, pendent i formes del relleu">
+            <rect width="680" height="270" rx="14" fill="#f8fafc" />
+            <text x="20" y="26" fontSize="13" fontWeight="800" fill="#0f172a">OPERATIVA DE CAMP: AZIMUT, PENDENT I LECTURA DE CORBES DE NIVELL</text>
+
+            {/* Bloc 1: Azimut i Contraazimut */}
+            <rect x="18" y="42" width="205" height="210" rx="10" fill="#ffffff" stroke="#cbd5e1" strokeWidth="1.5" />
+            <text x="120" y="62" textAnchor="middle" fontSize="11.5" fontWeight="800" fill="#1e40af">1. AZIMUT I CONTRAAZIMUT</text>
+            <circle cx="120" cy="130" r="46" fill="#eff6ff" stroke="#3b82f6" strokeWidth="1.5" />
+            <line x1="120" y1="76" x2="120" y2="184" stroke="#94a3b8" strokeDasharray="3,3" />
+            <line x1="66" y1="130" x2="174" y2="130" stroke="#94a3b8" strokeDasharray="3,3" />
+            <text x="120" y="73" textAnchor="middle" fontSize="10" fontWeight="800" fill="#dc2626">N (0°)</text>
+            {/* Fletxa anada 60° */}
+            <line x1="120" y1="130" x2="158" y2="108" stroke="#16a34a" strokeWidth="3" />
+            <circle cx="158" cy="108" r="3.5" fill="#16a34a" />
+            <text x="150" y="98" fontSize="9.5" fontWeight="800" fill="#15803d">Anada 60°</text>
+            {/* Fletxa tornada 240° */}
+            <line x1="120" y1="130" x2="82" y2="152" stroke="#ea580c" strokeWidth="3" />
+            <circle cx="82" cy="152" r="3.5" fill="#ea580c" />
+            <text x="86" y="168" fontSize="9.5" fontWeight="800" fill="#c2410c">Tornada 240°</text>
+            <text x="120" y="205" textAnchor="middle" fontSize="10" fontWeight="700" fill="#0f172a">Contraazimut = Azimut ± 180°</text>
+            <text x="120" y="222" textAnchor="middle" fontSize="9.5" fill="#475569">Si &lt; 180° → suma 180°</text>
+            <text x="120" y="236" textAnchor="middle" fontSize="9.5" fill="#475569">Si ≥ 180° → resta 180°</text>
+
+            {/* Bloc 2: Pendent */}
+            <rect x="237" y="42" width="206" height="210" rx="10" fill="#ffffff" stroke="#cbd5e1" strokeWidth="1.5" />
+            <text x="340" y="62" textAnchor="middle" fontSize="11.5" fontWeight="800" fill="#9a3412">2. CÀLCUL DE PENDENT (%)</text>
+            <polygon points="262,168 415,168 415,96" fill="#ffedd5" stroke="#ea580c" strokeWidth="2" />
+            <text x="338" y="182" textAnchor="middle" fontSize="10" fontWeight="700" fill="#334155">d (distància horitzontal = 100 m)</text>
+            <text x="424" y="135" fontSize="10" fontWeight="700" fill="#c2410c">Δh</text>
+            <text x="424" y="148" fontSize="9" fill="#c2410c">(25 m)</text>
+            <text x="340" y="206" textAnchor="middle" fontSize="11" fontWeight="800" fill="#0f172a">Pendent (%) = (Δh / d) × 100</text>
+            <text x="340" y="223" textAnchor="middle" fontSize="9.5" fill="#475569">Ex: 25 m desnivell en 100 m = 25%</text>
+            <text x="340" y="239" textAnchor="middle" fontSize="9.5" fontWeight="700" fill="#b91c1c">Corbes juntes = pendent fort (foc ràpid!)</text>
+
+            {/* Bloc 3: Barranc vs Carener */}
+            <rect x="457" y="42" width="205" height="210" rx="10" fill="#ffffff" stroke="#cbd5e1" strokeWidth="1.5" />
+            <text x="560" y="62" textAnchor="middle" fontSize="11.5" fontWeight="800" fill="#065f46">3. VAGUADA vs CARENER</text>
+            {/* Vaguada */}
+            <rect x="472" y="76" width="175" height="72" rx="6" fill="#ecfeff" stroke="#0891b2" strokeWidth="1" />
+            <text x="560" y="92" textAnchor="middle" fontSize="10" fontWeight="800" fill="#0e7490">Vaguada / Barranc (aigua)</text>
+            <polyline points="510,136 560,104 610,136" fill="none" stroke="#0284c7" strokeWidth="2" />
+            <polyline points="525,142 560,118 595,142" fill="none" stroke="#0284c7" strokeWidth="2" />
+            <text x="560" y="142" textAnchor="middle" fontSize="8.8" fontWeight="700" fill="#0369a1">«V» apunta cap a COTA ALTA ▲</text>
+            {/* Carener */}
+            <rect x="472" y="158" width="175" height="80" rx="6" fill="#f0fdf4" stroke="#16a34a" strokeWidth="1" />
+            <text x="560" y="174" textAnchor="middle" fontSize="10" fontWeight="800" fill="#15803d">Carener / Esperó (cresta)</text>
+            <path d="M 515 184 Q 560 222 605 184" fill="none" stroke="#15803d" strokeWidth="2" />
+            <path d="M 528 192 Q 560 218 592 192" fill="none" stroke="#15803d" strokeWidth="2" />
+            <text x="560" y="231" textAnchor="middle" fontSize="8.8" fontWeight="700" fill="#166534">«U» apunta cap a COTA BAIXA ▼</text>
+          </svg>
+        );
       case 'gas_laws':
         return (
           <svg viewBox="0 0 680 260" className="w-full h-auto font-sans" role="img" aria-label="Lleis dels gasos Boyle Charles Gay-Lussac">
