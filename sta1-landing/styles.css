@@ -586,6 +586,69 @@ img {
   color: var(--text-muted);
 }
 
+/* Pathway / Continuïtat formativa */
+.pathway-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.75rem;
+}
+
+.pathway-card {
+  background: var(--surface);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  padding: 2.1rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.pathway-card-acna {
+  border-top: 4px solid var(--accent);
+}
+
+.pathway-tag {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  background: var(--bg-slate);
+  color: var(--bg-navy);
+  margin-bottom: 1rem;
+}
+
+.pathway-tag-acna {
+  background: #e0f2fe;
+  color: var(--accent-hover);
+}
+
+.pathway-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 0.8rem;
+  color: var(--bg-navy);
+}
+
+.pathway-card p {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  margin-bottom: 0.85rem;
+}
+
+.pathway-card p:last-child {
+  margin-bottom: 0;
+}
+
+.pathway-list {
+  margin: 0.5rem 0 0;
+  padding-left: 1.2rem;
+  color: var(--text-muted);
+  font-size: 0.94rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
 /* Pricing & Contact */
 .pricing-layout {
   display: grid;
@@ -818,6 +881,7 @@ img {
   .hero-highlights,
   .four-cols,
   .timeline,
+  .pathway-grid,
   .safety-banner,
   .split-layout,
   .pricing-layout {
