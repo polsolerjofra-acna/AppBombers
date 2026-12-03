@@ -85,6 +85,16 @@ import { QUESTIONS_EXTRA_LLEIS_2 } from './questions_extra_lleis_2';
 import { QUESTIONS_EXTRA_TECNICA_2 } from './questions_extra_tecnica_2';
 import { QUESTIONS_EXTRA_OPERATIVA_A } from './questions_extra_operativa_a';
 import { QUESTIONS_EXTRA_OPERATIVA_B } from './questions_extra_operativa_b';
+import { QUESTIONS_EXTRA_MIL_01 } from './questions_extra_mil_01';
+import { QUESTIONS_EXTRA_MIL_02 } from './questions_extra_mil_02';
+import { QUESTIONS_EXTRA_MIL_03 } from './questions_extra_mil_03';
+import { QUESTIONS_EXTRA_MIL_04 } from './questions_extra_mil_04';
+import { QUESTIONS_EXTRA_MIL_05 } from './questions_extra_mil_05';
+import { QUESTIONS_EXTRA_MIL_06 } from './questions_extra_mil_06';
+import { QUESTIONS_EXTRA_MIL_07 } from './questions_extra_mil_07';
+import { QUESTIONS_EXTRA_MIL_08 } from './questions_extra_mil_08';
+import { QUESTIONS_EXTRA_MIL_09 } from './questions_extra_mil_09';
+import { QUESTIONS_EXTRA_MIL_10 } from './questions_extra_mil_10';
 
 const ALL_SIMULACRE_ACAD_QUESTIONS = [
   ...QUESTIONS_SIM_125,
@@ -137,7 +147,17 @@ const ALL_SIMULACRE_ACAD_QUESTIONS = [
   ...QUESTIONS_EXTRA_LLEIS_2,
   ...QUESTIONS_EXTRA_TECNICA_2,
   ...QUESTIONS_EXTRA_OPERATIVA_A,
-  ...QUESTIONS_EXTRA_OPERATIVA_B
+  ...QUESTIONS_EXTRA_OPERATIVA_B,
+  ...QUESTIONS_EXTRA_MIL_01,
+  ...QUESTIONS_EXTRA_MIL_02,
+  ...QUESTIONS_EXTRA_MIL_03,
+  ...QUESTIONS_EXTRA_MIL_04,
+  ...QUESTIONS_EXTRA_MIL_05,
+  ...QUESTIONS_EXTRA_MIL_06,
+  ...QUESTIONS_EXTRA_MIL_07,
+  ...QUESTIONS_EXTRA_MIL_08,
+  ...QUESTIONS_EXTRA_MIL_09,
+  ...QUESTIONS_EXTRA_MIL_10
 ].map((q, idx) => ({
   ...q,
   id: q.id || `sim-acad-${idx + 1}`
