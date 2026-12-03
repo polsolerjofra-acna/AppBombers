@@ -330,7 +330,7 @@ export default function HomeView({
             <div>
               <div className="flex flex-wrap items-center gap-2">
                 <span className="text-xs font-extrabold uppercase tracking-wider text-red-700 dark:text-red-300">
-                  Repàs del Dia · {dailyReviewStatus.isFriday ? 'Divendres (34 + 10 càlculs)' : '34 temes + 2 càlculs'}
+                  Repàs del Dia · {dailyReviewStatus.isFinalMonth ? `Mode 77 Preguntes (-0,25/fallada · Examen 30 gen)` : dailyReviewStatus.isFriday ? 'Divendres (34 + 10 càlculs)' : '34 temes + 2 càlculs'}
                 </span>
                 <span className="rounded-full bg-slate-900 dark:bg-white text-white dark:text-slate-900 px-2 py-0.5 text-[10px] font-extrabold">
                   {dailyReviewStatus.answered}/{dailyReviewStatus.total}
@@ -521,7 +521,7 @@ export default function HomeView({
             <div>
               <div className="flex flex-wrap items-center gap-2">
                 <span className="text-xs font-extrabold uppercase tracking-wider text-red-700 dark:text-red-300">
-                  Repàs del Dia · {dailyReviewStatus.isFriday ? 'Divendres (34 + 10 càlculs)' : '34 temes + 2 càlculs'}
+                  Repàs del Dia · {dailyReviewStatus.isFinalMonth ? `Mode 77 Preguntes (-0,25/fallada · Examen 30 gen)` : dailyReviewStatus.isFriday ? 'Divendres (34 + 10 càlculs)' : '34 temes + 2 càlculs'}
                 </span>
                 <span className="rounded-full bg-slate-900 dark:bg-white text-white dark:text-slate-900 px-2 py-0.5 text-[10px] font-extrabold">
                   {dailyReviewStatus.answered}/{dailyReviewStatus.total}

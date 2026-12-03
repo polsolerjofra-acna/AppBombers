@@ -93,41 +93,81 @@ function shuffleDailyOptions(q, seedStr) {
   };
 }
 
+function getDaysUntilJan30Exam(isoDate) {
+  const [y, m, d] = (isoDate || '2026-12-03').split('-').map(Number);
+  const examYear = m > 1 || (m === 1 && d > 30) ? y + 1 : y;
+  const examISO = `${examYear}-01-30`;
+  const examMs = new Date(`${examISO}T12:00:00Z`).getTime();
+  const curMs = new Date(`${isoDate}T12:00:00Z`).getTime();
+  return {
+    examISO,
+    daysLeft: Math.round((examMs - curMs) / 86400000)
+  };
+}
+
+// Temes on històricament només pregunten 1 pregunta a l'examen oficial (T1–T5)
+const ONE_QUESTION_HISTORICAL_TOPICS = new Set([1, 2, 3, 4, 5]);
+// Temes clau amb més pes per completar fins a 77 preguntes l'últim mes
+const EXTRA_WEIGHTED_TOPICS = [8, 9, 10, 13, 24, 25, 28, 29, 32, 34];
+
 function buildDailyReviewSet(topics, todayISO, isFriday) {
   const dayIndex = getMadridDayIndex(todayISO);
+  const { daysLeft } = getDaysUntilJan30Exam(todayISO);
+  const isFinalMonth = daysLeft >= 0 && daysLeft <= 31;
   const pickedTopics = [];
 
-  // 1 pregunta compartida per a TOTHOM de CADA un dels 34 temes (sense repetir fins fer tota la volta)
   const sortedTopics = [...topics].sort((a, b) => a.number - b.number);
-  sortedTopics.forEach((t) => {
+  const pickFromTopic = (t, countForTopic, saltOffset = 0) => {
     const pool = (t.quiz || []).filter((q) => !q.isExtension);
     const basePool = pool.length > 0 ? pool : t.quiz || [];
     if (basePool.length === 0) return;
 
     const stablePool = [...basePool].sort((a, b) => String(a.id).localeCompare(String(b.id)));
-    const cycle = Math.floor(dayIndex / stablePool.length);
+    const startIdx = dayIndex * countForTopic + saltOffset;
+    const cycle = Math.floor(startIdx / stablePool.length);
     const shuffledCycle = shuffleDailyArr(
       stablePool,
       mulberry32(hashSeed(`bombers-topic-${t.number}-cycle-${cycle}`))
     );
-    const chosen = shuffledCycle[dayIndex % shuffledCycle.length];
+    for (let k = 0; k < countForTopic; k++) {
+      const chosen = shuffledCycle[(startIdx + k) % shuffledCycle.length];
+      pickedTopics.push(
+        shuffleDailyOptions(
+          {
+            ...chosen,
+            _kind: 'topic',
+            _topicId: t.id,
+            _topicNumber: t.number,
+            _topicTitle: t.title
+          },
+          `bombers-opt-${todayISO}-${chosen.id}-${k}`
+        )
+      );
+    }
+  };
 
-    pickedTopics.push(
-      shuffleDailyOptions(
-        {
-          ...chosen,
-          _kind: 'topic',
-          _topicId: t.id,
-          _topicNumber: t.number,
-          _topicTitle: t.title
-        },
-        `bombers-opt-${todayISO}-${chosen.id}`
-      )
-    );
-  });
+  if (!isFinalMonth) {
+    // Mode normal: 1 pregunta compartida de cada un dels 34 temes (34) + 2 càlculs (o 10 divendres)
+    sortedTopics.forEach((t) => pickFromTopic(t, 1, 0));
+  } else {
+    // Últim mes abans del 30 de gener (77 preguntes):
+    // Mínim 2 preguntes per tema, excepte 1 als temes històrics d'1 pregunta (T1–T5) => 5×1 + 29×2 = 63
+    sortedTopics.forEach((t) => {
+      const qCount = ONE_QUESTION_HISTORICAL_TOPICS.has(t.number) ? 1 : 2;
+      pickFromTopic(t, qCount, 0);
+    });
+    // Afegim càlculs (8 els divendres, 4 la resta de dies) i completem fins a 77 amb temes d'alt pes
+    const calcTarget77 = isFriday ? 8 : 4;
+    const extraNeeded = Math.max(0, 77 - pickedTopics.length - calcTarget77);
+    for (let i = 0; i < extraNeeded; i++) {
+      const tNum = EXTRA_WEIGHTED_TOPICS[(dayIndex + i) % EXTRA_WEIGHTED_TOPICS.length];
+      const tObj = sortedTopics.find((x) => x.number === tNum);
+      if (tObj) pickFromTopic(tObj, 1, 500 + i);
+    }
+  }
 
-  // 2 preguntes de càlcul compartides cada dia, i 10 els divendres
-  const calcTarget = isFriday ? 10 : 2;
+  // Preguntes de càlcul compartides
+  const calcTarget = isFinalMonth ? (isFriday ? 8 : 4) : (isFriday ? 10 : 2);
   const allCalc = CALCULATION_SECTIONS.flatMap((sec) =>
     sec.problems.map((p) => ({
       id: `daily-calc-${p.id}`,
@@ -157,13 +197,15 @@ function buildDailyReviewSet(topics, todayISO, isFriday) {
     }
   }
 
-  return [...pickedTopics, ...pickedCalc];
+  return [...pickedTopics, ...pickedCalc].slice(0, isFinalMonth ? 77 : undefined);
 }
 
 export function getDailyReviewStatus(topicsCount = 34, dailyReviewHistory = null) {
   const { iso, isFriday } = getMadridTodayInfo();
+  const { daysLeft } = getDaysUntilJan30Exam(iso);
+  const isFinalMonth = daysLeft >= 0 && daysLeft <= 31;
   const calcCount = isFriday ? 10 : 2;
-  const expectedTotal = topicsCount + calcCount;
+  const expectedTotal = isFinalMonth ? 77 : topicsCount + calcCount;
   const cloudEntry = dailyReviewHistory?.[iso] || null;
   const cloudAnswered = Math.max(
     cloudEntry?.answered || 0,
@@ -178,6 +220,8 @@ export function getDailyReviewStatus(topicsCount = 34, dailyReviewHistory = null
       return {
         iso,
         isFriday,
+        isFinalMonth,
+        daysLeft,
         answered: cloudAnswered,
         total,
         completed: cloudCompleted || cloudAnswered >= total
@@ -190,6 +234,8 @@ export function getDailyReviewStatus(topicsCount = 34, dailyReviewHistory = null
     return {
       iso,
       isFriday,
+      isFinalMonth,
+      daysLeft,
       answered,
       total,
       completed: Boolean(parsed.finished) || cloudCompleted || answered >= total
@@ -199,6 +245,8 @@ export function getDailyReviewStatus(topicsCount = 34, dailyReviewHistory = null
     return {
       iso,
       isFriday,
+      isFinalMonth,
+      daysLeft,
       answered: cloudAnswered,
       total,
       completed: cloudCompleted || cloudAnswered >= total
@@ -490,7 +538,16 @@ export default function DailyReviewModal({
                 <p className="text-sm text-slate-600 dark:text-slate-300">
                   Has encertat <strong className="text-emerald-600">{correctCount}</strong> de{' '}
                   <strong>{totalQ}</strong> ({Math.round((correctCount / Math.max(1, totalQ)) * 100)}%).
-                  Les preguntes fallades s&apos;han guardat a la regla de l&apos;oblit.
+                  {getDaysUntilJan30Exam(todayISO).daysLeft >= 0 && getDaysUntilJan30Exam(todayISO).daysLeft <= 31 && (
+                    <>
+                      {' '}Nota neta (-0,25/fallada):{' '}
+                      <strong className="text-red-600 dark:text-red-400">
+                        {Math.max(0, correctCount - wrongCount * 0.25).toFixed(2)} / {totalQ}
+                      </strong>{' '}
+                      ({Math.max(0, ((correctCount - wrongCount * 0.25) / Math.max(1, totalQ)) * 10).toFixed(2)} / 10).
+                    </>
+                  )}
+                  {' '}Les preguntes fallades s&apos;han guardat a la regla de l&apos;oblit.
                 </p>
               </div>
               {communitySubs.length > 0 && (

@@ -87,9 +87,9 @@ service cloud.firestore {
     //   - displayName: string (required, 1..60 chars)
     //   - photoURL: string (optional, valid http/https URL, <= 500 chars)
     //   - dateISO: string (required, 10 chars, YYYY-MM-DD)
-    //   - answers: map (optional, <= 60 keys)
-    //   - correctCount: number (optional, 0..60)
-    //   - totalQuestions: number (optional, 1..60)
+    //   - answers: map (optional, <= 100 keys)
+    //   - correctCount: number (optional, 0..100)
+    //   - totalQuestions: number (optional, 1..100)
     //   - updatedAt: timestamp (optional)
     //
     // ===============================================================
@@ -318,9 +318,9 @@ service cloud.firestore {
         validStringLength('displayName', 1, 60) &&
         (!('photoURL' in data) || (isValidUrl(data.photoURL) && data.photoURL.size() <= 500)) &&
         validStringLength('dateISO', 10, 10) &&
-        isValidOptionalMap('answers', 60) &&
-        isValidOptionalNumber('correctCount', 0, 60) &&
-        isValidOptionalNumber('totalQuestions', 1, 60) &&
+        isValidOptionalMap('answers', 100) &&
+        isValidOptionalNumber('correctCount', 0, 100) &&
+        isValidOptionalNumber('totalQuestions', 1, 100) &&
         (!('updatedAt' in data) || data.updatedAt is timestamp);
     }
 

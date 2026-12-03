@@ -225,8 +225,8 @@ export async function saveDailyReviewSubmission(user, dateISO, answers, correctC
     displayName: (user.displayName || user.email || 'Opositor').slice(0, 60),
     dateISO,
     answers: answers || {},
-    correctCount: Math.max(0, Math.min(60, Number(correctCount || 0))),
-    totalQuestions: Math.max(1, Math.min(60, Number(totalQuestions || 36))),
+    correctCount: Math.max(0, Math.min(100, Number(correctCount || 0))),
+    totalQuestions: Math.max(1, Math.min(100, Number(totalQuestions || 36))),
     updatedAt: serverTimestamp()
   };
   if (user.photoURL && /^https?:\/\//.test(user.photoURL) && user.photoURL.length <= 500) {

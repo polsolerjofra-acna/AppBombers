@@ -113,7 +113,69 @@ export default function CalendarView({
     return Boolean(sp?.lastStudiedAt && sp.lastStudiedAt === isoDate);
   };
 
+  // Sprint Final: quan tots els 34 temes són a la roda o falta ≤ 1 mes per al 30 de gener
+  const { daysToExam, examISO } = (() => {
+    const [y, m, d] = todayISO.split('-').map(Number);
+    const examYear = m > 1 || (m === 1 && d > 30) ? y + 1 : y;
+    const target = `${examYear}-01-30`;
+    const diff = Math.round(
+      (new Date(`${target}T12:00:00Z`).getTime() - new Date(`${todayISO}T12:00:00Z`).getTime()) / 86400000
+    );
+    return { daysToExam: diff, examISO: target };
+  })();
+
+  const topicsNotInWheelForSprint = topics.filter((t) => !spacedMap[t.id]?.nextReviewAt);
+  const isSprintActive = topicsNotInWheelForSprint.length === 0 || (daysToExam >= 0 && daysToExam <= 31);
+
+  const weeklySprintSchedule = React.useMemo(() => {
+    // 0=Dl(5), 1=Dt(5), 2=Dc(5), 3=Dj(5), 4=Dv(5), 5=Ds(5), 6=Dg(4) => 34 temes/setmana
+    const capacities = [5, 5, 5, 5, 5, 5, 4];
+    const buckets = [[], [], [], [], [], [], []];
+    const lawNums = new Set([1, 2, 3, 4, 5, 6, 7]);
+    const calcNums = new Set([9, 10, 11, 13, 14]);
+
+    let seed = 20260130;
+    const nextRand = () => {
+      seed = (seed * 1664525 + 1013904223) >>> 0;
+      return seed / 4294967296;
+    };
+    const shuffle = (arr) => {
+      const c = [...arr];
+      for (let i = c.length - 1; i > 0; i--) {
+        const j = Math.floor(nextRand() * (i + 1));
+        [c[i], c[j]] = [c[j], c[i]];
+      }
+      return c;
+    };
+
+    const laws = shuffle(topics.filter((t) => lawNums.has(t.number)));
+    const calcs = shuffle(topics.filter((t) => calcNums.has(t.number)));
+    const others = shuffle(topics.filter((t) => !lawNums.has(t.number) && !calcNums.has(t.number)));
+
+    // Màxim 2 temes de lleis al dia (1 per dia de Dl a Dg)
+    laws.forEach((t, idx) => buckets[idx % 7].push(t));
+
+    // Màxim 1 tema de càlcul / números complexos al dia (5 dies diferents de la setmana)
+    const calcDays = shuffle([0, 1, 2, 3, 4, 5, 6]).slice(0, calcs.length);
+    calcs.forEach((t, idx) => buckets[calcDays[idx]].push(t));
+
+    // Omplim la resta d'espais fins a 5 (Dl-Ds) i 4 (Dg)
+    let oIdx = 0;
+    for (let d = 0; d < 7; d++) {
+      while (buckets[d].length < capacities[d] && oIdx < others.length) {
+        buckets[d].push(others[oIdx++]);
+      }
+      buckets[d].sort((a, b) => a.number - b.number);
+    }
+    return buckets;
+  }, [topics]);
+
   const getReviewsForDate = (isoDate) => {
+    if (isSprintActive && isoDate >= todayISO) {
+      const weekdayIdx = (new Date(isoDate + 'T12:00:00').getDay() + 6) % 7;
+      const dayTopics = weeklySprintSchedule[weekdayIdx] || [];
+      return dayTopics.filter((t) => !isDoneOnDate(t.id, isoDate));
+    }
     return topics.filter((t) => {
       const sp = spacedMap[t.id];
       if (!sp?.nextReviewAt) return false;
@@ -619,6 +681,16 @@ export default function CalendarView({
                 </div>
               );
             })}
+            {isSprintActive && selectedDate >= todayISO && (
+              <div className="rounded-2xl border border-amber-300 dark:border-amber-800 bg-amber-50/70 dark:bg-amber-950/30 px-3.5 py-2.5 text-[11px] font-bold text-amber-950 dark:text-amber-200 flex flex-wrap items-center justify-between gap-2">
+                <span>
+                  🔥 Mode Cicle Setmanal 34 Temes ({daysToExam >= 0 && daysToExam <= 31 ? `Últim mes · Examen ${examISO.split('-').reverse().join('/')}` : 'Tots els 34 temes a la roda'})
+                </span>
+                <span className="text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-amber-200/80 dark:bg-amber-900/60">
+                  5/dia (4 Dg) · màx. 2 lleis · màx. 1 càlcul
+                </span>
+              </div>
+            )}
             {selectedDate === todayISO && (topicsNotInWheel.length > 0 || dailyWheelProposals.length > 0) && (
               <div className="rounded-2xl border border-indigo-200 dark:border-indigo-900/60 bg-indigo-50/60 dark:bg-indigo-950/25 p-3.5 space-y-2.5">
                 <div className="flex flex-wrap items-center justify-between gap-2">
@@ -830,6 +902,16 @@ export default function CalendarView({
             <div className="text-[11px] text-slate-500 mt-0.5">
               {activeSpacedTopics.length}/{topics.length} temes en seguiment
             </div>
+            {isSprintActive && selectedDate >= todayISO && (
+              <div className="rounded-2xl border border-amber-300 dark:border-amber-800 bg-amber-50/70 dark:bg-amber-950/30 px-3.5 py-2.5 text-[11px] font-bold text-amber-950 dark:text-amber-200 flex flex-wrap items-center justify-between gap-2">
+                <span>
+                  🔥 Mode Cicle Setmanal 34 Temes ({daysToExam >= 0 && daysToExam <= 31 ? `Últim mes · Examen ${examISO.split('-').reverse().join('/')}` : 'Tots els 34 temes a la roda'})
+                </span>
+                <span className="text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-amber-200/80 dark:bg-amber-900/60">
+                  5/dia (4 Dg) · màx. 2 lleis · màx. 1 càlcul
+                </span>
+              </div>
+            )}
             {selectedDate === todayISO && (topicsNotInWheel.length > 0 || dailyWheelProposals.length > 0) && (
               <div className="rounded-2xl border border-indigo-200 dark:border-indigo-900/60 bg-indigo-50/60 dark:bg-indigo-950/25 p-3.5 space-y-2.5">
                 <div className="flex flex-wrap items-center justify-between gap-2">
