@@ -83,14 +83,6 @@ export const tema6LleiBombersPc = {
             'L\'article 36.f obliga a romandre al lloc de treball fins a l\'arribada del relleu O si la gravetat del sinistre ho exigeix. La lletra h (modificada pel DL 14/2025) regula les incompatibilitats. La instrucció d\'expedients disciplinaris l\'incoa sempre la Direcció General.',
             'Quadre de faltes (7 molt greus, 7 greus, 3 lleus) — No confondre!:\n• Alcohol: consumir alcohol en servei = falta GREU; embriagar-se o consumir drogues = falta MOLT GREU.\n• Crides d\'emergència: no acudir estant en servei = MOLT GREU; no comparèixer estant lliure de servei amb ordre expressa = GREU.\n• Faltes lleus (3): portar malament l\'uniforme o no fer el relleu adequadament quan no revesteixi gravetat.'
           ]
-        },
-        {
-          type: 'easy',
-          title: 'Mode Nen Petit · Faltes de Llei 5/1994 vs Infraccions de Llei 4/1997',
-          metaphor: 'La Llei 5/1994 és el "codi intern del vestidor dels bombers"; la Llei 4/1997 és la "llei de trànsit per a tota la població durant una emergència".',
-          explanation:
-            'Quan un bomber fa alguna cosa malament dins la feina, comet una FALTA (Llei 5/1994) i el sanciona la Direcció General o el Conseller. Quan un ciutadà o una empresa incompleix un pla d\'emergència o impedeix una requisa, comet una INFRACCIÓ (Llei 4/1997) i el multa l\'Alcalde, el Conseller o el Govern.',
-          takeaway: 'Bomber = FALTES (Llei 5/1994). Ciutadà / Empresa = INFRACCIONS (Llei 4/1997).'
         }
       ]
     },

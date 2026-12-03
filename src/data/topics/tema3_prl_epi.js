@@ -292,14 +292,6 @@ export const tema3PrlEpi = {
           footnote: 'Annexos RD 773/97: I (parts del cos), II (llista no exhaustiva equips), III (activitats), IV (suprimit).'
         },
         {
-          type: 'easy',
-          title: 'Mode Nen Petit · Les 4 xifres del marcatge CE en EPI Cat. III',
-          metaphor: 'Un casc d\'obra (Cat. II) protegeix d\'un cop; un ERA o un arnès (Cat. III) et salva de morir en segons.',
-          explanation:
-            'Per això la Unió Europea exigeix que als EPI de Categoria III no n\'hi hagi prou amb el segell "CE" del fabricant: un laboratori independent (organisme notificat) els vigila cada any i hi estampa el seu número de 4 xifres al costat del CE.',
-          takeaway: 'Cat. I: risc mínim (≤ 50 °C). Cat. III: risc mortal (13 supòsits) → CE + 4 xifres.'
-        },
-        {
           type: 'table',
           title: 'Fonts Oficials Verificades (BOE / DOUE)',
           subtitle: 'Textos consolidats oficials del Tema 3',

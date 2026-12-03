@@ -11,7 +11,7 @@ export const tema1Constitucio = {
     summary:
       'Tema fonamental de bloc general. Les preguntes es concentren en les diferències exactes entre procediments de reforma (167 vs 168 CE i 222 vs 223 EAC), els terminis dels estats d\'alarma/excepció/setge, les competències exclusives de Bombers (art. 132 EAC) i l\'estructura d\'òrgans superiors vs alts càrrecs de la Llei 13/1989.',
     hotTopics: [
-      'Les 3 reformes CE (1992, 2011, 2024 art. 49) i els 7 principis de l\'art. 9.3 CE',
+      'Les 4 reformes CE (1992 art. 13.2, 2011 art. 135, 2024 art. 49 i maig 2026 art. 69.3 Formentera) i els 7 principis de l\'art. 9.3 CE',
       'Garanties (empara art. 53.2) i suspensió de drets (art. 55.1 i 55.2)',
       'Competència exclusiva de protecció civil i bombers (art. 132 EAC) vs governs locals (84.2.f)',
       'Òrgans superiors (5) vs Alts càrrecs (2) i escala activa de la Generalitat (Llei 13/1989)'
@@ -32,12 +32,49 @@ export const tema1Constitucio = {
       blocks: [
         {
           type: 'text',
-          heading: '1.1 Fitxa tècnica i les 3 reformes de la CE',
+          heading: '1.1 Fitxa tècnica i les 4 reformes de la CE (1978–2026)',
           paragraphs: [
-            'La Constitució Espanyola va ser aprovada per les Corts Generals, ratificada pel poble en referèndum i publicada al BOE el 29 de desembre de 1978, entrant en vigor el mateix dia (Disposició Final).',
-            'Consta de Preàmbul (sense força normativa), 169 articles distribuïts en un Títol Preliminar (arts. 1–9) i 10 Títols numerats, més 4 disposicions addicionals, 9 transitòries, 1 derogatòria i 1 final.',
-            'Només ha tingut 3 reformes: 1992 (art. 13.2 sufragi passiu estrangers), 2011 (art. 135 estabilitat pressupostària) i 2024 (art. 49, vigent des del 15/02/2024, substituint "disminuïts" per "persones amb discapacitat").'
+            'La Constitució Espanyola va ser publicada i va entrar en vigor el 29 de desembre de 1978 (Disposició Final). Ha tingut 4 reformes: 1) 1992 (art. 13.2, sufragi passiu europeu en municipals); 2) 2011 (art. 135, estabilitat pressupostària); 3) 2024 (art. 49, "persones amb discapacitat", BOE 17/02/2024); 4) Maig 2026 (art. 69.3, senador propi per a Formentera separat d\'Eivissa, desenvolupat per LO 2/2026).'
           ]
+        },
+        {
+          type: 'table',
+          title: 'Estructura de la Constitució Espanyola (1978) — 169 Articles',
+          subtitle: 'Preàmbul + Títol Preliminar + 10 Títols + Disposicions (4 Addicionals · 9 Transitòries · 1 Derogatòria · 1 Final)',
+          headers: ['Títol', 'Denominació', 'Articles'],
+          rows: [
+            ['Preàmbul', 'Sense força jurídica normativa directa', '—'],
+            ['Títol Preliminar', 'Principis generals, valors superiors (art. 1.1) i 7 principis (art. 9.3)', 'Arts. 1 – 9'],
+            ['Títol I', 'Dels drets i deures fonamentals', 'Arts. 10 – 55'],
+            ['Títol II', 'De la Corona', 'Arts. 56 – 65'],
+            ['Títol III', 'De les Corts Generals', 'Arts. 66 – 96'],
+            ['Títol IV', 'Del Govern i de l\'Administració', 'Arts. 97 – 107'],
+            ['Títol V', 'De les relacions entre el Govern i les Corts Generals', 'Arts. 108 – 116'],
+            ['Títol VI', 'Del Poder Judicial', 'Arts. 117 – 127'],
+            ['Títol VII', 'Economia i Hisenda', 'Arts. 128 – 136'],
+            ['Títol VIII', 'De l\'organització territorial de l\'Estat', 'Arts. 137 – 158'],
+            ['Títol IX', 'Del Tribunal Constitucional', 'Arts. 159 – 165'],
+            ['Títol X', 'De la reforma constitucional', 'Arts. 166 – 169']
+          ],
+          footnote: 'Disposicions CE: 4 Addicionals · 9 Transitòries · 1 Derogatòria · 1 Final (entrada en vigor el mateix dia de publicació al BOE).'
+        },
+        {
+          type: 'table',
+          title: 'Estructura de l\'Estatut d\'Autonomia de Catalunya (LO 6/2006) — 223 Articles',
+          subtitle: 'Preàmbul + Títol Preliminar + 7 Títols + Disposicions (15 Addicionals · 2 Transitòries · 1 Derogatòria · 4 Finals)',
+          headers: ['Títol', 'Denominació', 'Articles'],
+          rows: [
+            ['Preàmbul', 'Valor interpretatiu limitat (STC 31/2010)', '—'],
+            ['Títol Preliminar', 'Disposicions generals (llengua art. 6, símbols art. 8, Aran art. 11)', 'Arts. 1 – 14'],
+            ['Títol I', 'Drets, deures i principis rectors', 'Arts. 15 – 54'],
+            ['Títol II', 'De les institucions', 'Arts. 55 – 94'],
+            ['Títol III', 'Del Poder Judicial a Catalunya', 'Arts. 95 – 109'],
+            ['Títol IV', 'De les competències (Bombers i Protecció Civil: art. 132)', 'Arts. 110 – 173'],
+            ['Títol V', 'De les relacions institucionals de la Generalitat', 'Arts. 174 – 200'],
+            ['Títol VI', 'Del finançament de la Generalitat', 'Arts. 201 – 221'],
+            ['Títol VII', 'De la reforma de l\'Estatut', 'Arts. 222 – 223']
+          ],
+          footnote: 'Disposicions EAC: 15 Addicionals · 2 Transitòries · 1 Derogatòria · 4 Finals.'
         },
         {
           type: 'text',
@@ -271,7 +308,7 @@ export const tema1Constitucio = {
           rows: [
             ['Publicació i vigor', '29 desembre 1978 (mateix dia, Disp. Final)'],
             ['Estructura', '169 articles (Preliminar + 10 Títols), 4 add., 9 trans., 1 der., 1 final'],
-            ['Les 3 reformes', '1992 (art. 13.2), 2011 (art. 135), 2024 (art. 49 "persones amb discapacitat")'],
+            ['Les 4 reformes', '1992 (art. 13.2), 2011 (art. 135), 2024 (art. 49 "persones amb discapacitat"), maig 2026 (art. 69.3 senador propi Formentera)'],
             ['Valors superiors (art. 1.1)', 'Llibertat, justícia, igualtat i pluralisme polític'],
             ['Irretroactivitat (art. 9.3)', 'Sancionadores no favorables o restrictives de drets INDIVIDUALS'],
             ['Detenció preventiva (17.2)', 'Màxim 72 hores'],
@@ -312,14 +349,6 @@ export const tema1Constitucio = {
           footnote: 'Circulars (art. 16 Llei 13/1989): mai són potestat reglamentària.'
         },
         {
-          type: 'easy',
-          title: 'Mode Nen Petit · Conseller vs Secretari General vs Director General',
-          metaphor: 'Imagina un parc de bombers gegant que és tota la Conselleria.',
-          explanation:
-            'El CONSELLER és el cap polític que decideix les regles i resol baralles dins casa (i en discuteix amb altres Consellers). El SECRETARI GENERAL és el "cap de personal" i segona autoritat que fa que tot rutlli per dins. El DIRECTOR GENERAL dirigeix un àmbit concret (com Bombers/DGPEIS) i cada any passa informe al Conseller.',
-          takeaway: 'Només SG i DG són Alts Càrrecs. El Conseller és Òrgan Superior.'
-        },
-        {
           type: 'table',
           title: 'Fonts Oficials Verificades (BOE / DOGC · Portal Jurídic)',
           subtitle: 'Textos consolidats oficials del Tema 1',
@@ -338,15 +367,15 @@ export const tema1Constitucio = {
     {
       id: 't1-q1',
       difficulty: 'Fàcil',
-      question: 'Quines són les tres úniques reformes que ha tingut la Constitució Espanyola de 1978?',
+      question: 'Quines són les quatre reformes que ha tingut la Constitució Espanyola de 1978?',
       options: [
-        '1992 (art. 13.2), 2011 (art. 135) i 2024 (art. 49)',
-        '1986 (art. 93), 2011 (art. 135) i 2024 (art. 49)',
-        '1992 (art. 13.2), 2006 (art. 148) i 2024 (art. 49)',
-        '1992 (art. 13.2), 2011 (art. 135) i 2020 (art. 116)'
+        '1992 (art. 13.2), 2011 (art. 135), 2024 (art. 49) i maig 2026 (art. 69.3 Formentera)',
+        '1986 (art. 93), 2011 (art. 135), 2024 (art. 49) i 2026 (art. 148)',
+        '1992 (art. 13.2), 2006 (art. 148), 2024 (art. 49) i 2026 (art. 116)',
+        '1992 (art. 13.2), 2011 (art. 135), 2020 (art. 116) i 2024 (art. 49)'
       ],
       correctIndex: 0,
-      explanation: 'Les 3 reformes de la CE són: 1992 (sufragi estrangers art. 13.2), 2011 (estabilitat pressupostària art. 135) i 2024 (art. 49, persones amb discapacitat).'
+      explanation: 'Les 4 reformes de la CE són: 1992 (sufragi estrangers art. 13.2), 2011 (estabilitat pressupostària art. 135), 2024 (art. 49, persones amb discapacitat) i maig 2026 (art. 69.3, senador propi per a Formentera).'
     },
     {
       id: 't1-q2',

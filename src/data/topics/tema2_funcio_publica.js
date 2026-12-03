@@ -304,14 +304,6 @@ export const tema2FuncioPublica = {
           footnote: 'Excedència cura familiars: 3 anys, computa tot, reserva lloc 2 anys. Interès particular TU: 5 anys previs + 2 permanència.'
         },
         {
-          type: 'easy',
-          title: 'Mode Nen Petit · Assumptes propis vs Assumptes particulars',
-          metaphor: 'No confonguis agafar-te una "llarga excedència sense cobrar" amb agafar-te "dies solts de permís".',
-          explanation:
-            'Si et diuen "llicència per assumptes propis" del Text Únic (art. 95), és com demanar un permís llarg sense sou: màxim 6 MESOS cada 2 anys. Si et diuen "assumptes particulars" de l\'EBEP (art. 48.k), són els famosos 6 DIES lliures retribuïts a l\'any (més els addicionals per triennis).',
-          takeaway: '6 MESOS sense cobrar (TU 95) ≠ 6 DIES cobrant (EBEP 48.k).'
-        },
-        {
           type: 'table',
           title: 'Fonts Oficials Verificades (BOE / DOGC · Portal Jurídic)',
           subtitle: 'Textos consolidats oficials del Tema 2',
