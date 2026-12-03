@@ -123,9 +123,9 @@ function isCalculationQuestion(q) {
   if (!q) return false;
   if (q.isCalculation) return true;
   const txt = String(q.question || '');
-  return /\d+[\s,.]*\d*\s*(m\/s|km\/h|bar|mca|kPa|Pa|kg|L\/min|litres|kcal|Ω|V|W|A|kW|N|J|K|°C|%|cm|metres|minuts|segons|escala\s*1:|1:\d+)/i.test(
+  return /\d+[\s,.]*\d*\s*(m\/s|km\/h|bar|mca|kPa|Pa|kg|kgf|daN|kN|L\/min|litres|kcal|Ω|V|W|A|kW|N|J|K|°C|%|cm|metres|minuts|segons|escala\s*1:|1:\d+)/i.test(
     txt
-  ) || /\b(calcula|quin volum|quina pressió|quina força|quina velocitat|quina intensitat|quina resistència|quant temps|quants litres|quants metres|quin pendent)\b/i.test(
+  ) || /\b(calcula|quin volum|quina pressió|quina força|quina velocitat|quina intensitat|quina resistència|quant temps|quants litres|quants metres|quin pendent|polispast|politja|pla inclinat|torn manual|cabrestant|palanca|avantatge mecànic|fulcre)\b/i.test(
     txt
   );
 }

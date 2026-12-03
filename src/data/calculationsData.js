@@ -40,10 +40,16 @@ const BASE_CALCULATION_SECTIONS = [
         when: 'Impactes de vehicles, energia potencial d\'aigua en altura o potència de bombes/cabrestants.'
       },
       {
-        name: 'Polispasts i Avantatge Mecànic',
-        formula: 'F_aplicada = Càrrega / n (polispast ideal)',
-        units: 'n = nombre de trams de corda que aguanten la càrrega mòbil',
-        when: 'Rescat vertical i tracció de càrregues pesants.'
+        name: 'Polispasts i Politges (Avantatge Mecànic)',
+        formula: 'F_aplicada = Càrrega / n  |  L_corda_recollida = n × h',
+        units: 'n = trams de corda que sostenen la càrrega mòbil (compost: n_total = n₁ × n₂)',
+        when: 'Rescat vertical, tracció de càrregues pesants i polispasts 2:1, 3:1, 4:1 o compostos (9:1).'
+      },
+      {
+        name: 'Pla Inclinat i Torn / Cabrestant',
+        formula: 'Pla inclinat: F = P · (h / L) = P · sin(α)  |  Torn: F · R = Q · r',
+        units: 'P = m·g (N) · h = alçada · L = longitud rampa · R = braç maneta · r = radi tambor',
+        when: 'Pujar càrregues o lliteres per rampes (pla inclinat) o traccionar amb torn manual / cabrestant.'
       }
     ],
     mentalTips: [
@@ -185,6 +191,304 @@ const BASE_CALCULATION_SECTIONS = [
         solutionSteps: [
           '1. Moment resistent = 3.000 N × 0,4 m = 1.200 N·m.',
           '2. F × 2,0 m = 1.200 → F = 1.200 ÷ 2,0 = 600 N.'
+        ]
+      },
+      {
+        id: 'p-t9-m1',
+        title: 'Pla inclinat · Força necessària per rampa',
+        statement: 'Volem pujar un carro de material de 1.200 N per una rampa llisa (sense fregament) de 6 m de longitud que salva un desnivell vertical d’1,5 m. Quina força paral·lela al pla inclinat cal aplicar?',
+        hint: 'F · L = P · h → F = P · (h / L).',
+        options: ['300 N', '400 N', '600 N', '200 N'],
+        correctIndex: 0,
+        solutionSteps: [
+          '1. Relació del pla inclinat: h / L = 1,5 / 6 = 0,25 (avantatge mecànic 4:1).',
+          '2. F = 1.200 N × 0,25 = 300 N.'
+        ]
+      },
+      {
+        id: 'p-t9-m2',
+        title: 'Pla inclinat · Longitud mínima de rampa',
+        statement: 'Per pujar un contenidor de 2.000 N fins a una plataforma situada a 2 m d’alçada aplicant una força màxima de 500 N (sense fregament), quina longitud mínima ha de tenir la rampa?',
+        hint: 'L = (P · h) / F.',
+        options: ['4 m', '8 m', '10 m', '6 m'],
+        correctIndex: 1,
+        solutionSteps: [
+          '1. Avantatge mecànic necessari: P / F = 2.000 / 500 = 4.',
+          '2. L = h × 4 = 2 m × 4 = 8 m.'
+        ]
+      },
+      {
+        id: 'p-t9-m3',
+        title: 'Pla inclinat amb angle de 30°',
+        statement: 'Un vehicle tot terreny de 2.000 kg està estacionat en una rampa de 30° d’inclinació (sin 30° = 0,5; g = 10 m/s²). Quina força tendeix a fer-lo relliscar paral·lelament al pla inclinat?',
+        hint: 'Pes P = m·g i component paral·lela F_x = P · sin(30°).',
+        options: ['10.000 N', '20.000 N', '5.000 N', '17.320 N'],
+        correctIndex: 0,
+        solutionSteps: [
+          '1. Pes total P = 2.000 kg × 10 m/s² = 20.000 N.',
+          '2. Component paral·lela = 20.000 N × sin 30° = 20.000 × 0,5 = 10.000 N.'
+        ]
+      },
+      {
+        id: 'p-t9-m4',
+        title: 'Pla inclinat · Força normal sobre el terra',
+        statement: 'Un bloc de 100 kg reposa sobre un pla inclinat de 60° (cos 60° = 0,5; g = 10 m/s²). Quina força normal exerceix el pla perpendicularment sobre el bloc?',
+        hint: 'N = P · cos(α).',
+        options: ['866 N', '500 N', '1.000 N', '250 N'],
+        correctIndex: 1,
+        solutionSteps: [
+          '1. Pes P = 100 kg × 10 m/s² = 1.000 N.',
+          '2. Força normal N = 1.000 N × cos 60° = 1.000 × 0,5 = 500 N.'
+        ]
+      },
+      {
+        id: 'p-t9-m5',
+        title: 'Pla inclinat amb fregament',
+        statement: 'Pugem una càrrega de 1.000 N per un pla inclinat de 5 m de llarg i 1 m d’alçada. Si la força de fregament amb la rampa és de 80 N, quina força total paral·lela al pla hem d’aplicar?',
+        hint: 'F_total = P·(h/L) + F_fregament.',
+        options: ['200 N', '280 N', '120 N', '380 N'],
+        correctIndex: 1,
+        solutionSteps: [
+          '1. Força teòrica sense fregament = 1.000 N × (1 / 5) = 200 N.',
+          '2. Sumem el fregament que s’oposa al moviment: 200 N + 80 N = 280 N.'
+        ]
+      },
+      {
+        id: 'p-t9-m6',
+        title: 'Pla inclinat · Càlcul d’alçada salvada',
+        statement: 'Apliquem una força de 400 N paral·lela a una rampa sense fregament de 12 m de llarg per sostenir una llitera amb pacient de 1.600 N. Quin desnivell vertical salva la rampa?',
+        hint: 'h = (F · L) / P.',
+        options: ['3 m', '4 m', '2,5 m', '6 m'],
+        correctIndex: 0,
+        solutionSteps: [
+          '1. F · L = P · h → 400 N × 12 m = 1.600 N × h.',
+          '2. h = 4.800 ÷ 1.600 = 3 m.'
+        ]
+      },
+      {
+        id: 'p-t9-m7',
+        title: 'Politja fixa vs Politja mòbil',
+        statement: 'Aixequem una motobomba de 600 N mitjançant una única politja mòbil ideal (2 trams verticals de corda sostenint la càrrega). Quina força hem de fer a la corda tractora?',
+        hint: 'Una politja mòbil divideix la càrrega entre 2 trams.',
+        options: ['600 N', '300 N', '150 N', '1.200 N'],
+        correctIndex: 1,
+        solutionSteps: [
+          '1. Una politja fixa només canvia la direcció (avantatge 1:1), mentre que una politja mòbil té 2 trams de suport.',
+          '2. F = 600 N ÷ 2 = 300 N.'
+        ]
+      },
+      {
+        id: 'p-t9-m8',
+        title: 'Polispast simple 3:1 · Força i corda recollida',
+        statement: 'Muntem un polispast ideal 3:1 (Z-rig) per hissar una càrrega de 1.500 N una alçada de 4 metres. Quina força mínima cal aplicar i quants metres de corda haurem de recollir?',
+        hint: 'F = Càrrega / 3 i L_recollida = 3 × h.',
+        options: [
+          '500 N i 12 m de corda',
+          '500 N i 4 m de corda',
+          '4.500 N i 12 m de corda',
+          '375 N i 16 m de corda'
+        ],
+        correctIndex: 0,
+        solutionSteps: [
+          '1. Força aplicada = 1.500 N ÷ 3 = 500 N.',
+          '2. Per conservar el treball (W = F·d), cal recollir 3 × 4 m = 12 m de corda.'
+        ]
+      },
+      {
+        id: 'p-t9-m9',
+        title: 'Polispast compost 3:1 sobre 3:1 (9:1)',
+        statement: 'En un rescat en pou vertical muntem un polispast compost format per un 3:1 actuant sobre un altre 3:1. Si la càrrega total (llitera + socorrista) és de 1.800 N, quina força teòrica ha d’aplicar el bomber tractor?',
+        hint: 'En un polispast compost els avantatges mecànics es MULTIPLIQUEN (3 × 3).',
+        options: ['300 N', '600 N', '200 N', '900 N'],
+        correctIndex: 2,
+        solutionSteps: [
+          '1. Avantatge mecànic total = 3 × 3 = 9 (polispast 9:1).',
+          '2. Força teòrica = 1.800 N ÷ 9 = 200 N.'
+        ]
+      },
+      {
+        id: 'p-t9-m10',
+        title: 'Polispast 4:1 amb politja de reenviament',
+        statement: 'Aixequem un bloc de 2.400 N amb un polispast ideal 4:1 que acaba amb una politja fixa de canvi de direcció cap avall (on estiren 2 bombers). Quina força ha de fer cada bomber?',
+        hint: 'La politja fixa de reenviament NO aporta avantatge mecànic extra.',
+        options: ['600 N en total (300 N cadascun)', '480 N en total (240 N cadascun)', '300 N en total (150 N cadascun)', '1.200 N en total (600 N cadascun)'],
+        correctIndex: 0,
+        solutionSteps: [
+          '1. L’avantatge mecànic és 4:1 (la darrera politja fixa només redirigeix el tir).',
+          '2. Força total = 2.400 N ÷ 4 = 600 N → 300 N per bomber.'
+        ]
+      },
+      {
+        id: 'p-t9-m11',
+        title: 'Polispast amb rendiment real del 80%',
+        statement: 'Un polispast 4:1 té un rendiment real del 80% per fregament de les politges. Quina força real cal aplicar per aixecar una càrrega de 1.600 N?',
+        hint: 'F_real = (Càrrega / n) ÷ rendiment.',
+        options: ['400 N', '500 N', '320 N', '640 N'],
+        correctIndex: 1,
+        solutionSteps: [
+          '1. Força ideal = 1.600 N ÷ 4 = 400 N.',
+          '2. Amb un rendiment del 80% (0,8): F_real = 400 ÷ 0,8 = 500 N.'
+        ]
+      },
+      {
+        id: 'p-t9-m12',
+        title: 'Càrrega sobre l’ancoratge principal d’una politja fixa',
+        statement: 'Una politja fixa ancorada al sostre reenvia verticalment cap avall una càrrega de 1.000 N que un bomber aguanta en equilibri estirànt amb 1.000 N cap avall. Quina força total suporta l’ancoratge del sostre?',
+        hint: 'L’ancoratge aguanta les dues tensions verticals cap avall!',
+        options: ['1.000 N', '500 N', '2.000 N', '1.414 N'],
+        correctIndex: 2,
+        solutionSteps: [
+          '1. Al branc de la càrrega hi ha 1.000 N cap avall, i al branc tractor també hi ha 1.000 N cap avall.',
+          '2. L’ancoratge suporta 1.000 + 1.000 = 2.000 N (efecte politja a 0°).'
+        ]
+      },
+      {
+        id: 'p-t9-m13',
+        title: 'Polispast 5:1 · Desplaçament de càrrega',
+        statement: 'Amb un polispast 5:1 recollim 15 metres de corda pel cap tractor. Quants metres puja la càrrega?',
+        hint: 'h = L_recollida / n.',
+        options: ['3 m', '5 m', '75 m', '2,5 m'],
+        correctIndex: 0,
+        solutionSteps: [
+          '1. En un polispast 5:1 cal recollir 5 m de corda per cada metre que puja la càrrega.',
+          '2. Alçada guanyada = 15 m ÷ 5 = 3 m.'
+        ]
+      },
+      {
+        id: 'p-t9-m14',
+        title: 'Torn manual · Càlcul de força a la maneta',
+        statement: 'Un torn manual té un tambor de radi r = 10 cm on s’enrotlla el cable i una maneta de braç R = 50 cm. Quina força hem d’aplicar a la maneta per aixecar una càrrega de 2.000 N?',
+        hint: 'F · R = Q · r (equilibri de moments al torn).',
+        options: ['400 N', '500 N', '200 N', '1.000 N'],
+        correctIndex: 0,
+        solutionSteps: [
+          '1. Relació de radis = R / r = 50 cm / 10 cm = 5 (avantatge 5:1).',
+          '2. F = 2.000 N ÷ 5 = 400 N.'
+        ]
+      },
+      {
+        id: 'p-t9-m15',
+        title: 'Torn · Càrrega màxima admissible',
+        statement: 'Un bomber aplica una força màxima de 250 N sobre la maneta de 60 cm d’un torn amb tambor de 15 cm de radi. Quina càrrega màxima pot aixecar?',
+        hint: 'Q = F · (R / r).',
+        options: ['1.000 N', '750 N', '1.500 N', '625 N'],
+        correctIndex: 0,
+        solutionSteps: [
+          '1. Avantatge mecànic del torn = 60 cm ÷ 15 cm = 4.',
+          '2. Càrrega Q = 250 N × 4 = 1.000 N.'
+        ]
+      },
+      {
+        id: 'p-t9-m16',
+        title: 'Torn + politja mòbil combinats',
+        statement: 'Un torn amb relació R/r = 4 tira del cable d’una politja mòbil (2:1) que sosté un bloc de 3.200 N. Quina força cal aplicar a la maneta del torn?',
+        hint: 'Multiplica l’avantatge del torn (4) pel de la politja mòbil (2).',
+        options: ['800 N', '400 N', '1.600 N', '200 N'],
+        correctIndex: 1,
+        solutionSteps: [
+          '1. Tensió del cable després de la politja mòbil = 3.200 N ÷ 2 = 1.600 N.',
+          '2. Força a la maneta del torn = 1.600 N ÷ 4 = 400 N.'
+        ]
+      },
+      {
+        id: 'p-t9-m17',
+        title: 'Torn · Diàmetre del tambor vs maneta',
+        statement: 'Un torn té un tambor de 16 cm de DIÀMETRE i una maneta de 40 cm de RADI. Quin avantatge mecànic té?',
+        hint: 'Compte! Passa el diàmetre del tambor a radi (r = D / 2)!',
+        options: ['2,5 : 1', '5 : 1', '8 : 1', '4 : 1'],
+        correctIndex: 1,
+        solutionSteps: [
+          '1. Radi del tambor r = 16 cm ÷ 2 = 8 cm.',
+          '2. Avantatge mecànic = R / r = 40 cm ÷ 8 cm = 5 : 1.'
+        ]
+      },
+      {
+        id: 'p-t9-m18',
+        title: 'Torn · Longitud de cable recollida per volta',
+        statement: 'El tambor d’un cabrestant té un radi de 0,10 m (π ≈ 3,14). Quants metres de cable recull en fer 10 voltes completes?',
+        hint: '1 volta = 2 · π · r.',
+        options: ['3,14 m', '6,28 m', '12,56 m', '1,57 m'],
+        correctIndex: 1,
+        solutionSteps: [
+          '1. Perímetre d’1 volta = 2 × 3,14 × 0,10 m = 0,628 m.',
+          '2. En 10 voltes: 0,628 m × 10 = 6,28 m.'
+        ]
+      },
+      {
+        id: 'p-t9-m19',
+        title: 'Palanca de 1r gènere · Barra d’excarceració',
+        statement: 'Amb una barra d’ungla d’1,8 m col·loquem el punt de suport (fulcre) a 0,3 m de la càrrega. Quina força cal fer a l’altre extrem per moure una porta encastada que oposa 1.500 N?',
+        hint: 'Calcula el braç de força restant la distància del fulcre a la longitud total (1,8 - 0,3).',
+        options: ['250 N', '300 N', '450 N', '500 N'],
+        correctIndex: 1,
+        solutionSteps: [
+          '1. Braç de potència d₁ = 1,8 m - 0,3 m = 1,5 m; braç de resistència d₂ = 0,3 m.',
+          '2. F · 1,5 = 1.500 · 0,3 → F = 450 ÷ 1,5 = 300 N.'
+        ]
+      },
+      {
+        id: 'p-t9-m20',
+        title: 'Palanca de 2n gènere · Carretó de material',
+        statement: 'En un carretó de bombers (palanca de 2n gènere: fulcre a la roda), la càrrega de 900 N està situada a 0,4 m de l’eix de la roda i agafem els mànecs a 1,2 m de l’eix. Quina força hem de fer per aixecar els mànecs?',
+        hint: 'F₁ · 1,2 = 900 · 0,4.',
+        options: ['300 N', '450 N', '225 N', '600 N'],
+        correctIndex: 0,
+        solutionSteps: [
+          '1. Moment resistent = 900 N × 0,4 m = 360 N·m.',
+          '2. F = 360 ÷ 1,2 = 300 N.'
+        ]
+      },
+      {
+        id: 'p-t9-m21',
+        title: 'Palanca · Determinar posició del fulcre',
+        statement: 'Tenim una biga rígida de 3 m per aixecar un bloc de 2.000 N fent una força màxima de 500 N a l’altre extrem. A quina distància del bloc hem de posar el fulcre?',
+        hint: 'd₁ + d₂ = 3 m i d₁ = 4·d₂ (perquè 2000/500 = 4).',
+        options: ['0,6 m del bloc', '0,75 m del bloc', '1,0 m del bloc', '0,5 m del bloc'],
+        correctIndex: 0,
+        solutionSteps: [
+          '1. Avantatge mecànic necessari: 2.000 ÷ 500 = 4 → d₁ = 4·d₂.',
+          '2. Com que d₁ + d₂ = 3 m → 5·d₂ = 3 m → d₂ = 0,6 m del bloc.'
+        ]
+      },
+      {
+        id: 'p-t9-m22',
+        title: 'Palanca · Gènere i avantatge mecànic',
+        statement: 'Una eina té el fulcre en un extrem, la força aplicada al mig (a 0,2 m del fulcre) i la resistència a l’altre extrem (a 0,8 m del fulcre). De quin gènere és i quina força cal aplicar per vèncer 100 N?',
+        hint: 'Si la potència està entre el fulcre i la resistència és de 3r gènere (sempre té desavantatge mecànic!).',
+        options: [
+          '2n gènere; 25 N',
+          '3r gènere; 400 N',
+          '1r gènere; 100 N',
+          '3r gènere; 25 N'
+        ],
+        correctIndex: 1,
+        solutionSteps: [
+          '1. Potència al mig = palanca de 3r gènere (guanya velocitat/recorregut, però perd força).',
+          '2. F · 0,2 = 100 · 0,8 → F = 80 ÷ 0,2 = 400 N.'
+        ]
+      },
+      {
+        id: 'p-t9-m23',
+        title: 'Palanca · Equilibri de dos pesos',
+        statement: 'Una palanca de 1r gènere té un pes de 400 N a 1,5 m a l’esquerra del fulcre. A quina distància a la dreta del fulcre hem de posar un pes de 600 N per equilibrar-la?',
+        hint: '400 · 1,5 = 600 · d₂.',
+        options: ['1,0 m', '2,25 m', '0,75 m', '1,5 m'],
+        correctIndex: 0,
+        solutionSteps: [
+          '1. Moment esquerre = 400 N × 1,5 m = 600 N·m.',
+          '2. d₂ = 600 ÷ 600 = 1,0 m.'
+        ]
+      },
+      {
+        id: 'p-t9-m24',
+        title: 'Càlcul ràpid · Energia potencial d’un dipòsit d’aigua',
+        statement: 'Quina energia potencial gravitatòria té 1 m³ d’aigua (1.000 kg) emmagatzemat en un dipòsit elevat a 15 m d’alçada (g = 10 m/s²)?',
+        hint: 'Ep = m · g · h.',
+        options: ['15.000 J (15 kJ)', '150.000 J (150 kJ)', '1.500 J (1,5 kJ)', '1.500.000 J (1,5 MJ)'],
+        correctIndex: 1,
+        solutionSteps: [
+          '1. Massa = 1 m³ × 1.000 kg/m³ = 1.000 kg.',
+          '2. Ep = 1.000 × 10 × 15 = 150.000 J = 150 kJ.'
         ]
       }
     ]
