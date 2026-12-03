@@ -133,6 +133,7 @@ export default function App() {
   const [manualOverlayTarget, setManualOverlayTarget] = useState(null);
   const [practiceInitialTopicId, setPracticeInitialTopicId] = useState(null);
   const [practiceInitialTopicIds, setPracticeInitialTopicIds] = useState(null);
+  const [practiceInitialMistakesOnly, setPracticeInitialMistakesOnly] = useState(false);
   const [navHistory, setNavHistory] = useState([]);
   const [calcInitialMode, setCalcInitialMode] = useState('all'); // 'all' | 'friday'
   const [dailyQuestionsByTopic, setDailyQuestionsByTopic] = useState({});
@@ -875,6 +876,8 @@ export default function App() {
         onSelectClasses={() => navigateWithHistory('classes')}
         onSelectPractice={() => {
           setPracticeInitialTopicId(null);
+          setPracticeInitialTopicIds(null);
+          setPracticeInitialMistakesOnly(false);
           navigateWithHistory('practice');
         }}
         onSelectCalculations={() => {
@@ -1032,7 +1035,19 @@ export default function App() {
                   }}
                 />
               }
-              onNavigate={(view) => navigateWithHistory(view)}
+              onNavigate={(view) => {
+                if (view === 'practice-mistakes') {
+                  setPracticeInitialTopicId(null);
+                  setPracticeInitialTopicIds(null);
+                  setPracticeInitialMistakesOnly(true);
+                  navigateWithHistory('practice');
+                  return;
+                }
+                if (view === 'practice') {
+                  setPracticeInitialMistakesOnly(false);
+                }
+                navigateWithHistory(view);
+              }}
             />
           ) : activeView === 'dashboard' ? (
             <DashboardView
@@ -1079,6 +1094,7 @@ export default function App() {
               topics={TOPICS}
               initialTopicId={practiceInitialTopicId}
               initialTopicIds={practiceInitialTopicIds}
+              initialMistakesOnly={practiceInitialMistakesOnly}
               reviewHistory={progress.reviewHistory || {}}
               spacedRepetition={progress.spacedRepetition || {}}
               resumeSessionData={remotePracticeResume}

@@ -5,6 +5,8 @@ export const STATS_RESET_EPOCH = '2026-11-21-v1';
 
 // Intervals de la Corba de l'Oblit (Ebbinghaus) en dies
 export const EBBINGHAUS_INTERVALS = [1, 3, 7, 14, 30, 60];
+// Intervals específics per a preguntes fallades: dia següent (+1d), +3d, +7d, +30d
+export const MISTAKE_INTERVALS = [1, 3, 7, 30];
 export const MAX_REVIEWS_PER_DAY = 4;
 
 const getTodayISO = () => new Date().toISOString().split('T')[0];
@@ -666,19 +668,18 @@ export function useStudyProgress() {
           streak: 0,
           lastFailedAt: today,
           lastReviewedAt: today,
-          nextReviewAt: addDaysISO(today, EBBINGHAUS_INTERVALS[0])
+          nextReviewAt: addDaysISO(today, MISTAKE_INTERVALS[0])
         };
       } else if (nextMistakes[questionObj.id]) {
         // Regla de l'oblit aplicada a preguntes fallades:
-        // Cada encert puja una etapa (1d -> 3d -> 7d -> 14d). A la 4a consolidació es considera assimilada!
+        // Cada encert acumulat puja una etapa (1d -> 3d -> 7d -> 30d). A la 4a consolidació es considera assimilada!
         const existing = nextMistakes[questionObj.id];
         const nextStage = (existing.reviewStage ?? 0) + 1;
-        if (nextStage >= 4) {
+        if (nextStage >= MISTAKE_INTERVALS.length) {
           delete nextMistakes[questionObj.id];
         } else {
           const today = getTodayISO();
-          const intervalDays =
-            EBBINGHAUS_INTERVALS[Math.min(nextStage, EBBINGHAUS_INTERVALS.length - 1)];
+          const intervalDays = MISTAKE_INTERVALS[nextStage];
           nextMistakes[questionObj.id] = {
             ...existing,
             reviewStage: nextStage,

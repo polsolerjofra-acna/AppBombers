@@ -178,14 +178,23 @@ function buildWeightedExamQuestions(
   quizResults = null,
   topicRounds = null
 ) {
+  const todayISO = new Date().toISOString().split('T')[0];
   const getTopicPool = (t) => {
     const base = (t.quiz || []).filter((q) => includeExtension || !q.isExtension);
-    if (!correctBankMap) return base;
-    const unmastered = base.filter((q) => !correctBankMap[q.id]);
+    // Respectem la regla de l'oblit (1d -> 3d -> 7d -> 30d): no tornem a treure preguntes fallades si encara no els toca repàs!
+    const notCooledDown = userMistakes
+      ? base.filter((q) => {
+          const m = userMistakes[q.id];
+          return !m || !m.nextReviewAt || m.nextReviewAt <= todayISO;
+        })
+      : base;
+    const poolBase = notCooledDown.length > 0 ? notCooledDown : base;
+    if (!correctBankMap) return poolBase;
+    const unmastered = poolBase.filter((q) => !correctBankMap[q.id]);
     // Només repetim preguntes ja encertades quan s'ha esgotat el banc d'aquell tema
-    if (unmastered.length === 0) return base;
+    if (unmastered.length === 0) return poolBase;
     if (unmastered.length >= count) return unmastered;
-    const mastered = shuffleArray(base.filter((q) => Boolean(correctBankMap[q.id])));
+    const mastered = shuffleArray(poolBase.filter((q) => Boolean(correctBankMap[q.id])));
     return [...unmastered, ...mastered];
   };
   const poolTopics = topics.filter((t) => selectedIds.includes(t.id) && getTopicPool(t).length > 0);
@@ -281,6 +290,7 @@ export default function PracticeTestView({
   topics,
   initialTopicId = null,
   initialTopicIds = null,
+  initialMistakesOnly = false,
   reviewHistory = {},
   spacedRepetition = {},
   onGoBack = null,
@@ -535,6 +545,65 @@ export default function PracticeTestView({
   const selectByRange = (min, max) => {
     setSelectedTopicIds(topics.filter((t) => t.number >= min && t.number <= max).map((t) => t.id));
   };
+
+  const dueMistakesList = useMemo(() => {
+    const todayISO = new Date().toISOString().split('T')[0];
+    return Object.values(userMistakes || {}).filter(
+      (m) => m && m.id && (!m.nextReviewAt || m.nextReviewAt <= todayISO)
+    );
+  }, [userMistakes]);
+
+  const startMistakesReview = () => {
+    if (dueMistakesList.length === 0) return;
+    const qLookup = new Map();
+    topics.forEach((t) => {
+      (t.quiz || []).forEach((q) => {
+        if (q?.id && !qLookup.has(q.id)) {
+          qLookup.set(q.id, { ...q, _topicId: t.id, _topicNumber: t.number, _topicTitle: t.title });
+        }
+      });
+    });
+    (personalizedQuestions || []).forEach((pq) => {
+      if (pq?.id && !qLookup.has(pq.id)) {
+        const tObj = topics.find((t) => t.id === pq.topicId || t.number === pq.topic);
+        if (tObj) {
+          qLookup.set(pq.id, { ...pq, _topicId: tObj.id, _topicNumber: tObj.number, _topicTitle: tObj.title });
+        }
+      }
+    });
+
+    const built = shuffleArray(dueMistakesList)
+      .map((m) => {
+        const found = qLookup.get(m.id);
+        if (!found) return null;
+        return shufflePracticeQuestionOptions({
+          ...found,
+          _mistakeStreak: m.streak || 0,
+          _mistakeCount: m.count || 1
+        });
+      })
+      .filter(Boolean);
+
+    if (built.length === 0) return;
+    setMode('practice');
+    setActiveQuestions(built);
+    setCurrentQuestionIdx(0);
+    setAnswers({});
+    setDraftSelections({});
+    setSimulacreImpugnations({});
+    setIsFinished(false);
+    setShowFinishConfirm(false);
+    setEmailCopiedNotice(false);
+    setPracticeElapsedSec(0);
+    setSecondsLeft(0);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  useEffect(() => {
+    if (initialMistakesOnly && dueMistakesList.length > 0 && !activeQuestions) {
+      startMistakesReview();
+    }
+  }, [initialMistakesOnly]);
 
   const startTest = (chosenMode) => {
     const targetMode = chosenMode || mode;
@@ -1851,13 +1920,24 @@ export default function PracticeTestView({
               </label>
             </div>
 
-            <button
-              onClick={() => startTest('practice')}
-              disabled={totalSelectedAvail === 0}
-              className="rounded-xl bg-blue-600 hover:bg-blue-700 disabled:opacity-40 text-white px-6 py-3 text-sm font-extrabold shadow-sm"
-            >
-              Començar Pràctica ({Math.min(questionCount, totalSelectedAvail)} preg.)
-            </button>
+            <div className="flex flex-wrap items-center gap-2.5">
+              <button
+                onClick={() => startTest('practice')}
+                disabled={totalSelectedAvail === 0}
+                className="rounded-xl bg-blue-600 hover:bg-blue-700 disabled:opacity-40 text-white px-6 py-3 text-sm font-extrabold shadow-sm"
+              >
+                Començar Pràctica ({Math.min(questionCount, totalSelectedAvail)} preg.)
+              </button>
+              {dueMistakesList.length > 0 && (
+                <button
+                  type="button"
+                  onClick={startMistakesReview}
+                  className="rounded-xl bg-rose-600 hover:bg-rose-700 text-white px-5 py-3 text-sm font-extrabold shadow-sm"
+                >
+                  Repassar fallades d&apos;avui ({dueMistakesList.length}) · 1d→3d→7d→30d
+                </button>
+              )}
+            </div>
           </div>
         </div>
       ) : (

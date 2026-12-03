@@ -724,24 +724,258 @@ export const DAILY_CURRENT_AFFAIRS_QUESTIONS = [
     ],
     correctIndex: 1,
     explanation: 'L\'art. 21 LPRL protegeix el dret a interrompre l\'activitat i posar-se a resguard davant risc greu i imminent (llevat que hi hagi dol o negligència greu en l\'apreciació).'
+  },
+  {
+    id: 'act-41',
+    tag: 'Operativa · Vehicles Elèctrics (Bateries Liti)',
+    topicId: 'tema-26',
+    topicLabel: 'Tema 26 · Incendis Varis',
+    newsTitle: 'Protocols d’intervenció en incendis de vehicles elèctrics en aparcaments subterranis',
+    context: 'L’increment del parc mòbil elèctric obliga els cossos de bombers a adaptar tàctiques per l’embalaments tèrmic (thermal runaway) de les bateries d’ió-liti i la producció de gasos tòxics i inflamables.',
+    howItAffectsUs: 'En aparcaments tancats, el risc de deflagració de gasos acumulats i la reignició hores després obliguen a prioritzar ventilació, refredament prolongat de la bateria i càmera tèrmica.',
+    question: 'Quin fenomen característic fa especialment complexa l’extinció d’una bateria d’ió-liti en un vehicle elèctric respecte a un incendi de combustible convencional?',
+    options: [
+      'L’embalament tèrmic (thermal runaway), que genera oxigen propi intern i provoca reignicions hores o dies després.',
+      'La congelació instantània de l’electròlit en entrar en contacte amb l’aire exterior.',
+      'Que l’aigua pulveritzada està totalment prohibida sobre vehicles elèctrics per risc d’explosió nuclear.',
+      'Que la bateria s’apaga definitivament en menys de 30 segons amb un extintor de CO₂ de 2 kg.'
+    ],
+    correctIndex: 0,
+    explanation: 'L’embalament tèrmic és una reacció exotèrmica en cadena dins les cel·les que allibera gasos inflamables/tòxics i oxigen, requerint grans cabals d’aigua per refredar i vigilància tèrmica.'
+  },
+  {
+    id: 'act-42',
+    tag: 'Operativa Forestal · Incendis de 6a Generació',
+    topicId: 'tema-25',
+    topicLabel: 'Tema 25 · Incendis Forestals',
+    newsTitle: 'Els incendis de sisena generació i la formació de pirocúmuls (GRAF)',
+    context: 'Les onades de calor extremes i l’acumulació de biomassa forestal afavoreixen incendis que modifiquen la meteorologia local creant columnes convectives pròpies.',
+    howItAffectsUs: 'Com a bombers, els col·lapses de columna generen vents erràtics i focus secundaris a quilòmetres; cal dominar el CPS i les finestres d’oportunitat.',
+    question: 'Què caracteritza un incendi forestal de sisena generació respecte als incendis convencionals?',
+    options: [
+      'Només crema sotabosc baix amb velocitat de propagació inferior a 2 m/min.',
+      'Interacciona amb l’atmosfera generant pirocúmuls, vents propis erràtics i comportaments fora de capacitat d’extinció directa.',
+      'Es produeix exclusivament a l’hivern per descàrregues elèctriques de línies de baixa tensió.',
+      'Es pot controlar sempre mitjançant atac directe amb batefocs des de la cua.'
+    ],
+    correctIndex: 1,
+    explanation: 'Els incendis de 6a generació alliberen tanta energia que generen convecció extrema (pirocúmuls) i alteren el vent local, superant la capacitat d’extinció directa.'
+  },
+  {
+    id: 'act-43',
+    tag: 'Rescat Aquàtic · Llindars SMC i Riuades',
+    topicId: 'tema-34',
+    topicLabel: 'Tema 34 · Inundacions i Rescat Aquàtic',
+    newsTitle: 'Episodis de pluges torrencials (DANA) i rescues en rieres i passos inundables',
+    context: 'Les pluges d’alta intensitat en pocs minuts transformen rieres seques en torrents amb gran força d’arrossegament sobre vehicles i persones.',
+    howItAffectsUs: 'El GRAE Subaquàtic i les dotacions de parc han d’aplicar els llindars d’avís del SMC i la regla de seguretat en aigües vives (mai entrar sense EPI aquàtic i assegurament).',
+    question: 'A partir de quina alçada d’aigua en moviment comença a perdre adherència i pot ser arrossegat un turisme convencional?',
+    options: [
+      'A partir de 2,5 metres de profunditat.',
+      'Entre 30 i 50 cm d’aigua en moviment ja poden fer flotar i arrossegar un vehicle.',
+      'Només si l’aigua supera els 1,8 metres per sobre del sostre.',
+      'Un vehicle de més de 1.200 kg mai pot ser arrossegat per una rierada.'
+    ],
+    correctIndex: 1,
+    explanation: 'Només 30–50 cm d’aigua en moviment (segons velocitat i corrent) són suficients per fer perdre tracció i arrossegar un turisme per l’efecte d’empenta i flotabilitat.'
+  },
+  {
+    id: 'act-44',
+    tag: 'Estructures Col·lapsades · INSARAG',
+    topicId: 'tema-30',
+    topicLabel: 'Tema 30 · Estructures Col·lapsades',
+    newsTitle: 'Equips USAR i marcatge INSARAG en esfondraments d’edificis antics',
+    context: 'Les pluges intenses o explosions de gas poden provocar col·lapses parcials en edificis amb biguetes de fusta o formigó aluminós, exigint apuntalaments d’emergència.',
+    howItAffectsUs: 'El coneixement del marcatge INSARAG i dels tipus d’apuntalament (vertical, inclinat, en «T» o finestra) és clau per treballar amb seguretat.',
+    question: 'En un rescat en estructura col·lapsada, quin tipus d’espai vital es forma quan una paret cau inclinada recolzant-se sobre un moble o element resistent?',
+    options: [
+      'Col·lapse en «V» invertida sense cap buit.',
+      'Espai vital en forma de triangle (buit en falca o lean-to).',
+      'Col·lapse en sandvitx total amb zero aire.',
+      'Buit hidràulic de sobrepressió positiva.'
+    ],
+    correctIndex: 1,
+    explanation: 'El col·lapse recolzat o en falca (lean-to) crea un espai vital triangular sota l’element inclinat on sovint sobreviuen víctimes.'
+  },
+  {
+    id: 'act-45',
+    tag: 'Mobilitat Viària · Vehicles Híbrids i ADAS',
+    topicId: 'tema-32',
+    topicLabel: 'Tema 32 · Accidents de Mobilitat Viària',
+    newsTitle: 'Fulls de rescat digitals (Euro NCAP) i tall d’alta tensió en vehicles moderns',
+    context: 'Els vehicles nous incorporen acers d’ultra alta resistència als pilars B, múltiples pretensors pirotècnics i cablejat d’alta tensió de color taronja.',
+    howItAffectsUs: 'Abans de tallar amb cisalla hidràulica cal identificar zones prohibides (generadors de gas d’airbag, bateries, reforços) mitjançant el full de rescat.',
+    question: 'De quin color s’identifica normativament el cablejat d’alta tensió (≥ 60 V CC) en vehicles elèctrics i híbrids durant una excarceració?',
+    options: [
+      'Blau cel.',
+      'Taronja.',
+      'Verd fosforescent.',
+      'Groc amb ratlles negres.'
+    ],
+    correctIndex: 1,
+    explanation: 'El cablejat d’alta tensió en vehicles híbrids i elèctrics és sempre de color taronja i mai s’ha de tallar sense desconnectar prèviament el sistema (service plug).'
+  },
+  {
+    id: 'act-46',
+    tag: 'Sanitària i IMV · Control d’Hemorràgies',
+    topicId: 'tema-28',
+    topicLabel: 'Tema 28 · Assistència Sanitària',
+    newsTitle: 'Protocol XABCDE i ús precoç del torniquet en hemorràgies exsanguinants',
+    context: 'Els protocols actuals d’atenció al trauma greu prioritzen l’aturada immediata de l’hemorràgia massiva externa abans fins i tot de la via aèria.',
+    howItAffectsUs: 'Els bombers porten torniquets i agents hemostàtics als vehicles d’intervenció: cal saber-los col·locar 5–7 cm per sobre de la ferida (mai sobre articulació).',
+    question: 'En l’abordatge XABCDE d’un pacient politraumàtic, què representa la «X» inicial?',
+    options: [
+      'Exploració radiològica urgent al lloc de l’accident.',
+      'Control immediat de l’hemorràgia exsanguinant (massiva) que compromet la vida en segons.',
+      'Extricació ràpida sense immobilització cervical en tots els casos.',
+      'Oxigenoteràpia a alt flux abans de valorar l’hemorràgia.'
+    ],
+    correctIndex: 1,
+    explanation: 'La «X» davant d’ABCDE indica el control prioritari d’hemorràgies exsanguinants (mitjançant pressió directa, empaquetament o torniquet) perquè poden matar abans que l’obstrucció de via aèria.'
+  },
+  {
+    id: 'act-47',
+    tag: 'Comunicacions · Xarxa RESCAT i Codis Zulu',
+    topicId: 'tema-17',
+    topicLabel: 'Tema 17 · Comunicacions per Ràdio',
+    newsTitle: 'Operacions en zones d’ombra radiofònica: ús de mode directe (DMO) i repetidors',
+    context: 'En intervencions en soterranis, túnels o barrancs profunds, la cobertura de xarxa (TMO) pot caure i obligar a commutar a comunicació directa entre terminals.',
+    howItAffectsUs: 'Cal conèixer el pas TMO ↔ DMO, el paper d’un terminal en mode Gateway/Repetidor i els codis Zulu operatius (Zulu Papa, Zulu Mike, Zulu 9).',
+    question: 'Quan una dotació treballa en un túnel sense cobertura de repetidor de la xarxa RESCAT (TMO), quin mode permet comunicar-se directament entre els emissors portàtils propers?',
+    options: [
+      'Mode DMO (Direct Mode Operation).',
+      'Mode GPS-UTM exclusiu.',
+      'Mode RTH automàtic.',
+      'Mode Codi SOC xifrat.'
+    ],
+    correctIndex: 0,
+    explanation: 'El mode DMO permet comunicació terminal a terminal sense passar per la infraestructura de xarxa (TMO), ideal en túnels o zones d’ombra.'
+  },
+  {
+    id: 'act-48',
+    tag: 'Riscos NRBQ · Bateries Estacionàries i Hidrogen',
+    topicId: 'tema-27',
+    topicLabel: 'Tema 27 · Riscos NRBQ',
+    newsTitle: 'Noves instal·lacions d’emmagatzematge energètic (BESS) i flama invisible d’hidrogen',
+    context: 'La transició energètica multiplica contenidors de bateries estacionàries i vehicles d’hidrogen verd a pressions de 350 a 700 bar.',
+    howItAffectsUs: 'L’hidrogen crema amb flama gairebé invisible de dia i té un rang d’inflamabilitat molt ampli (4%–75%); cal detecció amb càmera tèrmica i zonificació estricta.',
+    question: 'Quin perill particular presenta una fuita inflamada d’hidrogen en un vehicle o instal·lació industrial?',
+    options: [
+      'És més pesant que l’aire i s’acumula sempre als pous de sanejament.',
+      'Té un rang d’inflamabilitat molt ampli (4%–75%) i crema amb flama gairebé invisible a la llum del dia.',
+      'S’extingeix simplement sufocant-lo amb una manta ignífuga estàndard sense risc de reignició.',
+      'No genera cap calor radiant i no pot encendre materials propers.'
+    ],
+    correctIndex: 1,
+    explanation: 'L’hidrogen és molt lleuger (puja ràpidament), té un rang d’inflamabilitat del 4% al 75% i la seva flama és gairebé invisible de dia (cal càmera tèrmica).'
+  },
+  {
+    id: 'act-49',
+    tag: 'Hidràulica · Pèrdues de Càrrega i Grans Cabals',
+    topicId: 'tema-13',
+    topicLabel: 'Tema 13 · Hidràulica i Bombes',
+    newsTitle: 'Desplegaments de mànegues de 70 mm en grans incendis industrials i forestals',
+    context: 'Quan s’ha d’impulsar aigua a gran distància o en pendent fort, triar el diàmetre correcte (45 mm vs 70 mm) evita caigudes dràstiques de pressió.',
+    howItAffectsUs: 'Reduir massa el diàmetre dispara les pèrdues de càrrega (inversament proporcionals a la 5a potència del diàmetre) i fa caure el cabal a la llança.',
+    question: 'Si dupliquem el cabal que passa per una mateixa mànega de 45 mm, com varien aproximadament les pèrdues de càrrega per fregament?',
+    options: [
+      'Es redueixen a la meitat.',
+      'Es mantenen exactament iguals.',
+      'Es multipliquen per 4 (proporcionals al quadrat del cabal, Q²).',
+      'Només augmenten un 10%.'
+    ],
+    correctIndex: 2,
+    explanation: 'Les pèrdues de càrrega són proporcionals al quadrat del cabal (Q²): duplicar el cabal multiplica per 4 la pèrdua de pressió per fregament.'
+  },
+  {
+    id: 'act-50',
+    tag: 'Incendis Estructurals · Ventilació Tàctica',
+    topicId: 'tema-24',
+    topicLabel: 'Tema 24 · Incendis Estructurals',
+    newsTitle: 'Control de flux de gasos (Flow Path) i risc de flashover induït per ventilació',
+    context: 'Obrir una finestra o porta sense coordinació amb l’equip d’atac pot alimentar d’oxigen un incendi limitat per ventilació i desencadenar una inflamació sobtada.',
+    howItAffectsUs: 'El control de portes i la coordinació entre l’equip d’atac interior i l’equip de ventilació són vitals en pisos amb doble orientació.',
+    question: 'En un incendi d’interior limitat per ventilació (ambient ric en gasos de piròlisi i fum dens calent), què pot provocar una obertura sobtada i no controlada d’una porta sense aigua preparada?',
+    options: [
+      'Un refredament immediat de tota l’estança per entrada d’aire fred.',
+      'Una explosió de fum (backdraft) o flashover induït per l’entrada sobtada d’oxigen.',
+      'La dissipació instantània del monòxid de carboni sense combustió.',
+      'Que el foc s’apagui sol per manca de combustible.'
+    ],
+    correctIndex: 1,
+    explanation: 'En un incendi limitat per ventilació, l’entrada sobtada d’oxigen sense control de flux ni línia d’aigua pot desencadenar un backdraft o un flashover induït per ventilació.'
+  },
+  {
+    id: 'act-51',
+    tag: 'Medi Natural · Seguretat en Muntanya (GRAE)',
+    topicId: 'tema-31',
+    topicLabel: 'Tema 31 · Medi Natural',
+    newsTitle: 'Rescats en allaus i localització amb DVA, sonda i pala',
+    context: 'L’augment de practicants d’esquí de muntanya al Pirineu incrementa les activacions per allau, on els primers 15 minuts són decisius per a la supervivència.',
+    howItAffectsUs: 'Tant els GRAE com les dotacions de parcs pirinencs han de dominar la seqüència de recerca DVA (senyal, aproximació, fina), sondatge i paleig en V.',
+    question: 'En una recerca de víctimes sepultades per una allau, quin és l’ordre correcte d’utilització de l’equip bàsic de rescat?',
+    options: [
+      'Pala → DVA → Sonda.',
+      'DVA (localització electrònica) → Sonda (confirmació puntual) → Pala (desenterrament).',
+      'Sonda aleatòria per tota la pala → DVA → Pala.',
+      'Només helicòpter amb càmera tèrmica, ja que el DVA no funciona sota neu.'
+    ],
+    correctIndex: 1,
+    explanation: 'La seqüència universal en allaus és: 1) DVA per localitzar la zona de mínim senyal, 2) Sonda per confirmar la profunditat exacta i 3) Pala per excavar eficientment.'
+  },
+  {
+    id: 'act-52',
+    tag: 'Cartografia Operativa · SIG i Tracks GPX',
+    topicId: 'tema-14',
+    topicLabel: 'Tema 14 · Cartografia i Orientació',
+    newsTitle: 'Integració de tracks GPX en temps real al SIG del PMA durant recerques',
+    context: 'La coordinació de múltiples patrulles i bombers voluntaris en recerques al medi natural es recolza en la superposició de tracks sobre ortofoto al PMA.',
+    howItAffectsUs: 'Permet detectar immediatament zones no batudes (buits de batuda) i comprovar desnivells reals amb el Model Digital del Terreny (MDT).',
+    question: 'Quin tipus de dada SIG representa un «track» enregistrat per un receptor GPS d’un equip de recerca i quina utilitat té al PMA?',
+    options: [
+      'És una capa ràster que només mostra la temperatura del terra.',
+      'És una capa vectorial de línies que permet visualitzar el recorregut real fet i detectar zones pendents de batre.',
+      'És un datum geodèsic que substitueix l’ETRS89 per l’ED50.',
+      'Només serveix per mesurar la pressió atmosfèrica del satèl·lit.'
+    ],
+    correctIndex: 1,
+    explanation: 'Un track GPX es representa com una capa vectorial lineal sobre el SIG (ortofoto/COE) per controlar quins sectors s’han batut i quins queden pendents.'
   }
 ];
 
+const LAW_TOPIC_IDS = new Set(['tema-1', 'tema-2', 'tema-3', 'tema-4', 'tema-5', 'tema-6', 'tema-7']);
+
 /**
  * Retorna la pregunta d'actualitat del dia de forma determinista a partir de la data ISO (YYYY-MM-DD).
+ * Prioritza preguntes operatives/tècniques/científiques (~80%) i intercala lleis (~20%) perquè no siguin gairebé sempre de lleis.
  * @param {string} isoDate Data en format YYYY-MM-DD
  * @param {number} offset Desplaçament opcional per explorar altres preguntes d'actualitat
  */
 export function getTodayCurrentAffairsQuestion(isoDate, offset = 0) {
   const dateStr = isoDate || new Date().toISOString().slice(0, 10);
-  // Suma simple de dígits/caràcters per repartir de forma estable dia a dia
+  const operationalPool = DAILY_CURRENT_AFFAIRS_QUESTIONS.filter((q) => !LAW_TOPIC_IDS.has(q.topicId));
+  const lawPool = DAILY_CURRENT_AFFAIRS_QUESTIONS.filter((q) => LAW_TOPIC_IDS.has(q.topicId));
+
+  // Construïm una seqüència equilibrada: 4 operatives/tècniques per cada 1 de lleis
+  const balancedPool = [];
+  let oi = 0;
+  let li = 0;
+  while (oi < operationalPool.length || li < lawPool.length) {
+    for (let k = 0; k < 4 && oi < operationalPool.length; k++) {
+      balancedPool.push(operationalPool[oi++]);
+    }
+    if (li < lawPool.length) {
+      balancedPool.push(lawPool[li++]);
+    }
+  }
+
   let hash = 0;
   for (let i = 0; i < dateStr.length; i++) {
     hash = (hash * 31 + dateStr.charCodeAt(i)) >>> 0;
   }
-  const idx = (hash + offset) % DAILY_CURRENT_AFFAIRS_QUESTIONS.length;
+  const idx = (hash + offset) % balancedPool.length;
   return {
-    ...DAILY_CURRENT_AFFAIRS_QUESTIONS[idx],
+    ...balancedPool[idx],
     date: dateStr
   };
 }

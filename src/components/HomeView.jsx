@@ -377,7 +377,7 @@ export default function HomeView({
           </div>
           <button
             type="button"
-            onClick={() => onNavigate('practice')}
+            onClick={() => onNavigate('practice-mistakes')}
             className="inline-flex items-center gap-1.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white px-4 py-2 text-xs font-extrabold shadow-xs"
           >
             <span>Repassar preguntes pendents</span>
@@ -568,7 +568,7 @@ export default function HomeView({
           </div>
           <button
             type="button"
-            onClick={() => onNavigate('practice')}
+            onClick={() => onNavigate('practice-mistakes')}
             className="inline-flex items-center gap-1.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white px-4 py-2 text-xs font-extrabold shadow-xs"
           >
             <span>Repassar preguntes pendents</span>
