@@ -54,18 +54,18 @@ export const tema10IncendisForestals = {
         },
         {
           type: 'table',
-          title: '1.4. Les 6 Generacions d’Incendis Forestals (Evolució del Paisatge i del Foc)',
-          subtitle: 'Què canvia al territori a cada generació i per què es supera la capacitat d’extinció',
-          headers: ['Generació', 'Factor Determinant del Paisatge', 'Comportament del Foc i Límit Operatiu'],
+          title: '1.4. Les 6 Generacions d’Incendis Forestals: Paisatge, Comportament i Solucions',
+          subtitle: 'Què canvia al territori a cada generació, per què se supera l’extinció i quina solució s’hi aplica (MAN.INVE.000)',
+          headers: ['Generació', 'Factor del Paisatge i Comportament', 'Límit Operatiu', 'Solució Tàctica i Estratègica'],
           rows: [
-            ['1a Generació', 'Abandonament de conreus agrícoles → continuïtat horitzontal fina.', 'Focs ràpids de pastura i matoll continu que superen els tallafocs agrícoles antics.'],
-            ['2a Generació', 'Abandonament de la gestió del bosc → més velocitat i acumulació de biomassa.', 'Aparició de focus secundaris per paveses que salten carreteres i tallafocs lineals.'],
-            ['3a Generació', 'Continuïtat tant horitzontal com VERTICAL (escala de combustible del sotabosc a les capçades).', 'Focs de capçades actius d’alta intensitat (Anys 1994/1998) que superen la capacitat d’extinció amb aigua.'],
-            ['4a Generació', 'Interfície Urbà-Forestal (IUF): urbanitzacions i cases dins del bosc continu.', 'Simultaneïtat d’incendi forestal + protecció civil de centenars d’habitatges (col·lapse de recursos perquè les autobombes han de defensar cases i no poden atacar el bosc!).'],
-            ['5a Generació', 'Simultaneïtat de diversos GIF + Interfície Urbà-Forestal sota onades de calor.', 'Col·lapse simultani a escala regional (Xile 2017, Portugal 2017, Grècia).'],
-            ['6a Generació', 'Crisi climàtica extrema + Megaincendis convectius amb Pirocúmuls / Pirocumulonimbus (PyroCb).', 'L’incendi allibera tanta energia que modifica la meteorologia local, crea tempestes de foc amb desploms convectius (downdrafts) erràtics i velocitats impossibles de predir.']
+            ['1a Generació', 'Abandonament agrícola → continuïtat horitzontal fina (pastura i matoll).', 'Supera tallafocs agrícoles antics per continuïtat.', 'Tallafocs lineals, pistes i atac directe ràpid per tallar la propagació horitzontal.'],
+            ['2a Generació', 'Abandonament gestió forestal → més velocitat i focus secundaris per paveses.', 'Salta carreteres i tallafocs lineals.', 'Augment de mitjans i velocitat de resposta (autobombes, mitjans aeris i detecció precoç).'],
+            ['3a Generació', 'Continuïtat horitzontal + VERTICAL (escala de sotabosc a capçades).', 'Focs de capçades (1994/98) que superen la capacitat de l’aigua.', 'Gestió forestal preventiva (trencar continuïtat vertical), foc tècnic, oportunitats tàctiques i creació dels equips especialistes (GRAF).'],
+            ['4a Generació', 'Interfície Urbà-Forestal (IUF): urbanitzacions dins del bosc continu.', 'Col·lapse de recursos: les autobombes han de defensar cases i no poden atacar el bosc.', 'Autoprotecció i prevenció en IUF (franges perimetrals de 25 m, plans d’autoprotecció, confinament segur) per alliberar els mitjans d’extinció.'],
+            ['5a Generació', 'Simultaneïtat de diversos GIF + IUF sota onades de calor extremes.', 'Col·lapse simultani a escala regional (Xile/Portugal 2017).', 'Gestió de la simultaneïtat i priorització estratègica (decidir on atacar i on confinar/protegir), coordinació supra-regional i paisatge resilient.'],
+            ['6a Generació', 'Crisi climàtica extrema + Megaincendis convectius amb Pirocumulonimbus (PyroCb).', 'L’incendi altera la meteorologia local (tempestes de foc i downdrafts erràtics); fora de capacitat d’extinció.', 'Planificació prèvia del paisatge a gran escala (mosaics agroforestals, cremes prescrites, ramaderia extensiva) + seguretat extrema i protecció de vides esperant finestres meteorològiques.']
           ],
-          footnote: 'Truc mnemotècnic de les 6 Generacions: 1a Continuïtat (camps) → 2a Velocitat/Paveses → 3a Vertical/Capçades → 4a Interfície (IUF) → 5a Simultaneïtat GIF+IUF → 6a Pirocumulonimbus (clima).'
+          footnote: 'Truc mnemotècnic: 1a Tallafocs → 2a Més mitjans/velocitat → 3a GRAF/foc tècnic + gestió vertical → 4a Autoprotecció/franges IUF → 5a Priorització simultaneïtat → 6a Paisatge mosaic + cremes prescrites.'
         }
       ]
     },
@@ -608,6 +608,19 @@ export const tema10IncendisForestals = {
       ],
       correctIndex: 1,
       explanation: "Mirant de la cua (Sector 0) cap al cap, els sectors parells (2, 4, 6...) corresponen al flanc dret. Les maniobres amb foc tècnic (cremes d'eixamplament i contrafocs) formen part de l'atac indirecte."
+    },
+    {
+      id: 'q25-20',
+      difficulty: 'Mitjà',
+      question: "Quines són les solucions estratègiques i operatives principals associades respectivament a la 3a, 4a i 6a generació d'incendis forestals?",
+      options: [
+        "3a: tallafocs agrícoles; 4a: augmentar només el nombre d'helicòpters; 6a: atac directe amb batefocs al cap.",
+        "3a: gestió vertical, foc tècnic i equips especialistes (GRAF); 4a: autoprotecció i franges en IUF per alliberar autobombes; 6a: paisatge en mosaic agroforestal i cremes prescrites preventives.",
+        "3a: confinament massiu d'urbanitzacions; 4a: cremes prescrites sense mitjans d'aigua; 6a: tallafocs lineals de 3 metres.",
+        "Totes les generacions des de la 1a fins a la 6a se solucionen exclusivament ampliant la flota d'autobombes BRP."
+      ],
+      correctIndex: 1,
+      explanation: "Cada generació exigeix adaptar la resposta: 3a (GRAF, foc tècnic i trencar continuïtat vertical), 4a (autoprotecció/franges IUF per no col·lapsar autobombes) i 6a (gestió prèvia del paisatge en mosaic i cremes prescrites, ja que un cop hi ha PyroCb supera la capacitat d'extinció)."
     }
   ]
 };
