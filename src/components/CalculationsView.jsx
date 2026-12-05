@@ -51,7 +51,7 @@ const QUICK_TRICKS_BY_ID = {
 };
 
 const ALL_CALC_PROBLEMS = CALCULATION_SECTIONS.flatMap((sec) =>
-  sec.problems.map((p) => ({ ...p, sectionTitle: sec.shortTitle }))
+  sec.problems.map((p) => ({ ...p, sectionTitle: sec.shortTitle, topicNumber: sec.topicNumber }))
 );
 
 function loadJson(key, fallback) {
@@ -120,6 +120,8 @@ export default function CalculationsView({
   const [selectedAnswers, setSelectedAnswers] = useState(() => initialFriday.answers);
   const [visibleHints, setVisibleHints] = useState({});
   const [activeSectionId, setActiveSectionId] = useState(CALCULATION_SECTIONS[0].id);
+  const activeSection =
+    CALCULATION_SECTIONS.find((s) => s.id === activeSectionId) || CALCULATION_SECTIONS[0];
   const [viewMode, setViewMode] = useState(initialMode === 'friday' ? 'friday' : 'all'); // 'all' | 'friday'
   const [fridayProblems, setFridayProblems] = useState(() => initialFriday.problems);
   const [fridaySaved, setFridaySaved] = useState(() => initialFriday.isSaved);
@@ -742,7 +744,7 @@ export default function CalculationsView({
               <div className="space-y-4">
                 {sec.problems.map((prob, pIdx) =>
                   renderProblemCard(
-                    { ...prob, sectionTitle: sec.shortTitle },
+                    { ...prob, sectionTitle: sec.shortTitle, topicNumber: sec.topicNumber },
                     `Problema ${pIdx + 1} · ${sec.shortTitle}`,
                     failedCalcIds.includes(prob.id)
                   )
