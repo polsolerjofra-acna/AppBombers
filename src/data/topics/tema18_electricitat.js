@@ -144,6 +144,12 @@ export const tema18Electricitat = {
           ]
         },
         {
+          type: 'diagram',
+          title: 'Esquema Animat: Distribució de Voltatge i Intensitat en Sèrie vs. Paral·lel',
+          diagramType: 't11_serie_paralel_animat',
+          caption: 'Observa el moviment del corrent: en sèrie circula la mateixa intensitat (I) per tot i es reparteix el voltatge (V); en paral·lel totes les branques tenen 12 V i la intensitat es divideix (més ràpida per la resistència més petita!).'
+        },
+        {
           type: 'mnemonic',
           variant: 'formula',
           title: 'Càlcul 3: Resistència Equivalent en Sèrie i en Paral·lel',

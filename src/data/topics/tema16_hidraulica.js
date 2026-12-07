@@ -227,6 +227,12 @@ export const tema16Hidraulica = {
             'A l’estrenyiment A₂ la secció disminueix → la velocitat v₂ es dispara (Continuïtat) → la pressió estàtica P₂ cau per sota de l’atmosfèrica (Bernoulli), succionant l’escumogen o buidant soterranis amb l’hidroerenjador.'
         },
         {
+          type: 'diagram',
+          title: 'Esquema Animat: Mànegues en Sèrie vs. en Paral·lel (Pèrdues de Càrrega)',
+          diagramType: 't13_manegues_serie_paralel_animat',
+          caption: 'En paral·lel cada línia porta la meitat del cabal (Q/2), fent caure les pèrdues de càrrega a una quarta part (1/4).'
+        },
+        {
           type: 'text',
           heading: 'No confondre! Cavitació vs. Cop d’ariet',
           paragraphs: [

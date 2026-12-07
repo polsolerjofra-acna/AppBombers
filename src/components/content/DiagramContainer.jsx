@@ -1982,6 +1982,161 @@ export default function DiagramContainer({ title, caption, diagramType, customSv
             </div>
           </div>
         );
+      case 't11_serie_paralel_animat':
+        return (
+          <svg viewBox="0 0 700 320" className="w-full h-auto font-sans" role="img" aria-label="Circuit elèctric animat en Sèrie vs Paral·lel: distribució de voltatge i intensitat">
+            <rect width="700" height="320" rx="14" fill="#0f172a" />
+            <text x="20" y="26" fontSize="13" fontWeight="800" fill="#f8fafc">CIRCUIT EN SÈRIE vs EN PARAL·LEL (Bateria 12 V · R₁ = 2 Ω · R₂ = 4 Ω)</text>
+
+            {/* ESQUERRA: CIRCUIT EN SÈRIE */}
+            <rect x="16" y="40" width="324" height="264" rx="10" fill="#1e293b" stroke="#38bdf8" strokeWidth="1.5" />
+            <text x="178" y="60" textAnchor="middle" fontSize="12" fontWeight="800" fill="#38bdf8">1. SÈRIE (1 sol camí)</text>
+            <text x="178" y="75" textAnchor="middle" fontSize="10" fontWeight="700" fill="#cbd5e1">I igual per tot (2 A) · V es reparteix (4 V + 8 V = 12 V)</text>
+
+            {/* Cable Sèrie */}
+            <path id="pathSerie" d="M 60 215 L 60 110 L 296 110 L 296 215 L 60 215" fill="none" stroke="#475569" strokeWidth="4" />
+            {/* Bateria 12V */}
+            <rect x="40" y="145" width="40" height="36" rx="6" fill="#0f172a" stroke="#f59e0b" strokeWidth="2" />
+            <text x="60" y="167" textAnchor="middle" fontSize="10.5" fontWeight="800" fill="#fbbf24">12 V</text>
+            {/* R1 = 2 ohm */}
+            <rect x="108" y="96" width="60" height="28" rx="6" fill="#0284c7" stroke="#bae6fd" strokeWidth="1.5" />
+            <text x="138" y="114" textAnchor="middle" fontSize="10.5" fontWeight="800" fill="#ffffff">R₁ = 2 Ω</text>
+            <text x="138" y="140" textAnchor="middle" fontSize="9.5" fontWeight="700" fill="#7dd3fc">V₁ = 4 V (I=2A)</text>
+            {/* R2 = 4 ohm */}
+            <rect x="198" y="96" width="64" height="28" rx="6" fill="#2563eb" stroke="#bfdbfe" strokeWidth="1.5" />
+            <text x="230" y="114" textAnchor="middle" fontSize="10.5" fontWeight="800" fill="#ffffff">R₂ = 4 Ω</text>
+            <text x="230" y="140" textAnchor="middle" fontSize="9.5" fontWeight="700" fill="#93c5fd">V₂ = 8 V (I=2A)</text>
+
+            {/* Electrons animats Sèrie (mateixa velocitat a tot el bucle!) */}
+            {[0, 0.8, 1.6, 2.4, 3.2].map((beg) => (
+              <circle key={`s-${beg}`} r="4.5" fill="#fde047">
+                <animateMotion dur="4s" begin={`${beg}s`} repeatCount="indefinite" path="M 60 215 L 60 110 L 296 110 L 296 215 L 60 215" />
+              </circle>
+            ))}
+
+            {/* Resum Sèrie */}
+            <rect x="30" y="232" width="296" height="60" rx="8" fill="#0f172a" />
+            <text x="178" y="250" textAnchor="middle" fontSize="10.5" fontWeight="800" fill="#38bdf8">R_eq = R₁ + R₂ = 2 + 4 = 6 Ω (puja!)</text>
+            <text x="178" y="266" textAnchor="middle" fontSize="10" fill="#e2e8f0">I_tot = 12 V / 6 Ω = 2 A (mateixa a R₁ i R₂)</text>
+            <text x="178" y="282" textAnchor="middle" fontSize="9.5" fill="#94a3b8">Si s&apos;obre 1 element, s&apos;atura TOT el circuit (EPIs en sèrie).</text>
+
+            {/* DRETA: CIRCUIT EN PARAL·LEL */}
+            <rect x="358" y="40" width="326" height="264" rx="10" fill="#1e293b" stroke="#34d399" strokeWidth="1.5" />
+            <text x="521" y="60" textAnchor="middle" fontSize="12" fontWeight="800" fill="#34d399">2. PARAL·LEL (camins independents)</text>
+            <text x="521" y="75" textAnchor="middle" fontSize="10" fontWeight="700" fill="#cbd5e1">V igual a cada branca (12 V) · I es reparteix (6 A + 3 A = 9 A)</text>
+
+            {/* Cables Paral·lel */}
+            <path d="M 400 215 L 400 106 L 642 106 L 642 215 L 400 215" fill="none" stroke="#475569" strokeWidth="4" />
+            <line x1="455" y1="164" x2="612" y2="164" stroke="#475569" strokeWidth="4" />
+            <line x1="455" y1="106" x2="455" y2="164" stroke="#475569" strokeWidth="4" />
+            <line x1="612" y1="106" x2="612" y2="164" stroke="#475569" strokeWidth="4" />
+
+            {/* Bateria 12V */}
+            <rect x="380" y="145" width="40" height="36" rx="6" fill="#0f172a" stroke="#f59e0b" strokeWidth="2" />
+            <text x="400" y="167" textAnchor="middle" fontSize="10.5" fontWeight="800" fill="#fbbf24">12 V</text>
+
+            {/* Branca superior R1 = 2 ohm (I1 = 6 A -> més ràpid i més punts!) */}
+            <rect x="500" y="92" width="66" height="26" rx="6" fill="#059669" stroke="#a7f3d0" strokeWidth="1.5" />
+            <text x="533" y="109" textAnchor="middle" fontSize="10.5" fontWeight="800" fill="#ffffff">R₁ = 2 Ω</text>
+            <text x="533" y="131" textAnchor="middle" fontSize="9.5" fontWeight="800" fill="#6ee7b7">V = 12 V · I₁ = 6 A (ràpid!)</text>
+
+            {/* Branca inferior R2 = 4 ohm (I2 = 3 A -> la meitat de intensitat!) */}
+            <rect x="500" y="150" width="66" height="26" rx="6" fill="#0d9488" stroke="#99f6e4" strokeWidth="1.5" />
+            <text x="533" y="167" textAnchor="middle" fontSize="10.5" fontWeight="800" fill="#ffffff">R₂ = 4 Ω</text>
+            <text x="533" y="191" textAnchor="middle" fontSize="9.5" fontWeight="700" fill="#5eead4">V = 12 V · I₂ = 3 A (menys I)</text>
+
+            {/* Electrons animats branca 1 (6 A - cicle ràpid 2s) */}
+            {[0, 0.5, 1.0, 1.5].map((beg) => (
+              <circle key={`p1-${beg}`} r="4.5" fill="#fde047">
+                <animateMotion dur="2s" begin={`${beg}s`} repeatCount="indefinite" path="M 400 215 L 400 106 L 642 106 L 642 215 L 400 215" />
+              </circle>
+            ))}
+            {/* Electrons animats branca 2 (3 A - cicle més lent 4s) */}
+            {[0, 2.0].map((beg) => (
+              <circle key={`p2-${beg}`} r="4" fill="#a7f3d0">
+                <animateMotion dur="4s" begin={`${beg}s`} repeatCount="indefinite" path="M 400 215 L 400 106 L 455 106 L 455 164 L 612 164 L 612 106 L 642 106 L 642 215 L 400 215" />
+              </circle>
+            ))}
+
+            {/* Resum Paral·lel */}
+            <rect x="372" y="232" width="298" height="60" rx="8" fill="#0f172a" />
+            <text x="521" y="250" textAnchor="middle" fontSize="10.5" fontWeight="800" fill="#34d399">R_eq = (2×4)/(2+4) = 1,33 Ω (baixa!)</text>
+            <text x="521" y="266" textAnchor="middle" fontSize="10" fill="#e2e8f0">I_tot = I₁ + I₂ = 6 A + 3 A = 9 A (puja molt!)</text>
+            <text x="521" y="282" textAnchor="middle" fontSize="9.5" fill="#94a3b8">Endolls a un lladre = més branques → baixa R_eq → crema el cable!</text>
+          </svg>
+        );
+      case 't13_manegues_serie_paralel_animat':
+        return (
+          <svg viewBox="0 0 680 230" className="w-full h-auto font-sans" role="img" aria-label="Mànegues en sèrie vs paral·lel animat">
+            <rect width="680" height="230" rx="14" fill="#0f172a" />
+            <text x="20" y="24" fontSize="12.5" fontWeight="800" fill="#f8fafc">MÀNEGUES EN SÈRIE vs PARAL·LEL (Pèrdues de càrrega J ∝ Q²)</text>
+
+            {/* Sèrie */}
+            <rect x="16" y="38" width="314" height="176" rx="10" fill="#1e293b" stroke="#fb923c" strokeWidth="1.5" />
+            <text x="173" y="58" textAnchor="middle" fontSize="11.5" fontWeight="800" fill="#fb923c">1 LÍNIA EN SÈRIE (100% cabal Q)</text>
+            <line x1="36" y1="108" x2="310" y2="108" stroke="#0284c7" strokeWidth="12" strokeLinecap="round" />
+            {[0, 0.7, 1.4].map((beg) => (
+              <circle key={`hs-${beg}`} r="4.5" fill="#e0f2fe">
+                <animateMotion dur="2.1s" begin={`${beg}s`} repeatCount="indefinite" path="M 36 108 L 310 108" />
+              </circle>
+            ))}
+            <text x="173" y="148" textAnchor="middle" fontSize="10.5" fontWeight="700" fill="#f8fafc">Mateix cabal Q per tot el tram</text>
+            <text x="173" y="168" textAnchor="middle" fontSize="10" fill="#fdba74">Les pèrdues de càrrega es SUMEN (J_tot = J₁ + J₂)</text>
+            <text x="173" y="186" textAnchor="middle" fontSize="9.5" fill="#94a3b8">Duplicar cabal (×2) multiplica les pèrdues ×4!</text>
+
+            {/* Paral·lel */}
+            <rect x="348" y="38" width="316" height="176" rx="10" fill="#1e293b" stroke="#38bdf8" strokeWidth="1.5" />
+            <text x="506" y="58" textAnchor="middle" fontSize="11.5" fontWeight="800" fill="#38bdf8">2 LÍNIES EN PARAL·LEL (Q/2 per branca)</text>
+            <path d="M 366 108 L 410 108 L 435 84 L 580 84 L 605 108 L 646 108" fill="none" stroke="#0284c7" strokeWidth="9" strokeLinecap="round" />
+            <path d="M 410 108 L 435 132 L 580 132 L 605 108" fill="none" stroke="#0284c7" strokeWidth="9" strokeLinecap="round" />
+            {[0, 1.4].map((beg) => (
+              <circle key={`hp1-${beg}`} r="4" fill="#bae6fd">
+                <animateMotion dur="2.8s" begin={`${beg}s`} repeatCount="indefinite" path="M 366 108 L 410 108 L 435 84 L 580 84 L 605 108 L 646 108" />
+              </circle>
+            ))}
+            {[0.7, 2.1].map((beg) => (
+              <circle key={`hp2-${beg}`} r="4" fill="#bae6fd">
+                <animateMotion dur="2.8s" begin={`${beg}s`} repeatCount="indefinite" path="M 366 108 L 410 108 L 435 132 L 580 132 L 605 108 L 646 108" />
+              </circle>
+            ))}
+            <text x="506" y="164" textAnchor="middle" fontSize="10.5" fontWeight="800" fill="#34d399">Dividir cabal ÷2 → Pèrdues cauen a 1/4!</text>
+            <text x="506" y="184" textAnchor="middle" fontSize="9.5" fill="#cbd5e1">Mateixa pressió entre bifurca i col·lector · ideal grans distàncies.</text>
+          </svg>
+        );
+      case 't9_polispast_animat':
+        return (
+          <svg viewBox="0 0 680 230" className="w-full h-auto font-sans" role="img" aria-label="Animació polispast 3:1">
+            <rect width="680" height="230" rx="14" fill="#f8fafc" />
+            <text x="20" y="26" fontSize="12.5" fontWeight="800" fill="#0f172a">POLISPAST 3:1 (Z-RIG) ANIMAT: FORÇA ÷3, CORDA RECOLLIDA ×3</text>
+
+            {/* Ancoratge fix */}
+            <rect x="110" y="42" width="140" height="14" rx="4" fill="#334155" />
+            <circle cx="180" cy="66" r="12" fill="#e2e8f0" stroke="#475569" strokeWidth="2.5" />
+            <text x="180" y="70" textAnchor="middle" fontSize="9" fontWeight="800" fill="#0f172a">Fixa</text>
+
+            {/* Càrrega animada pujant/baixant suaument */}
+            <g>
+              <animateTransform attributeName="transform" type="translate" values="0,12; 0,-12; 0,12" dur="4s" repeatCount="indefinite" />
+              <circle cx="140" cy="140" r="12" fill="#bae6fd" stroke="#0284c7" strokeWidth="2.5" />
+              <rect x="110" y="156" width="60" height="34" rx="6" fill="#dc2626" />
+              <text x="140" y="177" textAnchor="middle" fontSize="10.5" fontWeight="800" fill="#ffffff">900 N</text>
+            </g>
+
+            {/* Corda amb punt animat que es mou 3x més */}
+            <path d="M 140 56 L 140 132 L 180 66 L 260 180" fill="none" stroke="#f59e0b" strokeWidth="3" />
+            <circle r="5" fill="#b45309">
+              <animateMotion dur="2s" repeatCount="indefinite" path="M 140 132 L 180 66 L 260 180" />
+            </circle>
+
+            {/* Quadre explicatiu */}
+            <rect x="300" y="46" width="360" height="164" rx="10" fill="#ffffff" stroke="#cbd5e1" strokeWidth="1.5" />
+            <text x="320" y="72" fontSize="12" fontWeight="800" fill="#0f172a">Com funciona l&apos;equilibri?</text>
+            <text x="320" y="96" fontSize="11" fill="#334155">• 3 trams de corda aguanten la càrrega → F = 900 / 3 = <tspan fontWeight="800" fill="#16a34a">300 N</tspan></text>
+            <text x="320" y="120" fontSize="11" fill="#334155">• Per pujar la càrrega <tspan fontWeight="800">1 m</tspan>, has de recollir <tspan fontWeight="800" fill="#ea580c">3 m</tspan> de corda.</text>
+            <text x="320" y="144" fontSize="11" fill="#334155">• Treball conservat: 300 N × 3 m = 900 N × 1 m = 900 J.</text>
+            <text x="320" y="174" fontSize="10.5" fontWeight="700" fill="#0369a1">Polispast compost (3:1 sobre 3:1): els avantatges es MULTIPLIQUEN (9:1)!</text>
+          </svg>
+        );
       case 'gas_laws':
         return (
           <svg viewBox="0 0 680 260" className="w-full h-auto font-sans" role="img" aria-label="Lleis dels gasos Boyle Charles Gay-Lussac">

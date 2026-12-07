@@ -352,6 +352,12 @@ export const tema17Fisica = {
           ]
         },
         {
+          type: 'diagram',
+          title: 'Esquema Animat: Polispast 3:1 (Z-Rig) — Força ÷ 3 i Corda Recollida × 3',
+          diagramType: 't9_polispast_animat',
+          caption: 'Visualització animada del pacte de les màquines simples: redueixes la força a un terç a canvi de recollir el triple de corda.'
+        },
+        {
           type: 'mnemonic',
           variant: 'formula',
           title: 'Càlcul 7: Torn / Cabrestant i Polispasts Simples (Factorials) vs. Exponencials',
