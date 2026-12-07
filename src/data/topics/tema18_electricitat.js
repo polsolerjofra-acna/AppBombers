@@ -42,6 +42,12 @@ export const tema18Electricitat = {
           ]
         },
         {
+          type: 'diagram',
+          diagramType: 't11_corrent_magnetic_animat',
+          title: 'Esquema Animat: Sentit Real (− → +) vs. Convencional (+ → −) i Camp Magnètic (Oersted)',
+          caption: 'Els electrons circulen del pol negatiu al positiu, però per convenció dibuixem la intensitat I del + al −. Tot corrent I genera un camp magnètic circular B al seu voltant (regla de la mà dreta).'
+        },
+        {
           type: 'mnemonic',
           variant: 'formula',
           title: 'Càlcul 1: Càrrega (Q), Intensitat (I) i Energia Elèctrica (Wh/kWh) vs. Capacitat (Ah)',

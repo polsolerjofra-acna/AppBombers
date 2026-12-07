@@ -2163,6 +2163,89 @@ export default function DiagramContainer({ title, caption, diagramType, customSv
             </text>
           </svg>
         );
+      case 't11_corrent_magnetic_animat':
+        return (
+          <svg viewBox="0 0 700 320" className="w-full h-auto font-sans" role="img" aria-label="Esquema animat del sentit real i convencional del corrent elèctric i del camp magnètic d'Oersted">
+            <rect width="700" height="320" rx="14" fill="#0f172a" />
+            <text x="20" y="25" fontSize="12.5" fontWeight="800" fill="#f8fafc">SENTIT DEL CORRENT ELÈCTRIC (REAL vs CONVENCIONAL) I CAMP MAGNÈTIC (OERSTED)</text>
+
+            {/* ESQUERRA: SENTIT REAL (- -> +) vs CONVENCIONAL (+ -> -) */}
+            <rect x="16" y="38" width="326" height="266" rx="10" fill="#1e293b" stroke="#fbbf24" strokeWidth="1.5" />
+            <text x="179" y="57" textAnchor="middle" fontSize="11.5" fontWeight="800" fill="#fbbf24">1. SENTIT REAL vs CONVENCIONAL</text>
+            <text x="179" y="72" textAnchor="middle" fontSize="9.5" fill="#cbd5e1">Electrons (e⁻) van de − a +  ·  Esquemes (I) de + a −</text>
+
+            {/* Bucle del circuit */}
+            <path d="M 85 110 L 275 110 L 275 215 L 85 215 Z" fill="none" stroke="#475569" strokeWidth="5" />
+
+            {/* Pila esquerra */}
+            <rect x="65" y="135" width="40" height="56" rx="6" fill="#0f172a" stroke="#94a3b8" strokeWidth="1.5" />
+            <text x="85" y="152" textAnchor="middle" fontSize="13" fontWeight="900" fill="#ef4444">+</text>
+            <line x1="74" y1="160" x2="96" y2="160" stroke="#ef4444" strokeWidth="3" />
+            <line x1="78" y1="168" x2="92" y2="168" stroke="#38bdf8" strokeWidth="3" />
+            <text x="85" y="185" textAnchor="middle" fontSize="14" fontWeight="900" fill="#38bdf8">−</text>
+
+            {/* Receptor (bombeta / càrrega) a la dreta */}
+            <circle cx="275" cy="162" r="18" fill="#0f172a" stroke="#fbbf24" strokeWidth="2" />
+            <text x="275" y="166" textAnchor="middle" fontSize="10" fontWeight="800" fill="#fde047">R</text>
+
+            {/* Sentit REAL (electrons e- de - cap a +: surten per baix, van cap a dalt per la dreta) */}
+            {[0, 1.0, 2.0, 3.0].map((beg) => (
+              <g key={`el-${beg}`}>
+                <circle r="5" fill="#38bdf8" stroke="#e0f2fe" strokeWidth="1">
+                  <animateMotion dur="4s" begin={`${beg}s`} repeatCount="indefinite" path="M 85 191 L 85 215 L 275 215 L 275 110 L 85 110 L 85 135" />
+                </circle>
+              </g>
+            ))}
+            <text x="180" y="232" textAnchor="middle" fontSize="9.5" fontWeight="800" fill="#38bdf8">← Sentit REAL (e⁻): del pol − al pol +</text>
+
+            {/* Sentit CONVENCIONAL (I de + cap a -: per dalt cap a la dreta) */}
+            <line x1="130" y1="96" x2="230" y2="96" stroke="#ef4444" strokeWidth="2.5" />
+            <polygon points="230,96 221,91 221,101" fill="#ef4444" />
+            <text x="180" y="90" textAnchor="middle" fontSize="9.5" fontWeight="800" fill="#fca5a5">Sentit CONVENCIONAL (I): del + al − →</text>
+
+            {/* Resum esquerra */}
+            <rect x="28" y="246" width="302" height="46" rx="7" fill="#0f172a" />
+            <text x="179" y="264" textAnchor="middle" fontSize="9.5" fontWeight="800" fill="#fde047">1 Coulomb = 6,242 · 10¹⁸ electrons (e⁻)</text>
+            <text x="179" y="280" textAnchor="middle" fontSize="9" fill="#94a3b8">Als càlculs sempre s&apos;usa el convencional (+ → −); físicament es mouen e⁻ (− → +).</text>
+
+            {/* DRETA: CAMP MAGNÈTIC (LLEI D'OERSTED + MÀ DRETA) */}
+            <rect x="358" y="38" width="326" height="266" rx="10" fill="#1e293b" stroke="#38bdf8" strokeWidth="1.5" />
+            <text x="521" y="57" textAnchor="middle" fontSize="11.5" fontWeight="800" fill="#38bdf8">2. CAMP MAGNÈTIC (OERSTED · MÀ DRETA)</text>
+            <text x="521" y="72" textAnchor="middle" fontSize="9.5" fill="#cbd5e1">Tot corrent elèctric (I) crea un camp magnètic (B) circular</text>
+
+            {/* Anells concèntrics del camp magnètic B (darrere del cable) */}
+            <ellipse cx="521" cy="145" rx="95" ry="30" fill="none" stroke="#0284c7" strokeWidth="2" strokeDasharray="8 6">
+              <animate attributeName="stroke-dashoffset" from="0" to="-28" dur="1.4s" repeatCount="indefinite" />
+            </ellipse>
+            <ellipse cx="521" cy="145" rx="62" ry="19" fill="none" stroke="#38bdf8" strokeWidth="2.5" strokeDasharray="8 6">
+              <animate attributeName="stroke-dashoffset" from="0" to="-28" dur="1.1s" repeatCount="indefinite" />
+            </ellipse>
+
+            {/* Cable conductor vertical amb corrent I cap amunt */}
+            <line x1="521" y1="228" x2="521" y2="88" stroke="#f59e0b" strokeWidth="10" strokeLinecap="round" />
+            <polygon points="521,82 513,95 529,95" fill="#fbbf24" />
+            {[0, 0.5, 1.0].map((beg) => (
+              <circle key={`oi-${beg}`} r="4" fill="#fef08a">
+                <animateMotion dur="1.5s" begin={`${beg}s`} repeatCount="indefinite" path="M 521 224 L 521 90" />
+              </circle>
+            ))}
+
+            {/* Fletxes de sentit del camp B (antihorari vist des de dalt = mà dreta amb polze amunt) */}
+            <polygon points="462,155 473,152 468,162" fill="#38bdf8" />
+            <polygon points="580,135 569,138 574,128" fill="#38bdf8" />
+
+            {/* Etiquetes */}
+            <text x="544" y="102" fontSize="11" fontWeight="900" fill="#fbbf24">I ↑ (Polze)</text>
+            <text x="626" y="150" textAnchor="middle" fontSize="11" fontWeight="900" fill="#38bdf8">B ↺</text>
+            <text x="415" y="150" textAnchor="middle" fontSize="9.5" fontWeight="700" fill="#7dd3fc">(Dits)</text>
+
+            {/* Regla de la mà dreta + aplicació bombers */}
+            <rect x="370" y="236" width="302" height="56" rx="7" fill="#0f172a" />
+            <text x="521" y="253" textAnchor="middle" fontSize="9.5" fontWeight="800" fill="#38bdf8">Regla Mà Dreta: Polze = Corrent (I) · Dits = Camp Magnètic (B)</text>
+            <text x="521" y="269" textAnchor="middle" fontSize="9" fill="#e2e8f0">• Oersted (I → B): pinça amperimètrica i electroimants (PIA).</text>
+            <text x="521" y="283" textAnchor="middle" fontSize="9" fill="#94a3b8">• Faraday (B variable → I): alternadors, dinamos i transformadors.</text>
+          </svg>
+        );
       case 't13_manegues_serie_paralel_animat':
         return (
           <svg viewBox="0 0 680 230" className="w-full h-auto font-sans" role="img" aria-label="Mànegues en sèrie vs paral·lel animat">
