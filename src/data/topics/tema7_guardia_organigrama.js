@@ -140,6 +140,29 @@ export const tema7GuardiaOrganigrama = {
           footnote: 'Al text consolidat: 8 Regions (no 7), 16 funcions SG Operativa (no 13) i 5 àrees SG Tècnica (no 4).'
         },
         {
+          type: 'table',
+          title: 'Els 4 Nivells Estructurals: Òrgans Centrals vs. Òrgans Territorials',
+          subtitle: 'Correspondència jeràrquica dins la Subdirecció General Operativa (SGO)',
+          headers: ['Nivell', 'Òrgans Centrals', 'Òrgans Territorials', 'Funció i Cap'],
+          rows: [
+            ['Estratègic (E)', 'Divisió (4)', 'Regió d’Emergències (8)', 'Direcció estratègica · Inspector/a'],
+            ['Tàctic (T)', 'Àrea central', 'Àrea regional', 'Direcció tàctica · Sotsinspector/a'],
+            ['Operatiu (O)', 'Unitat central', 'Unitat regional / territorial', 'Direcció operativa · Sotsinspector/a'],
+            ['Execució directa', 'Grup', 'Parc de Bombers', 'Supervisió i execució · Creació/supressió per Ordre del Conseller/a']
+          ]
+        },
+        {
+          type: 'table',
+          title: 'Òrgans Adscrits al Departament d’Interior i Seguretat Pública',
+          subtitle: 'Organismes autònoms i ens adscrits vinculats a la Secretaria General',
+          headers: ['Òrgan Adscrit', 'Funció Principal', 'Dades Clau d’Examen'],
+          rows: [
+            ['ISPC (Institut de Seguretat Pública de Catalunya)', 'Formació acadèmica, selecció i recerca en seguretat, policia, bombers i protecció civil.', 'Inclou l’Escola de Bombers i PC de Catalunya i l’Escola de Policia.'],
+            ['SCT (Servei Català de Trànsit)', 'Gestió del trànsit, seguretat viària i control de velocitat a Catalunya.', 'Elabora el Pla Català de Seguretat Viària cada 3 anys (3 SG: Serveis, Gestió Trànsit, Seguretat Viària).'],
+            ['CAT112 (Centre d’Atenció i Gestió de Trucades d’Urgència)', 'Centralització de l’atenció telefònica d’urgències (112) a tot Catalunya.', '2 seus operatives: Barcelona i Reus (24 h / 365 dies).']
+          ]
+        },
+        {
           type: 'diagram',
           title: 'Esquema Territorial: 4 Nivells Estructurals i Desplegament de les 8 Regions (8 · 19 · 6 · 7)',
           diagramType: 't7_territori_mapa_esquema',
