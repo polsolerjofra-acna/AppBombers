@@ -122,15 +122,19 @@ export const tema6LleiBombersPc = {
         },
         {
           type: 'table',
-          title: 'Les 3 Classes de Plans (art. 15 Llei 4/1997): Aprovar vs Homologar',
-          subtitle: 'Els 6 plans especials són declarats d\'interès de Catalunya per llei',
-          headers: ['Classe de Pla', 'Qui aprova', 'Qui homologa'],
+          title: 'Tipus de Plans de Protecció Civil: Territorials vs Especials (Generalitat vs Municipals)',
+          subtitle: 'Noms oficials dels plans, àmbit, obligatorietat i tràmit (Informe previ · Aprovació · Homologació)',
+          headers: ['Tipus i Àmbit', 'Nom del Pla / Plans Concrets', 'Què és i Quan és Obligatori', 'Informe Previ · Aprovar · Homologar'],
           rows: [
-            ['Territorial de Catalunya (PROCICAT) i Especials (6)', 'Govern (amb informe previ Comissió PC Catalunya)', 'No cal homologació posterior'],
-            ['Territorial Bàsic Municipal', 'Ple de l\'Ajuntament', 'Comissió de Protecció Civil de Catalunya'],
-            ['Autoprotecció (PAU)', 'Òrgan competent', 'Comissió PC Catalunya (amb informe favorable Ajuntament)']
+            ['Territorial · Generalitat', 'PROCICAT (Pla de Protecció Civil de Catalunya)', 'Pla territorial d’àmbit superior i multirisc. Preveu emergències, catàleg de recursos, actuacions i restabliment. El Govern informa anualment al Parlament.', 'Informe: CPCC\nAprova: Govern\nHomologa: CNPC (estatal)'],
+            ['Territorial · Municipal', 'PBEM (Pla Bàsic d’Emergència Municipal)', 'Posada en pràctica del PROCICAT al municipi. Obligatori en municipis > 20.000 hab., turístics o de risc especial.', 'Informe: CPCM (si n’hi ha)\nAprova: Ple municipal\nHomologa: CPCC'],
+            ['Especial · Generalitat', 'AEROCAT (aeronàutic), ALLAUCAT (allaus), CAMCAT (aigües marines), INFOCAT (inc. forestals), INUNCAT (inundacions), NEUCAT (nevades), PANDÈMIES, PLASEQCAT / PLASEQTA (químic Catalunya / Tarragona), RADCAT (radiològic, no PENTA), SISMICAT (terratrèmols), TRANSCAT (MMPP), VENTCAT (ventades)', 'Riscos concrets que requereixen metodologia tècnica-científica pròpia. (Llei 4/1997 art. 15 destaca 6 declarats d’interès de Catalunya: I-S-Q-M-F-V).', 'Informe: CPCC\nAprova: Govern\nHomologa: CNPC (estatal)'],
+            ['Especial · Municipal', 'PAM (Pla d’Actuació Municipal)', 'Posada en pràctica municipal d’un Pla Especial de la Generalitat (ex: PAM per INUNCAT, INFOCAT, VENTCAT...). Obligatori als municipis afectats pel risc.', 'Informe: CPCM (si n’hi ha)\nAprova: Ple municipal\nHomologa: CPCC'],
+            ['Específic · Municipal', 'PEM (Pla Específic Municipal)', 'Per emergències/riscos concrets d’un municipi quan NO hi ha pla especial de la Generalitat. Si després es crea el pla especial, el PEM passa a ser PAM.', 'Informe: CPCM (si n’hi ha)\nAprova: Ple municipal\nHomologa: CPCC'],
+            ['Unificació Municipal', 'DUPROCIM (Decret 155/2015)', 'Document Únic de Protecció Civil Municipal que unifica PBEM + PAMs + PEMs en un sol document.', 'Mateix tràmit municipal (Ple + homologació CPCC)'],
+            ['Autoprotecció', 'PAU (Pla d’Autoprotecció)', 'Per centres, empreses i instal·lacions amb risc propi o exposició greu (Decret 30/2015). Revisió cada 4 anys.', 'Informe: Ajuntament\nAprova: Òrgan competent\nHomologa: CPCC']
           ],
-          footnote: '6 Plans Especials: inundacions, sísmics, químics, mercaderies perilloses, incendis forestals i volcànics. DA 2a: centrals nuclears excloses de l\'emergència, però subjectes al gravamen.'
+          footnote: 'Tots els plans de PC es revisen cada 4 anys. Abreviatures: CPCC = Comissió de Protecció Civil de Catalunya · CPCM = Comissió Municipal · CNPC = Comissió Nacional de Protecció Civil. DA 2a Llei 4/1997: centrals nuclears (PENTA) regides per normativa estatal.'
         },
         {
           type: 'table',
