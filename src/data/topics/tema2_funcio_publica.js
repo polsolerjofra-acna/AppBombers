@@ -247,6 +247,17 @@ export const tema2FuncioPublica = {
             ['Segona activitat (art. 41 TU)', 'Edat o pèrdua de capacitat operativa', 'Destinació a llocs adequats a l\'experiència i capacitat, conservant retribucions bàsiques i grau personal.']
           ],
           footnote: 'Recorda: la jubilació (forçosa, voluntària o per incapacitat) és una de les causes de pèrdua de la condició de funcionari.'
+        },
+        {
+          type: 'table',
+          title: 'Casos Pràctics i Supòsits Reals',
+          subtitle: 'Aplicació pas a pas al parc: obediència deguda, incompatibilitats i prescripció',
+          headers: ['Supòsit real', 'Anàlisi pas a pas', 'Resolució jurídica'],
+          rows: [
+            ['Ordre il·legal al parc (art. 108.b TU vs art. 54.3 EBEP)', '1. Un comandament ordena sortir amb un vehicle sense frens o falsificar un acta de revisió.\n2. L\'art. 108.b TU obliga a obeir, però l\'art. 54.3 EBEP fixa el límit en la infracció manifesta de l\'ordenament jurídic.', 'El bomber NO ha d\'obeir l\'ordre manifestament il·legal i l\'ha de comunicar immediatament als òrgans d\'inspecció.'],
+            ['Bomber Grup C1 que demana un segon lloc públic (Llei 21/1987)', '1. Sol·licita compatibilitat per a docència universitària associada.\n2. Comprova el límit retributiu del Grup C (40%) i si és un curs ocasional ≤ 75 h/any.', 'Compatible fins al 40% de la retribució del lloc principal (cursos ≤ 75 h/any exempts). Si no hi ha resolució expressa, el silenci és negatiu.'],
+            ['Prescripció d\'una falta lleu (fa 4 mesos) i d\'una greu (fa 2 anys i 1 mes)', '1. Comprova Text Únic / D. 243/1995: 6 anys (MG) – 2 anys (G) – 2 mesos (L).\n2. Comprova EBEP: 3 anys (MG) – 2 anys (G) – 6 mesos (L).', 'La falta greu ha prescrit en ambdues normes (> 2 anys). La falta lleu ha prescrit al TU (2 mesos), però NO a l\'EBEP (6 mesos).']
+          ]
         }
       ]
     },

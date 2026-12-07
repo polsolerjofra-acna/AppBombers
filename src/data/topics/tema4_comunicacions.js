@@ -235,6 +235,18 @@ export const tema4Comunicacions = {
           trick:
             "• FÓRMULA D'INICI: Sempre «[RECEPTOR] de [EMISSOR]» (ex: «Control Girona de BUP Girona»).\n• TMO vs. DMO: TMO usa les 317 antenes (TBS) de RESCAT; DMO és directe terminal a terminal sense xarxa.\n• GATEWAY vs. REPETIDOR: Gateway enllaça DMO ↔ TMO (pel camió); Repetidor només amplia DMO ↔ DMO.\n• CODIS ZULU ANNEX 2: ZULU PAPA (Policia) · ZULU MIKE (Sanitaris) · ZULU 5 (Ferit greu) · ZULU 55 (Bomber ferit greu) · ZULU 6 (Èxitus) · ZULU DELTA (Delictiva) · ZULU ALFA (Autòlisi).",
           example: 'Un binomi entra a un pàrquing soterrani (-3) sense cobertura de xarxa RESCAT: ha de passar a Canal Directe (DMO) i activar el Pont (Gateway) del camió si vol enllaçar amb TMO.'
+        },
+        {
+          type: 'table',
+          title: 'Casos Pràctics i Supòsits Reals en Servei',
+          subtitle: 'Aplicació operativa del manual MAN.COMU.000 en intervencions reals',
+          headers: ['Supòsit Real en Servei', 'Protocol / Eina Aplicada', 'Resolució Operativa i Punt Clau'],
+          rows: [
+            ['1. Pèrdua de cobertura TMO dins d’un túnel o soterrani', 'Pas a Canal Directe (DMO) + activació de Pont de Ràdio (Gateway) al vehicle situat a l’exterior', 'Els binomis interiors parlen en DMO (punt a punt) i l’emissora del camió enllaça DMO ↔ TMO amb el CCA/Sala. No confondre amb Repetidor (DMO → DMO).'],
+            ['2. Transmissió d’informació sensible per ràdio en accident de trànsit', 'Ús de Codis ZULU (Annex 2) i fórmula «RECEPTOR de EMISSOR»', 'Exemple: «Control Central de BUP Girona: sol·licitem Zulu Papa (Policia) i Zulu Mike (Sanitaris) per a un Zulu 5 (ferit greu); en ruta Zulu 9 (accidentat/indisposat no).»'],
+            ['3. Interlocutor respon «Espereu» i no contesta', 'Regla dels 30 segons (apartat 3.5.3) + escala de qualitat 1–5', 'Si passen > 30 s sense resposta, l’emissor torna a interpel·lar el receptor. Només els missatges d’emergència/SOS tenen prioritat absoluta per interrompre el canal.']
+          ],
+          footnote: 'Recorda: «RECEPTOR de EMISSOR», pausa d’1–2 s després de prémer el PTT i micròfon a 2–3 cm.'
         }
       ]
     }

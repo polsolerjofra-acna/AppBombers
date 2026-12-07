@@ -343,6 +343,17 @@ export const tema1TeoriaFoc = {
             ['CO₂ (Anhídrid carbònic)', 'SUFOCACIÓ (principal: desplaça O₂) + REFREDAMENT lleu (-78,5 °C)', 'Focs petits superficials', 'Bona en interiors', 'Poca eficàcia', 'PROHIBIT (reacciona amb Mg)', 'EXCEL·LENT (dielèctric i net)']
           ],
           footnote: 'Pàgina 2 de 2 del Resum Executiu del Tema 8. Recorda: combustió = EXOTÈRMICA (ΔH < 0) | vaporització/piròlisi = ENDOTÈRMICA (ΔH > 0).'
+        },
+        {
+          type: 'table',
+          title: 'Casos Pràctics i Supòsits Reals en Intervenció',
+          subtitle: 'Aplicació operativa dels fenòmens tèrmics crítics (MAN.GRAL.008)',
+          headers: ['Supòsit d’Intervenció', 'Diagnòstic i Fenomen Crític', 'Actuació Operativa de Bombers'],
+          rows: [
+            ['Pis tancat: fum dens, polsant i brut amb finestres calentes vs. sala ventilada a 550 °C', 'En pis tancat (ILV, O₂ < 15%): risc de BACKDRAFT en obrir. En sala ventilada (~20 kW/m², 500–600 °C): risc imminent de FLASHOVER.', 'Backdraft: no obrir de cop; refredar gasos abans i controlar ventilació. Flashover: polvorització al sostre (refredament dels gasos) abans d’avançar.'],
+            ['Incendi amb flama directa sobre cisterna de GLP vs. tanc obert de petroli cru', 'Cisterna tancada a pressió (flama en fase gas): risc de BLEVE. Tanc obert amb aigua al fons i ona de calor descendent: risc de BOIL-OVER.', 'BLEVE: refrigerar massivament la fase gas (part superior) i allunyar-se de les tapes. Boil-over: vigilar escuma/temps d’ona tèrmica i perimetrar zona de projecció.']
+          ],
+          footnote: 'Recorda: Flashover = induït per calor (ILC→ILV) | Backdraft = induït per entrada d’O₂ | BLEVE = tanc tancat a pressió | Boil-over = tanc obert amb aigua al fons.'
         }
       ]
     }

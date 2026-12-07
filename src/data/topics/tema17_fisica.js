@@ -421,6 +421,18 @@ export const tema17Fisica = {
             ['Força i Pressió', '1 kgf = 9,8 N ≈ 1 daN | 1 bar = 100.000 Pa ≈ 10,2 m.c.a.', 'cos: 0°=1 | 30°=0,866 | 45°=0,707 | 60°=0,5 | 90°=0'],
             ['Potència i Gir', '1 CV = 735,5 W | 1 rad = 57,3° | 1 rad/s = 9,55 rpm', 'tan: 0°=0 | 30°=0,577 | 45°=1,0 | 60°=1,732 | 90°=∞']
           ]
+        },
+        {
+          type: 'table',
+          title: 'Casos Pràctics i Supòsits Reals en Intervenció',
+          subtitle: 'Càlculs reals amb autoescala, cabrestant i polispast (MAN.GRAL.003)',
+          headers: ['Supòsit d’Intervenció', 'Càlcul Físic Aplicat', 'Decisió Operativa de Bombers'],
+          rows: [
+            ['Autoescala AEA de 30 m elevada a 60° amb torreta a 2 m del terra', 'h_escala = 30·sin(60°) = 25,98 m (+ 2 m torreta ≈ 28 m); d_horitzontal = 30·cos(60°) = 15 m.', 'Situar el vehicle a 15 m màxim de la façana per assolir ~28 m d’alçada efectiva (8a–9a planta).'],
+            ['Extracció de vehicle amb cabrestant: 1a capa de cable vs. 4a capa al tambor', 'Parell constant M = F·r ⇒ en 4a capa el radi r augmenta i la força útil F_out cau dràsticament.', 'Desenrotllar cable fins treballar a la 1a capa del tambor quan calgui la màxima força de tracció.'],
+            ['Rescat vertical d’una víctima de 90 kg amb polispast 3:1 (fregament ≈ 0)', 'Avantatge mecànic AM = 3 (3 cordes sostenen la càrrega) ⇒ F_estirada = 90 kgf / 3 = 30 kgf (~294 N).', 'Per pujar 1 m la víctima cal recollir 3 m de corda (W = F·d constant); instal·lar antiretorn.']
+          ],
+          footnote: 'En rescat i maniobra: guanyar força (AM > 1) sempre exigeix multiplicar proporcionalment la distància de recorregut.'
         }
       ]
     }

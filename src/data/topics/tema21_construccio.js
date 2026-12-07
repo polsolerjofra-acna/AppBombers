@@ -281,6 +281,17 @@ export const tema21Construccio = {
             ['Pilars i Forjats (Separat)', 'Llums petites (4–8 m) · Generalitzat des dels anys 1970', 'L’estructura és independent de la façana; punt clau = unió rígida pilar-forjat'],
             ['Sistema de Pòrtics', 'Grans llums (> 8 m: naus industrials)', 'Pòrtics metàl·lics, fusta laminada o formigó prefabricat (biga delta anys 90)']
           ]
+        },
+        {
+          type: 'table',
+          title: 'Casos Pràctics i Supòsits Reals en Intervenció',
+          subtitle: 'Comportament estructural al foc i patologies crítiques en edifici (MAN.GRAL.006)',
+          headers: ['Supòsit d’Intervenció', 'Comportament Estructural', 'Decisió Operativa de Bombers'],
+          rows: [
+            ['Incendi desenvolupat en nau industrial d’acer sense protegir (~500–550 °C)', 'L’acer inicia pèrdua de resistència a ~300 °C, arriba al llindar crític a ~500–550 °C i es dilata fortament empenyent els pilars cap enfora.', 'Prioritzar atac defensiu exterior i refrigerar pilars/encavallades; NO entrar sota coberta metàl·lica sense protegir a >500 °C.'],
+            ['Incendi o fuita d’aigua en forjat d’edifici dels anys 1950–70 amb biguetes de formigó aluminós', 'El ciment aluminós pateix conversió amb calor i humitat (aluminosi), perd resistència i oxida els ferros provocant fisures longitudinals.', 'Vigilar fletxes excessives o esquerdes a la base de biguetes; evitar sobrecarregar amb aigua acumulada i apuntalar si cal.']
+          ],
+          footnote: 'Jerarquia de risc: fallada d’una bigueta = col·lapse local; fallada d’una jàssera o pilar = col·lapse global progressiu.'
         }
       ]
     }

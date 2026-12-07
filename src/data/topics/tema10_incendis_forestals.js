@@ -357,6 +357,18 @@ export const tema10IncendisForestals = {
             ['Quines són', "Línia d'aigua (alta pressió), eines manuals (Motxilla-Batefocs-Pulaski-Pala, obertura de caixa, espais oberts, línia defensa), mitjans aeris, helitransport.", "Maquinària pesada (bulldozers), foc tècnic (definició perímetre, crema eixamplament, contrafoc), retardants (persistents) i escumògens."],
             ['Parts de l’incendi', 'Cua (ancoratge segur en baixa intensitat), Flancs (atac directe o combinat) i Focus secundaris (prioritaris).', "Cap / Front d'alta intensitat (atac directe molt arriscat; confinament, línies indirectes o des de flancs segurs)."]
           ]
+        },
+        {
+          type: 'table',
+          title: 'Casos Pràctics i Supòsits Reals en Servei',
+          subtitle: 'Aplicació operativa del manual MAN.INVE.000 en comportament del foc i seguretat',
+          headers: ['Supòsit Real en Servei', 'Anàlisi / Protocol Aplicat', 'Resolució Operativa i Punt Clau'],
+          rows: [
+            ['1. Treball en barranc amb canvi de vent sobtat', 'CPS de Campbell (alineació de forces) + Zona Segura LACES (R ≥ 4 × Lf)', 'Si s’alineen pendent + vent + orientació (3/3), el foc accelera bruscament. Cal guaites (L), ancoratge (A), ruta d’escapament (E) i Zona Segura lliure de combustible amb R ≥ 4 × Lf (sense necessitat de cabina).'],
+            ['2. Flanc de baixa intensitat (Lf = 0,7 m, v < 1 km/h) des de la cua', 'Atac directe amb cadena d’eines manuals des del Punt d’Ancoratge (Sector 0)', 'Ordre inalterable: 1r Motxilla (refreda) → 2n Batefocs (sufoca) → 3r Pulaski (talla/cava) → 4t Pala (raspa fins a sòl mineral), passant després a Remat i Rereguarda.'],
+            ['3. Front de foc envolta una autobomba BRP en pista estreta', 'Protocol oficial d’atrapament en autobomba (Situacions 1, 2 i 3)', 'Confinament dins la cabina, orientar el vehicle cap a la direcció de fugida, tancar finestres/ventilació, activar ruixadors d’autoprotecció si n’hi ha i mantenir la ràdio operativa.']
+          ],
+          footnote: 'Recorda: mirant de cua (Sector 0) a cap, esquerra = imparells (1, 3, 5) i dreta = parells (2, 4, 6).'
         }
       ]
     }

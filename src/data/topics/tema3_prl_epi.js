@@ -193,6 +193,16 @@ export const tema3PrlEpi = {
           title: 'Esquema Visual: Qui avisa a qui i Jerarquia d’Informació en PRL i EPI',
           diagramType: 't3_avisos_jerarquia_prl',
           caption: 'Resum visual dels canals d’avís immediat (arts. 21, 23, 29 LPRL i art. 10 RD 773/1997) i l’escala de comunicació.'
+        },
+        {
+          type: 'table',
+          title: 'Casos Pràctics i Supòsits Reals',
+          subtitle: 'Resolució pas a pas de risc greu i imminent (arts. 21 vs 44 LPRL) i defecte en un EPI (art. 10.c RD 773/1997)',
+          headers: ['Supòsit real', 'Anàlisi pas a pas', 'Resolució jurídica'],
+          rows: [
+            ['Risc greu i imminent d’esfondrament al centre de treball (art. 21 vs art. 44 LPRL)', '1. El treballador pot interrompre l’activitat i abandonar el lloc sense sanció (art. 21.2).\n2. Si l’Administració no actua, la majoria dels representants acorda la paralització i avisa empresa + Autoritat Laboral (resol en 24 h, art. 21.3).\n3. Si hi intervé l’Inspector de Treball, ordena aturada immediata (art. 44).', 'Paralització immediata per art. 21.3 o art. 44. Contra l’ordre d’Inspecció (art. 44), l’empresa pot impugnar en 3 dies hàbils davant l’Autoritat Laboral (resol en 24 h).'],
+            ['Fuita detectada en la revisió diària d’un ERA (art. 10.c RD 773/1997)', '1. L’ERA (EPI Cat. III) perd eficàcia protectora.\n2. Segons l’art. 10.c RD 773/1997 i art. 29 LPRL, el bomber no pot usar l’equip defectuós i ha d’activar el canal d’avís intern.', 'El bomber informa immediatament el seu superior jeràrquic directe (Cap de Torn), que retira l’ERA i el substitueix sense cap cost per al treballador (art. 14.5 LPRL).']
+          ]
         }
       ]
     },

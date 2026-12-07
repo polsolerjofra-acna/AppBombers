@@ -198,6 +198,24 @@ export const tema25Colapses = {
             ['Senyal d’ATURAR / SILENCI', '1 toc llarg (de 3 segons: ▄▄▄▄)', 'Aturar eines i fer silenci absolut'],
             ['Senyal de CONTINUAR i SOS', 'Continuar = 1 llarg (3 s) + 1 curt (1 s) | SOS = tocs curts continus', 'Comunicació acústica universal a tota la zona calenta']
           ]
+        },
+        {
+          type: 'table',
+          title: 'Casos Pràctics i Supòsits Reals en Servei — Col·lapses Estructurals (MAN.SVES.000)',
+          subtitle: 'Resolució operativa d’esfondraments i senyalització INSARAG sobre el terreny',
+          headers: ['Supòsit Real en Servei', 'Avaluació de Riscos Estructurals', 'Actuació Operativa i Marcatge INSARAG'],
+          rows: [
+            [
+              '1. Esfondrament parcial amb forjat en falca (lean-to) i víctima localitzada',
+              'Triangle vital sota llosa recolzada en un mur; risc de col·lapse secundari per vibracions o sobrecàrrega.',
+              'Estacionar vehicles a ≥ 2×h, silenci per recerca (Física → Instrumental → Canina), apuntalament d’emergència vertical (Sotapont + Puntals a 90° separats ≤ 1 m, 1.000 kg/puntal + Jaç de taulons i falques contraposades), abalisament verd (ruta segura) / vermell (prohibit / X) i marcatge INSARAG ("V" 50 cm + fletxa, "L-1").'
+            ],
+            [
+              '2. Façana desplomada amb risc de bolcada cap a la via pública',
+              'Pèrdua d’estabilitat lateral del mur amb perill de caiguda sobre l’àrea de treball.',
+              'Perímetre de seguretat ≥ 2×h, apuntalament inclinat amb tornapuntes a 45°–60° respecte al terra i control acústic estricte (3 tocs curts = evacuar immediatament; 1 toc llarg = aturar i silenci).'
+            ]
+          ]
         }
       ]
     }

@@ -183,6 +183,16 @@ export const tema6LleiBombersPc = {
             'Els Bombers Voluntaris estan vinculats per nomenament (no són ni funcionaris ni personal laboral) i col·laboren altruistament en els parcs de bombers voluntaris. Els Bombers d\'Empresa són personal propi d\'establiments industrials o privats habilitats per l\'ISPC per actuar dins les seves instal·lacions.',
             'Cap dels dos col·lectius (ni bombers voluntaris ni bombers d\'empresa) té la condició d\'agent de l\'autoritat, reservada als membres del Cos de Bombers de la Generalitat i dels serveis locals en acte de servei (o fora de servei acreditant-se en situació d\'urgència).'
           ]
+        },
+        {
+          type: 'table',
+          title: 'Casos Pràctics i Supòsits Reals',
+          subtitle: 'Aplicació pas a pas: Llei 5/1994 (Faltes) vs Llei 4/1997 (Infraccions) i Evacuació vs Confinament',
+          headers: ['Supòsit real', 'Anàlisi pas a pas', 'Resolució jurídica'],
+          rows: [
+            ['Un bomber desobeeix una ordre en servei i el titular d\'una nau impedeix una inspecció', '1. Bomber: membre del Cos en règim estatutari → Llei 5/1994 (FALTA disciplinària, instruïda sempre per la Direcció General).\n2. Titular de la nau: subjecte extern → Llei 4/1997 (INFRACCIÓ molt greu de protecció civil).', 'Al bomber se li imposa sanció disciplinària (DG / Conseller); al titular de la nau, sanció administrativa de protecció civil (Alcalde, Conseller o Govern).'],
+            ['Fuites químiques: desallotjar la nau adjacent vs protegir el barri proper (Llei 4/1997)', '1. Nau adjacent en risc directe → mesura d\'evacuació.\n2. Barri proper sense exposició directa → mesura de confinament a interiors.', 'L\'evacuació s\'ORDENA (obligat compliment; desobeir-la és infracció de la Llei 4/1997), mentre que el confinament es RECOMANA.']
+          ]
         }
       ]
     },

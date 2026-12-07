@@ -194,6 +194,18 @@ export const tema22ConduccioMecanica = {
             ['Angles Tot Terreny (BUP)', 'Angle d’Atac (frontal) ≈ 13° · Angle de Sortida (posterior) ≈ 12° · Angle Ventral', 'Testigos quadre: Taronja = precaució/revisió; Vermell = aturar immediatament'],
             ['Obligatorietat UE Seguretat', 'ABS = 2004 · Airbags = 2006 · ESP = 2014 · eCall (112) = 2018', 'Mans a "les 9 i les 3" · Prohibit portar taps auditius o descordar cinturó en marxa']
           ]
+        },
+        {
+          type: 'table',
+          title: 'Casos Pràctics i Supòsits Reals en Servei',
+          subtitle: 'Aplicació operativa del manual MAN.EQIP.002 en conducció 4×4 i vehicles pesants',
+          headers: ['Supòsit Real en Servei', 'Maniobra / Sistema Activat', 'Resolució Operativa i Punt Clau'],
+          rows: [
+            ['1. Pista forestal molt enfangada amb pendent ascendent', 'Connexió prèvia de 4×4, bloqueig diferencial central (≤ 40 km/h) i reductora 4L (aturat a 0 km/h)', 'Connectar ABANS d’entrar al fang. Si cal més tracció, bloqueig posterior (≤ 5 km/h) i anterior només en línia recta (impedeix girar). Desbloquejar en ordre invers.'],
+            ['2. Descens llarg d’un port de muntanya amb BUP carregada (3.500 L)', 'Marxa curta + fre motor a l’escapament + retardador (intarder) a la transmissió', 'Reté el vehicle sense sobreescalfar els discos/tambors de roda, evitant l’efecte fading als frens de servei.'],
+            ['3. Aproximació final en servei d’autòlisi o boira densa', 'Autòlisi: apagar sirena i llums en el tram final | Boira: llums curts + antiboira', 'En autòlisi s’evita alterar la persona (excepció 3.2). Amb boira o pluja intensa, prohibida la llum llarga perquè crea paret blanca.']
+          ],
+          footnote: 'Recorda: reductora (4H ↔ 4L) SEMPRE amb el vehicle aturat (0 km/h) i en punt mort.'
         }
       ]
     }

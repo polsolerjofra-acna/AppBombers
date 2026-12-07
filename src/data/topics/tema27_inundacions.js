@@ -200,6 +200,24 @@ export const tema27Inundacions = {
             ['Zonatge Aquàtic (5.4)', 'Zona Calenta = Zona d’Aigua (crítica) + Zona Humida (marges/riberes)', 'A la Zona Humida és obligatori armilla i casc (mai EPI de foc!)'],
             ['Seguretat al Riu (LACES)', 'Regla "Un dins / un fora" · Guaita AIGÜES AMUNT · Seguretat AIGÜES AVALL', 'Evitar l’efecte sifó en reixes, embornals i arbres atravessats']
           ]
+        },
+        {
+          type: 'table',
+          title: 'Casos Pràctics i Supòsits Reals en Servei — Inundacions i Rescat Aquàtic (MAN.SVMN.001)',
+          subtitle: 'Presa de decisions operativa davant crescudes sobtades i esgotaments',
+          headers: ['Supòsit Real en Servei', 'Llindars i Riscos Crítics', 'Actuació Operativa Correcta'],
+          rows: [
+            [
+              '1. Turisme atrapat en riera amb 45 cm d’aigua corrent i xàfec SMC (20/40 mm en 30 min)',
+              'Amb 30–50 cm d’aigua corrent el vehicle ja flota/deriva; llindars SMC (> 20 mm / 30 min baix, > 40 mm / 30 min alt) indiquen risc de crescuda sobtada.',
+              'Prioritzar maniobres indirectes (sense entrar a l’aigua: bossa de rescat / escala). A la Zona Humida/Aigua, armilla i casc obligatoris (MAI jaquetó ni botes de foc!), regla "Un dins / un fora", guaita AIGÜES AMUNT i equip de seguretat AIGÜES AVALL (corda al sistema desembragable).'
+            ],
+            [
+              '2. Esgotament de soterrani negat amb fang i sòlids en suspensió',
+              'Aigua bruta que obtura bombes convencionals; possibles riscos elèctrics i efecte sifó en embornals.',
+              'Tallar subministraments (electricitat/gas) abans d’accedir i utilitzar bomba de llots (no turbobomba d’aigua neta), mantenint distància de seguretat respecte a reixes i desguassos.'
+            ]
+          ]
         }
       ]
     }

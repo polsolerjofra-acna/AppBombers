@@ -142,6 +142,16 @@ export const tema1Constitucio = {
           title: 'Regla 15 – 30 – Congrés',
           trick: 'Alarma = Govern sol, 15 dies. Excepció = Govern + permís Congrés, 30 dies. Setge = Congrés per majoria absoluta.',
           example: 'Si et pregunten quin dret NO se suspèn en estat d\'excepció: l\'art. 17.3 (ser informat dels drets i assistència d\'advocat).'
+        },
+        {
+          type: 'table',
+          title: 'Casos Pràctics i Supòsits Reals',
+          subtitle: 'Aplicació pas a pas dels estats excepcionals (arts. 116 i 55 CE) i Decret Llei vs Reglament',
+          headers: ['Supòsit real', 'Anàlisi pas a pas', 'Resolució jurídica'],
+          rows: [
+            ['Catàstrofe natural greu vs greus aldarulls vs insurrecció armada (art. 116 i 55 CE)', '1. Catàstrofe/pandèmia: no cal suspendre drets → Alarma (Govern, 15 d).\n2. Alteració greu d\'ordre públic: cal suspendre domicili/comunicacions → Excepció (autorització Congrés, 30 d).\n3. Insurrecció armada → Setge (majoria absoluta Congrés).', 'Alarma: sense suspensió de drets. Excepció: suspèn drets art. 55.1 LLEVAT art. 17.3 (assistència lletrada). Setge: suspèn tots els de l\'art. 55.1, inclòs el 17.3.'],
+            ['El Govern aprova d\'urgència una norma amb rang de llei vs una instrucció organitzativa', '1. Si modifica una llei vigent per extraordinària i urgent necessitat → Decret Llei (art. 86 CE / 64 EAC), mai sobre Títol I, institucions bàsiques o dret electoral.\n2. Si desplega una llei o organitza serveis → Reglament (rang infralegal).', 'Decret Llei: convalidació del Congrés en 30 dies (30 d improrrogables al Parlament, art. 64 EAC). Reglament: sotmès a la llei, sense convalidació parlamentària.']
+          ]
         }
       ]
     },

@@ -169,6 +169,16 @@ export const tema4IgualtatAssetjament = {
             ['Horitzontal (o Ambiental)', 'Entre companys/es del mateix rang jeràrquic (sense relació de superioritat), creant un ambient de treball hostil, ofensiu, humiliant o intimidatori.'],
             ['Ascendent', 'D’una o més persones subordinades cap a una persona amb càrrec o comandament superior.']
           ]
+        },
+        {
+          type: 'table',
+          title: 'Casos Pràctics i Supòsits Reals',
+          subtitle: 'Classificació de discriminacions i còmput real dels terminis 5–15–10 dies hàbils del Protocol 2023',
+          headers: ['Supòsit real', 'Anàlisi pas a pas', 'Resolució jurídica'],
+          rows: [
+            ['Exclusió d’una dona vs requisit neutre desproporcionat vs represàlia a un testimoni', '1. Tracte menys favorable directe per raó de sexe → Discriminació directa.\n2. Criteri aparentment neutre que perjudica sobretot dones sense justificació objectiva → Discriminació indirecta.\n3. Perjudici a un company per haver donat suport a la víctima → Discriminació de 2n ordre (o per associació si és per vincle).', 'Totes tres són il·lícites; en procediments civils/laborals/administratius s’aplica la inversió de la càrrega de la prova (qui acusa aporta indicis, qui és denunciat ha de justificar).'],
+            ['Comunicació d’assetjament al parc presentada dilluns dia 1 (Protocol 2023)', '1. Referent / SPRL contacta amb la víctima i valora mesures cautelars: màx. 5 dies hàbils.\n2. Comissió d’Investigació fa entrevistes i emet informe: màx. 15 dies hàbils.\n3. Òrgan competent dicta resolució motivada: màx. 10 dies hàbils.', 'Còmput total: 5 + 15 + 10 dies HÀBILS (excloent dissabtes, diumenges i festius). Mai es computen en dies naturals.']
+          ]
         }
       ]
     },

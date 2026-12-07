@@ -270,6 +270,17 @@ export const tema19Instalacions = {
             ['Pressions Xarxa de Gas', 'APB (>16–45) → APA (>4–16) → MPB (>0,4–4) → MPA (>0,05–0,4) → BP (≤0,05 bar)', 'Pressió d’ús als aparells domèstics en BP ≈ 20 mbar (0,020 bar)'],
             ['Ordre de Claus de Gas', '1. Escomesa (G1/2) → 2. Edifici (G2/3) → 3. Muntant (G2/3) → 4. Usuari (G2) → 5. Comptador → 6. Aparell (G1)', 'Evacuació de fums obligatòria en aparells de potència ≥ 4,7 kW']
           ]
+        },
+        {
+          type: 'table',
+          title: 'Casos Pràctics i Supòsits Reals en Intervenció',
+          subtitle: 'Maniobra de claus de tall en xarxes de gas i escomeses d’aigua (MAN.GRAL.007)',
+          headers: ['Supòsit d’Intervenció', 'Diagnòstic de la Instal·lació', 'Actuació Operativa de Bombers'],
+          rows: [
+            ['Fuita de gas en edifici: canonada en MPB (>0,4–4 bar) vs. instal·lació interior en BP (≤0,05 bar)', 'En MPB hi ha armari de regulació que redueix a BP (~20 mbar). Tancar la clau d’edifici (G2/3) o d’escomesa (G1/2) a l’armari/vorera talla tot l’immoble.', 'Tancar la clau corresponent (gir de 90°, perpendicular a la canonada), no accionar interruptors elèctrics, ventilar i avisar la companyia.'],
+            ['Trencament de canonada interior d’aigua o inundació en habitatge', 'La seqüència a l’armari és: Clau de tall → Filtre Y → Comptador → Aixeta de prova → VÀLVULA DE RETENCIÓ.', 'Tancar la clau d’abonat o general d’edifici (o clau d’escomesa a vorera amb clau de T); si cal buidar muntant, usar la clau de tall i aixeta de buidatge a la base.']
+          ],
+          footnote: 'Recorda: en claus de gas de quart de volta, maneta paral·lela al tub = OBERTA | perpendicular = TANCADA.'
         }
       ]
     }

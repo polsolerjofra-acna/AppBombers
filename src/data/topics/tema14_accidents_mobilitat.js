@@ -261,6 +261,24 @@ export const tema14AccidentsMobilitat = {
             ]
           ],
           footnote: 'Resum complet de l’Apartat 4 de MAN.SVVH.000: Estabilització → Abordatge → Excarceració → Complementàries.'
+        },
+        {
+          type: 'table',
+          title: 'Casos Pràctics i Supòsits Reals en Servei — Rescat Viari (MAN.SVVH.000)',
+          subtitle: 'Seqüència real d’actuació en vehicles electrificats i escenaris complexos',
+          headers: ['Supòsit Real en Servei', 'Riscos Específics i Elements Clau', 'Actuació Operativa Correcta'],
+          rows: [
+            [
+              '1. Excarceració en vehicle híbrid bolcat lateralment (sobre un costat)',
+              'Inestabilitat lateral, víctima suspesa del cinturó, alta tensió (cablejat taronja HV) i airbags actius.',
+              'Consultar full de rescat Euro NCAP; estabilitzar amb puntals telescòpics inclinats + cintes/eslingues + falques; desconnectar bateria 12 V (negatiu primer) i respectar cablejat taronja HV; subjectar la víctima abans de tallar/desabrotxar el cinturó i executar "La Catalana" (tall muntants A/B/C i abatiment del sostre amb protectors de talls vius).'
+            ],
+            [
+              '2. Vehicle B bolcat sobre Vehicle A (amb víctima atrapada dins l’A)',
+              'Risc de lliscament o aixafament del Vehicle B sobre l’A durant les maniobres de tall.',
+              'Estabilitzar SEMPRE PRIMER el Vehicle B (superior) amb puntals, falques i cintes; un cop assegurat, estabilitzar el Vehicle A i acordar amb el SEM el Pla A (controlat, ~20 min) i el Pla B (immediat, ~5 min si empitjora XABCDE).'
+            ]
+          ]
         }
       ]
     }

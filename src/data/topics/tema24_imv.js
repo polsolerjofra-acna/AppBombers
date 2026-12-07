@@ -206,6 +206,34 @@ export const tema24Imv = {
             ['Filiació d’Il·lesos i Morts', 'Grup d’Ordre (Mossos d’Esquadra / Policia Judicial)', 'Els cossos negres no es mouen tret de perill imminent'],
             ['Filiació de Ferits (Verds/Grocs/Vermells)', 'Grup Sanitari (SEM)', 'Control d’assistència i noria d’evacuació cap als hospitals']
           ]
+        },
+        {
+          type: 'table',
+          title: 'Casos Pràctics i Supòsits Reals en Servei — Triatge START en Accident d’Autobús (MAN.SANI.001)',
+          subtitle: 'Classificació ràpida (≤ 1 min) de 4 víctimes concretes segons l’algorisme RPM (30-2-ordre)',
+          headers: ['Víctima (Accident d’Autobús)', 'Valoració START (Camina · RPM 30-2-Ordre)', 'Color Assignat i Actuació Operativa'],
+          rows: [
+            [
+              'Víctima A · Surt de l’autobús caminant pel seu propi peu amb contusions lleus',
+              'Camina? SÍ (pas 1 superat).',
+              'VERD (Prioritat 3 / Demorable): Dirigir a zona de lleus. Si resulta il·lès, el filia el Grup d’Ordre (Mossos); si és ferit lleu, el SEM.'
+            ],
+            [
+              'Víctima B · Fractura oberta de fèmur, no pot caminar, FR 22 rpm, pols radial present i respon ordres',
+              'Camina? NO · Respira? SÍ (≤ 30 rpm) · Pols radial? SÍ · Obeeix ordres simples? SÍ.',
+              'GROC (Prioritat 2 / Urgent): Malgrat l’aparatosa fractura, constants estables. Evacuació diferida després dels vermells; filiació pel SEM.'
+            ],
+            [
+              'Víctima C · Inconscient o agitada, FR 36 rpm (> 30) o sense pols radial (o hemorràgia arterial activa)',
+              'Camina? NO · Respira? > 30 rpm (o sense pols radial / no obeeix ordres simples).',
+              'VERMELL (Prioritat 1 / Immediat): Aplicar maniobra salvadora (torniquet si hemorràgia greu o Guedel/PLS si via aèria) i evacuació immediata a Àrea Sanitària (2n triatge META).'
+            ],
+            [
+              'Víctima D · Inconscient en apnea que NO reprèn la respiració després d’obrir-li la via aèria',
+              'Camina? NO · Respira? NO (ni després de maniobra front-mentó / Guedel).',
+              'NEGRE (Prioritat 0 / Mort): NO s’inicia RCP en el triatge START d’un IMV. No es mou el cos tret de perill imminent; el filia el Grup d’Ordre.'
+            ]
+          ]
         }
       ]
     }

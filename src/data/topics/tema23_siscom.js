@@ -198,6 +198,18 @@ export const tema23Siscom = {
             ['3. Grup → 4. Sector', 'Grup = diversos equips en una maniobra · Sector = divisió geogràfica/funcional', 'El Sector és jeràrquicament superior al Grup'],
             ['5. Zona → 6. Àrea → 7. CI', 'Zona = agrupa diversos sectors · Àrea = Operacions/Suport · CI = Comandament', 'En incidents simples (SISCOM 1) el CI assumeix totes les àrees']
           ]
+        },
+        {
+          type: 'table',
+          title: 'Casos Pràctics i Supòsits Reals en Servei',
+          subtitle: 'Aplicació operativa del manual MAN.COMD.001 en emergències complexes',
+          headers: ['Supòsit Real en Servei', 'Estructura SISCOM Aplicada', 'Resolució Operativa i Punt Clau'],
+          rows: [
+            ['1. Incendi industrial multisector amb escalat de comandament', 'Relleu de Comandament Únic (Cap de sortida → Sotscap / Cap territorial) + PMA/CCA + Sectors + PAI', 'Creixement bottom-up: el primer comandament assumeix el CI, fa el traspàs formal (INT.COMD.000), s’estableix el PMA/CCA, es divideix per Sectors i es redacta el PAI (MAN.COMD.003).'],
+            ['2. Cap de Sector amb 7 equips directes assignats simultàniament', 'Compliment del Tram de Control òptim (3 a 5 línies directes)', 'Superar 5 línies satura la supervisió i les comunicacions. Es resol subdividint en Grups (amb Caps de Grup) o creant un nou Sector i mantenint la regla +1 / -1.'],
+            ['3. Accident ferroviari amb Bombers, SEM i Mossos al CCA', 'Comandament Integrat (vs. Comandament Unificat)', 'Totes les agències coordinen al CCA sota la direcció operativa de l’agència competent. El Comandament Unificat es reserva per a emergències en territoris/jurisdiccions limítrofs.']
+          ],
+          footnote: 'Recorda: el Sector (nivell 4) és jeràrquicament superior al Grup (nivell 3).'
         }
       ]
     }

@@ -430,6 +430,17 @@ export const tema16Hidraulica = {
             ['Manegots d’aspiració', 'Ø 110 mm (camió) i Ø 80 mm (motobomba)', 'Rígids amb espiral i raccords STORZ (2 ganxos)'],
             ['Llances i Monitors', 'Llança = 6 bar | Monitor si Q > 500 L/min', 'Angle d’abast màxim real del monitor = 30° a 35°']
           ]
+        },
+        {
+          type: 'table',
+          title: 'Casos Pràctics i Supòsits Reals en Intervenció',
+          subtitle: 'Càlcul de pressió en bomba (PB) i prevenció de cavitació en aspiració (MAN.GRAL.009)',
+          headers: ['Supòsit d’Intervenció', 'Càlcul Hidràulic Aplicat', 'Decisió Operativa de Bombers'],
+          rows: [
+            ['Impulsió a un 5è pis (+15 m) amb 2 línies de Ø 45 mm en paral·lel (100 m cadascuna)', 'P_L = 6 bar | ΔP_g = +15/10 = +1,5 bar. En paral·lel el cabal per línia es divideix per 2 i ΔP_f es divideix per 4 respecte a una sola línia amb el cabal total (ex. si ΔP_f = 1 bar/línia ⇒ P_B = 6 + 1,5 + 1 = 8,5 bar).', 'Desdoblar en 2 línies en paral·lel redueix 4 vegades les pèrdues de càrrega totals i permet treballar a menor P_B.'],
+            ['Aspiració d’un riu amb desnivell de 6,5 m i filtre mig obstruït', 'L’alçada pràctica màxima d’aspiració és 7–8 m; si hi ha pèrdues al filtre, P_abs al rodet baixa fins a P_vapor (0,0316 bar a 25 °C) i apareix CAVITACIÓ.', 'Netejar carxofa, reduir rpm de la bomba, escurçar/segellar manegots de Ø 110 mm i apropar el vehicle per baixar el desnivell.']
+          ],
+          footnote: 'Si la bomba vibra, fa soroll de grava i cau el manòmetre d’impulsió en aspiració, està cavitant: baixa rpm immediatament.'
         }
       ]
     }

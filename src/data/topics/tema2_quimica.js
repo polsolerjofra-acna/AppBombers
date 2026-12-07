@@ -448,6 +448,17 @@ export const tema2Quimica = {
             ['14. Densitat i Viscositat', 'ρ = m / V', 'ρ_aigua = 1.000 kg/m³ | μ_aigua(20°C) = 1 cp', 'Conductivitat tèrmica aigua = 20 × conductivitat aire']
           ],
           footnote: 'Domina aquestes 14 files del Formulari de Química i tindràs el 100% dels problemes del Tema 10 assegurats.'
+        },
+        {
+          type: 'table',
+          title: 'Casos Pràctics i Supòsits Reals en Intervenció',
+          subtitle: 'Aplicació de densitat relativa de gasos i llei dels gasos reals en ERA (MAN.GRAL.004)',
+          headers: ['Supòsit d’Intervenció', 'Anàlisi Química / Càlcul', 'Decisió Operativa de Bombers'],
+          rows: [
+            ['Fuita d’amoníac (NH₃, M = 17 g/mol) vs. fuita de propà (C₃H₈, M = 44 g/mol)', 'Regla del 29 (M_aire ≈ 29): NH₃ (17 < 29, d = 0,59) PUJA i s’acumula al sostre; C₃H₈ (44 > 29, d = 1,52) BAIXA.', 'Amoníac: ventilar parts altes i vigilar pisos superiors. Propà: tallar ignició a rasant, revisar soterranis i clavegueram.'],
+            ['Càlcul d’aire disponible en ampolla ERA de 6 L a 300 bar (20 °C)', 'Boyle ideal: 6 × 300 = 1.800 L. Però a 300 bar el factor de compressibilitat és Z ≈ 1,10 (repulsió molecular): 1.800 / 1,10 ≈ 1.636 L reals.', 'Considerar ~1.636 L útils (no 1.800 L) en planificació d’autonomia i consum (ex. ~40–50 L/min en treball intens).']
+          ],
+          footnote: 'Regla del 29: tot gas amb massa molar M < 29 g/mol puja; si M > 29 g/mol s’acumula arran de terra.'
         }
       ]
     }

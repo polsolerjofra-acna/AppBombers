@@ -264,6 +264,18 @@ export const tema6EpiEra = {
             ['Vestits Químics Tipus 1 a 6', '1=Gas estanc | 2=Gas no estanc | 3=Raig líquid | 4=Esprai | 5=Pols | 6=Esquitxada', 'Tipus 1a = ERA dins del vestit | Tipus 1b = ERA fora del vestit']
           ],
           footnote: 'Pàgina 2 de 2 del Resum Executiu del Tema 20 (MAN.SEGU.000).'
+        },
+        {
+          type: 'table',
+          title: 'Casos Pràctics i Supòsits Reals en Servei',
+          subtitle: 'Aplicació operativa del manual MAN.SEGU.000 en gestió d’ERA i protecció personal',
+          headers: ['Supòsit Real en Servei', 'Protocol / Norma Aplicada', 'Resolució Operativa i Punt Clau'],
+          rows: [
+            ['1. Alarma de xiulet a 55 bar dins d’un pis sense visibilitat', 'Gestió d’aire (reserva del 25%) i retirada immediata en binomi mantenint contacte', 'El xiulet EN 137 sona a 55 ± 5 bar (≥ 90 dB). El binomi NO se separa mai, avisa per ràdio, segueix la línia d’aigua o guia cap a la Ruta Freda i surt conjuntament abans d’esgotar l’aire.'],
+            ['2. Bomber immobile en edifici col·lapsat o ple de fum', 'Dispositiu Home Mort (PASS): 30 s prealarma + 10 s alarma total (40 s)', 'L’alarma acústica i lluminosa guia l’equip de rescat SOS. En el càlcul d’autonomia operativa s’aplica sempre el 75% útil: (0,75 × V × P) / Consum.'],
+            ['3. Retorn al parc després d’un incendi estructural amb sutge', 'Protocol de gestió de contaminants: descontaminació en escena + nivell «A parc»', 'Raspallar en sec i embossar EPI abans de pujar al camió; al parc, dutxa immediata dins la primera hora i neteja de casc, botes i espatllera a la zona bruta.']
+          ],
+          footnote: 'Recorda: mai treballar sol amb ERA i respectar sempre el marge de reserva del 25%.'
         }
       ]
     }

@@ -225,6 +225,29 @@ export const tema12RiscosNrbq = {
           trick:
             "1) FONT-FLUX-DIANA vs. DIANA-FLUX-FONT: Anàlisi = Font → Flux → Diana; Intervenció operativa = 1r Diana → 2n Flux → 3r Font.\n2) UBICACIÓ DE L'ABD: Muntada ABANS d'entrar i situada DINS la Zona Calenta (al límit amb la Temperada).\n3) IRRADIACIÓ vs. CONTAMINACIÓ: Irradiació cessa en allunyar-se (Distància, Temps, Blindatge); Contaminació requereix vestit + ERA + descontaminació.\n4) ABSORCIÓ vs. ADSORCIÓ: Absorció = entra dins la massa (sepiolita); Adsorció = s'adhereix a la superfície (carbó actiu).",
           example: 'Si un pacient ha estat només IRRADIAT per una font Gamma segellada (sense pols ni contacte físic), NO emet radiació ni contamina els bombers o l’ambulància!'
+        },
+        {
+          type: 'table',
+          title: 'Casos Pràctics i Supòsits Reals en Servei — Riscos NRBQ (MAN.RRTT.000)',
+          subtitle: 'Aplicació operativa de zonificació, codis ADR i protecció en sinistres reals',
+          headers: ['Supòsit Real en Servei', 'Identificació i Risc Principal', 'Actuació Operativa Correcta'],
+          rows: [
+            [
+              '1. Cisterna bolcada amb placa taronja 33/1203 (Gasolina)',
+              'Kemler 33 (líquid molt inflamable) / ONU 1203 (gasolina). Cisterna el·líptica (1 atm); vapors més pesants que l’aire i vessament.',
+              'Emplaçar a sobrevent i part alta del pendent; zonificar (Calenta, Tèbia i Freda) tenint en compte la direcció del vent; muntar l’ABD DINS la Zona Calenta (al límit) ABANS que entri el binomi; 1r Diana → 2n Flux → 3r Font, cobrint el toll amb escuma i descontaminant a la sortida.'
+            ],
+            [
+              '2. Fuita química industrial (PLASEQCAT) amb núvol tòxic (ex. NH₃)',
+              'Núvol tòxic que es desplaça a sotavent afectant població propera (Diana) i risc d’inhalació/cremada química.',
+              'Prioritzar confinament de població (1r Diana), abatre el núvol amb cortina d’aigua (2n Flux), entrar amb vestit Tipus 1 hermètic a gasos (EN 943-1/2) + ERA, ABD operativa amb hipoclorit sòdic al 0,5% si escau i taponament només si pressió < 1,5 bar.'
+            ],
+            [
+              '3. Exposició a font radioactiva encapsulada (RADCAT)',
+              'Irradiació externa sense pèrdua d’estanqueïtat (no hi ha pols ni líquid radioactiu alliberat).',
+              'Aplicar Distància, Temps i Blindatge. Diferenciar irradiació (cessa en allunyar-se; el ferit NO contamina) de contaminació (requeriria vestit estanc + ERA + descontaminació prèvia).'
+            ]
+          ]
         }
       ]
     }

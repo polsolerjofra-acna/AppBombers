@@ -283,6 +283,18 @@ export const tema9IncendisEstructurals = {
           trick:
             "1) FAÇANES A-B-C-D: Sentit horari mirant la façana principal A (B = esquerra, C = posterior, D = dreta).\n2) RUTA FREDA: Bifurcació i reserva de mànega sempre 1 planta per sota del foc.\n3) RECERCA: 1r Baixa (6–10 m) → 2n Mitja (>10 m) → 3r Mínima (<6 m) → 4t Alta.\n4) VPP vs TRANSICIONAL: En VPP obrir sortida ABANS d'engegar; en transicional raig sòlid fix al sostre des de fora.\n5) CODI VERMELL vs SOS: Codi Vermell = retirada col·lectiva; SOS = rescat individual de binomi.",
           example: 'Si l’incendi és a la Planta 4 (PL+4), la bifurcació es col·loca al replà de la Planta 3 (PL+3, Ruta Freda).'
+        },
+        {
+          type: 'table',
+          title: 'Casos Pràctics i Supòsits Reals en Servei',
+          subtitle: 'Aplicació operativa del manual MAN.INES.000 en incendis d’interior',
+          headers: ['Supòsit Real en Servei', 'Tàctica / Control Aplicat', 'Resolució Operativa i Punt Clau'],
+          rows: [
+            ['1. Incendi en habitatge amb doble façana (A i C)', 'Control del Flow Path (camí de flux) i Ventilació per Pressió Positiva (VPP)', 'Cal obrir la sortida de fums (façana oposada) ABANS d’engegar el ventilador VPP i controlar portes interiors amb falques per evitar empènyer gasos calents cap a l’escala o els equips.'],
+            ['2. Foc desenvolupat a PL+3 amb flames per finestra (façana A)', 'Bifurcació a Ruta Freda (PL+2) + Atac transicional exterior + 4 fases d’entrada segura', 'Raig sòlid fix al sostre des de l’exterior (10–20 s, sense cercles) per abatre temperatura abans que el binomi entri des de PL+2 refredant gasos (O/Z/8).'],
+            ['3. Nau tancada amb fum gris-negre dens a alta pressió sense flama', 'Lectura del fum (Volum, Velocitat, Densitat, Color) → risc d’ILV / Backdraft', 'No obrir portes de bat a bat sense línia carregada ni control de porta; evitar l’entrada sobtada d’aire que podria desencadenar un Backdraft.']
+          ],
+          footnote: 'Recorda: en presència possible de víctimes, NO aplicar atac indirecte massiu per evitar generar vapor escaldant.'
         }
       ]
     }

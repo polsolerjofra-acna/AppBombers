@@ -173,6 +173,29 @@ export const tema11IncendisVaris = {
           trick:
             "• GLP (8–10 bar, vàlvula molla): SÍ aigua al dipòsit per baixar pressió (NO apagar la flama).\n• GNC (200 bar, fusible TPRD ~110 °C): PROHIBIT aigua als cilindres (refredar el TPRD impedeix la despressurització i fa rebentar el tanc).\n• GNL (-162 °C criogènic): DESACONSELLAT aigua al tanc o toll (aporta calor i provoca vaporització/RPT).\n• EV (Li-ion): Molta aigua a la bateria + monitoritzar amb càmera tèrmica mínim 1 HORA.",
           example: 'Si en un examen llegeixes "cilindres a 200 bar amb vàlvula fusible tèrmic (GNC)", marca sempre: PROHIBIT aplicar aigua sobre els cilindres!'
+        },
+        {
+          type: 'table',
+          title: 'Casos Pràctics i Supòsits Reals en Servei — Incendis Varis (MAN.INXX.000 V.2)',
+          subtitle: 'Aplicació operativa del protocol en intervencions reals habituals',
+          headers: ['Supòsit Real en Servei', 'Risc Crític / Particularitat', 'Actuació Operativa Correcta'],
+          rows: [
+            [
+              '1. Incendi de vehicle elèctric (EV) en aparcament subterrani',
+              'Embalament tèrmic (thermal runaway) de bateria Li-ion (400–800 V, cablejat taronja), fum tòxic confinat i risc de reignició.',
+              'Zonatge ≥ 25 m, EPI complet + ERA, ventilació del pàrquing, refrigeració directa i continuada de la bateria amb abundant aigua, extracció a l’exterior si és viable i vigilància mínima d’1 HORA amb càmera tèrmica.'
+            ],
+            [
+              '2. Incendi en coberta amb plaques fotovoltaiques',
+              'Part de corrent contínua (DC) sempre activa mentre hi hagi llum; risc d’arc elèctric i col·lapse de coberta.',
+              'Tallar corrent alterna (AC) a l’inversor/quadre (sabent que les plaques segueixen en tensió), no trepitjar panells, atacar amb aigua polvoritzada a distància de seguretat i revisar punts calents amb càmera tèrmica.'
+            ],
+            [
+              '3. Incendi en contenidor de vidre (verd) vs. contenidor soterrat',
+              'Verd: esclat d’esquirles per xoc tèrmic. Soterrat: foc confinat en fossat amb risc biològic (V.2).',
+              'Al contenidor verd, mantenir distància i protecció facial en aplicar aigua. Al soterrat, NO baixar mai al fossat: extingir des de fora per inundació o amb escuma de mitjana/alta expansió.'
+            ]
+          ]
         }
       ]
     }

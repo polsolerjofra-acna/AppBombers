@@ -185,6 +185,16 @@ export const tema7GuardiaOrganigrama = {
           title: 'Mapa Funcional: Departament d\'Interior (7+3) i Funcions de les 5 Subdireccions de la DGPEIS',
           diagramType: 't7_interior_funcions_esquema',
           caption: 'Visió jeràrquica i funcional de què fa cada Subdirecció General segons el text consolidat (Decret 12/2023 + Decret 16/2026).'
+        },
+        {
+          type: 'table',
+          title: 'Casos Pràctics i Supòsits Reals',
+          subtitle: 'Activació per nivells al sinistre (Decret 276/2016): SCT, habilitacions, disponibilitat i PAGI',
+          headers: ['Supòsit real', 'Anàlisi pas a pas', 'Resolució jurídica'],
+          rows: [
+            ['Trucada d’incendi d’habitatge (Nivell 1): qui fixa el nivell i qui comanda al lloc?', '1. La Sala de Control Territorial (SCT) determina el nivell de comandament inicial (art. 22).\n2. En Nivell 1 actua el Cap de sortida (sergent, caporal o bomber de 1a al mateix nivell).', 'La SCT fixa el Nivell 1; el Cap de sortida assumeix el comandament al lloc SENSE necessitat d’habilitació prèvia (art. 7).'],
+            ['L’incendi escala a industrial multi-parc: intervenció del Sotscap i del Cap Territorial', '1. S’activa el Sotscap territorial (sotsinspector/oficial/sergent amb habilitació): NOMÉS fa guàrdia en disponibilitat immediata.\n2. Si escala a Nivell 4, s’activa el Cap territorial (inspector/sotsinspector amb habilitació).', 'El Sotscap territorial surt des del parc/centre (disponibilitat immediata); el Cap territorial assumeix la direcció amb PAGI assignat i realitzant brífings (només ell i el Cap operatiu en tenen).']
+          ]
         }
       ]
     },

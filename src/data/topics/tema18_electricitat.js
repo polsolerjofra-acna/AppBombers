@@ -376,6 +376,18 @@ export const tema18Electricitat = {
             ['Bateries (Hilti / PHEV / BEV)', 'Hilti 22V×5,2Ah ≈ 115 Wh | PHEV 10–20 kWh | BEV 40–90 kWh', 'Els vehicles elèctrics treballen amb bateries DC d’alta tensió'],
             ['Fibril·lació i Tensions Segures', '30 mA (AC) | Sec: 50V AC / 120V DC | Humit: 25V AC / 60V DC', 'En ambient humit o amb aigua les tensions segures cauen a la meitat']
           ]
+        },
+        {
+          type: 'table',
+          title: 'Casos Pràctics i Supòsits Reals en Intervenció',
+          subtitle: 'Aplicació de circuits sèrie/paral·lel, efecte Joule i riscos en alta tensió (MAN.GRAL.005)',
+          headers: ['Supòsit d’Intervenció', 'Anàlisi Elèctrica', 'Decisió Operativa de Bombers'],
+          rows: [
+            ['Intervenció amb EPIs dielèctrics (guants + botes + banqueta aïllant)', 'Els EPIs s’afegeixen en SÈRIE amb el cos humà: R_tot = R_cos + R_guants + R_botes ⇒ I = V / R_tot cau sota llindar de risc.', 'Mantenir sempre els EPIs secs i íntegres; una perforació o humitat anul·la la resistència en sèrie.'],
+            ['Sobrecàrrega en lladre múltiple (estufes endollades) que crema el cable', 'Els endolls estan en PARAL·LEL (mateixa V = 230 V): cada aparell suma intensitat I_tot = I₁ + I₂ + ... ⇒ Q = I²·R·t es dispara.', 'Desconnectar magnetotèrmic/diferencial del quadre abans d’extingir amb CO₂ o pols seca.'],
+            ['Cable de 25 kV caigut a terra en via pública', 'El corrent es dissipa radialment creant cercles equipotencials: hi ha TENSIÓ DE PAS entre els dos peus en caminar.', 'Mantenir zona d’exclusió, NO acostar-se ni córrer; sortir amb passes molt curtes o peus junts a salts fins que la companyia talli i posi a terra.']
+          ],
+          footnote: 'En alta tensió (>1 kV), la seguretat passa per la distància i l’espera del tall efectiu per la companyia distribuïdora.'
         }
       ]
     }
