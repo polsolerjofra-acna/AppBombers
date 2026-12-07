@@ -259,6 +259,12 @@ export const tema18Electricitat = {
           ]
         },
         {
+          type: 'diagram',
+          diagramType: 't11_transformador_animat',
+          title: 'Esquema Animat: Transformador Elevador (N₁ < N₂) vs. Reductor (N₁ > N₂)',
+          caption: 'Passar de menys a més voltes multiplica el Voltatge (V) i divideix la Intensitat (I) mantenint la potència P = V·I constant. Només funciona amb flux magnètic variable (AC)!'
+        },
+        {
           type: 'table',
           title: 'Resum de Màquines i Convertidors Electromagnètics (MAN.GRAL.005 Cap. 7.5 i 8)',
           subtitle: 'Transformació d’energia i principi físic',

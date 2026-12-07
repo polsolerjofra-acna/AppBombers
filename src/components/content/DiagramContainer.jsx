@@ -2065,6 +2065,104 @@ export default function DiagramContainer({ title, caption, diagramType, customSv
             <text x="521" y="282" textAnchor="middle" fontSize="9.5" fill="#94a3b8">Endolls a un lladre = més branques → baixa R_eq → crema el cable!</text>
           </svg>
         );
+      case 't11_transformador_animat':
+        return (
+          <svg viewBox="0 0 700 330" className="w-full h-auto font-sans" role="img" aria-label="Esquema animat del transformador elevador i reductor: relació entre voltes, voltatge i intensitat">
+            <rect width="700" height="330" rx="14" fill="#0f172a" />
+            <text x="20" y="25" fontSize="12.5" fontWeight="800" fill="#f8fafc">TRANSFORMADOR (AC): QUÈ PASSA AMB LES VOLTES DEL DEBANAT (N₁ vs N₂)?</text>
+
+            {/* ESQUERRA: TRANSFORMADOR ELEVADOR (N1 < N2) */}
+            <rect x="16" y="38" width="326" height="232" rx="10" fill="#1e293b" stroke="#34d399" strokeWidth="1.5" />
+            <text x="179" y="57" textAnchor="middle" fontSize="11.5" fontWeight="800" fill="#34d399">1. ELEVADOR (de menys a més voltes: N₁ &lt; N₂)</text>
+            <text x="179" y="72" textAnchor="middle" fontSize="9.5" fontWeight="700" fill="#cbd5e1">×4 voltes al secundari → Voltatge ×4 · Intensitat ÷4</text>
+
+            {/* Nucli de ferro Elevador */}
+            <path d="M 118 92 L 240 92 L 240 202 L 118 202 Z M 142 114 L 142 180 L 216 180 L 216 114 Z" fill="#475569" fillRule="evenodd" stroke="#94a3b8" strokeWidth="1.5" />
+            {/* Flux magnètic variable animat (AC) */}
+            <rect x="130" y="103" width="98" height="88" rx="6" fill="none" stroke="#38bdf8" strokeWidth="2.5" strokeDasharray="8 6">
+              <animate attributeName="stroke-dashoffset" values="0;-28;0;28;0" dur="2.2s" repeatCount="indefinite" />
+            </rect>
+            <text x="179" y="150" textAnchor="middle" fontSize="9" fontWeight="800" fill="#7dd3fc">Φ variable</text>
+            <text x="179" y="162" textAnchor="middle" fontSize="8.5" fontWeight="700" fill="#bae6fd">(només AC)</text>
+
+            {/* Bobina Primària N1 = 3 voltes (esquerra, cable gruixut) */}
+            <line x1="70" y1="115" x2="118" y2="115" stroke="#fbbf24" strokeWidth="3" />
+            <line x1="70" y1="179" x2="118" y2="179" stroke="#fbbf24" strokeWidth="3" />
+            {[122, 146, 170].map((y) => (
+              <rect key={`e1-${y}`} x="112" y={y - 5} width="34" height="10" rx="5" fill="#f59e0b" stroke="#fef3c7" strokeWidth="1" />
+            ))}
+            <text x="64" y="128" textAnchor="middle" fontSize="10" fontWeight="800" fill="#fbbf24">N₁ = 3</text>
+            <text x="64" y="143" textAnchor="middle" fontSize="9.5" fontWeight="700" fill="#f8fafc">V₁ = 230 V</text>
+            <text x="64" y="158" textAnchor="middle" fontSize="9.5" fontWeight="800" fill="#fde047">I₁ = 12 A</text>
+            <text x="64" y="172" textAnchor="middle" fontSize="8" fill="#cbd5e1">(cable gruixut)</text>
+
+            {/* Bobina Secundària N2 = 12 voltes (dreta, moltes voltes!) */}
+            <line x1="240" y1="106" x2="288" y2="106" stroke="#34d399" strokeWidth="2" />
+            <line x1="240" y1="188" x2="288" y2="188" stroke="#34d399" strokeWidth="2" />
+            {[104, 111, 118, 125, 132, 139, 146, 153, 160, 167, 174, 181].map((y) => (
+              <rect key={`e2-${y}`} x="212" y={y} width="34" height="5" rx="2.5" fill="#10b981" stroke="#a7f3d0" strokeWidth="0.6" />
+            ))}
+            <text x="294" y="124" textAnchor="middle" fontSize="10" fontWeight="800" fill="#34d399">N₂ = 12</text>
+            <text x="294" y="139" textAnchor="middle" fontSize="9.5" fontWeight="800" fill="#6ee7b7">V₂ = 920 V</text>
+            <text x="294" y="154" textAnchor="middle" fontSize="9.5" fontWeight="700" fill="#e2e8f0">I₂ = 3 A</text>
+            <text x="294" y="168" textAnchor="middle" fontSize="8" fill="#cbd5e1">(+V, menys I)</text>
+
+            {/* Resum Elevador */}
+            <rect x="28" y="216" width="302" height="44" rx="7" fill="#0f172a" />
+            <text x="179" y="234" textAnchor="middle" fontSize="9.5" fontWeight="800" fill="#34d399">P₁ = 230 V × 12 A = 2.760 W  =  P₂ = 920 V × 3 A</text>
+            <text x="179" y="249" textAnchor="middle" fontSize="9" fill="#94a3b8">Ús: sortir de la central en Alta Tensió per reduir pèrdues (I²·R).</text>
+
+            {/* DRETA: TRANSFORMADOR REDUCTOR (N1 > N2) */}
+            <rect x="358" y="38" width="326" height="232" rx="10" fill="#1e293b" stroke="#fb923c" strokeWidth="1.5" />
+            <text x="521" y="57" textAnchor="middle" fontSize="11.5" fontWeight="800" fill="#fb923c">2. REDUCTOR (de més a menys voltes: N₁ &gt; N₂)</text>
+            <text x="521" y="72" textAnchor="middle" fontSize="9.5" fontWeight="700" fill="#cbd5e1">÷4 voltes al secundari → Voltatge ÷4 · Intensitat ×4</text>
+
+            {/* Nucli de ferro Reductor */}
+            <path d="M 460 92 L 582 92 L 582 202 L 460 202 Z M 484 114 L 484 180 L 558 180 L 558 114 Z" fill="#475569" fillRule="evenodd" stroke="#94a3b8" strokeWidth="1.5" />
+            {/* Flux magnètic variable animat (AC) */}
+            <rect x="472" y="103" width="98" height="88" rx="6" fill="none" stroke="#38bdf8" strokeWidth="2.5" strokeDasharray="8 6">
+              <animate attributeName="stroke-dashoffset" values="0;-28;0;28;0" dur="2.2s" repeatCount="indefinite" />
+            </rect>
+            <text x="521" y="150" textAnchor="middle" fontSize="9" fontWeight="800" fill="#7dd3fc">Φ variable</text>
+            <text x="521" y="162" textAnchor="middle" fontSize="8.5" fontWeight="700" fill="#bae6fd">(només AC)</text>
+
+            {/* Bobina Primària N1 = 12 voltes (esquerra) */}
+            <line x1="412" y1="106" x2="460" y2="106" stroke="#38bdf8" strokeWidth="2" />
+            <line x1="412" y1="188" x2="460" y2="188" stroke="#38bdf8" strokeWidth="2" />
+            {[104, 111, 118, 125, 132, 139, 146, 153, 160, 167, 174, 181].map((y) => (
+              <rect key={`r1-${y}`} x="454" y={y} width="34" height="5" rx="2.5" fill="#0284c7" stroke="#bae6fd" strokeWidth="0.6" />
+            ))}
+            <text x="406" y="124" textAnchor="middle" fontSize="10" fontWeight="800" fill="#38bdf8">N₁ = 12</text>
+            <text x="406" y="139" textAnchor="middle" fontSize="9.5" fontWeight="700" fill="#f8fafc">V₁ = 920 V</text>
+            <text x="406" y="154" textAnchor="middle" fontSize="9.5" fontWeight="700" fill="#cbd5e1">I₁ = 3 A</text>
+            <text x="406" y="168" textAnchor="middle" fontSize="8" fill="#94a3b8">(primari AT/MT)</text>
+
+            {/* Bobina Secundària N2 = 3 voltes (dreta, cable gruixut!) */}
+            <line x1="582" y1="115" x2="630" y2="115" stroke="#fb923c" strokeWidth="3" />
+            <line x1="582" y1="179" x2="630" y2="179" stroke="#fb923c" strokeWidth="3" />
+            {[122, 146, 170].map((y) => (
+              <rect key={`r2-${y}`} x="554" y={y - 5} width="34" height="10" rx="5" fill="#ea580c" stroke="#fed7aa" strokeWidth="1" />
+            ))}
+            <text x="636" y="128" textAnchor="middle" fontSize="10" fontWeight="800" fill="#fb923c">N₂ = 3</text>
+            <text x="636" y="143" textAnchor="middle" fontSize="9.5" fontWeight="800" fill="#fdba74">V₂ = 230 V</text>
+            <text x="636" y="158" textAnchor="middle" fontSize="9.5" fontWeight="800" fill="#fde047">I₂ = 12 A</text>
+            <text x="636" y="172" textAnchor="middle" fontSize="8" fill="#cbd5e1">(-V, més I!)</text>
+
+            {/* Resum Reductor */}
+            <rect x="370" y="216" width="302" height="44" rx="7" fill="#0f172a" />
+            <text x="521" y="234" textAnchor="middle" fontSize="9.5" fontWeight="800" fill="#fb923c">P₁ = 920 V × 3 A = 2.760 W  =  P₂ = 230 V × 12 A</text>
+            <text x="521" y="249" textAnchor="middle" fontSize="9" fill="#94a3b8">Ús: centre de transformació del barri (MT → 230/400 V BT).</text>
+
+            {/* BARRA INFERIOR FÓRMULA CLAU */}
+            <rect x="16" y="280" width="668" height="38" rx="8" fill="#1e293b" stroke="#64748b" strokeWidth="1" />
+            <text x="350" y="297" textAnchor="middle" fontSize="10.5" fontWeight="800" fill="#f8fafc">
+              FÒRMULA D&apos;OR:  V₁ / V₂ = N₁ / N₂ = I₂ / I₁    ·    Més voltes (N) = + Voltatge (V) i − Intensitat (I)
+            </text>
+            <text x="350" y="311" textAnchor="middle" fontSize="9" fill="#38bdf8">
+              Si connectes DC (pila/bateria), Φ no varia → no indueix tensió al secundari i la bobina primària es crema!
+            </text>
+          </svg>
+        );
       case 't13_manegues_serie_paralel_animat':
         return (
           <svg viewBox="0 0 680 230" className="w-full h-auto font-sans" role="img" aria-label="Mànegues en sèrie vs paral·lel animat">
