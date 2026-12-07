@@ -343,8 +343,8 @@ export default function KeyPointsView({
           className="max-w-4xl mx-auto border border-black bg-white text-black p-8 sm:p-14 shadow-md space-y-6 print:border-0 print:shadow-none print:p-0 print:max-w-none print:m-0"
         >
           {/* Caixa de títol superior */}
-          <div className="border border-black px-4 py-3">
-            <h2 className="text-[15px] sm:text-[17px] font-bold text-black leading-snug">
+          <div className="border-2 border-blue-900 bg-blue-900 text-white px-4 py-3 rounded-sm print:bg-blue-900 print:text-white">
+            <h2 className="text-[15px] sm:text-[17px] font-bold leading-snug">
               {docData.headerBox}
             </h2>
           </div>
@@ -403,16 +403,16 @@ export default function KeyPointsView({
 
           {/* Taules comparatives */}
           {docData.tables.map((tbl, tIdx) => (
-            <div key={tIdx} className="space-y-2 pt-2">
-              <h4 className="text-[13px] font-bold text-black">{tbl.title}</h4>
+            <div key={tIdx} className="space-y-2 pt-2 print:break-inside-avoid">
+              <h4 className="text-[13px] font-bold text-blue-950 border-b border-blue-200 pb-1">{tbl.title}</h4>
               <div className="overflow-x-auto">
-                <table className="w-full border-collapse border border-black text-[12px]">
+                <table className="w-full border-collapse border border-slate-400 text-[12px]">
                   <thead>
-                    <tr className="bg-white">
+                    <tr className="bg-blue-900 text-white">
                       {tbl.headers.map((h, hIdx) => (
                         <th
                           key={hIdx}
-                          className="border border-black px-3 py-2 text-left font-bold text-black"
+                          className="border border-blue-800 px-3 py-2 text-left font-bold text-white"
                         >
                           {h}
                         </th>
@@ -421,12 +421,12 @@ export default function KeyPointsView({
                   </thead>
                   <tbody>
                     {tbl.rows.map((row, rIdx) => (
-                      <tr key={rIdx}>
+                      <tr key={rIdx} className="even:bg-slate-50">
                         {row.map((cell, cIdx) => (
                           <td
                             key={cIdx}
-                            className={`border border-black px-3 py-2 text-black align-top ${
-                              cIdx === 0 ? 'font-bold' : ''
+                            className={`border border-slate-300 px-3 py-2 text-black align-top ${
+                              cIdx === 0 ? 'font-bold bg-slate-100/70' : ''
                             }`}
                           >
                             {cell}
@@ -442,8 +442,8 @@ export default function KeyPointsView({
 
           {/* Quadres destacats */}
           {docData.callouts.map((box, cIdx) => (
-            <div key={cIdx} className="border border-black px-5 py-4 space-y-2 bg-white">
-              <h4 className="text-[13.5px] font-bold text-black">{box.title}</h4>
+            <div key={cIdx} className="border border-amber-400 border-l-4 border-l-amber-600 px-5 py-4 space-y-2 bg-amber-50/40 print:break-inside-avoid">
+              <h4 className="text-[13.5px] font-bold text-amber-950">{box.title}</h4>
               <ul className="space-y-1.5 pl-4">
                 {box.lines.map((ln, lIdx) => {
                   const parts = splitBoldPrefix(ln);

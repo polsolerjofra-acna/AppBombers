@@ -83,6 +83,18 @@ export const tema6LleiBombersPc = {
             'L\'article 36.f obliga a romandre al lloc de treball fins a l\'arribada del relleu O si la gravetat del sinistre ho exigeix. La lletra h (modificada pel DL 14/2025) regula les incompatibilitats. La instrucció d\'expedients disciplinaris l\'incoa sempre la Direcció General.',
             'Quadre de faltes (7 molt greus, 7 greus, 3 lleus) — No confondre!:\n• Alcohol: consumir alcohol en servei = falta GREU; embriagar-se o consumir drogues = falta MOLT GREU.\n• Crides d\'emergència: no acudir estant en servei = MOLT GREU; no comparèixer estant lliure de servei amb ordre expressa = GREU.\n• Faltes lleus (3): portar malament l\'uniforme o no fer el relleu adequadament quan no revesteixi gravetat.'
           ]
+        },
+        {
+          type: 'table',
+          title: 'Règim Disciplinari Llei 5/1994: Faltes Molt Greus, Greus i Lleus',
+          subtitle: 'Classificació visual i òrgans competents en l’expedient disciplinari',
+          headers: ['Tipus de Falta', 'Conductes Clau (art. 41–43)', 'Incoació i Imposició de Sanció'],
+          rows: [
+            ['Molt Greus (7)', 'Embriagar-se o consumir drogues; negar-se a proves mèdiques; insubordinació; no acudir a crides estant de servei; maltractament greu a ciutadania; falsificació/destrucció de documents; sostracció de material o gratificacions.', 'Incoa: Director General (DGPEIS)\nImposa: Conseller/a d’Interior'],
+            ['Greus (7)', 'Consumir alcohol en servei (sense embriaguesa); actes contra el Cos/Institucions; no donar compte a superiors; abús que perjudiqui la ciutadania; ús d’uniforme/material fora de servei; no acudir a crida lliure de servei amb ordre; negar-se a revisions preventives.', 'Incoa: Director General (DGPEIS)\nImposa: Director General (DGPEIS)'],
+            ['Lleus (3)', 'Descurança injustificada en la presentació personal; no presentar-se amb l’uniforme al relleu de torn; incompliment de funcions bàsiques (si no és greu ni molt greu).', 'Incoa: Director General (DGPEIS)\nImposa: Director General (DGPEIS)']
+          ],
+          footnote: 'Prestacions personals (risc greu): obligatòries SENSE indemnització. Requisa/ocupació de béns: DRET a indemnització.'
         }
       ]
     },
@@ -119,6 +131,19 @@ export const tema6LleiBombersPc = {
             ['Autoprotecció (PAU)', 'Òrgan competent', 'Comissió PC Catalunya (amb informe favorable Ajuntament)']
           ],
           footnote: '6 Plans Especials: inundacions, sísmics, químics, mercaderies perilloses, incendis forestals i volcànics. DA 2a: centrals nuclears excloses de l\'emergència, però subjectes al gravamen.'
+        },
+        {
+          type: 'table',
+          title: 'Situacions Operatives del Sistema Nacional (RD 524/2023 · Norma Bàsica)',
+          subtitle: 'Correspondència de fases i nivells operatius (SO.0 a SO.4)',
+          headers: ['Situació', 'Fase', 'Danys i Abast', 'Recursos i Direcció'],
+          rows: [
+            ['SO.0', 'Alerta / Preemergència', 'Sense danys o molt localitzats/lleus; seguiment preventiu.', 'Mobilització mínima o normal; autoprotecció en alguns casos.'],
+            ['SO.1', 'Emergència', 'Emergència controlada dins l’àmbit del pla activat.', 'Recursos propis o assignats al pla autonòmic/local.'],
+            ['SO.2', 'Emergència', 'Màxim nivell d’emergència a escala autonòmica.', 'Requereix recursos d’altres AAPP no assignats al pla (inclosa l’AGE).'],
+            ['SO.3', 'Emergència', 'Emergència d’Interès Nacional (supracomunitària o estats art. 116 CE).', 'Declara i dirigeix el Ministre de l’Interior (tots els recursos).'],
+            ['SO.4', 'Recuperació', 'Consecutiva o simultània a l’emergència fins a restablir serveis bàsics.', 'Ajudes no indemnitzatòries; coordinació estatal-autonòmica-local.']
+          ]
         }
       ]
     },

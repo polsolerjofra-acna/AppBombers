@@ -181,6 +181,21 @@ export const tema7GuardiaOrganigrama = {
           ]
         },
         {
+          type: 'table',
+          title: '4.3. Matriu Comparativa dels 4 Comandaments Operatius (Decret 276/2016)',
+          subtitle: 'Què fa cadascú en guàrdia: funcions comunes vs exclusives',
+          headers: ['Funció / Requisit', 'Cap Operatiu (9)', 'Cap Territorial (11)', 'Sotscap Territorial (8)', 'Cap de Sortida (7)'],
+          rows: [
+            ['Rang / Torn rotatori', 'Inspector · Torn I', 'Inspector o Sotsinspector · Torn I-SI', 'Sotsinspector / Oficial / Sergent · SI-O-S', 'Sergent / Caporal / Bomber 1a · S-C-B1'],
+            ['Modalitat de guàrdia', 'Localitzable (DLMI)', 'Presencial (DI) o Localitzable', 'NOMÉS Presencial (DI)', 'NOMÉS Presencial (DI) al parc'],
+            ['Habilitació Ordre Conseller', 'SÍ (obligatòria)', 'SÍ (obligatòria)', 'No (curs ISPC / aval)', 'No'],
+            ['Reportar temps real, informes i investigar sinistres', 'Funcions comunes (SÍ)', 'Funcions comunes (SÍ)', 'Funcions comunes (SÍ)', 'Funcions comunes (SÍ)'],
+            ['Seguiment sense el seu nivell', 'SÍ (fa seguiment)', 'SÍ (supervisa)', 'SÍ (fa seguiment)', '—'],
+            ['PAGI i Brífings diaris SCB', 'SÍ (ambdós)', 'SÍ (ambdós)', '—', '—'],
+            ['Dades comunicat d’actuació', '—', 'Supervisar recollida', 'Garantir recollida', 'Recollir les dades']
+          ]
+        },
+        {
           type: 'diagram',
           title: 'Mapa Funcional: Departament d\'Interior (7+3) i Funcions de les 5 Subdireccions de la DGPEIS',
           diagramType: 't7_interior_funcions_esquema',

@@ -61,11 +61,11 @@ export function buildTopicKeyPointsDoc(topic, schemas = [], confusionItems = [])
   const tables = [];
   (topic.pages || []).forEach((p) => {
     (p.blocks || []).forEach((b) => {
-      if (b.type === 'numericTable' && b.headers && b.rows) {
+      if ((b.type === 'table' || b.type === 'numericTable') && b.headers && b.rows) {
         tables.push({
           title: b.title || `Taula · Pàg. ${p.pageNumber || ''}`,
           headers: b.headers,
-          rows: b.rows.slice(0, 8)
+          rows: b.rows.slice(0, 14)
         });
       }
     });
@@ -90,7 +90,7 @@ export function buildTopicKeyPointsDoc(topic, schemas = [], confusionItems = [])
   return {
     headerBox: `Punts Clau ${topic.code || `Tema ${topic.number}`} - ${topic.title}`,
     sections,
-    tables: tables.slice(0, 3),
+    tables: tables.slice(0, 8),
     callouts
   };
 }
@@ -292,16 +292,23 @@ function renderTopicKeyPointsIntoDoc(doc, docData) {
     const cols = tbl.headers.length;
     const colW = maxW / cols;
 
-    doc.setDrawColor(0, 0, 0);
+    doc.setFillColor(30, 58, 138);
+    doc.setDrawColor(30, 58, 138);
     doc.setLineWidth(0.3);
-    doc.rect(marginX, y, maxW, 8);
+    doc.rect(marginX, y, maxW, 8, 'FD');
     doc.setFont('helvetica', 'bold');
-    doc.setFontSize(9.5);
+    doc.setFontSize(9.2);
+    doc.setTextColor(255, 255, 255);
     tbl.headers.forEach((h, i) => {
-      if (i > 0) doc.line(marginX + i * colW, y, marginX + i * colW, y + 8);
+      if (i > 0) {
+        doc.setDrawColor(147, 197, 253);
+        doc.line(marginX + i * colW, y, marginX + i * colW, y + 8);
+      }
       const cellTxt = doc.splitTextToSize(toPdfText(h), colW - 4)[0] || '';
       doc.text(cellTxt, marginX + i * colW + 2, y + 5.3);
     });
+    doc.setTextColor(0, 0, 0);
+    doc.setDrawColor(0, 0, 0);
     y += 8;
 
     doc.setFont('helvetica', 'normal');
@@ -533,24 +540,36 @@ export function generateFullTopicDocumentBuffer(topic, schemas = []) {
         }
         const cols = b.headers.length;
         const colW = maxW / cols;
-        doc.setDrawColor(0, 0, 0);
+        doc.setFillColor(30, 58, 138);
+        doc.setDrawColor(30, 58, 138);
         doc.setLineWidth(0.3);
-        doc.rect(marginX, y, maxW, 8);
+        doc.rect(marginX, y, maxW, 8, 'FD');
         doc.setFont('helvetica', 'bold');
         doc.setFontSize(9);
+        doc.setTextColor(255, 255, 255);
         b.headers.forEach((h, i) => {
-          if (i > 0) doc.line(marginX + i * colW, y, marginX + i * colW, y + 8);
+          if (i > 0) {
+            doc.setDrawColor(147, 197, 253);
+            doc.line(marginX + i * colW, y, marginX + i * colW, y + 8);
+          }
           doc.text(doc.splitTextToSize(toPdfText(h), colW - 3)[0] || '', marginX + i * colW + 1.5, y + 5.2);
         });
+        doc.setTextColor(0, 0, 0);
+        doc.setDrawColor(0, 0, 0);
         y += 8;
         doc.setFont('helvetica', 'normal');
         doc.setFontSize(8.8);
-        b.rows.forEach((row) => {
+        b.rows.forEach((row, rIdx) => {
           const wrapped = row.map((c) => doc.splitTextToSize(toPdfText(c), colW - 3));
           const maxL = Math.max(...wrapped.map((w) => w.length), 1);
           const rowH = maxL * 4 + 3.5;
           y = ensureSpace(rowH + 2, y);
-          doc.rect(marginX, y, maxW, rowH);
+          if (rIdx % 2 === 1) {
+            doc.setFillColor(241, 245, 249);
+            doc.rect(marginX, y, maxW, rowH, 'FD');
+          } else {
+            doc.rect(marginX, y, maxW, rowH);
+          }
           wrapped.forEach((lines, i) => {
             if (i > 0) doc.line(marginX + i * colW, y, marginX + i * colW, y + rowH);
             doc.setFont('helvetica', i === 0 ? 'bold' : 'normal');
