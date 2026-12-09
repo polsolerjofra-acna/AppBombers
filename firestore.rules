@@ -65,6 +65,7 @@ service cloud.firestore {
     //   - dailyEmailEnabled: bool (optional)
     //   - reviewHistory: map (optional, <= 500 keys)
     //   - dailyReviewHistory: map (optional, <= 400 keys)
+    //   - dailyNewsHistory: map (optional, <= 400 keys)
     //   - answerStats: map (optional, <= 20 keys)
     //   - resumeState: map (optional, <= 20 keys)
     //   - statsResetEpoch: string (optional, 0..40 chars)
@@ -269,6 +270,7 @@ service cloud.firestore {
           'dailyEmailEnabled',
           'reviewHistory',
           'dailyReviewHistory',
+          'dailyNewsHistory',
           'answerStats',
           'resumeState',
           'statsResetEpoch',
@@ -295,6 +297,7 @@ service cloud.firestore {
         isValidOptionalBool('dailyEmailEnabled') &&
         isValidOptionalMap('reviewHistory', 500) &&
         isValidOptionalMap('dailyReviewHistory', 400) &&
+        isValidOptionalMap('dailyNewsHistory', 400) &&
         isValidOptionalMap('answerStats', 20) &&
         isValidOptionalMap('resumeState', 20) &&
         isValidOptionalString('statsResetEpoch', 0, 40) &&

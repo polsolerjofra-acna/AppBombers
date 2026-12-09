@@ -499,8 +499,36 @@ export function useStudyProgress() {
         mergedHist[dateKey] = Array.from(byTopic.values());
       });
 
+      // Fusiona topicStatus, pageStatus i topicRounds per no perdre cap tema estudiat entre dispositius
+      const mergedTopicStatus = { ...(normalizedCloud.topicStatus || {}) };
+      Object.entries(localPrev.topicStatus || {}).forEach(([tid, st]) => {
+        if (st === 'completed' || !mergedTopicStatus[tid]) {
+          mergedTopicStatus[tid] = st;
+        }
+      });
+
+      const mergedPageStatus = { ...(normalizedCloud.pageStatus || {}) };
+      Object.entries(localPrev.pageStatus || {}).forEach(([tid, pMap]) => {
+        if (!pMap || typeof pMap !== 'object') return;
+        const nextMap = { ...(mergedPageStatus[tid] || {}) };
+        Object.entries(pMap).forEach(([pNum, pSt]) => {
+          if (pSt === 'completed' || !nextMap[pNum]) {
+            nextMap[pNum] = pSt;
+          }
+        });
+        mergedPageStatus[tid] = nextMap;
+      });
+
+      const mergedTopicRounds = { ...(normalizedCloud.topicRounds || {}) };
+      Object.entries(localPrev.topicRounds || {}).forEach(([tid, r]) => {
+        mergedTopicRounds[tid] = Math.max(Number(mergedTopicRounds[tid] || 0), Number(r || 0));
+      });
+
       return {
         ...normalizedCloud,
+        topicStatus: mergedTopicStatus,
+        pageStatus: mergedPageStatus,
+        topicRounds: mergedTopicRounds,
         spacedRepetition: mergedSpaced,
         reviewHistory: mergedHist
       };

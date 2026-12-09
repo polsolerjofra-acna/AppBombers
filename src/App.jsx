@@ -622,9 +622,13 @@ export default function App() {
       try {
         const cloudState = await loadPrivateProgress(user.uid);
         if (cloudState) {
+          applyingRemoteRef.current = true;
           replaceProgressFromCloud(cloudState);
           syncDailyReviewDismissalFromCloud(cloudState);
           maybeOfferRemoteResume(cloudState);
+          setTimeout(() => {
+            applyingRemoteRef.current = false;
+          }, 150);
         }
       } catch (err) {
         setAuthError('No s\'ha pogut carregar el progrés del núvol: ' + (err?.message || ''));
@@ -696,7 +700,36 @@ export default function App() {
         applyingRemoteRef.current = false;
       }, 100);
     });
-    return () => unsubPrivate && unsubPrivate();
+
+    const refreshFromCloud = async () => {
+      if (document.visibilityState && document.visibilityState !== 'visible') return;
+      if (Date.now() - lastLocalChangeAtRef.current < 3000) return;
+      try {
+        const cloudState = await loadPrivateProgress(cloudUser.uid);
+        if (!cloudState) return;
+        if (
+          cloudState?.clientWriteId &&
+          cloudState.clientWriteId === lastClientWriteIdRef.current
+        ) {
+          return;
+        }
+        applyingRemoteRef.current = true;
+        replaceProgressFromCloud(cloudState);
+        syncDailyReviewDismissalFromCloud(cloudState);
+        maybeOfferRemoteResume(cloudState);
+        setTimeout(() => {
+          applyingRemoteRef.current = false;
+        }, 150);
+      } catch {}
+    };
+
+    document.addEventListener('visibilitychange', refreshFromCloud);
+    window.addEventListener('focus', refreshFromCloud);
+    return () => {
+      unsubPrivate && unsubPrivate();
+      document.removeEventListener('visibilitychange', refreshFromCloud);
+      window.removeEventListener('focus', refreshFromCloud);
+    };
   }, [cloudUser?.uid]);
 
   // Subscripció en temps real al rànquing del grup quan hi ha sessió iniciada
