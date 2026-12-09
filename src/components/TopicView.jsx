@@ -81,8 +81,7 @@ export default function TopicView({
       setCurrentPageIndex(0);
     } else if (initialTarget === 'summary') {
       setActiveTab('study');
-      const sumIdx = pages.findIndex((p) => Boolean(p.isSummary) || Boolean(p.isFormulaSheet));
-      setCurrentPageIndex(sumIdx >= 0 ? sumIdx : Math.max(0, totalPages - 2));
+      setCurrentPageIndex(0);
     } else if (typeof initialTarget === 'string' && initialTarget.startsWith('page:')) {
       const targetPageNum = Number(initialTarget.split(':')[1]);
       const pIdx = pages.findIndex((p) => (p.pageNumber || 0) === targetPageNum);
