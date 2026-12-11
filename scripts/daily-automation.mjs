@@ -2,6 +2,7 @@ import admin from 'firebase-admin';
 import nodemailer from 'nodemailer';
 import fs from 'node:fs';
 import path from 'node:path';
+import { runWeekly300Generation } from './weekly-generate-300.mjs';
 
 const APP_BASE_URL = process.env.APP_BASE_URL || 'https://appbombers-d22ed.web.app/';
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY || '';
@@ -393,7 +394,16 @@ async function main() {
   console.log(`Executant tasques diàries per a ${todayISO} (${catalog.length} temes)...`);
   const dailyQuestion = await getOrGenerateDailyCurrentAffairsQuestion(todayISO, catalog);
   await sendDailyEmails(todayISO, catalog, dailyQuestion);
-  await generateDailyQuestions(todayISO, catalog);
+  const madridWeekday = new Intl.DateTimeFormat('en-US', {
+    timeZone: 'Europe/Madrid',
+    weekday: 'short'
+  }).format(new Date());
+  if (madridWeekday === 'Sun') {
+    console.log('Diumenge detectat: executant generació setmanal de 300 preguntes noves per tema...');
+    await runWeekly300Generation({ targetPerTopic: 300 });
+  } else {
+    await generateDailyQuestions(todayISO, catalog);
+  }
   console.log('Tasques diàries finalitzades.');
 }
 
