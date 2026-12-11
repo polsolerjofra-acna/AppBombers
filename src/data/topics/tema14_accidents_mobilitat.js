@@ -14,7 +14,7 @@ export const tema14AccidentsMobilitat = {
       'Cap. 1-2: Anatomia del turisme (Muntants A, B, C, D; vidre laminat al parabrisa vs. temperat a laterals/luneta), els 4 moviments d’inestabilitat (longitudinal, balanceig, capcineig, guinyada), seguretat primària/secundària/terciària (eCall), autobusos (4 m alt / 2,55 m ample / 13,5-18,75 m llarg / 18 t i ECE R66), camions (18 t, 25-26 t, 31-32 t, 40 t i bateries 24 V) i ferrocarril (TAV >300 km/h, bogis i confirmació del Centre de Control Ferroviari).',
       'Cap. 3.2.3-3.2.5: Vehicle A (on anem a rescatar la víctima) vs. Vehicle B (el que està a sobre i cal estabilitzar primer), Atrapament Mecànic vs. Físic Tipus I (per lesions mèdiques, sense bloqueig estructural) vs. Físic Tipus II (atrapat físicament per l’estructura/ferralla!) i Alliberament Controlat vs. Immediat vs. d’Emergència (Rautek) + Hora d’Or (60 min: 10+10+20+20).',
       'Cap. 3.2.6 (CÀLCUL BIOMECÀNIC): Energia cinètica (Ec = ½ · m · v²), indicadors d’alta energia (deformació >30 cm frontal / >45 cm lateral, projecció >7 m, caiguda >3 m) i els 5 mecanismes de fractura òssia (Flexió, Cisallament, Compressió [comminuta], Torsió [espiroide] i Tracció) + PAI (Pla A òptim i Pla B ràpid).',
-      'Cap. 4-5: Estabilització manual (4 bombers) i primària en 3, 4 i 5 punts (la "cinquena falca" sota el muntant C posterior), maniobres ("llauna de sardines" en autobús, "la catalana" d’elevació de sostre i "la tenda" en bolcada total) i AGO (Àrea d’eines, Àrea de ferralla, Àrea de relleu i SOS).'
+      'Cap. 4-5: Estabilització manual (4 bombers) i primària en 3, 4 i 5 punts (la "cinquena falca" sota el muntant C posterior), maniobres ("llauna de sardines" = desmunt parcial de sostre amb serra de sabre en ordre de marxa, "la catalana" = abatiment de seient en sentit de la marxa/maleter, "la tenda" = elevació de sostre amb separador) i AGO (Àrea d’eines, Àrea de ferralla, Àrea de relleu i SOS).'
     ],
     traps: [
       'PARANY ESTRELLA D’EXAMEN (3.2.4): L’Atrapament Físic Tipus I és quan la víctima NO està bloquejada per la ferralla però no pot sortir per si sola a causa de les seves LESIONS MÈDIQUES (cal fer espai per treure-la en eix 0°); l’Atrapament Físic Tipus II és quan el seu cos està físicament presoner dels pedals/tablier/muntants deformats (cal descarceració hidràulica)!',
@@ -64,7 +64,7 @@ export const tema14AccidentsMobilitat = {
           subtitle: 'Dimensions, tonatges, voltatges i regles de seguretat ferroviària',
           headers: ['Tipus de Transport', 'Xifres Oficials del Manual MAN.SVVH.000', 'Particularitats Operatives de Rescat'],
           rows: [
-            ['2.2. Autobusos i Autocars', '• Alçada màxima: 4,00 m (4,20 m doble pis).\n• Amplada màxima: 2,55 m.\n• Longitud: Rígid fins a 13,5–15 m | Articulat fins a 18,75 m.\n• MMA (2 eixos): 18 tones (fins a 25-28 t en 3 eixos).\n• Norma ECE R66: Anells estructurals antivolcada.', 'Accés prioritari per portes (vàlvula pneumàtica d’emergència exterior/interior), finestres d’emergència i escotilles de sostre. En bolcada lateral: obertura del sostre/terra amb la maniobra de la "llauna de sardines".'],
+            ['2.2. Autobusos i Autocars', '• Alçada màxima: 4,00 m (4,20 m doble pis).\n• Amplada màxima: 2,55 m.\n• Longitud: Rígid fins a 13,5–15 m | Articulat fins a 18,75 m.\n• MMA (2 eixos): 18 tones (fins a 25-28 t en 3 eixos).\n• Norma ECE R66: Anells estructurals antivolcada.', 'Accés prioritari per portes (vàlvula pneumàtica d’emergència exterior/interior), finestres d’emergència i escotilles de sostre. En bolcada lateral: obertura del sostre/terra amb eines de tall i puntals pesants.'],
             ['2.3. Camions (Vehicles Pesants)', '• Camió rígid 2 eixos: 18 tones.\n• Camió rígid 3 eixos: 25 – 26 tones.\n• Camió rígid 4 eixos: 31 – 32 tones.\n• Tràiler articulat (4-5 eixos): 40 tones (44 t intermodal).\n• Sistema elèctric: 24 Volts (2 bateries de 12 V en sèrie!).', 'La cabina està suspesa sobre amortidors propis ( pneumàtics o de molla) i és basculant → és obligatori BLOQUEJAR LA SUSPENSIÓ DE LA CABINA amb cingles/puntals respecte al xassís abans d’excarcerar a dalt!'],
             ['2.4. Ferrocarril i TAV', '• TAV (Tren d’Alta Velocitat): Velocitats > 300 km/h.\n• Catenària d’alta tensió: 1.500 V / 3.000 V CC (FGC/Rodalies) fins a 25.000 V CA (25 kV en TAV!).\n• Estructura sobre 2 BOGIS (conjunts d’eixos i rodes molt pesants).', 'REGLA MORTAL FERROVIÀRIA: NO entrar a la caixa de vies ni tocar la catenària fins a tenir CONFIRMACIÓ OFICIAL DEL CENTRE DE CONTROL FERROVIARI del tall de circulació a totes dues vies i la posada a terra de la catenària!']
           ],
@@ -164,10 +164,12 @@ export const tema14AccidentsMobilitat = {
             ['4.1.1. Estabilització Manual d’Urgència', 'Realitzada per 4 BOMBERS (un a cada cantonada del vehicle) subjectant els muntants/passos de roda per immobilitzar la suspensió.', 'Permet que el bomber sanitari faci una primera valoració vital d’urgència durant uns segons mentre es preparen les falques.'],
             ['4.1.2. Estabilització Primària sobre 4 Rodes (3, 4 i 5 Punts)', '• 3 o 4 punts: Blocs i falques esglaonades sota els 4 punts del xassís (darrere les rodes davanteres i davant les posteriors) + falcat d’almenys 1 roda davant i darrere.\n• 5 PUNTS ("LA CINQUENA FALCA"): S’afegeix un 5è bloc/falca a la part posterior central o sota el MUNTANT C del costat per on s’extraurà la víctima!', 'PER QUÈ ES POSA LA 5a FALCA? Per evitar que la part posterior del cotxe s’enfonsi quan hi pugen 2 bombers o quan es talla el sostre i els muntants B/C (que debiliten el xassís)!'],
             ['4.2–4.3. Creació d’Espai i Descarceració', '• Abatiment o retirada total de sostre (extracció a 0°).\n• Creació de "Tercera Porta" (en vehicles de 2/3 portes) o Obertura total de lateral (retirant portes davantera, posterior i muntant B).\n• Desplaçament / Aixecament de Tablier (amb tall d’alleujament a la base del muntant A i cilindre RAM recolzat a la base del muntant B!).', 'Abans d’empènyer amb el cilindre RAM per aixecar el tablier, cal col·locar un BLOC DE FUSTA sota mateix de la base del muntant A/B a terra perquè la xapa del llindar no s’enfonsi cap avall!'],
-            ['4.4. Maniobra "La Catalana" (Vehicle en Bolcada Lateral)', 'En un vehicle bolcat sobre un dels seus costats (estabilitzat amb puntals al sostre i falques a les rodes): es tallen els muntants A, B i C del costat superior o inferior i s’abat el panell del SOSTRE cap amunt (o cap a terra com una rampa), obrint tot l’habitacle.', 'Evita que la víctima que penja del cinturó superior caigui de cop sobre l’altre costat.'],
-            ['4.4. Maniobra "La Tenda" (Vehicle Bolcat sobre el Sostre)', 'Quan el vehicle està panxa enlaire (sobre el sostre) i el sostre està aixafat: s’insereixen cilindres RAM o coixins pneumàtics d’alta pressió entre la part posterior/maleter i el terra per aixecar la carrosseria formant un espai triangular com una "tenda de campanya".', 'Es combina amb falcat progressiu ("aixecar un centímetre, falcar un centímetre") per assegurar la càrrega en tot moment.']
+            ['4.3. Maniobra "Llauna de sardines" (Sostre en Ordre de Marxa)', 'Desmunt parcial de sostre amb serra de sabre en vehicle en ordre de marxa: es fan dos talls propers i paral·lels als travessers longitudinals del sostre, aixecant/obrint tot el sostre en direcció de la marxa (cap a la part anterior o posterior).', 'Maniobra sorollosa i amb vibracions; cal protegir immediatament els cantells vius generats.'],
+            ['4.3.c. Desmunt Lateral de Sostre (Bolcada Lateral)', 'En un vehicle tombat lateralment (estabilitzat amb puntals i falques): s’abat el sostre en direcció al terra treballant sobre els muntants amb eines hidràuliques o serrant horitzontalment per sota del travesser longitudinal del sostre.', 'Evita que la víctima que penja del cinturó superior caigui de cop sobre l’altre costat.'],
+            ['4.4.c. Maniobra "La Catalana" (Abatiment de Seient)', 'Abatiment del respatller del seient amb cisalla o separador quan no pot ser abatut de manera convencional, per generar espai útil a l’habitacle i facilitar l’extracció de víctimes assegudes en sentit de la marxa (cap enrere / pel maleter).', 'Maniobra complementària d’espai interior; s’acompanya sovint d’accés pel portó posterior.'],
+            ['4.4.e. Maniobra "La Tenda" (Elevació de Sostre amb Separador)', 'Elevació del sostre amb separador per recuperar espai útil en un sostre col·lapsat o crear una obertura addicional d’extracció urgent, especialment en turismes tipus berlina a través del forat de la lluna posterior.', 'En vehicles bolcats sobre el sostre amb aixecament de carrosseria (RAM/coixins), s’aplica sempre falcat progressiu ("aixecar 1 cm, falcar 1 cm").']
           ],
-          footnote: 'Memoritza els 3 noms propis de maniobres del manual: 1) "Llauna de sardines" (sostre d’autobús bolcat) | 2) "La Catalana" (elevació/abatiment de sostre) | 3) "La Tenda" (vehicle bolcat sobre el sostre).'
+          footnote: 'Memoritza els 3 noms propis del manual (Cap. 4.3–4.4): 1) "Llauna de sardines" (desmunt parcial de sostre en ordre de marxa amb serra de sabre) | 2) "La Catalana" (abatiment de seient en sentit de la marxa / pel maleter) | 3) "La Tenda" (elevació de sostre amb separador).'
         },
         {
           type: 'mnemonic',
@@ -226,7 +228,7 @@ export const tema14AccidentsMobilitat = {
           title: 'Els 5 Paranys del Tribunal al Tema 32 (Accidents de Mobilitat Viària)',
           acronym: 'FÍSIC I (Lesions) vs FÍSIC II (Ferralla) | VEHICLE B PRIMER | COMMINUTA vs ESPIROIDE | PLA A / PLA B | LA CATALANA vs LA TENDA',
           trick:
-            "1) ATRAPAMENT: Mecànic (portes encallades, il·lès) | Físic I (sense bloqueig de ferralla, retingut per LESIONS) | Físic II (presoner de FERRALLA/tablier).\n2) VEHICLE A vs. B: Vehicle A té la víctima; Vehicle B és a sobre → s'estabilitza PRIMER el B.\n3) FRACTURES: Compressió → Comminuta | Torsió → Espiroide.\n4) PLA A vs. PLA B: Pla A = controlat (~20 min, obertura òptima) | Pla B = immediat (~5 min, si empitjora XABCDE).\n5) MANIOBRES: Llauna de sardines (autobús) | La Catalana (sostre bolcada lateral) | La Tenda (vehicle sobre sostre).",
+            "1) ATRAPAMENT: Mecànic (portes encallades, il·lès) | Físic I (sense bloqueig de ferralla, retingut per LESIONS) | Físic II (presoner de FERRALLA/tablier).\n2) VEHICLE A vs. B: Vehicle A té la víctima; Vehicle B és a sobre → s'estabilitza PRIMER el B.\n3) FRACTURES: Compressió → Comminuta | Torsió → Espiroide.\n4) PLA A vs. PLA B: Pla A = controlat (~20 min, obertura òptima) | Pla B = immediat (~5 min, si empitjora XABCDE).\n5) MANIOBRES: Llauna de sardines (sostre amb serra en direcció de la marxa) | La Catalana (abatiment de seient en sentit de la marxa/maleter) | La Tenda (elevació de sostre amb separador).",
           example: 'Si et pregunten quin tipus d’atrapament pateix un conductor amb trauma vertebral greu que té espai lliure a les cames i al tòrax: Atrapament Físic Tipus I!'
         },
         {
@@ -238,25 +240,25 @@ export const tema14AccidentsMobilitat = {
             [
               'Sobre les 4 rodes',
               '• Urgència: 4 bombers (1 a cada cantonada).\n• Primària (3/4 punts): Blocs i falques esglaonades sota xassís + falcat de roda.\n• 5a Falca (5 punts): Sota part posterior central o muntant C abans de tallar sostre o entrar-hi 2 bombers.',
-              '• Abordatge: Porta no deformada, vidre lateral temperat o portó posterior.\n• Excarceració: Obertura/retirada de portes, Tercera Porta (2/3 portes), Obertura total lateral (sense muntant B), Abatiment/Retirada total de sostre (0°), Aixecament de tablier (tall d’alleujament base A + bloc sota muntant A/B + RAM).',
-              '• Vidres: Trencar temperat amb punxó; serrar laminat.\n• Electricitat: Desconnectar 12V/24V (negatiu primer) i identificar cablejat HV taronja.\n• Airbags: Regla 30-60-90 i protector de volant.\n• Protectors de talls vius a tots els muntants tallats.'
+              '• Abordatge: Porta no deformada, vidre lateral temperat o portó posterior.\n• Excarceració: Obertura/retirada de portes, Tercera Porta (2/3 portes), Obertura total lateral (sense muntant B), Abatiment/Retirada total de sostre (0°), "Llauna de sardines" (desmunt parcial de sostre amb serra de sabre en direcció de la marxa), Aixecament de tablier (RAM).',
+              '• Complementàries (4.4): Desplaçament/tall de pedals, Desplaçament/tall de seient, Abatiment de seient ("La Catalana", extracció en sentit de la marxa/maleter), Tall de volant, Elevació de sostre amb separador ("La Tenda").\n• Electricitat: 12V/24V (negatiu primer) i cablejat HV taronja. Airbags 30-60-90.'
             ],
             [
               'Bolcada lateral (sobre un costat)',
               '• Estabilització manual inicial mentre es munten puntals telescòpics inclinats (costat sostre i/o xassís) + cintes/eslingues tensades + falques entre xassís/sostre i terra.',
-              '• Abordatge: Pel parabrisa laminat (retirat), portó posterior o luneta posterior.\n• Excarceració — "La Catalana": Tall dels muntants A, B i C i abatiment del panell del sostre cap a terra (o cap amunt), obrint tot l’habitacle sense deixar caure la víctima suspesa del cinturó.',
+              '• Abordatge: Pel parabrisa laminat (retirat), portó posterior o luneta posterior.\n• Excarceració — Desmunt lateral de sostre (4.3.c): Abatre el sostre en direcció al terra treballant sobre els muntants o serrant per sota del travesser longitudinal.',
               '• Subjectar la víctima abans de tallar o desabrotxar el cinturó superior.\n• Protegir les vores tallades del sostre i muntants.\n• Controlar possibles fuites de combustible o líquids del motor lateralitzat.'
             ],
             [
               'Bolcada sobre el sostre (panxa enlaire)',
               '• Falques i blocs esglaonats als buits entre capó/maleter, muntants i terra per bloquejar el balanceig i capcineig (sense aixafar l’habitacle).',
-              '• Abordatge: Pel portó posterior o finestra lateral si hi ha espai.\n• Excarceració — "La Tenda": Elevació progressiva de la part posterior/maleter amb cilindres RAM o coixins pneumàtics d’alta pressió ("aixecar 1 cm, falcar 1 cm") creant un espai triangular d’extracció.',
+              '• Abordatge: Pel portó posterior o finestra lateral si hi ha espai.\n• Excarceració: Elevació progressiva posterior amb cilindres RAM o coixins pneumàtics d’alta pressió ("aixecar 1 cm, falcar 1 cm") o elevació de sostre amb separador.',
               '• Falcat progressiu obligatori durant tota l’elevació.\n• En bolcada sobre sostre, atenció a la víctima invertida (cinturó) i al risc de caiguda de la bateria/líquids cap a l’habitacle.'
             ],
             [
               'Vehicle sobre un altre (A sota / B a sobre) i Autobús',
               '• Superposats: Estabilitzar SEMPRE PRIMER el Vehicle B (superior) amb puntals/falques i cintes, i després el Vehicle A (amb la víctima).\n• Autobús: Falques pesants de gran secció i puntals de càrrega.',
-              '• Autobús bolcat — "Llauna de sardines": Obertura del sostre/panells d’emergència.\n• Superposats: Separació o assegurament del Vehicle B abans de crear espai al Vehicle A.',
+              '• Autobús: Accés per portes (vàlvula pneumàtica), finestres i escotilles d’emergència o obertura estructural del sostre/terra.\n• Superposats: Separació o assegurament del Vehicle B abans de crear espai al Vehicle A.',
               '• Autobús/Camió: Instal·lació elèctrica a 24 V (2×12V), tall de corrent al desconectador de cabina i control de suspensió pneumàtica (risc d’aixafament si es punxa).'
             ]
           ],
@@ -271,7 +273,7 @@ export const tema14AccidentsMobilitat = {
             [
               '1. Excarceració en vehicle híbrid bolcat lateralment (sobre un costat)',
               'Inestabilitat lateral, víctima suspesa del cinturó, alta tensió (cablejat taronja HV) i airbags actius.',
-              'Consultar full de rescat Euro NCAP; estabilitzar amb puntals telescòpics inclinats + cintes/eslingues + falques; desconnectar bateria 12 V (negatiu primer) i respectar cablejat taronja HV; subjectar la víctima abans de tallar/desabrotxar el cinturó i executar "La Catalana" (tall muntants A/B/C i abatiment del sostre amb protectors de talls vius).'
+              'Consultar full de rescat Euro NCAP; estabilitzar amb puntals telescòpics inclinats + cintes/eslingues + falques; desconnectar bateria 12 V (negatiu primer) i respectar cablejat taronja HV; subjectar la víctima abans de tallar/desabrotxar el cinturó i executar el desmunt lateral de sostre en bolcada lateral (tall muntants i abatiment del sostre cap a terra amb protectors de talls vius).'
             ],
             [
               '2. Vehicle B bolcat sobre Vehicle A (amb víctima atrapada dins l’A)',
@@ -422,10 +424,10 @@ export const tema14AccidentsMobilitat = {
         'Llauna de sardines = elevació amb coixins pneumàtics d’un camió sobre un turisme; La Catalana = extracció en vehicle submergit; La Tenda = creació de tercera porta en un turisme de 3 portes sobre les rodes.',
         'Llauna de sardines = desplaçament frontal del tablier amb doble RAM; La Catalana = retirada completa del sostre en turisme sobre les 4 rodes; La Tenda = obertura lateral del xassís d’un tren d’alta velocitat.',
         'Llauna de sardines = tall seqüencial del muntant B i obertura de porta posterior; La Catalana = retirada del parabrisa laminat amb serra sabre; La Tenda = alliberament dels pedals amb separador hidràulic.',
-        'Llauna de sardines = obertura de sostre/terra d’autobús bolcat lateralment; La Catalana = abatiment del panell del sostre en vehicle en bolcada lateral; La Tenda = elevació posterior amb RAM/coixins en vehicle bolcat sobre el sostre.'
+        'Llauna de sardines = desmunt parcial de sostre amb serra de sabre en ordre de marxa (dos talls paral·lels en direcció de la marxa); La Catalana = abatiment de seient amb cisalla/separador (extracció en sentit de la marxa/maleter); La Tenda = elevació de sostre amb separador (espai/obertura per lluna posterior).'
       ],
       correctIndex: 3,
-      explanation: "El manual anomena 'llauna de sardines' l'obertura en autobús bolcat, 'la catalana' l'abatiment/elevació del sostre en bolcada lateral i 'la tenda' l'aixecament en forma triangular d'un vehicle bolcat panxa enlaire."
+      explanation: "Segons el manual MAN.SVVH.000 (Cap. 4.3 i 4.4): 'llauna de sardines' és el desmunt parcial de sostre amb serra de sabre en vehicle en ordre de marxa (obrint el sostre en direcció de la marxa); 'la catalana' és l'abatiment de seient per treure la víctima en sentit de la marxa pel maleter; i 'la tenda' és l'elevació de sostre amb separador."
     },
     {
       id: 'q32-12',
@@ -498,7 +500,7 @@ export const tema14AccidentsMobilitat = {
       question: "En arribar a un accident de trànsit amb un vehicle elèctric/híbrid en bolcada lateral i un ocupant conscient atrapat a l'interior, quina és la seqüència operativa correcta?",
       options: [
         "Tallar directament els cables taronja amb la cisalla hidràulica de 700 bar amb guants dielèctrics, desconnectar la bateria de 12 V només al final i extreure la víctima pel parabrisa sense estabilitzar el vehicle.",
-        "Assegurar l'escena, immobilitzar i desactivar el vehicle (posició P, allunyar clau, desconnectar 12 V / tallar bucle HVIL o service plug segons full de rescat), estabilitzar el vehicle, esperar la descàrrega de condensadors i executar l'obertura (p. ex. 'la catalana') evitant tallar o tocar cables taronja.",
+        "Assegurar l'escena, immobilitzar i desactivar el vehicle (posició P, allunyar clau, desconnectar 12 V / tallar bucle HVIL o service plug segons full de rescat), estabilitzar el vehicle, esperar la descàrrega de condensadors i executar el desmunt lateral de sostre evitant tallar o tocar cables taronja.",
         "Ruixar amb escuma física tot el compartiment del motor abans de comprovar si el quadre està en marxa, retirar les falques de les rodes superiors i trencar primer el parabrisa laminat amb el punxó de vidres.",
         "Desplaçar primer el tablier amb el cilindre RAM des del muntant B per guanyar espai interior abans d'estabilitzar el vehicle ni comprovar si els cables taronja d'alta tensió passen pels estreps o pel pilar B."
       ],

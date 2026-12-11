@@ -486,29 +486,29 @@ export const QUESTIONS_EXTRA_BLOC4 = [
     id: "ex-b4-t32-5",
     topic: 32,
     difficulty: "Difícil",
-    question: "En un accident amb bolcada lateral sobre un costat, les dotacions decideixen tallar els muntants A, B i C per abatre el panell del sostre i obrir tot l’habitacle sense deixar caure la víctima que penja del cinturó superior. Com s’anomena aquesta maniobra?",
+    question: "En un turisme en ordre de marxa, les dotacions fan dos talls propers i paral·lels als travessers longitudinals del sostre amb serra de sabre, aixecant el sostre en direcció de la marxa (cap a la part anterior o posterior). Com s’anomena aquesta maniobra?",
     options: [
       "Maniobra \"La Tenda\".",
       "Maniobra \"Llauna de sardines\".",
       "Maniobra \"La Catalana\".",
       "Maniobra de tercera porta."
     ],
-    correctIndex: 2,
-    explanation: "L’apartat 4.4 del manual anomena \"La Catalana\" l’abatiment o elevació del panell del sostre en un vehicle en bolcada lateral (tallant els muntants A, B i C) tot subjectant la víctima abans de desabrotxar el cinturó."
+    correctIndex: 1,
+    explanation: "L’apartat 4.3 de MAN.SVVH.000 anomena \"Llauna de sardines\" el desmunt parcial de sostre amb serra de sabre en vehicle en ordre de marxa (dos talls paral·lels als travessers longitudinals del sostre aixecant-lo cap davant o cap darrere)."
   },
   {
     id: "ex-b4-t32-6",
     topic: 32,
     difficulty: "Mitjà",
-    question: "Un turisme ha quedat panxa enlaire (bolcat sobre el sostre), amb el sostre aixafat sobre l’habitacle. S’insereixen cilindres RAM o coixins pneumàtics d’alta pressió entre la part posterior/maleter i el terra per aixecar la carrosseria formant un espai triangular. Com s’anomena aquesta maniobra i quina regla obliga?",
+    question: "En un turisme on el respatller del seient no es pot abatre de manera convencional, s’utilitza la cisalla o el separador per abatre’l i poder extreure la víctima asseguda en sentit de la marxa cap enrere / pel maleter. Com s’anomena aquesta maniobra complementària (Cap. 4.4)?",
     options: [
-      "\"La Catalana\"; regla de tallar els muntants B abans d’estabilitzar.",
-      "\"Obertura total lateral\"; regla de la cinquena falca al muntant A.",
-      "\"Llauna de sardines\"; regla de retirar totes les falques abans d’aixecar.",
-      "\"La Tenda\"; regla de falcat progressiu (\"aixecar un centímetre, falcar un centímetre\")."
+      "\"Llauna de sardines\".",
+      "\"Obertura total lateral\".",
+      "\"La Catalana\".",
+      "\"La Tenda\"."
     ],
-    correctIndex: 3,
-    explanation: "En vehicle bolcat sobre el sostre, la maniobra \"La Tenda\" aixeca la part posterior amb RAM o coixins pneumàtics d’alta pressió combinats sempre amb falcat progressiu (\"aixecar 1 cm, falcar 1 cm\")."
+    correctIndex: 2,
+    explanation: "Segons l’apartat 4.4.c de MAN.SVVH.000, \"La Catalana\" correspon a l’abatiment de seient amb cisalla o separador per generar espai útil i facilitar l’extracció de víctimes assegudes en sentit de la marxa (cap al maleter)."
   },
   {
     id: "ex-b4-t32-7",
@@ -584,15 +584,15 @@ export const QUESTIONS_EXTRA_BLOC4 = [
     id: "ex-b4-t32-12",
     topic: 32,
     difficulty: "Mitjà",
-    question: "En un autobús bolcat lateralment, com s’anomena la maniobra d’obertura del sostre o del terra per accedir a l’interior i quines altres vies d’accés són prioritàries?",
+    question: "En un autobús bolcat lateralment, quines són les vies d’accés prioritàries a l’interior i quina precaució elèctrica i pneumàtica bàsica cal tenir present (Cap. 2.2)?",
     options: [
-      "Maniobra de \"La Tenda\"; accés prioritari únicament pel compartiment del motor posterior.",
-      "Maniobra de la \"llauna de sardines\"; accés prioritari per portes (vàlvula pneumàtica d’emergència), finestres d’emergència i escotilles de sostre.",
-      "Maniobra de \"La Catalana\"; accés prioritari trencant el parabrisa amb punxó.",
-      "Maniobra de tercera porta; accés exclusiu pels maleters inferiors."
+      "Accés prioritari únicament pel compartiment del motor posterior; tensió de 12 V.",
+      "Accés prioritari per portes (vàlvula pneumàtica d’emergència), finestres d’emergència i escotilles de sostre; instal·lació de 24 V i control de suspensió pneumàtica.",
+      "Accés prioritari trencant el parabrisa amb punxó; suspensió únicament mecànica.",
+      "Accés exclusiu pels maleters inferiors; tensió de 400 V en tots els autocars convencionals."
     ],
     correctIndex: 1,
-    explanation: "En autobusos (apartat 2.2), l’accés prioritari és per portes (vàlvula pneumàtica d’emergència), finestres d’emergència i escotilles de sostre, i en bolcada lateral s’empra la maniobra de la \"llauna de sardines\"."
+    explanation: "En autobusos (apartat 2.2), l’accés prioritari és per portes (vàlvula pneumàtica d’emergència), finestres d’emergència i escotilles de sostre, tenint en compte la instal·lació de 24 V i el risc d’aixafament per pèrdua de pressió a la suspensió pneumàtica."
   },
   {
     id: "ex-b4-t32-13",

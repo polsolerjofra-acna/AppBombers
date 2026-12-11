@@ -612,15 +612,15 @@ export const QUESTIONS_PUNYETERES_4 = [
   {
     topic: 32,
     difficulty: 'Difícil',
-    question: '[PUNYETERA II · T32] En l\'estabilització primària d\'un turisme sobre les quatre rodes i en les maniobres de bolcada, quina funció compleix la «cinquena falca» (5 punts) i en què consisteix la maniobra «La Catalana»?',
+    question: '[PUNYETERA II · T32] En l\'estabilització primària d\'un turisme sobre les quatre rodes i en les maniobres complementàries, quina funció compleix la «cinquena falca» (5 punts) i en què consisteix la maniobra «La Catalana»?',
     options: [
-      'La cinquena falca sota la part posterior/Muntant C evita l\'enfonsament en tallar el sostre; «La Catalana» eleva la part posterior d\'un vehicle bolcat totalment sobre el sostre',
-      'La cinquena falca sota la part posterior/Muntant C evita l\'enfonsament en tallar el sostre; «La Catalana» talla els muntants A, B i C i abat el sostre en un vehicle en bolcada lateral',
+      'La cinquena falca sota la part posterior/Muntant C evita l\'enfonsament en tallar el sostre; «La Catalana» eleva el sostre d\'un turisme amb separador',
+      'La cinquena falca sota la part posterior/Muntant C evita l\'enfonsament en tallar el sostre; «La Catalana» és l\'abatiment del respatller del seient (cisalla/separador) per extreure la víctima en sentit de la marxa pel maleter',
       'La cinquena falca sota el motor evita el capcineig; «La Catalana» talla els muntants A, B i C en bolcada lateral',
-      'La cinquena falca sota el Muntant C evita l\'enfonsament en tallar el sostre; «La Catalana» obre en solapa el sostre d\'un autobús bolcat lateralment'
+      'La cinquena falca sota el Muntant C evita l\'enfonsament en tallar el sostre; «La Catalana» fa dos talls paral·lels amb serra de sabre al sostre'
     ],
     correctIndex: 1,
-    explanation: 'El detall decisiu és distingir les tres maniobres especials: «La Catalana» s\'aplica en bolcada LATERAL (tall muntants A, B, C i abatiment del sostre), «La Tenda» en bolcada TOTAL sobre el sostre, i «Llauna de sardines» en autobusos; i la cinquena falca evita que el xassís cedeixi en tallar el sostre.'
+    explanation: 'El detall decisiu (MAN.SVVH.000 Cap. 4.3–4.4): «La Catalana» és l\'abatiment de seient amb cisalla o separador per extreure la víctima en sentit de la marxa/maleter; «La Tenda» és l\'elevació de sostre amb separador; «Llauna de sardines» és el desmunt parcial de sostre amb serra de sabre en ordre de marxa; i la cinquena falca evita que el xassís cedeixi en tallar el sostre.'
   },
   {
     topic: 32,

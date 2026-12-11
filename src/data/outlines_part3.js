@@ -1941,14 +1941,14 @@ export const OUTLINES_PART3 = {
           ]
         },
         {
-          title: 'Maniobres Especials en Bolcades i Autobusos (4.4)',
+          title: 'Maniobres Especials d’Excarceració i Complementàries (4.3–4.4)',
           items: [
             {
-              label: 'La Catalana, La Tenda i Llauna de Sardines',
+              label: 'Llauna de Sardines, La Catalana i La Tenda',
               children: [
-                '"La Catalana" (bolcada lateral): tall dels muntants A, B i C i abatiment del panell del sostre per obrir tot l’habitacle',
-                '"La Tenda" (bolcada total sobre el sostre): elevació de la part posterior amb RAM o coixins pneumàtics ("aixecar 1 cm, falcar 1 cm")',
-                '"Llauna de sardines" (autobús bolcat lateralment): obertura en solapa del sostre o terra del bus'
+                '"Llauna de sardines" (4.3, ordre de marxa): desmunt parcial de sostre amb serra de sabre (dos talls paral·lels als travessers longitudinals, obrint en direcció de la marxa)',
+                '"La Catalana" (4.4.c): abatiment de seient amb cisalla o separador per extreure la víctima en sentit de la marxa / pel maleter',
+                '"La Tenda" (4.4.e): elevació de sostre amb separador (espai útil o extracció urgent per lluna posterior)'
               ]
             }
           ]
