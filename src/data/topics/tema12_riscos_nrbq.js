@@ -78,6 +78,24 @@ export const tema12RiscosNrbq = {
         },
         {
           type: 'table',
+          title: '2.2.1. Classificació CLP / SGA: Els 9 Pictogrames de Perill (1 a 9 · Reglament CE 1272/2008)',
+          subtitle: 'Rombes blancs amb vora vermella i símbol negre per a envasos, ampolles i instal·lacions fixes (MAN.RRTT.000 pàg. 11)',
+          headers: ['Codi (1–9)', 'Pictograma CLP', 'Classes de Perill que Identifica', 'Exemples i Paraula d’Advertència'],
+          rows: [
+            ['1 · GHS01', 'Bomba explotant', 'Explosius inestables/div. 1.1–1.4, autoreactius (tipus A/B) i peròxids orgànics (tipus A/B).', 'Dinamita, pólvora, peròxids orgànics · «Perill».'],
+            ['2 · GHS02', 'Flama', 'Gasos, aerosols, líquids i sòlids inflamables; pirofòrics; autoreactius; peròxids orgànics; reactius amb l’aigua.', 'Gasolina, propà, acetona, sodi metàl·lic · «Perill» / «Atenció».'],
+            ['3 · GHS03', 'Flama sobre cercle', 'Gasos, líquids i sòlids comburents (aportació d’O₂ que aviva o provoca incendis).', 'Oxigen líquid/comprimit, peròxid d’hidrogen concentrat, nitrats · «Perill» / «Atenció».'],
+            ['4 · GHS04', 'Ampolla de gas', 'Gasos a pressió: comprimits, liquats, liquats refrigerats (criogènics) i dissolts.', 'Ampolles d’aire, N₂, CO₂, acetilè, GLP · «Atenció».'],
+            ['5 · GHS05', 'Corrosió', 'Corrosius per a metalls; corrosió cutània (1A/1B/1C) i lesions oculars greus (cat. 1).', 'Àcid sulfúric, àcid clorhídric, sosa càustica (NaOH) · «Perill».'],
+            ['6 · GHS06', 'Calavera i tíbies creuades', 'Toxicitat aguda greu (categories 1, 2 i 3) per via oral, cutània o inhalatòria.', 'Cianurs, clor, monòxid de carboni, metanol · «Perill».'],
+            ['7 · GHS07', 'Signe d’exclamació', 'Toxicitat aguda cat. 4, irritació cutània/ocular, sensibilització cutània, toxicitat orgànica (STOT cat. 3) i perill capa d’ozó.', 'Lleixiu domèstic, amoníac diluït, detergents · «Atenció».'],
+            ['8 · GHS08', 'Perill per a la salut (silueta)', 'Carcinogenicitat, mutagenicitat, toxicitat reproductiva (CMR), sensibilització respiratòria, STOT (cat. 1–2) i perill per aspiració.', 'Amiant, benzè, isocianats, dissolvents orgànics · «Perill» / «Atenció».'],
+            ['9 · GHS09', 'Medi ambient (peix i arbre)', 'Perillós per al medi ambient aquàtic (toxicitat aguda cat. 1 i crònica cat. 1–2).', 'Gasoil, pesticides, metalls pesants, lleixiu concentrat · «Atenció» (o sense paraula).']
+          ],
+          footnote: 'Diferència clau d’examen: CLP = rombe amb vora vermella i fons blanc per a envasos/dipòsits fixos; ADR = etiquetes de colors i panell taronja (40×30 cm) per al transport per carretera.'
+        },
+        {
+          type: 'table',
           title: '2.2.2. Les 9 Classes ADR i lectura del Panell Taronja (40 × 30 cm: Codi Kemler / Codi ONU)',
           subtitle: 'Significat del primer i segon dígit del número d’identificació de perill (Codi Kemler)',
           headers: ['Dígit / Classe ADR', 'Matèria o Perill que Identifica', 'Exemples de Codis Kemler Especials del Manual'],
@@ -89,6 +107,22 @@ export const tema12RiscosNrbq = {
             ['Prefix "X" i Dígits Dobles/Triples', '• Prefix "X" davant del Kemler = PROHIBICIÓ ABSOLUTA de tirar AIGUA (reacciona perillosament amb l’aigua!).\n• Doblar o triplicar xifra (33, 333, 88) = Intensificació del perill.', 'Nota: El número inferior del panell taronja (4 xifres) és el Codi ONU que identifica la substància concreta (ex: 1202 = Gasoil, 1203 = Gasolina, 1075 = GLP, 1005 = Amoníac, 1017 = Clor).']
           ],
           footnote: 'Memoritza els Kemler especials del manual: 22 (gas refrigerat), 333 (líquid pirofòric), X423 (sòlid + aigua = gas inflamable), 539 (peròxid orgànic inflamable), 606 (infecciós), 99 (transportat en calent).'
+        },
+        {
+          type: 'table',
+          title: '2.2.2b. Exempcions i Excepcions de l’ADR (Secció 1.1.3, LQ/EQ i Combinacions Especials)',
+          subtitle: 'Quan NO porta panell taronja un vehicle amb MMPP i excepcions de lectura dels codis Kemler del manual',
+          headers: ['Exempció / Excepció ADR', 'Abast i Límits Oficials', 'Implicació Operativa per a Bombers'],
+          rows: [
+            ['1.1.3.1.a) Particulars', 'Ús domèstic, personal o esportiu/esbarjo en envasos venda al detall (líquids inflamables: màx. 60 L/recipient i 240 L per unitat de transport).', 'Vehicle particular sense panell taronja ni carta de port: no fiar-se només de l’absència de plaques!'],
+            ['1.1.3.1.d–e) Emergències i Salvament', 'Transport efectuat pels serveis d’intervenció (Bombers) o sota la seva supervisió en emergències o per contenir, recuperar i traslladar MMPP fins al lloc segur més proper.', 'Exempció total de l’ADR per a vehicles de bombers i grues/cistells en rescat o recuperació de càrrega.'],
+            ['1.1.3.1.c) Activitat no de transport', 'Empreses (manteniment, obra, jardineria) que porten MMPP per a la seva activitat principal: màx. 450 L/envàs i dins dels límits d’1.1.3.6.', 'Furgonetes d’obra/manteniment amb bombones o bidons sense panell taronja.'],
+            ['1.1.3.6) Regla dels 1.000 punts (Quantitats per unitat)', 'Càrrega total ≤ 1.000 punts segons categoria de transport (Cat. 0 = 0; Cat. 1 = ×50; Cat. 2 = ×3; Cat. 3 = ×1; Cat. 4 = il·limitat).', 'Sense panell taronja ni instruccions escrites, però SÍ obligatori: carta de port, extintor mín. 2 kg i etiquetes als embalums.'],
+            ['3.4) Quantitats Limitades (LQ)', 'Envasos interiors petits en embalum exterior ≤ 30 kg brut (≤ 20 kg en safates retractilades).', 'Sense panell taronja ni carta de port; porta rombe blanc amb puntes superior/inferior negres (si > 8 t en vehicle > 12 t, marca LQ davant i darrere).'],
+            ['3.5) Quantitats Exemptes (EQ)', 'Quantitats mínimes (grams/mL, codis E1 a E5); màxim 1.000 paquets per vehicle/contenidor.', 'Marca quadrada vermella/negra amb la lletra «E» al centre; sense panell taronja.'],
+            ['Excepcions de lectura Kemler (MAN.RRTT.000 pàg. 12)', 'Combinacions que NO segueixen la lectura literal per dígits: 22 (gas refrigerat), 323 (líquid inflamable + aigua = gas inflamable), 333 (líquid pirofòric), X423 (sòlid + aigua = gas inflamable), 44 (sòlid inflamable fos), 539 (peròxid orgànic inflamable), 606 (matèria infecciosa), 90 (perillós divers) i 99 (transportat en calent).', 'Cal memoritzar-les de memòria perquè un «606» no és tòxic doble sinó infecciós, i «333» és pirofòric espontani!']
+          ],
+          footnote: 'Recordatori: l’absència de panell taronja NO garanteix absència de mercaderies perilloses (pot circular sota exempció 1.1.3.6, LQ o activitat auxiliar).'
         },
         {
           type: 'table',
