@@ -14,11 +14,11 @@ export const tema9IncendisEstructurals = {
       'Cap. 1-2: Incendis històrics (Flying 1990, Windsor 2005, Badalona 2020), tipologies constructives i nomenclatura de façanes A, B, C, D en sentit HORARI.',
       'Cap. 3: Valoració de les 6 cares del sinistre, límit d’abast de l’AEA (Planta 8 / 30 m), Ruta Freda vs. Ruta Calenta i els 4 atributs de lectura del fum (Volum, Velocitat, Densitat, Color).',
       'Cap. 4.1: Cabal operatiu mínim (Ø25 = 250 L/min [150 kg]; Ø45 = 400 L/min [250 kg]), les 5 parts de la línia d’aigua, atac a gasos (O, Z, 8; <1 s vs. 1-5 s) i atac transicional.',
-      'Cap. 4.3-4.4: Ordre de prioritat de recerca segons visibilitat (1r Baixa [6-10 m] → 2n Mitja [>10 m] → 3r Mínima [<6 m] → 4t Alta) i Ventilació (Natural, Antiventilació, VPP i VPN).',
+      'Cap. 4.3-4.4: Ordre de prioritat de recerca segons probabilitat de supervivència (1r Baixa [6-10 min] → 2n Mitja [>10 min] → 3r Mínima [<6 min] → 4t Alta) i Ventilació (Natural, Antiventilació, VPP i VPN).',
       'Cap. 5: Zonatge de seguretat (15 m mínim o 2 × Alçada si hi ha risc de col·lapse), Taula CACE, Codi Vermell vs. SOS i les 4 fases del Procediment d’Entrada Segura.'
     ],
     traps: [
-      'Parany estrella del tribunal: L’ordre de prioritat de recerca per visibilitat NO comença per visibilitat mínima (<6 m), sinó per 1r Visibilitat BAIXA (6-10 m) → 2n MITJA (>10 m) → 3r MÍNIMA (<6 m) → 4t ALTA!',
+      'Parany estrella del tribunal: L’ordre de prioritat de recerca per supervivència NO comença per visibilitat/supervivència mínima (<6 min), sinó per 1r Probabilitat BAIXA (6-10 min) → 2n MITJA (>10 min) → 3r MÍNIMA (<6 min) → 4t ALTA (quasi il·limitada)!',
       'Confondre el sentit de numeració de façanes A-B-C-D (sempre sentit HORARI mirant la façana principal A) amb el d’incendis forestals.',
       'Confondre Codi Vermell (emergència general per a tot el sector/intervenció: col·lapse, retirada immediata) amb SOS (emergència individual d’un bomber o binomi atrapat/perdut).'
     ]
@@ -174,13 +174,40 @@ export const tema9IncendisEstructurals = {
           ]
         },
         {
+          type: 'table',
+          title: '4.3.1. Prioritat de Recerca segons Probabilitat de Supervivència (MAN.INES.000 pàg. 22)',
+          subtitle: 'Classificació dels espais per risc tèrmic i respiratori (ordre oficial de recerca: 1r Baixa → 2n Mitja → 3r Mínima → 4t Alta)',
+          headers: ['Prioritat', 'Categoria', 'Característiques de l’Espai', 'Supervivència Estimada', 'Exemples'],
+          rows: [
+            ['1r', 'Baixa', 'Porta oberta cap al focus de l’incendi.', '6 – 10 min', 'Habitació contigua amb porta oberta'],
+            ['2n', 'Mitja', 'Separació per una sola porta tancada.', '> 10 min', 'Habitació propera però tancada'],
+            ['3r', 'Mínima', 'Dins el recinte de l’incendi (no compatible amb la vida; només si hi ha indicis clars o no hi ha altres opcions).', '< 6 min', 'Sector on s’ha iniciat el foc'],
+            ['4t', 'Alta', 'Espai protegit per dues portes tancades, o una porta EI.', 'Quasi il·limitada', 'Habitació llunyana i protegida']
+          ],
+          footnote: 'Ordre oficial de recerca: 1r Baixa (6–10 min) → 2n Mitja (>10 min) → 3r Mínima (<6 min) → 4t Alta (quasi il·limitada).'
+        },
+        {
+          type: 'table',
+          title: '4.3.5–4.3.7 & 5.6. Maneres de Progressar i Orientar-se dins l’Incendi (MAN.INES.000)',
+          subtitle: 'Tècniques de desplaçament segons visibilitat/calor i referències d’orientació en binomi',
+          headers: ['Tècnica de Progressió', 'Quan s’Aplica (Visibilitat / Calor)', 'Execució Segura en Binomi'],
+          rows: [
+            ['Desplaçament a mitja alçada (4.3.5)', 'Quan hi ha certa visibilitat i risc tèrmic baix.', 'Avançar amb el tronc inclinat mantenint contacte visual amb l’entorn i el company (permet més rapidesa).'],
+            ['Progressió en rastreig total (4.3.5)', 'Quan la visibilitat és nul·la i hi ha acumulació de calor o risc elevat.', 'Desplaçar-se a tocar de terra amb tres punts de recolzament (braços i cames) per reduir exposició tèrmica i caigudes.'],
+            ['Paret de referència · dreta/esquerra (4.3.6–4.3.7)', 'En habitacions i recintes interiors sense visibilitat.', 'Un membre manté contacte fix amb la paret girant sempre cap al mateix costat (escombrat perimetral: darrere portes, sota llits/taules, banys i armaris).'],
+            ['Línia guia (mànega o corda guia) (4.3.6)', 'En recintes extensos (aparcaments, grans superfícies, vaixells).', 'Seguir la mànega d’atac pressuritzada o corda guia des de l’entrada per orientar-se i retornar en sentit contrari.'],
+            ['Avanç del binomi d’atac + Càmera Tèrmica (5.6)', 'Progressió de zona calenta cap a zona crítica amb foc actiu.', 'Moviments curts i sincronitzats sota el pla neutre, polsacions al sostre per refredar gasos, línia de retirada clara i lectura amb càmera tèrmica.']
+          ],
+          footnote: 'Decàleg (5.8): progressa per la Ruta Freda, evita nedar a contracorrent contra fluxos unidireccionals de gasos i NO deixis l’incendi a sota!'
+        },
+        {
           type: 'mnemonic',
           variant: 'mnemonic',
-          title: '4.3.1. Ordre Oficial de Prioritat de Recerca segons la Visibilitat (PARANY D’EXAMEN!)',
-          acronym: '1r BAIXA (6–10 m)  →  2n MITJA (> 10 m)  →  3r MÍNIMA (< 6 m)  →  4t ALTA (Sense fum)',
+          title: '4.3.1. Ordre Oficial de Prioritat de Recerca segons la Supervivència (PARANY D’EXAMEN!)',
+          acronym: '1r BAIXA (6–10 min)  →  2n MITJA (> 10 min)  →  3r MÍNIMA (< 6 min)  →  4t ALTA (Quasi il·limitada)',
           trick:
-            "• Per què 1r Visibilitat BAIXA (6–10 m) i 2n MITJA (> 10 m)? Les víctimes tenen alta probabilitat de sobreviure però s'intoxiquen ràpid, i el binomi pot rastrejar molt de pressa.\n• Per què 3r MÍNIMA (< 6 m)? A tocar del focus la visibilitat és nul·la, l'avanç és molt lent i sovint cal abatre primer les flames.\n• 4t ALTA: Zona lliure de fum (sense risc immediat).",
-          example: 'Si el test pregunta: "Quina zona es prioritza en 1r lloc en una recerca de víctimes segons la visibilitat?", la resposta correcta és SEMPRE: 1r Visibilitat Baixa (6–10 m)!'
+            "• Per què 1r BAIXA (6–10 min) i 2n MITJA (> 10 min)? Les víctimes encara poden sobreviure però s'intoxiquen ràpid; cal arribar-hi abans que morin.\n• Per què 3r MÍNIMA (< 6 min)? Dins el sector d'origen sovint és incompatible amb la vida (només si hi ha indicis clars o no hi ha altres opcions).\n• 4t ALTA: Protegida per dues portes tancades o porta EI (supervivència quasi il·limitada).",
+          example: 'Si el test pregunta: "Quina zona es prioritza en 1r lloc en una recerca segons la probabilitat de supervivència?", la resposta correcta és SEMPRE: 1r Probabilitat Baixa (6–10 min)!'
         },
         {
           type: 'table',
@@ -303,15 +330,15 @@ export const tema9IncendisEstructurals = {
     {
       id: 'q24-1',
       difficulty: 'Difícil',
-      question: "Segons l'apartat 4.3.1 del manual MAN.INES.000, quin és l'ordre de prioritat de recerca de víctimes en un incendi estructural en funció del nivell de visibilitat?",
+      question: "Segons l'apartat 4.3.1 del manual MAN.INES.000, quin és l'ordre de prioritat de recerca de víctimes en un incendi estructural en funció de la probabilitat de supervivència?",
       options: [
-        '1r Visibilitat Mínima (< 6 m) → 2n Baixa (6-10 m) → 3r Mitja (> 10 m) → 4t Alta',
-        '1r Visibilitat Baixa (6-10 m) → 2n Mitja (> 10 m) → 3r Mínima (< 6 m) → 4t Alta',
-        '1r Visibilitat Alta → 2n Mitja (> 10 m) → 3r Baixa (6-10 m) → 4t Mínima (< 6 m)',
-        'Es fa sempre a l’atzar sense tenir en compte la visibilitat'
+        '1r Supervivència Mínima (< 6 min) → 2n Baixa (6–10 min) → 3r Mitja (> 10 min) → 4t Alta',
+        '1r Supervivència Baixa (6–10 min) → 2n Mitja (> 10 min) → 3r Mínima (< 6 min) → 4t Alta (quasi il·limitada)',
+        '1r Supervivència Alta → 2n Mitja (> 10 min) → 3r Baixa (6–10 min) → 4t Mínima (< 6 min)',
+        'Es fa sempre a l’atzar sense tenir en compte les portes ni el temps estimat'
       ],
       correctIndex: 1,
-      explanation: "El manual estableix com a prioritat: 1r Visibilitat Baixa (6-10 m), 2n Visibilitat Mitja (>10 m), 3r Visibilitat Mínima (<6 m) i 4t Visibilitat Alta."
+      explanation: "El manual (4.3.1) classifica els espais per temps de supervivència i estableix l'ordre de recerca: 1r Baixa (6–10 min, porta oberta), 2n Mitja (> 10 min, 1 porta tancada), 3r Mínima (< 6 min, recinte del foc) i 4t Alta (2 portes tancades o EI, quasi il·limitada)."
     },
     {
       id: 'q24-2',
