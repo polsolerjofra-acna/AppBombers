@@ -121,6 +121,20 @@ export const tema27Inundacions = {
           ]
         },
         {
+          type: 'table',
+          title: '4.1. Selecció de Bombes en Buidatge i Esgotament d’Aigües i Fangs (MAN.SVMN.001)',
+          subtitle: 'Quina bomba triar segons el tipus d’aigua, l’accés i la ventilació de l’espai',
+          headers: ['Tipus de Bomba', 'Quan s’Utilitza (Situació del Manual)', 'Avantatge i Precaució Operativa'],
+          rows: [
+            ['Autobomba (camió)', 'Aigües clares o lleugerament brutes en zones accessibles per al vehicle.', 'Gran cabal sostingut; vigilar aspiració màxima teòrica (≤ 7–7,5 m) i evitar sòlids abrasius.'],
+            ['Motobomba (portàtil)', 'Llocs de difícil accés on no pot entrar l’autobomba i no hi ha xarxa elèctrica.', 'Portàtil i autònoma (motor combustió): usar SEMPRE a l’exterior o zones ventilades (mai dins soterranis tancats pel CO!).'],
+            ['Electrobomba submergible', 'Interiors, soterranis o espais tancats amb accés elèctric (o grup electrogen a l’exterior).', 'Zero fums de combustió dins l’edifici; tallar abans la instal·lació elèctrica pròpia de l’immoble inundat.'],
+            ['Bomba especial de llots / aigües greixoses', 'Buidatge d’aigua amb abundant fang, sorra, greixos o materials en suspensió.', 'Pas ample que evita l’obturació del rodet que sí que bloquejaria una bomba convencional.'],
+            ['Turbobomba i Hidroerenjador', 'Grans cabals d’aigua bruta/desnivells > 7,5 m impulsats per l’aigua de l’autobomba.', 'Sense risc de cavitació ni peces elèctriques submergides; l’hidroerenjador aprofita l’efecte Venturi.']
+          ],
+          footnote: 'Cal valorar sempre 4 factors (4.1): tipus d’aigua, capacitat de bombeig, distància/desnivell i destí de l’aigua extreta (per no inundar altres zones).'
+        },
+        {
           type: 'diagram',
           title: 'Zonatge Aquàtic (Zona d’Aigua + Zona Humida), Meandre Exterior i Períodes de Retorn / SMC',
           diagramType: 'flood_zones',
