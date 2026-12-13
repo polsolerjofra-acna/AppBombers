@@ -47,7 +47,7 @@ export const tema3AssistenciesTecniques = {
             ['2.4.2. Gats', 'Ús de manta gruixuda o tovallola per cobrir-lo (la foscor el calma) i introducció en cistell de transport.', 'REGLA 24 HORES: Si un gat és dalt d’un arbre o teulada sense perill imminent, NO s’activa el servei fins que porti MÍNIM 24 HORES (la majoria baixen sols de nit).'],
             ['2.4.3. Suids (Porcs / Senglars) i Òvids', 'El porc s’immobilitza amb un lligam o llaç al MORRO (maxil·lar superior, darrere els ullals): estira cap enrere i queda clavat.', 'Ovelles i cabres: subjectar pel coll/barbeta i la gropa; MAI estirar-les per la llana ni per les banyes.'],
             ['2.4.4. Èquids (Cavalls) i Bòvids (Vaques)', 'Tapar els ulls amb una roba per calmar-los. En rescat amb grua (pou/piscina), passar cintes amples per sota del tòrax i l’abdomen.', 'PROHIBIT traccionar o hissar cavalls/vaques pel coll, les potes o la cua! Aproximar-se sempre per davant/lateral (mai per darrere: coça).'],
-            ['2.4.5. Fauna Salvatge (Cabirols, Senglars)', 'Minimitzar sorolls i llums; cobrir el cap i limitar estímuls per evitar la miopatia de captura (mort per estrès agut).', 'Coordinar sempre amb el cos d’Agents Rurals i centres de recuperació de fauna.'],
+            ['2.4.5. Fauna Salvatge (Mamífers Salvatges)', 'Ordre oficial d’actuació (Secció 2.4.5):\n1) Oferir via de fugida i evitar la captura si no hi ha risc immediat.\n2) Si cal actuar: control visual constant i NO donar mai l’esquena (silenci, sense acorralar).\n3) Manipulació MÍNIM 2 persones (precaució banyes, urpes i ullals).\n4) Captura segons mida: Petits (salabres, xarxes, guants) | Mitjans (xarxes + immobilització física) | Grans/perillosos (NOMÉS captura química amb teleanestèsia + veterinari).', 'Després: higiene estricta (rentat de mans, desinfecció i revisió de paparres/puces) + coordinació amb Agents Rurals.'],
             ['2.4.6. Aus', 'Cobrir amb manta o sac lleuger i subjectar les ales plegades contra el cos (i el bec/urpes en rapinyaires).', 'En aus aquàtiques o cigonyes, protegir els ulls dels bombers del bec llarg.'],
             ['2.4.7. Rèptils i Exòtics (Serps)', 'Ús de ganxo herpetològic o pinça llarga, sense estrènyer la columna vertebral.', 'DIFERÈNCIA CLAU: Serp AUTÒCTONA → dins d’un SAC DE ROBA lligat. Serp EXÒTICA/VERINOSA → dins d’un RECIPIENT RÍGID tancat!'],
             ['2.4.8. Himenòpters (Abelles, Vespes, Vespa velutina)', 'EPI complet d’apicultor (granota blanca, careta amb reixeta, guants segellats amb cinta). Actuar preferentment al capvespre o DE NIT.', 'L’abella (Apis mellifera) és espècie protegida: es recull l’eixam en caixa amb la reina (no es mata amb insecticida, a diferència de la vespa asiàtica en risc).']
@@ -129,9 +129,23 @@ export const tema3AssistenciesTecniques = {
             ['1. Accés per Finestra o Balcó (Prioritari)', 'Accés amb escala extensible o AEA per finestra corredissa, oscil·lobatent o persiana.', 'És l’opció menys destructiva si la porta està tancada amb voltes de clau.'],
             ['2. Obertura No Destructiva (Resbaló)', 'Targeta plàstica / làmina de mica (radiografia), agulla o espàtula per fer lliscar el resbaló bisellat.', 'Ràpida i amb zero danys quan la porta no té la clau girada.'],
             ['3. Obertura Destructiva del Bombí', 'Trencament del bombí amb clau grifa/extractor ("partidor de bombins"), fresat/trepat dels pitons amb broca de cobalt o extracció del rotor amb cargol d’extracció.', 'Un cop extret el bombí, es gira la lleva interior amb una clau d’estrella/tornavís per retirar els forrellats.'],
-            ['4. Obertura Forçada Pesada (Emergència Vital)', 'Pota de cabra (Halligan), маll, separador hidràulic o serra de sabre/radial per tallar frontisses o forrellats.', 'Només en emergència vital imminent (incendi interior o aturada cardiorespiratòria).']
+            ['4. Obertura Forçada Pesada (Emergència Vital)', 'Pota de cabra (Halligan), mall, separador hidràulic o serra de sabre/radial per tallar frontisses o forrellats.', 'Només en emergència vital imminent (incendi interior o aturada cardiorespiratòria).']
           ],
           footnote: 'Prioritat SGO en obertura d’habitatge: 1r Finestra/balcó sense danys → 2n Resbaló amb mica → 3r Extracció/fresat només del bombí → 4t Forçament d’estructura en risc vital.'
+        },
+        {
+          type: 'table',
+          title: '4.3–4.4. Tipologia de Portes, Panys i Selecció d’Eines (MAN.ATXX.000)',
+          subtitle: 'Què caracteritza cada tipus de porta i quina eina recomana el manual oficial',
+          headers: ['Tipus de Porta', 'Característiques Estructurals (Secció 4.3)', 'Eina Recomanada i Criteri Operatiu (4.4)'],
+          rows: [
+            ['Fullola (interior)', 'Porta interior poc resistent, estructura molt feble i tancament senzill.', 'Radiografia, palanca o mall. Actuació ràpida i mínima.'],
+            ['Fusta massissa', 'Porta exterior robusta, habitualment amb diversos punts de tancament (pestells o panys dobles).', 'Palanca, mall. Accés raonablement fàcil.'],
+            ['Blindada', 'Porta de fusta massissa amb reforços metàl·lics puntuals i premarc parcialment metàl·lic.', 'Palanca gran, escamotejadora o ariet. Es recomana buscar punts febles.'],
+            ['Cuirassada', 'Estructura interior totalment metàl·lica, premarc i marc metàl·lic de gran resistència.', 'Serra o talladora, o accés alternatiu (finestra/balcó). Evitar la porta com a via primària si és possible!'],
+            ['Panys (4.3.1) i Bloquejos (4.3.2)', '• Encastats: integrats dins el perfil (només visibles escut, bombí i pestell; més protegits).\n• Sobreposats: visibles per la cara interior (caixa metàl·lica en habitatges antics/reforç).\n• Altres: cadena/forrellat, barra interior, pany electrònic, doble porta+reixa o doble fulla.', 'Urgència (4.2): Salvament urgent (destructiva si cal) → Rescat (ràpida dany mínim) → Treball (no destructiva / accés alternatiu).']
+          ],
+          footnote: 'Diferència clau d’examen: Blindada = fusta massissa amb reforços metàl·lics puntuals | Cuirassada = estructura interior, marc i premarc totalment metàl·lics!'
         }
       ]
     },
