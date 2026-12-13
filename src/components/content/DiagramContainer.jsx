@@ -2246,6 +2246,91 @@ export default function DiagramContainer({ title, caption, diagramType, customSv
             <text x="521" y="283" textAnchor="middle" fontSize="9" fill="#94a3b8">• Faraday (B variable → I): alternadors, dinamos i transformadors.</text>
           </svg>
         );
+      case 't33_arnes_anelles_abc':
+        return (
+          <svg viewBox="0 0 700 350" className="w-full h-auto font-sans" role="img" aria-label="Esquema de les 3 anelles de subjecció de l'arnès integral A, B i C">
+            <rect width="700" height="350" rx="14" fill="#0f172a" />
+            <text x="20" y="25" fontSize="12.5" fontWeight="800" fill="#f8fafc">ARNÈS INTEGRAL DE RESCAT: LES 3 ANELLES DE SUBJECCIÓ (A · B · C)</text>
+
+            {/* ESQUERRA: SILUETA FRONTAL I POSTERIOR DE L'ARNÈS */}
+            <rect x="16" y="38" width="318" height="296" rx="10" fill="#1e293b" stroke="#475569" strokeWidth="1.5" />
+            <text x="175" y="57" textAnchor="middle" fontSize="11" fontWeight="800" fill="#cbd5e1">LOCALITZACIÓ ANATÒMICA A L&apos;ARNÈS</text>
+
+            {/* Silueta frontal del bomber */}
+            <circle cx="115" cy="88" r="14" fill="#334155" stroke="#64748b" strokeWidth="1.5" />
+            <path d="M 85 110 Q 115 104 145 110 L 154 178 L 136 184 L 138 258 L 122 258 L 115 204 L 108 258 L 92 258 L 94 184 L 76 178 Z" fill="#334155" stroke="#64748b" strokeWidth="1.5" />
+            {/* Cintes arnès frontal */}
+            <line x1="97" y1="110" x2="108" y2="180" stroke="#f59e0b" strokeWidth="4" />
+            <line x1="133" y1="110" x2="122" y2="180" stroke="#f59e0b" strokeWidth="4" />
+            <rect x="85" y="176" width="60" height="10" rx="3" fill="#f59e0b" />
+            <line x1="94" y1="186" x2="105" y2="232" stroke="#f59e0b" strokeWidth="4" />
+            <line x1="136" y1="186" x2="125" y2="232" stroke="#f59e0b" strokeWidth="4" />
+            <text x="115" y="278" textAnchor="middle" fontSize="10" fontWeight="700" fill="#94a3b8">Vista Frontal</text>
+
+            {/* Anella A esternal (pit) */}
+            <circle cx="115" cy="136" r="10" fill="#ef4444" stroke="#fecaca" strokeWidth="2" />
+            <text x="115" y="140" textAnchor="middle" fontSize="11" fontWeight="900" fill="#ffffff">A</text>
+
+            {/* Anella B ventral (cintura) */}
+            <circle cx="115" cy="182" r="10" fill="#38bdf8" stroke="#bae6fd" strokeWidth="2" />
+            <text x="115" y="186" textAnchor="middle" fontSize="11" fontWeight="900" fill="#0f172a">B</text>
+
+            {/* Anelles C laterals (esquerra i dreta) */}
+            <circle cx="80" cy="181" r="9" fill="#34d399" stroke="#a7f3d0" strokeWidth="2" />
+            <text x="80" y="185" textAnchor="middle" fontSize="10.5" fontWeight="900" fill="#0f172a">C</text>
+            <circle cx="150" cy="181" r="9" fill="#34d399" stroke="#a7f3d0" strokeWidth="2" />
+            <text x="150" y="185" textAnchor="middle" fontSize="10.5" fontWeight="900" fill="#0f172a">C</text>
+
+            {/* Silueta dorsal (esquena) */}
+            <circle cx="245" cy="88" r="14" fill="#334155" stroke="#64748b" strokeWidth="1.5" />
+            <path d="M 215 110 Q 245 104 275 110 L 284 178 L 266 184 L 268 258 L 252 258 L 245 204 L 238 258 L 222 258 L 224 184 L 206 178 Z" fill="#334155" stroke="#64748b" strokeWidth="1.5" />
+            <line x1="227" y1="110" x2="245" y2="144" stroke="#f59e0b" strokeWidth="4" />
+            <line x1="263" y1="110" x2="245" y2="144" stroke="#f59e0b" strokeWidth="4" />
+            <line x1="245" y1="144" x2="245" y2="180" stroke="#f59e0b" strokeWidth="4" />
+            <rect x="215" y="176" width="60" height="10" rx="3" fill="#f59e0b" />
+            <text x="245" y="278" textAnchor="middle" fontSize="10" fontWeight="700" fill="#94a3b8">Vista Dorsal</text>
+
+            {/* Anella A dorsal */}
+            <circle cx="245" cy="134" r="10" fill="#ef4444" stroke="#fecaca" strokeWidth="2" />
+            <text x="245" y="138" textAnchor="middle" fontSize="11" fontWeight="900" fill="#ffffff">A</text>
+
+            {/* Llegenda inferior esquerra */}
+            <rect x="28" y="290" width="294" height="34" rx="6" fill="#0f172a" />
+            <text x="175" y="305" textAnchor="middle" fontSize="9.5" fontWeight="800" fill="#fca5a5">Risc de caiguda = SEMPRE ancorat a 2 PUNTS:</text>
+            <text x="175" y="318" textAnchor="middle" fontSize="9" fill="#cbd5e1">1) Progressió/Suspensió (B)  +  2) Anticaigudes (A)</text>
+
+            {/* DRETA: FITXES DETALLADES A, B i C */}
+            {/* Targeta A */}
+            <rect x="348" y="38" width="336" height="92" rx="10" fill="#1e293b" stroke="#ef4444" strokeWidth="1.5" />
+            <circle cx="372" cy="60" r="13" fill="#ef4444" />
+            <text x="372" y="65" textAnchor="middle" fontSize="13" fontWeight="900" fill="#ffffff">A</text>
+            <text x="394" y="58" fontSize="11.5" fontWeight="800" fill="#fca5a5">ANELLA ANTICAIGUDES (EN 361)</text>
+            <text x="394" y="73" fontSize="9.5" fontWeight="700" fill="#e2e8f0">Ubicació: Esternal (pit) i Dorsal (esquena), marcades «A».</text>
+            <text x="360" y="94" fontSize="9.5" fill="#cbd5e1">• Ús exclusiu per connectar el sistema ANTICAIGUDES.</text>
+            <text x="360" y="109" fontSize="9.5" fill="#cbd5e1">• Atura caigudes lliures limitant la força de xoc a &lt; 6 kN.</text>
+            <text x="360" y="123" fontSize="9" fontWeight="700" fill="#f87171">• Exigeix calcular l&apos;alçada lliure (tirant d&apos;aire) sota els peus.</text>
+
+            {/* Targeta B */}
+            <rect x="348" y="140" width="336" height="92" rx="10" fill="#1e293b" stroke="#38bdf8" strokeWidth="1.5" />
+            <circle cx="372" cy="162" r="13" fill="#38bdf8" />
+            <text x="372" y="167" textAnchor="middle" fontSize="13" fontWeight="900" fill="#0f172a">B</text>
+            <text x="394" y="160" fontSize="11.5" fontWeight="800" fill="#7dd3fc">ANELLA VENTRAL · SUSPENSIÓ / RETENCIÓ (EN 813)</text>
+            <text x="394" y="175" fontSize="9.5" fontWeight="700" fill="#e2e8f0">Ubicació: Frontal a la cintura (centre de gravetat).</text>
+            <text x="360" y="196" fontSize="9.5" fill="#cbd5e1">• Connecta el descensor (ràpel), bloquejadors (ascens) i l&apos;ancoratge</text>
+            <text x="360" y="210" fontSize="9.5" fill="#cbd5e1">  de RETENCIÓ (per no entrar a l&apos;àrea de caiguda).</text>
+            <text x="360" y="224" fontSize="9" fontWeight="700" fill="#38bdf8">• En suspensió, s&apos;ha de complementar SEMPRE amb l&apos;anella «A».</text>
+
+            {/* Targeta C */}
+            <rect x="348" y="242" width="336" height="92" rx="10" fill="#1e293b" stroke="#34d399" strokeWidth="1.5" />
+            <circle cx="372" cy="264" r="13" fill="#34d399" />
+            <text x="372" y="269" textAnchor="middle" fontSize="13" fontWeight="900" fill="#0f172a">C</text>
+            <text x="394" y="262" fontSize="11.5" fontWeight="800" fill="#6ee7b7">ANELLES LATERALS · POSICIONAMENT (EN 358)</text>
+            <text x="394" y="277" fontSize="9.5" fontWeight="700" fill="#e2e8f0">Ubicació: Drets i esquerra als costats del cinturó.</text>
+            <text x="360" y="298" fontSize="9.5" fill="#cbd5e1">• Serveixen per treballar recolzat amb les mans lliures</text>
+            <text x="360" y="312" fontSize="9.5" fill="#cbd5e1">  (element d&apos;amarratge regulable envoltant un pal/estructura).</text>
+            <text x="360" y="326" fontSize="9" fontWeight="700" fill="#fbbf24">• MAI usar les anelles laterals per a anticaigudes ni suspensió!</text>
+          </svg>
+        );
       case 't13_manegues_serie_paralel_animat':
         return (
           <svg viewBox="0 0 680 230" className="w-full h-auto font-sans" role="img" aria-label="Mànegues en sèrie vs paral·lel animat">

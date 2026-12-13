@@ -71,6 +71,12 @@ export const tema15RescatUrba = {
           footnote: 'Factor de Caiguda (FC = Altura de la caiguda / Longitud de corda disponible): va de 0 (ancoratge a sobre del cap, corda tensa) a 2 (ancoratge als peus, caiguda del doble de la longitud de la corda).'
         },
         {
+          type: 'diagram',
+          diagramType: 't33_arnes_anelles_abc',
+          title: 'Esquema Visual: Les 3 Anelles de Subjecció de l’Arnès Integral (A, B i C)',
+          caption: 'Anella A (Anticaigudes esternal/dorsal, EN 361) · Anella B (Ventral de suspensió/retenció, EN 813) · Anelles C (Laterals de posicionament, EN 358).'
+        },
+        {
           type: 'text',
           heading: '⚠️ No confondre! Retenció vs. Posicionament/Suspensió vs. Anticaigudes',
           paragraphs: [
