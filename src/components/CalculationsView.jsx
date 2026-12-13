@@ -816,7 +816,7 @@ export default function CalculationsView({
                 }`}
               >
                 <Zap className="w-3.5 h-3.5" />
-                <span>Repàs Matemàtic Adaptatiu (Valors Nous)</span>
+                <span>Repàs de Càlcul Adaptatiu (Valors Nous)</span>
               </button>
               <button
                 onClick={() => setViewMode('friday')}
@@ -909,7 +909,7 @@ export default function CalculationsView({
           <div className="flex flex-wrap items-center justify-between gap-4 pb-4 border-b border-slate-100 dark:border-slate-800">
             <div>
               <span className="text-xs font-extrabold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">
-                Repàs Matemàtic Adaptatiu (Dia Sí / Dia No)
+                Repàs de Càlcul Adaptatiu (Dia Sí / Dia No)
               </span>
               <h2 className="text-xl font-extrabold text-slate-900 dark:text-white">
                 8 Problemes Prioritzant els Teus Errors (Valors i Enunciats Nous)

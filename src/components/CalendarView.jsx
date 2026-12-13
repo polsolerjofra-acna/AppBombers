@@ -487,9 +487,9 @@ export default function CalendarView({
                                 ? 'bg-indigo-600 text-white'
                                 : 'bg-purple-600 text-white'
                             }`}
-                            title={meta.isMathDay ? 'Exercicis matemàtics adaptatius' : 'Estona de simulacre'}
+                            title={meta.isMathDay ? 'Exercicis de càlcul adaptatius' : 'Estona de simulacre'}
                           >
-                            {meta.isMathDay ? 'Mates' : 'Sim'}
+                            {meta.isMathDay ? 'Càlcul' : 'Sim'}
                           </span>
                         )}
                       </>
@@ -876,12 +876,12 @@ export default function CalendarView({
                         )}
                       </div>
 
-                      {/* 2. Dia sí / Dia no: Exercicis matemàtics adaptatius vs Estona de simulacre */}
+                      {/* 2. Dia sí / Dia no: Exercicis de càlcul adaptatius vs Estona de simulacre */}
                       {meta.isMathDay ? (
                         <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl bg-white dark:bg-slate-900 border border-indigo-200 dark:border-indigo-900/60 px-3 py-2.5">
                           <div>
                             <div className="text-xs font-extrabold text-indigo-700 dark:text-indigo-300">
-                              🧮 Dia SÍ · Exercicis Matemàtics de Repàs (Adaptatius)
+                              🧮 Dia SÍ · Exercicis de Càlcul de Repàs (Adaptatius)
                             </div>
                             <div className="text-[11px] text-slate-500 dark:text-slate-400">
                               Prioritza els càlculs on falles més, canviant valors i manera de preguntar.
@@ -1229,12 +1229,12 @@ export default function CalendarView({
                         )}
                       </div>
 
-                      {/* 2. Dia sí / Dia no: Exercicis matemàtics adaptatius vs Estona de simulacre */}
+                      {/* 2. Dia sí / Dia no: Exercicis de càlcul adaptatius vs Estona de simulacre */}
                       {meta.isMathDay ? (
                         <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl bg-white dark:bg-slate-900 border border-indigo-200 dark:border-indigo-900/60 px-3 py-2.5">
                           <div>
                             <div className="text-xs font-extrabold text-indigo-700 dark:text-indigo-300">
-                              🧮 Dia SÍ · Exercicis Matemàtics de Repàs (Adaptatius)
+                              🧮 Dia SÍ · Exercicis de Càlcul de Repàs (Adaptatius)
                             </div>
                             <div className="text-[11px] text-slate-500 dark:text-slate-400">
                               Prioritza els càlculs on falles més, canviant valors i manera de preguntar.
