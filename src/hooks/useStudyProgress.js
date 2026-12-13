@@ -524,8 +524,26 @@ export function useStudyProgress() {
         mergedTopicRounds[tid] = Math.max(Number(mergedTopicRounds[tid] || 0), Number(r || 0));
       });
 
+      // Fusiona studyPlan incloent __weakSubtopics i __printedSims
+      const mergedStudyPlan = { ...(normalizedCloud.studyPlan || {}) };
+      const localWeak = Array.isArray(localPrev.studyPlan?.__weakSubtopics) ? localPrev.studyPlan.__weakSubtopics : [];
+      const cloudWeak = Array.isArray(mergedStudyPlan.__weakSubtopics) ? mergedStudyPlan.__weakSubtopics : [];
+      if (localWeak.length > 0 || cloudWeak.length > 0) {
+        const weakMap = new Map();
+        [...cloudWeak, ...localWeak].forEach((item) => {
+          if (item && item.id) weakMap.set(item.id, item);
+        });
+        mergedStudyPlan.__weakSubtopics = Array.from(weakMap.values());
+      }
+      const localSims = localPrev.studyPlan?.__printedSims || {};
+      const cloudSims = mergedStudyPlan.__printedSims || {};
+      if (Object.keys(localSims).length > 0 || Object.keys(cloudSims).length > 0) {
+        mergedStudyPlan.__printedSims = { ...cloudSims, ...localSims };
+      }
+
       return {
         ...normalizedCloud,
+        studyPlan: mergedStudyPlan,
         topicStatus: mergedTopicStatus,
         pageStatus: mergedPageStatus,
         topicRounds: mergedTopicRounds,
@@ -821,6 +839,65 @@ export function useStudyProgress() {
     });
   };
 
+  const addWeakSubtopic = (topicId, topicNumber, subtopic) => {
+    const cleanSub = String(subtopic || '').trim();
+    if (!topicId || !cleanSub) return;
+    setProgress((prev) => {
+      const plan = prev.studyPlan || {};
+      const existing = Array.isArray(plan.__weakSubtopics) ? plan.__weakSubtopics : [];
+      const newItem = {
+        id: `${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
+        topicId,
+        topicNumber: Number(topicNumber || 0),
+        subtopic: cleanSub.slice(0, 140),
+        createdAt: getTodayISO()
+      };
+      return {
+        ...prev,
+        studyPlan: {
+          ...plan,
+          __weakSubtopics: [newItem, ...existing].slice(0, 80)
+        }
+      };
+    });
+  };
+
+  const removeWeakSubtopic = (id) => {
+    if (!id) return;
+    setProgress((prev) => {
+      const plan = prev.studyPlan || {};
+      const existing = Array.isArray(plan.__weakSubtopics) ? plan.__weakSubtopics : [];
+      return {
+        ...prev,
+        studyPlan: {
+          ...plan,
+          __weakSubtopics: existing.filter((item) => item.id !== id)
+        }
+      };
+    });
+  };
+
+  const togglePrintedSimulacrum = (dateISO) => {
+    if (!dateISO) return;
+    setProgress((prev) => {
+      const plan = prev.studyPlan || {};
+      const prevSims = plan.__printedSims && typeof plan.__printedSims === 'object' ? plan.__printedSims : {};
+      const nextSims = { ...prevSims };
+      if (nextSims[dateISO]) {
+        delete nextSims[dateISO];
+      } else {
+        nextSims[dateISO] = true;
+      }
+      return {
+        ...prev,
+        studyPlan: {
+          ...plan,
+          __printedSims: nextSims
+        }
+      };
+    });
+  };
+
   return {
     progress,
     setPageMark,
@@ -843,6 +920,9 @@ export function useStudyProgress() {
     setResumeState,
     saveDailyReviewHistory,
     saveDailyNewsState,
+    addWeakSubtopic,
+    removeWeakSubtopic,
+    togglePrintedSimulacrum,
     replaceProgressFromCloud,
     resetAllProgress
   };

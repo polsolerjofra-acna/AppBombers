@@ -93,6 +93,9 @@ export default function App() {
     setResumeState,
     saveDailyReviewHistory,
     saveDailyNewsState,
+    addWeakSubtopic,
+    removeWeakSubtopic,
+    togglePrintedSimulacrum,
     replaceProgressFromCloud,
     resetAllProgress
   } = useStudyProgress();
@@ -1050,6 +1053,10 @@ export default function App() {
                     setActiveView('calculations');
                     window.scrollTo({ top: 0, behavior: 'smooth' });
                   }}
+                  onOpenCalcTricks={() => navigateWithHistory('calctricks')}
+                  onAddWeakSubtopic={addWeakSubtopic}
+                  onRemoveWeakSubtopic={removeWeakSubtopic}
+                  onTogglePrintedSimulacrum={togglePrintedSimulacrum}
                   onMarkTopicReviewed={markTopicReviewed}
                   onCompleteTopicRound={completeTopicRound}
                   onScheduleTopic={scheduleTopicForDate}
@@ -1101,6 +1108,10 @@ export default function App() {
                 setActiveView('calculations');
                 window.scrollTo({ top: 0, behavior: 'smooth' });
               }}
+              onOpenCalcTricks={() => navigateWithHistory('calctricks')}
+              onAddWeakSubtopic={addWeakSubtopic}
+              onRemoveWeakSubtopic={removeWeakSubtopic}
+              onTogglePrintedSimulacrum={togglePrintedSimulacrum}
               onMarkTopicReviewed={markTopicReviewed}
               onCompleteTopicRound={completeTopicRound}
               onCompleteFirstRoundAll={() => completeFirstRoundAll(TOPICS.map((t) => t.id))}

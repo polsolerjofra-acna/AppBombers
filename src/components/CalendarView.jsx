@@ -65,6 +65,10 @@ export default function CalendarView({
   progress,
   onOpenTopic,
   onOpenCalculations,
+  onOpenCalcTricks = null,
+  onAddWeakSubtopic = null,
+  onRemoveWeakSubtopic = null,
+  onTogglePrintedSimulacrum = null,
   onMarkTopicReviewed,
   onCompleteTopicRound,
   onCompleteFirstRoundAll,
@@ -83,12 +87,16 @@ export default function CalendarView({
     return { year: now.getFullYear(), month: now.getMonth() };
   });
   const [topicToPlan, setTopicToPlan] = useState(topics[0]?.id || 'tema-1');
+  const [weakTopicId, setWeakTopicId] = useState(topics[0]?.id || 'tema-1');
+  const [weakSubtopicInput, setWeakSubtopicInput] = useState('');
   const [congratsBanner, setCongratsBanner] = useState(null);
   const [reviewConfirmModal, setReviewConfirmModal] = useState(null);
   const [showCurveInfo, setShowCurveInfo] = useState(true);
 
   const spacedMap = progress.spacedRepetition || {};
   const studyPlan = progress.studyPlan || {};
+  const weakSubtopics = Array.isArray(studyPlan.__weakSubtopics) ? studyPlan.__weakSubtopics : [];
+  const printedSims = studyPlan.__printedSims && typeof studyPlan.__printedSims === 'object' ? studyPlan.__printedSims : {};
   const reviewHistory = progress.reviewHistory || {};
   const topicRounds = progress.topicRounds || {};
   const dailyEmailEnabled = progress.dailyEmailEnabled !== false;
@@ -126,6 +134,18 @@ export default function CalendarView({
 
   const topicsNotInWheelForSprint = topics.filter((t) => !spacedMap[t.id]?.nextReviewAt);
   const isSprintActive = topicsNotInWheelForSprint.length === 0 || (daysToExam >= 0 && daysToExam <= 31);
+
+  const getSprintDayMeta = (isoDate) => {
+    if (!isoDate) return { daysLeft: 999, isInLast30Days: false, isInLast9Days: false, isExamDay: false, isMathDay: false };
+    const diff = Math.round(
+      (new Date(`${examISO}T12:00:00Z`).getTime() - new Date(`${isoDate}T12:00:00Z`).getTime()) / 86400000
+    );
+    const isInLast30Days = diff >= 1 && diff <= 30;
+    const isInLast9Days = diff >= 1 && diff <= 9;
+    const isExamDay = diff === 0;
+    const isMathDay = isInLast30Days && diff % 2 === 0;
+    return { daysLeft: diff, isInLast30Days, isInLast9Days, isExamDay, isMathDay };
+  };
 
   const weeklySprintSchedule = React.useMemo(() => {
     // 0=Dl(5), 1=Dt(5), 2=Dc(5), 3=Dj(5), 4=Dv(5), 5=Ds(5), 6=Dg(4) => 34 temes/setmana
@@ -171,7 +191,8 @@ export default function CalendarView({
   }, [topics]);
 
   const getReviewsForDate = (isoDate) => {
-    if (isSprintActive && isoDate >= todayISO) {
+    const meta = getSprintDayMeta(isoDate);
+    if ((isSprintActive || meta.isInLast30Days) && isoDate >= todayISO) {
       const weekdayIdx = (new Date(isoDate + 'T12:00:00').getDay() + 6) % 7;
       const dayTopics = weeklySprintSchedule[weekdayIdx] || [];
       return dayTopics.filter((t) => !isDoneOnDate(t.id, isoDate));
@@ -199,7 +220,7 @@ export default function CalendarView({
     const reviewIdsToday = new Set(getReviewsForDate(todayISO).map((t) => t.id));
     const merged = new Set(directIds);
     Object.keys(studyPlan).forEach((d) => {
-      if (d < todayISO && Array.isArray(studyPlan[d])) {
+      if (!d.startsWith('__') && d < todayISO && Array.isArray(studyPlan[d])) {
         studyPlan[d].forEach((id) => merged.add(id));
       }
     });
@@ -436,6 +457,46 @@ export default function CalendarView({
               </div>
 
               <div className="flex flex-wrap gap-1">
+                {(() => {
+                  const meta = getSprintDayMeta(iso);
+                  if (meta.isExamDay) {
+                    return (
+                      <span className="px-1.5 py-0.5 rounded-md text-[9px] font-extrabold bg-red-600 text-white">
+                        🎯 EXAMEN
+                      </span>
+                    );
+                  }
+                  if (meta.isInLast30Days && iso >= todayISO) {
+                    return (
+                      <>
+                        {meta.isInLast9Days ? (
+                          <span
+                            className={`px-1.5 py-0.5 rounded-md text-[9px] font-extrabold ${
+                              printedSims[iso]
+                                ? 'bg-emerald-600 text-white'
+                                : 'bg-rose-600 text-white'
+                            }`}
+                            title="Últims 9 dies: Simulacre diari imprès en paper"
+                          >
+                            {printedSims[iso] ? '📄 ✓' : '📄 Sim'}
+                          </span>
+                        ) : (
+                          <span
+                            className={`px-1.5 py-0.5 rounded-md text-[9px] font-extrabold ${
+                              meta.isMathDay
+                                ? 'bg-indigo-600 text-white'
+                                : 'bg-purple-600 text-white'
+                            }`}
+                            title={meta.isMathDay ? 'Exercicis matemàtics adaptatius' : 'Estona de simulacre'}
+                          >
+                            {meta.isMathDay ? 'Mates' : 'Sim'}
+                          </span>
+                        )}
+                      </>
+                    );
+                  }
+                  return null;
+                })()}
                 {doneCount > 0 && (
                   <span className="px-1.5 py-0.5 rounded-md text-[10px] font-extrabold bg-emerald-600 text-white">
                     ✓ {doneCount}
@@ -545,6 +606,92 @@ export default function CalendarView({
       {/* Agenda del dia seleccionat per sota del calendari */}
       <div className="w-full space-y-6">
 
+        {/* Gestor de Temes i Subapartats que més costen (per als últims 9 i 30 dies) */}
+        <div className="rounded-3xl border border-rose-200 dark:border-rose-900/60 bg-white dark:bg-slate-900 p-5 sm:p-6 shadow-sm space-y-4">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h3 className="text-sm sm:text-base font-extrabold text-slate-900 dark:text-white">
+                🎯 Temes i Subapartats que Més em Costen (Sprint Final i Últims 9 Dies)
+              </h3>
+              <p className="text-xs text-slate-500 dark:text-slate-400">
+                Afegeix els subapartats concrets on falles més (ex: «Faltes Llei 5/94», «Pèrdues en paral·lel», «Exempcions ADR»). Es desen al núvol i apareixen automàticament al teu pla dels últims 9 dies.
+              </p>
+            </div>
+            <span className="text-xs font-extrabold px-2.5 py-1 rounded-full bg-rose-100 dark:bg-rose-950/60 text-rose-700 dark:text-rose-300">
+              {weakSubtopics.length} afegits
+            </span>
+          </div>
+
+          <div className="flex flex-wrap gap-2">
+            <select
+              value={weakTopicId}
+              onChange={(e) => setWeakTopicId(e.target.value)}
+              className="rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 px-3 py-2 text-xs font-semibold text-slate-800 dark:text-slate-200 max-w-xs"
+            >
+              {topics.map((t) => (
+                <option key={t.id} value={t.id}>
+                  T{t.number} · {t.title}
+                </option>
+              ))}
+            </select>
+            <input
+              type="text"
+              value={weakSubtopicInput}
+              onChange={(e) => setWeakSubtopicInput(e.target.value)}
+              onKeyDown={(e) => {
+                if (e.key === 'Enter' && weakSubtopicInput.trim() && onAddWeakSubtopic) {
+                  const found = topics.find((t) => t.id === weakTopicId);
+                  onAddWeakSubtopic(weakTopicId, found?.number || 0, weakSubtopicInput);
+                  setWeakSubtopicInput('');
+                }
+              }}
+              placeholder="Subapartat concret (ex: Faltes 5/94, Codis Kemler, Pèrdues paral·lel)..."
+              className="flex-1 min-w-[220px] rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 px-3 py-2 text-xs text-slate-800 dark:text-slate-200"
+            />
+            <button
+              type="button"
+              onClick={() => {
+                if (!weakSubtopicInput.trim() || !onAddWeakSubtopic) return;
+                const found = topics.find((t) => t.id === weakTopicId);
+                onAddWeakSubtopic(weakTopicId, found?.number || 0, weakSubtopicInput);
+                setWeakSubtopicInput('');
+              }}
+              className="px-4 py-2 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-xs font-extrabold shrink-0"
+            >
+              + Afegir Subapartat
+            </button>
+          </div>
+
+          {weakSubtopics.length > 0 && (
+            <div className="flex flex-wrap gap-2 pt-1">
+              {weakSubtopics.map((ws) => (
+                <div
+                  key={ws.id}
+                  className="inline-flex items-center gap-2 rounded-xl border border-rose-200 dark:border-rose-800 bg-rose-50/60 dark:bg-rose-950/30 px-3 py-1.5 text-xs"
+                >
+                  <button
+                    type="button"
+                    onClick={() => onOpenTopic(ws.topicId, 'summary')}
+                    className="font-extrabold text-rose-800 dark:text-rose-200 hover:underline"
+                  >
+                    T{ws.topicNumber} · {ws.subtopic} →
+                  </button>
+                  {onRemoveWeakSubtopic && (
+                    <button
+                      type="button"
+                      onClick={() => onRemoveWeakSubtopic(ws.id)}
+                      className="text-rose-500 hover:text-rose-700"
+                      title="Eliminar subapartat"
+                    >
+                      <X className="w-3.5 h-3.5" />
+                    </button>
+                  )}
+                </div>
+              ))}
+            </div>
+          )}
+        </div>
+
         {/* Agenda del dia seleccionat */}
         <div className="rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 sm:p-6 shadow-sm space-y-5">
           <div>
@@ -602,7 +749,7 @@ export default function CalendarView({
           </div>
 
           {/* Llista de Repassos (Corba de l'Oblit) + Estudis planificats */}
-          <div className="space-y-3 max-h-[420px] overflow-y-auto pr-1">
+          <div className="space-y-3 max-h-[680px] overflow-y-auto pr-1">
             {selectedReviews.length === 0 && selectedPlanned.length === 0 && (
               <div className="rounded-2xl border border-dashed border-slate-200 dark:border-slate-800 p-4 text-center text-xs text-slate-500">
                 Cap repàs ni estudi planificat per aquest dia. Afegeix un tema a dalt!
@@ -681,16 +828,148 @@ export default function CalendarView({
                 </div>
               );
             })}
-            {isSprintActive && selectedDate >= todayISO && (
-              <div className="rounded-2xl border border-amber-300 dark:border-amber-800 bg-amber-50/70 dark:bg-amber-950/30 px-3.5 py-2.5 text-[11px] font-bold text-amber-950 dark:text-amber-200 flex flex-wrap items-center justify-between gap-2">
-                <span>
-                  🔥 Mode Cicle Setmanal 34 Temes ({daysToExam >= 0 && daysToExam <= 31 ? `Últim mes · Examen ${examISO.split('-').reverse().join('/')}` : 'Tots els 34 temes a la roda'})
-                </span>
-                <span className="text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-amber-200/80 dark:bg-amber-900/60">
-                  5/dia (4 Dg) · màx. 2 lleis · màx. 1 càlcul
-                </span>
-              </div>
-            )}
+            {(() => {
+              const meta = getSprintDayMeta(selectedDate);
+              if (!isSprintActive && !meta.isInLast30Days && !meta.isExamDay) return null;
+              if (selectedDate < todayISO) return null;
+              return (
+                <div className="space-y-3">
+                  <div className="rounded-2xl border border-amber-300 dark:border-amber-800 bg-amber-50/70 dark:bg-amber-950/30 px-3.5 py-2.5 text-[11px] font-bold text-amber-950 dark:text-amber-200 flex flex-wrap items-center justify-between gap-2">
+                    <span>
+                      {meta.isExamDay
+                        ? `🎯 DIA DE L'EXAMEN (${examISO.split('-').reverse().join('/')})`
+                        : meta.isInLast9Days
+                        ? `🚨 ÚLTIMS 9 DIES (Falten ${meta.daysLeft} dies) · Simulacre Imprès Diari + Subapartats Febles`
+                        : meta.isInLast30Days
+                        ? `🔥 SPRINT FINAL 30 DIES (Falten ${meta.daysLeft} dies per l'examen)`
+                        : `🔥 Mode Cicle Setmanal 34 Temes`}
+                    </span>
+                    <span className="text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-amber-200/80 dark:bg-amber-900/60">
+                      5 temes/dia · màx. 2 lleis · màx. 1 càlcul
+                    </span>
+                  </div>
+
+                  {meta.isInLast30Days && (
+                    <div className="rounded-2xl border border-indigo-200 dark:border-indigo-800 bg-indigo-50/50 dark:bg-indigo-950/25 p-4 space-y-3">
+                      <div className="text-[11px] font-extrabold uppercase tracking-wider text-indigo-800 dark:text-indigo-300">
+                        Blocs Obligatoris del Dia (Pla 30 Dies)
+                      </div>
+
+                      {/* 1. Cada dia: Fórmules i deducció sense càlculs */}
+                      <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl bg-white dark:bg-slate-900 border border-indigo-100 dark:border-slate-800 px-3 py-2.5">
+                        <div>
+                          <div className="text-xs font-extrabold text-slate-900 dark:text-white">
+                            ⚡ Repàs de Fórmules i Deducció Sense Càlculs (Diari)
+                          </div>
+                          <div className="text-[11px] text-slate-500 dark:text-slate-400">
+                            Aproximacions, dreceres mentals i descarts ràpids sense calculadora.
+                          </div>
+                        </div>
+                        {onOpenCalcTricks && (
+                          <button
+                            type="button"
+                            onClick={onOpenCalcTricks}
+                            className="px-3 py-1.5 rounded-lg bg-amber-500 hover:bg-amber-600 text-slate-950 text-[11px] font-extrabold"
+                          >
+                            Obrir Fórmules →
+                          </button>
+                        )}
+                      </div>
+
+                      {/* 2. Dia sí / Dia no: Exercicis matemàtics adaptatius vs Estona de simulacre */}
+                      {meta.isMathDay ? (
+                        <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl bg-white dark:bg-slate-900 border border-indigo-200 dark:border-indigo-900/60 px-3 py-2.5">
+                          <div>
+                            <div className="text-xs font-extrabold text-indigo-700 dark:text-indigo-300">
+                              🧮 Dia SÍ · Exercicis Matemàtics de Repàs (Adaptatius)
+                            </div>
+                            <div className="text-[11px] text-slate-500 dark:text-slate-400">
+                              Prioritza els càlculs on falles més, canviant valors i manera de preguntar.
+                            </div>
+                          </div>
+                          <button
+                            type="button"
+                            onClick={() => onOpenCalculations('adaptive')}
+                            className="px-3 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-[11px] font-extrabold"
+                          >
+                            Fer Problemes →
+                          </button>
+                        </div>
+                      ) : (
+                        <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl bg-white dark:bg-slate-900 border border-purple-200 dark:border-purple-900/60 px-3 py-2.5">
+                          <div>
+                            <div className="text-xs font-extrabold text-purple-700 dark:text-purple-300">
+                              📝 Dia NO · Estona de Simulacre (77 preguntes · -0,25/error)
+                            </div>
+                            <div className="text-[11px] text-slate-500 dark:text-slate-400">
+                              Ritme real d&apos;oposició (mínim 2 preguntes/tema, 1 als històrics d&apos;1).
+                            </div>
+                          </div>
+                          {onStartReviewedTopicsTest && (
+                            <button
+                              type="button"
+                              onClick={() => onStartReviewedTopicsTest(topics.map((t) => t.id))}
+                              className="px-3 py-1.5 rounded-lg bg-purple-600 hover:bg-purple-700 text-white text-[11px] font-extrabold"
+                            >
+                              Fer Simulacre →
+                            </button>
+                          )}
+                        </div>
+                      )}
+
+                      {/* 3. Últims 9 dies: Simulacre diari IMPRÈS (fora de l'app) + Subapartats febles */}
+                      {meta.isInLast9Days && (
+                        <div className="rounded-xl bg-rose-50 dark:bg-rose-950/30 border border-rose-300 dark:border-rose-800 p-3 space-y-2.5">
+                          <div className="flex flex-wrap items-center justify-between gap-2">
+                            <div>
+                              <div className="text-xs font-extrabold text-rose-800 dark:text-rose-300">
+                                📄 Simulacre Diari IMPRÈS en Paper (No dins l&apos;app · 77 preg.)
+                              </div>
+                              <div className="text-[11px] text-rose-700/80 dark:text-rose-300/80">
+                                Últims 9 dies: fes-lo en paper amb cronòmetre i marca&apos;l quan acabis.
+                              </div>
+                            </div>
+                            {onTogglePrintedSimulacrum && (
+                              <button
+                                type="button"
+                                onClick={() => onTogglePrintedSimulacrum(selectedDate)}
+                                className={`px-3 py-1.5 rounded-lg text-[11px] font-extrabold ${
+                                  printedSims[selectedDate]
+                                    ? 'bg-emerald-600 text-white'
+                                    : 'bg-rose-600 hover:bg-rose-700 text-white'
+                                }`}
+                              >
+                                {printedSims[selectedDate] ? 'Imprès Fet ✓' : 'Marcar Fet'}
+                              </button>
+                            )}
+                          </div>
+
+                          {weakSubtopics.length > 0 && (
+                            <div className="pt-2 border-t border-rose-200 dark:border-rose-800/60 space-y-1.5">
+                              <div className="text-[11px] font-extrabold text-rose-900 dark:text-rose-200">
+                                🎯 Subapartats que més et costen per repassar avui:
+                              </div>
+                              <div className="flex flex-wrap gap-1.5">
+                                {weakSubtopics.map((ws) => (
+                                  <button
+                                    key={ws.id}
+                                    type="button"
+                                    onClick={() => onOpenTopic(ws.topicId, 'summary')}
+                                    className="px-2.5 py-1 rounded-lg bg-white dark:bg-slate-900 border border-rose-200 dark:border-rose-800 text-[11px] font-bold text-rose-800 dark:text-rose-200 hover:bg-rose-100"
+                                  >
+                                    T{ws.topicNumber} · {ws.subtopic} →
+                                  </button>
+                                ))}
+                              </div>
+                            </div>
+                          )}
+                        </div>
+                      )}
+                    </div>
+                  )}
+                </div>
+              );
+            })()}
             {selectedDate === todayISO && (topicsNotInWheel.length > 0 || dailyWheelProposals.length > 0) && (
               <div className="rounded-2xl border border-indigo-200 dark:border-indigo-900/60 bg-indigo-50/60 dark:bg-indigo-950/25 p-3.5 space-y-2.5">
                 <div className="flex flex-wrap items-center justify-between gap-2">
@@ -902,16 +1181,148 @@ export default function CalendarView({
             <div className="text-[11px] text-slate-500 mt-0.5">
               {activeSpacedTopics.length}/{topics.length} temes en seguiment
             </div>
-            {isSprintActive && selectedDate >= todayISO && (
-              <div className="rounded-2xl border border-amber-300 dark:border-amber-800 bg-amber-50/70 dark:bg-amber-950/30 px-3.5 py-2.5 text-[11px] font-bold text-amber-950 dark:text-amber-200 flex flex-wrap items-center justify-between gap-2">
-                <span>
-                  🔥 Mode Cicle Setmanal 34 Temes ({daysToExam >= 0 && daysToExam <= 31 ? `Últim mes · Examen ${examISO.split('-').reverse().join('/')}` : 'Tots els 34 temes a la roda'})
-                </span>
-                <span className="text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-amber-200/80 dark:bg-amber-900/60">
-                  5/dia (4 Dg) · màx. 2 lleis · màx. 1 càlcul
-                </span>
-              </div>
-            )}
+            {(() => {
+              const meta = getSprintDayMeta(selectedDate);
+              if (!isSprintActive && !meta.isInLast30Days && !meta.isExamDay) return null;
+              if (selectedDate < todayISO) return null;
+              return (
+                <div className="space-y-3">
+                  <div className="rounded-2xl border border-amber-300 dark:border-amber-800 bg-amber-50/70 dark:bg-amber-950/30 px-3.5 py-2.5 text-[11px] font-bold text-amber-950 dark:text-amber-200 flex flex-wrap items-center justify-between gap-2">
+                    <span>
+                      {meta.isExamDay
+                        ? `🎯 DIA DE L'EXAMEN (${examISO.split('-').reverse().join('/')})`
+                        : meta.isInLast9Days
+                        ? `🚨 ÚLTIMS 9 DIES (Falten ${meta.daysLeft} dies) · Simulacre Imprès Diari + Subapartats Febles`
+                        : meta.isInLast30Days
+                        ? `🔥 SPRINT FINAL 30 DIES (Falten ${meta.daysLeft} dies per l'examen)`
+                        : `🔥 Mode Cicle Setmanal 34 Temes`}
+                    </span>
+                    <span className="text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-amber-200/80 dark:bg-amber-900/60">
+                      5 temes/dia · màx. 2 lleis · màx. 1 càlcul
+                    </span>
+                  </div>
+
+                  {meta.isInLast30Days && (
+                    <div className="rounded-2xl border border-indigo-200 dark:border-indigo-800 bg-indigo-50/50 dark:bg-indigo-950/25 p-4 space-y-3">
+                      <div className="text-[11px] font-extrabold uppercase tracking-wider text-indigo-800 dark:text-indigo-300">
+                        Blocs Obligatoris del Dia (Pla 30 Dies)
+                      </div>
+
+                      {/* 1. Cada dia: Fórmules i deducció sense càlculs */}
+                      <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl bg-white dark:bg-slate-900 border border-indigo-100 dark:border-slate-800 px-3 py-2.5">
+                        <div>
+                          <div className="text-xs font-extrabold text-slate-900 dark:text-white">
+                            ⚡ Repàs de Fórmules i Deducció Sense Càlculs (Diari)
+                          </div>
+                          <div className="text-[11px] text-slate-500 dark:text-slate-400">
+                            Aproximacions, dreceres mentals i descarts ràpids sense calculadora.
+                          </div>
+                        </div>
+                        {onOpenCalcTricks && (
+                          <button
+                            type="button"
+                            onClick={onOpenCalcTricks}
+                            className="px-3 py-1.5 rounded-lg bg-amber-500 hover:bg-amber-600 text-slate-950 text-[11px] font-extrabold"
+                          >
+                            Obrir Fórmules →
+                          </button>
+                        )}
+                      </div>
+
+                      {/* 2. Dia sí / Dia no: Exercicis matemàtics adaptatius vs Estona de simulacre */}
+                      {meta.isMathDay ? (
+                        <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl bg-white dark:bg-slate-900 border border-indigo-200 dark:border-indigo-900/60 px-3 py-2.5">
+                          <div>
+                            <div className="text-xs font-extrabold text-indigo-700 dark:text-indigo-300">
+                              🧮 Dia SÍ · Exercicis Matemàtics de Repàs (Adaptatius)
+                            </div>
+                            <div className="text-[11px] text-slate-500 dark:text-slate-400">
+                              Prioritza els càlculs on falles més, canviant valors i manera de preguntar.
+                            </div>
+                          </div>
+                          <button
+                            type="button"
+                            onClick={() => onOpenCalculations('adaptive')}
+                            className="px-3 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-[11px] font-extrabold"
+                          >
+                            Fer Problemes →
+                          </button>
+                        </div>
+                      ) : (
+                        <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl bg-white dark:bg-slate-900 border border-purple-200 dark:border-purple-900/60 px-3 py-2.5">
+                          <div>
+                            <div className="text-xs font-extrabold text-purple-700 dark:text-purple-300">
+                              📝 Dia NO · Estona de Simulacre (77 preguntes · -0,25/error)
+                            </div>
+                            <div className="text-[11px] text-slate-500 dark:text-slate-400">
+                              Ritme real d&apos;oposició (mínim 2 preguntes/tema, 1 als històrics d&apos;1).
+                            </div>
+                          </div>
+                          {onStartReviewedTopicsTest && (
+                            <button
+                              type="button"
+                              onClick={() => onStartReviewedTopicsTest(topics.map((t) => t.id))}
+                              className="px-3 py-1.5 rounded-lg bg-purple-600 hover:bg-purple-700 text-white text-[11px] font-extrabold"
+                            >
+                              Fer Simulacre →
+                            </button>
+                          )}
+                        </div>
+                      )}
+
+                      {/* 3. Últims 9 dies: Simulacre diari IMPRÈS (fora de l'app) + Subapartats febles */}
+                      {meta.isInLast9Days && (
+                        <div className="rounded-xl bg-rose-50 dark:bg-rose-950/30 border border-rose-300 dark:border-rose-800 p-3 space-y-2.5">
+                          <div className="flex flex-wrap items-center justify-between gap-2">
+                            <div>
+                              <div className="text-xs font-extrabold text-rose-800 dark:text-rose-300">
+                                📄 Simulacre Diari IMPRÈS en Paper (No dins l&apos;app · 77 preg.)
+                              </div>
+                              <div className="text-[11px] text-rose-700/80 dark:text-rose-300/80">
+                                Últims 9 dies: fes-lo en paper amb cronòmetre i marca&apos;l quan acabis.
+                              </div>
+                            </div>
+                            {onTogglePrintedSimulacrum && (
+                              <button
+                                type="button"
+                                onClick={() => onTogglePrintedSimulacrum(selectedDate)}
+                                className={`px-3 py-1.5 rounded-lg text-[11px] font-extrabold ${
+                                  printedSims[selectedDate]
+                                    ? 'bg-emerald-600 text-white'
+                                    : 'bg-rose-600 hover:bg-rose-700 text-white'
+                                }`}
+                              >
+                                {printedSims[selectedDate] ? 'Imprès Fet ✓' : 'Marcar Fet'}
+                              </button>
+                            )}
+                          </div>
+
+                          {weakSubtopics.length > 0 && (
+                            <div className="pt-2 border-t border-rose-200 dark:border-rose-800/60 space-y-1.5">
+                              <div className="text-[11px] font-extrabold text-rose-900 dark:text-rose-200">
+                                🎯 Subapartats que més et costen per repassar avui:
+                              </div>
+                              <div className="flex flex-wrap gap-1.5">
+                                {weakSubtopics.map((ws) => (
+                                  <button
+                                    key={ws.id}
+                                    type="button"
+                                    onClick={() => onOpenTopic(ws.topicId, 'summary')}
+                                    className="px-2.5 py-1 rounded-lg bg-white dark:bg-slate-900 border border-rose-200 dark:border-rose-800 text-[11px] font-bold text-rose-800 dark:text-rose-200 hover:bg-rose-100"
+                                  >
+                                    T{ws.topicNumber} · {ws.subtopic} →
+                                  </button>
+                                ))}
+                              </div>
+                            </div>
+                          )}
+                        </div>
+                      )}
+                    </div>
+                  )}
+                </div>
+              );
+            })()}
             {selectedDate === todayISO && (topicsNotInWheel.length > 0 || dailyWheelProposals.length > 0) && (
               <div className="rounded-2xl border border-indigo-200 dark:border-indigo-900/60 bg-indigo-50/60 dark:bg-indigo-950/25 p-3.5 space-y-2.5">
                 <div className="flex flex-wrap items-center justify-between gap-2">

@@ -17,8 +17,313 @@ import WhiteboardCanvas from './WhiteboardCanvas';
 import { extractManualSearchQuery } from '../utils/manualSearchQuery';
 
 const CALC_FAILED_KEY = 'bombers_calc_failed_v1';
+const CALC_FAIL_COUNTS_KEY = 'bombers_calc_fail_counts_v1';
 const CALC_FRIDAY_SESSION_KEY = 'bombers_calc_friday_session_v1';
 const CALC_REPORTS_KEY = 'bombers_calc_reports_v1';
+
+const pick = (arr) => arr[Math.floor(Math.random() * arr.length)];
+const shuffleArr = (arr) => [...arr].sort(() => Math.random() - 0.5);
+
+function makeNumericOptions(correctVal, unit, altVals) {
+  const seen = new Set([String(correctVal)]);
+  const distractors = [];
+  for (const v of altVals) {
+    const s = String(v);
+    if (!seen.has(s)) {
+      seen.add(s);
+      distractors.push(v);
+    }
+    if (distractors.length === 3) break;
+  }
+  let bump = 1;
+  while (distractors.length < 3) {
+    const candidate = Math.round((Number(correctVal) + bump * 2) * 10) / 10;
+    if (!seen.has(String(candidate))) {
+      seen.add(String(candidate));
+      distractors.push(candidate);
+    }
+    bump++;
+  }
+  const all = shuffleArr([
+    { val: correctVal, ok: true },
+    ...distractors.map((v) => ({ val: v, ok: false }))
+  ]);
+  return {
+    options: all.map((x) => `${String(x.val).replace('.', ',')} ${unit}`.trim()),
+    correctIndex: all.findIndex((x) => x.ok)
+  };
+}
+
+function generateVariedProblem(prob) {
+  const id = prob.id;
+  if (id === 'p-t9-1') {
+    const triples = [
+      [3, 4, 5, 15, 20, 25],
+      [5, 12, 13, 10, 24, 26],
+      [7, 24, 25, 7, 24, 25],
+      [3, 4, 5, 18, 24, 30]
+    ];
+    const [a, b, c, base, h, hip] = pick(triples);
+    const askBase = Math.random() > 0.5;
+    const { options, correctIndex } = makeNumericOptions(askBase ? base : h, 'm', [
+      askBase ? h : base,
+      hip,
+      Math.max(2, (askBase ? base : h) - 3)
+    ]);
+    return {
+      ...prob,
+      isVariedVariant: true,
+      title: `${prob.title} · Variant`,
+      statement: askBase
+        ? `Una autoescala desplega ${hip} m de tram per arribar a una finestra situada a ${h} m d'alçada vertical. A quina distància horitzontal de la façana s'ha col·locat la base?`
+        : `Una autoescala col·locada a ${base} m de la façana desplega ${hip} m d'escala fins a un balcó. Quina alçada vertical arriba a cobrir?`,
+      options,
+      correctIndex,
+      explanation: `Terna pitagòrica (${a}-${b}-${c}): ${hip}² = ${base}² + ${h}² → resposta directa ${askBase ? base : h} m sense fer arrels complexes.`
+    };
+  }
+  if (id === 'p-t9-2') {
+    const vKmh = pick([54, 72, 90, 108]);
+    const vMs = vKmh / 3.6;
+    const t = pick([4, 5, 6]);
+    const dist = (vMs / 2) * t;
+    const { options, correctIndex } = makeNumericOptions(dist, 'm', [vMs * t, dist / 2, dist + 15]);
+    return {
+      ...prob,
+      isVariedVariant: true,
+      title: `${prob.title} · Variant`,
+      statement: `Un camió BUP circula a ${vKmh} km/h (${vMs} m/s) i frena uniformement fins a aturar-se completament en ${t} segons. Quina distància recorre durant la frenada?`,
+      options,
+      correctIndex,
+      explanation: `Velocitat mitjana = (${vMs} + 0) / 2 = ${vMs / 2} m/s. Distància = ${vMs / 2} m/s × ${t} s = ${dist} m.`
+    };
+  }
+  if (id === 'p-t9-3') {
+    const factor = pick([3, 4, 5, 6]);
+    const load = pick([480, 600, 720, 900]);
+    const force = load / factor;
+    const { options, correctIndex } = makeNumericOptions(force, 'kgf', [load / (factor - 1), load * factor, force * 2]);
+    return {
+      ...prob,
+      isVariedVariant: true,
+      title: `${prob.title} · Variant`,
+      statement: `Amb una barra palanca recolzada a 0,5 m d'una càrrega de ${load} kgf, fem força a ${(0.5 * factor).toFixed(1).replace('.', ',')} m del punt de suport. Quina força mínima cal aplicar?`,
+      options,
+      correctIndex,
+      explanation: `El braç de força és ${factor} vegades més llarg → dividim la càrrega entre ${factor}: ${load} ÷ ${factor} = ${force} kgf.`
+    };
+  }
+  if (id === 'p-t9-4') {
+    const mass = pick([80, 100, 120, 160]);
+    const ratio = pick([3, 4]);
+    const askLoad = Math.random() > 0.5;
+    const force = Math.round((mass * 10) / ratio);
+    if (askLoad) {
+      const { options, correctIndex } = makeNumericOptions(mass * 10, 'N', [force, mass, mass * 10 * ratio]);
+      return {
+        ...prob,
+        isVariedVariant: true,
+        title: `${prob.title} · Variant`,
+        statement: `Si amb un polispast ${ratio}:1 ideal fem una força de ${force} N per hissar una llitera, quin pes màxim (g ≈ 10 m/s²) podem aixecar?`,
+        options,
+        correctIndex,
+        explanation: `Multipliquem la força aplicada pel factor del polispast (${ratio}): ${force} N × ${ratio} = ${mass * 10} N (${mass} kg).`
+      };
+    }
+    const { options, correctIndex } = makeNumericOptions(force, 'N', [mass * 10, force * 2, Math.round(force / 2)]);
+    return {
+      ...prob,
+      isVariedVariant: true,
+      title: `${prob.title} · Variant`,
+      statement: `Rescat vertical d'una càrrega de ${mass} kg (g ≈ 10 m/s²) mitjançant un polispast ${ratio}:1 ideal. Quina força cal fer a la corda tractora?`,
+      options,
+      correctIndex,
+      explanation: `Pes ≈ ${mass} × 10 = ${mass * 10} N. Amb polispast ${ratio}:1 dividim entre ${ratio}: ${mass * 10} ÷ ${ratio} = ${force} N.`
+    };
+  }
+  if (id === 'p-t10-1') {
+    const vol = pick([6, 6.8, 9]);
+    const bar = pick([200, 250, 300]);
+    const flow = pick([60, 80, 100]);
+    const rawL = Math.round(vol * bar);
+    const mins = Math.round(rawL / flow);
+    const { options, correctIndex } = makeNumericOptions(mins, 'min', [Math.round(mins / 2), mins + 12, Math.max(4, mins - 8)]);
+    return {
+      ...prob,
+      isVariedVariant: true,
+      title: `${prob.title} · Variant`,
+      statement: `Una ampolla d'ERA de ${vol.toString().replace('.', ',')} L a ${bar} bar (sense factor Z) subministra aire a un bomber amb consum mitjà de ${flow} L/min. Quina autonomia teòrica total té fins a buidar-se?`,
+      options,
+      correctIndex,
+      explanation: `Boyle (P·V): ${vol} L × ${bar} bar ≈ ${rawL} L d'aire lliure. Temps = ${rawL} ÷ ${flow} ≈ ${mins} min.`
+    };
+  }
+  if (id === 'p-t10-2') {
+    const t1C = pick([27, 127]);
+    const t1K = t1C + 273;
+    const mult = pick([2, 3]);
+    const t2K = t1K * mult;
+    const t2C = t2K - 273;
+    const p1 = pick([10, 12, 15]);
+    const p2 = p1 * mult;
+    const { options, correctIndex } = makeNumericOptions(p2, 'bar', [p1 + mult, Math.round((p1 * t2C) / t1C), p1]);
+    return {
+      ...prob,
+      isVariedVariant: true,
+      title: `${prob.title} · Variant`,
+      statement: `Un dipòsit rígid conté gas a ${p1} bar i ${t1C} °C (${t1K} K). Per un incendi proper s'escalfa fins a ${t2C} °C (${t2K} K). Quina pressió assolirà?`,
+      options,
+      correctIndex,
+      explanation: `Llei de Gay-Lussac en Kelvin: T₂ / T₁ = ${t2K} / ${t1K} = ${mult} → la pressió es multiplica ×${mult}: ${p1} × ${mult} = ${p2} bar.`
+    };
+  }
+  if (id === 'p-t11-1') {
+    const v = 230;
+    const amps = pick([5, 10, 15, 20]);
+    const p = v * amps;
+    const askPower = Math.random() > 0.5;
+    if (askPower) {
+      const { options, correctIndex } = makeNumericOptions(p, 'W', [p / 2, p * 2, v + amps]);
+      return {
+        ...prob,
+        isVariedVariant: true,
+        title: `${prob.title} · Variant`,
+        statement: `Una bomba elèctrica d'esgotament connectada a ${v} V consumeix ${amps} A. Quina potència activa elèctrica està consumint (cos φ = 1)?`,
+        options,
+        correctIndex,
+        explanation: `P = V · I = ${v} V × ${amps} A = ${p} W.`
+      };
+    }
+    const { options, correctIndex } = makeNumericOptions(amps, 'A', [amps * 2, Math.max(1, amps - 4), amps + 5]);
+    return {
+      ...prob,
+      isVariedVariant: true,
+      title: `${prob.title} · Variant`,
+      statement: `Un focus halògen de ${p} W es connecta a una línia monofàsica de ${v} V. Quina intensitat circula pel cable?`,
+      options,
+      correctIndex,
+      explanation: `I = P / V = ${p} W ÷ ${v} V = ${amps} A.`
+    };
+  }
+  if (id === 'p-t11-2') {
+    const pairs = [
+      [6, 3, 2],
+      [12, 4, 3],
+      [10, 10, 5],
+      [12, 6, 4]
+    ];
+    const [r1, r2, req] = pick(pairs);
+    const { options, correctIndex } = makeNumericOptions(req, 'Ω', [r1 + r2, r1, r2]);
+    return {
+      ...prob,
+      isVariedVariant: true,
+      title: `${prob.title} · Variant`,
+      statement: `Connectem dues resistències de ${r1} Ω i ${r2} Ω EN PARAL·LEL a un lladre elèctric. Quina és la resistència equivalent total?`,
+      options,
+      correctIndex,
+      explanation: `Paral·lel (Producte ÷ Suma): (${r1} × ${r2}) / (${r1} + ${r2}) = ${r1 * r2} ÷ ${r1 + r2} = ${req} Ω (sempre menor que la més petita!).`
+    };
+  }
+  if (id === 'p-t11-3') {
+    const v = pick([18, 22, 36]);
+    const ah = pick([4, 5, 6]);
+    const wh = v * ah;
+    const { options, correctIndex } = makeNumericOptions(wh, 'Wh', [v + ah, Math.round(v / ah), wh * 2]);
+    return {
+      ...prob,
+      isVariedVariant: true,
+      title: `${prob.title} · Variant`,
+      statement: `Una bateria d'eina d'excarceració indica ${v} V i ${ah} Ah. Quina energia total emmagatzema en Watts-hora (Wh)?`,
+      options,
+      correctIndex,
+      explanation: `Energia (Wh) = Voltatge (V) × Capacitat (Ah) = ${v} × ${ah} = ${wh} Wh.`
+    };
+  }
+  if (id === 'p-t13-1') {
+    const pLanca = pick([4, 5, 6]);
+    const h = pick([10, 15, 20, 30]);
+    const hBar = h * 0.1;
+    const j = pick([1, 1.5, 2, 2.5]);
+    const total = Math.round((pLanca + hBar + j) * 10) / 10;
+    const { options, correctIndex } = makeNumericOptions(total, 'bar', [
+      Math.round((pLanca + j) * 10) / 10,
+      Math.round((pLanca + hBar - j) * 10) / 10,
+      Math.round((total + 2) * 10) / 10
+    ]);
+    return {
+      ...prob,
+      isVariedVariant: true,
+      title: `${prob.title} · Variant`,
+      statement: `Impulsem aigua fins a un pis situat a +${h} m d'alçada, necessitant ${pLanca} bar en llança i tenint ${String(j).replace('.', ',')} bar de pèrdues de càrrega totals. Quina pressió ha de donar la bomba?`,
+      options,
+      correctIndex,
+      explanation: `P_bomba = P_llança (${pLanca}) + Alçada (${h} m = ${hBar} bar) + Pèrdues (${j}) = ${String(total).replace('.', ',')} bar.`
+    };
+  }
+  if (id === 'p-t13-5') {
+    const cap = pick([2400, 3000, 3600, 4800]);
+    const flow = pick([300, 400, 600]);
+    const mins = cap / flow;
+    const { options, correctIndex } = makeNumericOptions(mins, 'min', [mins * 2, Math.max(2, mins - 3), mins + 5]);
+    return {
+      ...prob,
+      isVariedVariant: true,
+      title: `${prob.title} · Variant`,
+      statement: `Un camió BUP amb cisterna de ${cap} L alimenta dues línies amb un cabal total combinat de ${flow} L/min. Quants minuts trigarà a buidar la cisterna?`,
+      options,
+      correctIndex,
+      explanation: `Temps = Volum ÷ Cabal = ${cap} L ÷ ${flow} L/min = ${mins} minuts.`
+    };
+  }
+  if (id === 'p-t19-1') {
+    const mult = pick([1, 2, 3, 4, 5, 6]);
+    const kmh = mult * 18;
+    const ms = mult * 5;
+    const toMs = Math.random() > 0.5;
+    if (toMs) {
+      const { options, correctIndex } = makeNumericOptions(ms, 'm/s', [ms + 5, Math.max(2, ms - 4), kmh]);
+      return {
+        ...prob,
+        isVariedVariant: true,
+        title: `${prob.title} · Variant`,
+        statement: `Un vehicle de bombers circula a ${kmh} km/h. A quants metres per segon (m/s) equival aquesta velocitat?`,
+        options,
+        correctIndex,
+        explanation: `Regla del 18 km/h = 5 m/s: ${kmh} ÷ 3,6 = ${ms} m/s.`
+      };
+    }
+    const { options, correctIndex } = makeNumericOptions(kmh, 'km/h', [kmh + 18, Math.max(18, kmh - 18), ms * 2]);
+    return {
+      ...prob,
+      isVariedVariant: true,
+      title: `${prob.title} · Variant`,
+      statement: `Un mòbil recorre ${ms} m cada segon (${ms} m/s). Quina velocitat marca al comptaquilòmetres en km/h?`,
+      options,
+      correctIndex,
+      explanation: `Multipliquem per 3,6 (o cada 5 m/s = 18 km/h): ${ms} × 3,6 = ${kmh} km/h.`
+    };
+  }
+  return prob;
+}
+
+function buildAdaptiveMathProblems(failedIds = [], failCounts = {}, count = 8) {
+  const failedSet = new Set(failedIds);
+  const scored = ALL_CALC_PROBLEMS.map((p) => {
+    const countFail = Number(failCounts[p.id] || 0);
+    const baseWeight = (failedSet.has(p.id) ? 50 : 0) + countFail * 20 + Math.random() * 15;
+    return { prob: p, weight: baseWeight, isFailed: failedSet.has(p.id) || countFail > 0 };
+  }).sort((a, b) => b.weight - a.weight);
+
+  return scored.slice(0, Math.min(count, scored.length)).map((item, idx) => {
+    const varied = generateVariedProblem(item.prob);
+    return {
+      ...varied,
+      id: `${item.prob.id}__adapt_${idx}_${Date.now()}`,
+      baseId: item.prob.id,
+      isReviewMistake: item.isFailed
+    };
+  });
+}
 
 const QUICK_TRICKS_BY_ID = {
   'p-t9-1': 'Memoritza les ternes 3-4-5, 5-12-13 i 7-24-25! Quan vegis hipotenusa 25 i base 7, l’alçada és 24 directe sense fer arrels.',
@@ -116,14 +421,20 @@ export default function CalculationsView({
   onOpenOfficialManual = null
 }) {
   const [failedCalcIds, setFailedCalcIds] = useState(() => loadJson(CALC_FAILED_KEY, []));
+  const [failCounts, setFailCounts] = useState(() => loadJson(CALC_FAIL_COUNTS_KEY, {}));
   const [initialFriday] = useState(() => restoreFridaySession(loadJson(CALC_FAILED_KEY, [])));
   const [selectedAnswers, setSelectedAnswers] = useState(() => initialFriday.answers);
   const [visibleHints, setVisibleHints] = useState({});
   const [activeSectionId, setActiveSectionId] = useState(CALCULATION_SECTIONS[0].id);
   const activeSection =
     CALCULATION_SECTIONS.find((s) => s.id === activeSectionId) || CALCULATION_SECTIONS[0];
-  const [viewMode, setViewMode] = useState(initialMode === 'friday' ? 'friday' : 'all'); // 'all' | 'friday'
+  const [viewMode, setViewMode] = useState(
+    initialMode === 'friday' ? 'friday' : initialMode === 'adaptive' ? 'adaptive' : 'all'
+  ); // 'all' | 'friday' | 'adaptive'
   const [fridayProblems, setFridayProblems] = useState(() => initialFriday.problems);
+  const [adaptiveProblems, setAdaptiveProblems] = useState(() =>
+    buildAdaptiveMathProblems(loadJson(CALC_FAILED_KEY, []), loadJson(CALC_FAIL_COUNTS_KEY, {}), 8)
+  );
   const [fridaySaved, setFridaySaved] = useState(() => initialFriday.isSaved);
   const [showWhiteboard, setShowWhiteboard] = useState(false);
 
@@ -135,6 +446,9 @@ export default function CalculationsView({
   useEffect(() => {
     if (initialMode === 'friday') {
       setViewMode('friday');
+    } else if (initialMode === 'adaptive') {
+      setViewMode('adaptive');
+      setAdaptiveProblems(buildAdaptiveMathProblems(failedCalcIds, failCounts, 8));
     }
   }, [initialMode]);
 
@@ -162,18 +476,26 @@ export default function CalculationsView({
 
   const handleSelectOption = (problem, optionIdx) => {
     const problemId = problem.id;
+    const baseId = problem.baseId || problemId;
     if (selectedAnswers[problemId] !== undefined) return;
     const next = { ...selectedAnswers, [problemId]: optionIdx };
     setSelectedAnswers(next);
 
     const isCorrect = optionIdx === problem.correctIndex;
+    if (!isCorrect) {
+      setFailCounts((prev) => {
+        const updatedCounts = { ...prev, [baseId]: (prev[baseId] || 0) + 1 };
+        saveJson(CALC_FAIL_COUNTS_KEY, updatedCounts);
+        return updatedCounts;
+      });
+    }
     setFailedCalcIds((prev) => {
-      const exists = prev.includes(problemId);
+      const exists = prev.includes(baseId);
       let updated = prev;
       if (!isCorrect && !exists) {
-        updated = [...prev, problemId];
+        updated = [...prev, baseId];
       } else if (isCorrect && exists) {
-        updated = prev.filter((id) => id !== problemId);
+        updated = prev.filter((id) => id !== baseId);
       }
       if (updated !== prev) saveJson(CALC_FAILED_KEY, updated);
       return updated;
@@ -203,6 +525,17 @@ export default function CalculationsView({
     saveJson(CALC_REPORTS_KEY, next);
     setReportingProbId(null);
     setReportDraft('');
+  };
+
+  const regenerateAdaptiveTest = () => {
+    const fresh = buildAdaptiveMathProblems(failedCalcIds, failCounts, 8);
+    setSelectedAnswers((prev) => {
+      const cleaned = { ...prev };
+      adaptiveProblems.forEach((p) => delete cleaned[p.id]);
+      return cleaned;
+    });
+    setVisibleHints({});
+    setAdaptiveProblems(fresh);
   };
 
   const regenerateFridayTest = () => {
@@ -472,6 +805,20 @@ export default function CalculationsView({
                 Tots els Temes i Fórmules
               </button>
               <button
+                onClick={() => {
+                  setViewMode('adaptive');
+                  setAdaptiveProblems(buildAdaptiveMathProblems(failedCalcIds, failCounts, 8));
+                }}
+                className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-extrabold border transition-all ${
+                  viewMode === 'adaptive'
+                    ? 'bg-indigo-600 text-white border-indigo-600'
+                    : 'bg-indigo-50 dark:bg-indigo-950/30 text-indigo-800 dark:text-indigo-300 border-indigo-300 dark:border-indigo-800'
+                }`}
+              >
+                <Zap className="w-3.5 h-3.5" />
+                <span>Repàs Matemàtic Adaptatiu (Valors Nous)</span>
+              </button>
+              <button
                 onClick={() => setViewMode('friday')}
                 className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-extrabold border transition-all ${
                   viewMode === 'friday'
@@ -557,7 +904,40 @@ export default function CalculationsView({
         </div>
       </div>
 
-      {viewMode === 'friday' ? (
+      {viewMode === 'adaptive' ? (
+        <div className="rounded-3xl border border-indigo-200 dark:border-indigo-900/60 bg-white dark:bg-slate-900 p-6 sm:p-8 shadow-sm space-y-6">
+          <div className="flex flex-wrap items-center justify-between gap-4 pb-4 border-b border-slate-100 dark:border-slate-800">
+            <div>
+              <span className="text-xs font-extrabold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">
+                Repàs Matemàtic Adaptatiu (Dia Sí / Dia No)
+              </span>
+              <h2 className="text-xl font-extrabold text-slate-900 dark:text-white">
+                8 Problemes Prioritzant els Teus Errors (Valors i Enunciats Nous)
+              </h2>
+              <p className="text-xs text-slate-500 dark:text-slate-400 mt-1">
+                Prioritza automàticament els càlculs on has fallat més vegades i regenera xifres i maneres de preguntar cada vegada.
+              </p>
+            </div>
+            <button
+              onClick={regenerateAdaptiveTest}
+              className="inline-flex items-center gap-1.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white px-4 py-2 text-xs font-extrabold shadow-sm"
+            >
+              <RotateCcw className="w-3.5 h-3.5" />
+              <span>Generar nous valors i preguntes</span>
+            </button>
+          </div>
+
+          <div className="space-y-4">
+            {adaptiveProblems.map((prob, idx) =>
+              renderProblemCard(
+                prob,
+                `Exercici ${idx + 1} · Tema ${prob.topicNumber}${prob.isVariedVariant ? ' (Valors Nous)' : ''}`,
+                prob.isReviewMistake
+              )
+            )}
+          </div>
+        </div>
+      ) : viewMode === 'friday' ? (
         <div className="rounded-3xl border border-amber-200 dark:border-amber-900/60 bg-white dark:bg-slate-900 p-6 sm:p-8 shadow-sm space-y-6">
           <div className="flex flex-wrap items-center justify-between gap-4 pb-4 border-b border-slate-100 dark:border-slate-800">
             <div>
