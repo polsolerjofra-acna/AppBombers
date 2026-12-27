@@ -213,43 +213,43 @@ export const QUESTIONS_EXTRA_MIL_06 = [
     "id": "ex-m06-16",
     "topic": 17,
     "difficulty": "Mitjà",
-    "question": "En els estats codificats d'un vehicle (missatges SDS d'estat), quin codi ZULU envia la dotació quan vol demanar prioritàriament parlar per veu amb la Sala de Control per una urgència ràdio?",
+    "question": "Segons l'apartat 5.3.5 de MAN.COMU.000, durant quants segons cal mantenir premuda la tecla «0» d'un terminal portàtil RESCAT per enviar el missatge d'estat «POSICIO» amb l'última posició GPS?",
     "options": [
-      "Z-0",
-      "Z-4",
-      "Z-7",
-      "Z-9"
+      "10 segons",
+      "5 segons",
+      "3 segons",
+      "2 segons"
     ],
     "correctIndex": 3,
-    "explanation": "El codi d'estat Z-9 correspon a la petició prioritària de veu / urgència ràdio amb la Sala de Control."
+    "explanation": "L'apartat 5.3.5 de MAN.COMU.000 indica que mantenint premuda la tecla «0» durant 2 segons s'envia el missatge d'estat POSICIO amb l'última posició GPS coneguda."
   },
   {
     "id": "ex-m06-17",
     "topic": 17,
     "difficulty": "Fàcil",
-    "question": "Quina és la seqüència cronològica habitual dels codis d'estat ZULU d'una dotació des que rep l'avís fins que torna a estar operativa al parc?",
+    "question": "Segons l'Annex 2 de MAN.COMU.000, quin codi ZULU identifica la petició o presència de serveis policials i quin la de serveis mèdics (SEM)?",
     "options": [
-      "Z-0 (Rebut) → Z-2 (Sortida) → Z-4 (En lloc) → Z-5/Z-6 (Retorn) → Z-7 (Al parc)",
-      "Z-2 → Z-0 → Z-4 → Z-7 → Z-5",
-      "Z-1 → Z-3 → Z-5 → Z-7 → Z-9",
-      "Z-4 → Z-2 → Z-0 → Z-6 → Z-7"
+      "ZULU PAPA (policia) i ZULU MIKE (serveis mèdics)",
+      "ZULU MIKE (policia) i ZULU PAPA (serveis mèdics)",
+      "ZULU ALFA (policia) i ZULU DELTA (serveis mèdics)",
+      "ZULU 5 (policia) i ZULU 6 (serveis mèdics)"
     ],
     "correctIndex": 0,
-    "explanation": "La seqüència estàndard d'un servei és: Z-0 (avís rebut), Z-2 (sortida cap al servei), Z-4 (en lloc), Z-5 (retorn disponible) o Z-6 (retorn no disponible), i Z-7 (al parc)."
+    "explanation": "A l'Annex 2 de MAN.COMU.000, ZULU PAPA correspon a policia i ZULU MIKE correspon a serveis mèdics (SEM)."
   },
   {
     "id": "ex-m06-18",
     "topic": 17,
     "difficulty": "Mitjà",
-    "question": "Quina diferència hi ha entre enviar l'estat Z-5 i l'estat Z-6 en finalitzar una intervenció i emprendre el retorn?",
+    "question": "Segons l'apartat 5.4 de MAN.COMU.000, quina funció operativa distingeix el mode Gateway (pont) del mode Repetidor (Repeater) en terminals TETRA?",
     "options": [
-      "Z-5 indica que hi ha un ferit lleu a bord i Z-6 que no n'hi ha cap",
-      "Z-5 indica retorn al parc amb el vehicle DISPONIBLE per a un nou servei, i Z-6 indica retorn NO DISPONIBLE",
-      "Z-6 indica retorn disponible i Z-5 indica avaria mecànica greu",
-      "No hi ha diferència operativa; Z-5 s'usa de dia i Z-6 de nit"
+      "El Gateway amplia únicament DMO ↔ DMO i el Repetidor enllaça DMO ↔ TMO",
+      "El Gateway enllaça terminals en mode DMO amb la xarxa troncal TMO, mentre que el Repetidor amplia la cobertura DMO ↔ DMO sense connectar a TMO",
+      "El Gateway elimina la necessitat de PTT i el Repetidor només treballa en VHF analògic",
+      "No hi ha diferència operativa; tots dos modes tenen exactament la mateixa funció"
     ],
     "correctIndex": 1,
-    "explanation": "Tant Z-5 com Z-6 indiquen retorn cap al parc, però Z-5 comunica que la dotació és disponible per atendre un altre servei en ruta, mentre que Z-6 indica que no està disponible (per exemple, sense aigua o amb ERA descarregats)."
+    "explanation": "El mode Gateway fa de passarel·la DMO ↔ TMO per sortir a la xarxa RESCAT, mentre que el mode Repetidor reemet DMO ↔ DMO per salvar obstacles locals entre portàtils."
   },
   {
     "id": "ex-m06-19",
@@ -386,24 +386,24 @@ export const QUESTIONS_EXTRA_MIL_06 = [
       "Atac ràpid en nuclis antics estrets, amb 1.500 litres",
       "Transport de personal de relleu, sense cisterna d'aigua",
       "Rescat en alçada fins a 30 metres, amb 2.000 litres",
-      "Abastament massiu d'aigua a altres autobombes, amb una cisterna de ≥ 8.000 litres (8.000–12.000 L)"
+      "Abastament massiu d'aigua a altres autobombes, amb una cisterna de 7.000–10.000 litres (bomba fins a 5.000 L/min a 10 bar)"
     ],
     "correctIndex": 3,
-    "explanation": "La BNP (Bomba Nodrissa Pesant) té cabina simple (2–3 places) i una cisterna de gran capacitat (≥ 8.000 litres) destinada a subministrar aigua a altres autobombes quan no hi ha hidrants propers."
+    "explanation": "Segons MAN.EQIP.000 (§3.5): la BNP (Bomba Nodrissa Pesant) disposa de cisterna de 7.000–10.000 L (taula: 10.000 L), bomba fins a 5.000 L/min a 10 bar i 500–1.000 L d'escumogen."
   },
   {
     "id": "ex-m06-29",
     "topic": 18,
     "difficulty": "Mitjà",
-    "question": "Quin vehicle autobomba està dissenyat específicament per accedir per pistes forestals estretes i camins rurals complicats amb una cisterna lleugera/mitjana (~1.000–2.000 L o inferior a la BRP) i tracció 4×4?",
+    "question": "Quin vehicle autobomba urbana està pensat per accedir a carrers estrets i nuclis antics amb una cisterna de 1.000–1.650 L, entre 3 i 6 bombers i tracció 4×2 (alguns 4×4)?",
     "options": [
-      "BFL (Bomba Forestal Lleugera) / BRL",
+      "BUL (Bomba Urbana Lleugera)",
       "BNP (Bomba Nodrissa Pesant)",
       "AEA (Autoescala Automàtica)",
       "FSV (Furgó de Salvaments Varis)"
     ],
     "correctIndex": 0,
-    "explanation": "Les bombes forestals/rurals lleugeres (BFL / BRL) combinen dimensions més compactes i menor pes que una BRP amb tracció 4×4, per accedir a pistes forestals estretes o amb poca capacitat portant."
+    "explanation": "Segons MAN.EQIP.000 (§3.2): la BUL té cisterna de 1.000–1.650 L (taula: 1.000 L), 3–6 bombers i tracció 4×2 (alguns models 4×4)."
   },
   {
     "id": "ex-m06-30",
@@ -507,7 +507,7 @@ export const QUESTIONS_EXTRA_MIL_06 = [
     "id": "ex-m06-37",
     "topic": 18,
     "difficulty": "Mitjà",
-    "question": "Quin vehicle d'intervenció s'utilitza específicament per a nuclis antics amb carrers molt estrets gràcies a la seva amplada reduïda i una cisterna d'entre 1.000 i 2.000 litres?",
+    "question": "Quin vehicle d'intervenció s'utilitza específicament per a nuclis antics amb carrers molt estrets gràcies a la seva amplada reduïda i una cisterna d'entre 1.000 i 1.650 litres?",
     "options": [
       "BUL (Bomba Urbana Lleugera)",
       "BNP (Bomba Nodrissa Pesant)",
@@ -515,7 +515,7 @@ export const QUESTIONS_EXTRA_MIL_06 = [
       "FRQ (Furgó de Risc Químic)"
     ],
     "correctIndex": 0,
-    "explanation": "La BUL (Bomba Urbana Lleugera) té dimensions compactes i menor radi de gir per entrar a nuclis antics estrets, portant 1.000–2.000 L d'aigua i cabina doble."
+    "explanation": "La BUL (Bomba Urbana Lleugera) té dimensions compactes i menor radi de gir per entrar a nuclis antics estrets, portant 1.000–1.650 L d'aigua i cabina doble."
   },
   {
     "id": "ex-m06-38",

@@ -636,15 +636,15 @@ export const QUESTIONS_PUNYETERES_3 = [
   {
     topic: 16,
     difficulty: 'Mitjà',
-    question: '[PUNYETERA III · T16] Segons el protocol d\'intervenció amb animals del manual MAN.ATXX.000, com s\'han de contenir i transportar una serp autòctona respecte d\'una serp exòtica/verinosa, i quant cal esperar per activar un rescat d\'un gat dalt d\'un arbre sense perill imminent?',
+    question: '[PUNYETERA III · T16] Segons el protocol d\'intervenció amb animals del manual MAN.ATXX.000, quines serps autòctones de Catalunya són verinoses i com s\'han de manipular, i quant cal esperar per activar un rescat d\'un gat dalt d\'un arbre sense perill imminent?',
     options: [
-      'Serp autòctona en recipient rígid tancat i serp exòtica en sac de roba lligat; per al gat cal esperar un mínim de 24 hores',
-      'Serp autòctona en sac de roba lligat i serp exòtica/verinosa en recipient rígid tancat; per al gat cal esperar un mínim de 24 hores',
-      'Serp autòctona en sac de roba lligat i serp exòtica/verinosa en recipient rígid tancat; per al gat s\'activa immediatament sense esperar',
-      'Totes dues serps s\'han de contenir sempre en sac de roba lligat, i per al gat cal esperar un mínim de 48 hores'
+      'Cap serp autòctona és verinosa i es capturen per la cua amb la mà nua; per al gat cal esperar un mínim de 24 hores',
+      'Els escurçons autòctons (pirinenc i ibèric) són verinosos i cal usar ganxos/pinces sense estrènyer la columna o oferir un recinte fosc; per al gat cal esperar un mínim de 24 hores',
+      'Els escurçons autòctons (pirinenc i ibèric) són verinosos i cal usar ganxos/pinces o oferir un recinte fosc; per al gat s\'activa immediatament sense esperar',
+      'Només les serps d\'aigua són verinoses i es subjecten pel centre de la columna; per al gat cal esperar un mínim de 48 hores'
     ],
     correctIndex: 1,
-    explanation: 'Detall decisiu (MAN.ATXX.000): serp autòctona → sac de roba lligat; serp exòtica/verinosa → recipient rígid tancat (per evitar mossegades a través del teixit). I per a un gat en alçada sense perill imminent, la regla és esperar un mínim de 24 hores.'
+    explanation: 'Detall decisiu (MAN.ATXX.000): els escurçons autòctons (escurçó pirinenc i escurçó ibèric) són verinosos; la captura/manipulació es fa amb ganxos o pinces sense estrènyer la columna o oferint un recinte fosc on es refugiïn. I per a un gat en alçada sense perill imminent, la regla és esperar un mínim de 24 hores.'
   },
 
   // ==================== TEMA 17 (3 preguntes) ====================
@@ -677,14 +677,14 @@ export const QUESTIONS_PUNYETERES_3 = [
   {
     topic: 17,
     difficulty: 'Mitjà',
-    question: '[PUNYETERA III · T17] Segons el protocol de comunicació per ràdio del manual MAN.COMU.000 (Seccions 3.2 i 3.5.3), quin és l\'ordre obligatori d\'inici d\'una trucada i quants segons cal esperar abans de tornar a interpel·lar un receptor que ha demanat «Espereu»?',
+    question: '[PUNYETERA III · T17] Segons el protocol de comunicació per ràdio del manual MAN.COMU.000 (Seccions 3.2 i 3.5.3), quin és l\'ordre obligatori d\'inici d\'una trucada i quants segons cal esperar abans de repetir un missatge quan l\'emissor NO rep resposta immediata?',
     options: [
-      'Primer l\'EMISSOR i després el RECEPTOR («Emissor per a Receptor»), i s\'ha de tornar a cridar si passen més de 15 segons',
-      'Primer el RECEPTOR i després l\'EMISSOR («Receptor de Emissor»), i s\'ha de tornar a cridar si passen més de 60 segons',
-      'Primer el RECEPTOR i després l\'EMISSOR («Receptor de Emissor»), i s\'ha de tornar a cridar si passen més de 30 segons',
-      'Primer l\'EMISSOR i després el RECEPTOR («Emissor de Receptor»), i s\'ha de tornar a cridar si passen més de 30 segons'
+      'Primer l\'EMISSOR i després el RECEPTOR («Emissor per a Receptor»), i s\'ha de repetir al cap de 15 segons',
+      'Primer el RECEPTOR i després l\'EMISSOR («Receptor de Emissor»), i s\'ha de repetir al cap de 60 segons',
+      'Primer el RECEPTOR i després l\'EMISSOR («Receptor de Emissor»), i s\'ha d\'esperar 30 segons abans de repetir',
+      'Primer l\'EMISSOR i després el RECEPTOR («Emissor de Receptor»), i s\'ha d\'esperar 30 segons abans de repetir'
     ],
     correctIndex: 2,
-    explanation: 'Detall decisiu (MAN.COMU.000): l\'ordre d\'inici a Bombers és sempre RECEPTOR de EMISSOR (primer a qui crides i després qui ets), i la regla d\'espera estableix que si passen més de 30 segons sense resposta després d\'un «Espereu», l\'emissor ha de tornar a interpel·lar-lo.'
+    explanation: 'Detall decisiu (MAN.COMU.000 §3.2 i §3.5.3): l\'ordre d\'inici a Bombers és sempre RECEPTOR de EMISSOR (primer a qui crides i després qui ets), i la regla dels 30 segons estableix que quan un emissor intenta establir contacte i NO rep resposta immediata, ha d\'esperar 30 segons abans de tornar a repetir el missatge.'
   }
 ];

@@ -736,7 +736,7 @@ export const QUESTIONS_SIM_128 = [
     difficulty: 'Mitjà',
     question: '[Sim 128 · P59] Una càmera de visualització mostra una persona immòbil sota la runa i no se\'n pot confirmar l\'estat. Com cal marcar aquest punt?',
     options: [
-      'Amb un rombe amb la lletra C',
+      'Amb totes les línies L i D ratllades',
       'Amb una gran V i "D - 1" a sota',
       'Amb una gran V i "L - 1" a sota',
       'Amb una gran V sense cap inscripció a sota, ja que la víctima potencial no està confirmada'

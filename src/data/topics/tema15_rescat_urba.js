@@ -9,11 +9,11 @@ export const tema15RescatUrba = {
     title: "Radar d'Examen — Tema 33 (MAN.SVXX.000 V.1): Rescat Urbà (Alçada i Ascensors)",
     frequency: 'Molt Alta (4-6 preguntes fixes sobre RD 2177/2004 >2 m, cordes, polispasts, AEA i 3 sèries d’ascensors)',
     summary:
-      "Manual de rescat urbà en 3 capítols: tipologies (alçada, sota rasant, ascensors), intervencions en alçada (RD 2177/2004 > 2 m, corda de doble homologació EN 1891 A + EN 892, nusos, polispasts 2:1/3:1/6:1, SAS ≥ 2 punts, Retenció vs. Suspensió vs. Anticaigudes i seguretat AEA) i ascensors (Electromecànic vs. Hidràulic vs. MRL i activar ≥ 2 de les 3 sèries elèctriques).",
+      "Manual de rescat urbà en 3 capítols: 3 tipologies (§1.3: intervencions en alçada, rescats en ascensors i altres tipus de salvament urbà), intervencions en alçada (RD 2177/2004 > 2 m, corda doble homologació EN 1891 A + EN 892, nusos, polispasts 2:1/3:1/6:1, SAS ≥ 2 punts i 6 modalitats, 10 maniobres §2.3, Retenció vs. Suspensió vs. Anticaigudes i seguretat AEA amb sistema MGO) i ascensors (Electromecànic vs. Hidràulic vs. MRL i activar ≥ 2 de les 3 sèries elèctriques).",
     hotTopics: [
-      'Cap. 1-2.1: Les 3 tipologies de rescat urbà i marc legal (Llei 31/1995, RD 486/1997, RD 1215/1997 i RD 2177/2004 → es considera treball en alçada a partir de > 2 METRES!).',
-      'Cap. 2.2: Cordes de Bombers amb DOBLE HOMOLOGACIÓ (semiestàtica EN 1891 Tipus A + dinàmica simple EN 892), nusos (vuit, ballestrinca, dinàmic UIAA, Prusik i Machard), politges i polispasts (2:1, 3:1 i 6:1) i SAS (Sistema d’Ancoratge de Seguretat amb mínim 2 punts i angle < 60° / màx 120°).',
-      'Cap. 2.3-2.4: Les 10 maniobres en alçada, els 3 sistemes de protecció contra caigudes (1. Retenció, 2. Posicionament/Suspensió i 3. Anticaigudes [anella "A", factor de caiguda i espai lliure]) i seguretat de cordes en AEA (operador a la torreta, motor aturat quan està ancorada i mode MGO).',
+      'Cap. 1-2.1: Les 3 tipologies (§1.3: 1. Intervencions en alçada, 2. Rescats en ascensors, 3. Altres tipus de salvament urbà) i marc legal (Llei 31/1995, RD 486/1997, RD 1215/1997 i RD 2177/2004 → treball en alçada a partir de > 2 METRES!).',
+      'Cap. 2.2: Cordes de Bombers amb DOBLE HOMOLOGACIÓ (semiestàtica EN 1891 Tipus A + dinàmica simple EN 892), nusos (vuit doble, vuit simple de topall, ballestrinca o pardal, Prusik i Machard), politges i polispasts (2:1, 3:1 i 6:1) i SAS (6 modalitats, mínim 2 punts i angle < 60° / màx 120°).',
+      'Cap. 2.3-2.4: Les 10 maniobres oficials en alçada (§2.3.1–2.3.10), els 3 sistemes de protecció contra caigudes (§2.4.1: Retenció, Sistema de suspensió i Anticaigudes [anella "A", alçada lliure]) i seguretat en AEA (§2.4.2: bomber a la torreta, motor aturat per moure’s pels trams assegurant-se amb el sistema MGO — Mosquetons de Gran Obertura — mans lliures).',
       'Cap. 3: Tipus d’ascensors (1. Electromecànic d’adherència amb contrapès, 2. Hidràulic amb pistó [amb la vàlvula manual d’emergència NOMÉS pot baixar!], 3. Sense cambra de màquines MRL Gearless) i la REGLA D’OR DE SEGURETAT EN ASCENSORS: activar com a mínim 2 de les 3 sèries elèctriques de seguretat (1. Clau triangular de porta de planta, 2. Botó STOP del fossat, 3. Botó STOP del sostre de cabina)!'
     ],
     traps: [
@@ -33,7 +33,7 @@ export const tema15RescatUrba = {
           type: 'text',
           heading: '1–2.1. Les 3 Tipologies de Rescat Urbà i el Llindar Legal dels 2 Metres (RD 2177/2004)',
           paragraphs: [
-            "El manual MAN.SVXX.000 estructura el rescat urbà en 3 escenaris principals: 1) Intervencions en alçada (façanes, cobertes, bastides, grues), 2) Intervencions sota rasant o en espais confinats verticals (pous, fossats, patis) i 3) Intervencions de rescat en aparells elevadors (ascensors).",
+            "El manual MAN.SVXX.000 (§1.3) estructura el rescat urbà en 3 tipologies oficials: 1) Intervencions en alçada, 2) Rescats en ascensors i 3) Altres tipus de salvament urbà (persones atrapades sota mobiliari, caigudes dins de patis o pous, atrapaments lleus en espais confinats com rebosts o trasters, etc.).",
             "El marc normatiu de seguretat es fonamenta en la Llei 31/1995 (LPRL), el RD 486/1997 (llocs de treball), el RD 1215/1997 (equips de treball) i el RD 2177/2004 (treballs temporals en alçada). DADA CLAU D'EXAMEN: S'entén legalment i operativament per treball en alçada qualsevol operació amb risc de caiguda a diferent nivell superior a 2 METRES (> 2 m)!"
           ]
         },
@@ -44,9 +44,9 @@ export const tema15RescatUrba = {
           headers: ['Element Tècnic (Secció)', 'Característica Oficial al Manual MAN.SVXX.000', 'Detall i Càlcul d’Examen'],
           rows: [
             ['2.2.1. Cordes (Ànima + Camisa)', 'DADA CRÍTICA: La corda de rescat de Bombers té DOBLE HOMOLOGACIÓ: està certificada simultàniament com a corda SEMIESTÀTICA (UNE-EN 1891 Tipus A, baix allargament <5% per a ràpel, treball i hissat) i com a corda DINÀMICA EN SIMPLE (UNE-EN 892, capaç d’absorbir l’impacte d’una caiguda de factor alt!).', 'Parts: l’Ànima (nucli trenat interior que suporta el 80% de la resistència mecànica) i la Camisa o funda exterior (protegeix l’ànima del fregament i els raigs UV).'],
-            ['2.2.2. Nusos Reglamentaris', '• Nus d’ancoratge / encordament: Nus del VUIT (doble al si, resseguit o de doble orella).\n• Nus d’amarratge / bloqueig a estructura: BALLESTRINCA.\n• Nus de fre / assegurament: DINÀMIC (UIAA).\n• Nusos AUTOBLOCANTS (amb cordino sobre corda): PRUSIK (bidireccional) i MACHARD (unidireccional/bidireccional segons muntatge).', 'Tot nus redueix la resistència nominal de la corda entre un 20% i un 50% (el nus del vuit és dels que menys resistència resta, conservant ~75-80%).'],
+            ['2.2.2. Nusos Reglamentaris', '• Nus d’ancoratge / encordament: Nus del VUIT (i Vuit simple com a nus de topall).\n• Nus d’amarratge / bloqueig a estructura: BALLESTRINCA o pardal.\n• Nusos AUTOBLOCANTS (amb cordino sobre corda): PRUSIK i MACHARD.', 'Tot nus redueix la resistència nominal de la corda entre un 20% i un 50% (el nus del vuit és dels que menys resistència resta, conservant ~75-80%).'],
             ['2.2.3. Politges i Polispasts (Desmultiplicació)', '• Politja simple fixa (1:1): Només canvia la direcció de la corda; NO multiplica la força (per aixecar 100 kg cal estirar amb 100 kg).\n• Polispast 2:1 (1 politja mòbil a la càrrega): Divideix la força per 2 (per 100 kg estires 50 kg, cobrant 2 m de corda per pujar 1 m).\n• Polispast 3:1 (En "Z"): Divideix la força per 3 (per 120 kg estires 40 kg).\n• Polispast 6:1 (3:1 + 2:1 compost): Divideix la força per 6 (per 120 kg estires només 20 kg!).', 'Regla física: Si la politja es mou juntament amb la càrrega (politja mòbil), hi ha avantatge mecànic!'],
-            ['2.2.4–2.2.5. Connectors i SAS (Sistema d’Ancoratge de Seguretat)', 'El SAS ha de tenir SEMPRE com a mínim 2 PUNTS D’ANCORATGE independents i solits (redundància), units mitjançant una triangulació repartidora de càrregues.', 'Angle de la triangulació del SAS: òptim ≤ 60° (i MAI superar els 90°–120°, perquè a 120° cada punt suporta el 100% de la càrrega total!). Els mosquetons treballen sempre pel seu eix longitudinal amb la virolla tancada.']
+            ['2.2.4–2.2.5. Connectors i SAS (Sistema d’Ancoratge de Seguretat)', 'El SAS ha de tenir SEMPRE com a mínim 2 PUNTS D’ANCORATGE independents. 6 modalitats oficials (§2.2.5): SAS simple, SAS en línia, SAS triangulat, SAS de corda, SAS utilitzant un vehicle i SAS amb bomber.', 'Angle de la triangulació del SAS: òptim ≤ 60° (i MAI superar els 90°–120°, perquè a 120° cada punt suporta el 100% de la càrrega total!). Els mosquetons treballen sempre pel seu eix longitudinal amb la virolla tancada.']
           ],
           footnote: 'Memoritza: Treball en alçada > 2 metres | Corda de bombers = Doble homologació (Semiestàtica + Dinàmica simple) | SAS = mínim 2 punts d’ancoratge.'
         }
@@ -65,8 +65,8 @@ export const tema15RescatUrba = {
           headers: ['Sistema de Protecció', 'Objectiu i Funcionament Físic', 'Anella de l’Arnés i Redundància'],
           rows: [
             ['1. Sistema de RETENCIÓ (Limitació)', 'Impedeix físicament que el bomber arribi a la vora o zona on existeix el risc de caiguda (corda tensa més curta que la distància al precipici).', 'És el sistema més segur i prioritari perquè la caiguda és impossible (Factor de caiguda = 0).'],
-            ['2. Sistema de POSICIONAMENT o SUSPENSIÓ', 'Manté el bomber subjectat en tensió de treball (amb les mans lliures) o penjat d’una corda de treball en un pla vertical.', 'Es connecta a l’anella ventral/esternal (EN 813/EN 358) i ÉS OBLIGATORI combinar-lo sempre amb una 2a corda independent de seguretat (sistema ANTICAIGUDES)!'],
-            ['3. Sistema ANTICAIGUDES', 'No impedeix la caiguda, però L’ATURA de manera segura quan es produeix, limitant la força de xoc sobre el cos del bomber a < 6 kN (gràcies a l’absorbidor d’energia o corda dinàmica).', 'Es connecta EXCLUSIVAMENT a les anelles marcades amb la lletra "A" de l’arnés (anella esternal "A" o dorsal "A" segons UNE-EN 361). Exigeix calcular sempre l’ALÇADA LLIURE (tirant d’aire) sota els peus perquè el bomber no piqui contra el terra mentre s’estira l’absorbidor!']
+            ['2. Sistema de SUSPENSIÓ', 'Manté el bomber subjectat en tensió de treball (amb les mans lliures) o penjat d’una corda de treball en un pla vertical.', 'Es connecta a l’anella ventral/esternal (EN 813/EN 358) i ÉS OBLIGATORI combinar-lo sempre amb una 2a corda independent de seguretat (sistema ANTICAIGUDES)!'],
+            ['3. Sistema ANTICAIGUDES', 'No impedeix la caiguda, però L’ATURA de manera segura quan es produeix, limitant la força de xoc sobre el cos del bomber a < 6 kN (gràcies a l’absorbidor d’energia o corda dinàmica).', 'Es connecta EXCLUSIVAMENT a les anelles marcades amb la lletra "A" de l’arnés (anella esternal "A" o dorsal "A" segons UNE-EN 361). Exigeix calcular sempre l’ALÇADA LLIURE sota els peus perquè el bomber no piqui contra el terra mentre s’estira l’absorbidor!']
           ],
           footnote: 'Factor de Caiguda (FC = Altura de la caiguda / Longitud de corda disponible): va de 0 (ancoratge a sobre del cap, corda tensa) a 2 (ancoratge als peus, caiguda del doble de la longitud de la corda).'
         },
@@ -87,20 +87,20 @@ export const tema15RescatUrba = {
         },
         {
           type: 'text',
-          heading: '2.3. Les 10 Maniobres en Alçada i 2.4.2. Seguretat en Autoescala (AEA)',
+          heading: '2.3. Les 10 Maniobres Oficials (§2.3.1–2.3.10) i 2.4.2. Seguretat en Autoescala (AEA)',
           paragraphs: [
-            "Les 10 maniobres del manual inclouen: 1) retenció, 2) línia de vida horitzontal, 3) progressió per escala, 4) ràpel autofrenant, 5) ascens per corda fixa, 6) descens de víctima, 7) hissat amb polispast (2:1/3:1), 8) rescat de company suspès, 9) estabilització de llitera i 10) combinades amb AEA.",
-            "Quan s'ancoren cordes a l'Autoescala (AEA) cal complir 3 regles d'or: 1) operador permanent a la torreta, 2) MOTOR ATURAT un cop posicionada i ancorada la corda, i 3) treballar dins dels límits MGO."
+            "Les 10 maniobres oficials del manual són: 1) Elements de retenció (§2.3.1), 2) Progressió tipus escalada (§2.3.2), 3) Descens per corda / ràpel (§2.3.3), 4) Ascens per corda fixa (§2.3.4), 5) Progressió i assegurament amb sistema MGO — Mosquetons de Gran Obertura (§2.3.5), 6) Assegurament de víctima amb llitera o triangle (§2.3.6), 7) Sistema de politges / polispast (§2.3.7), 8) Rescat amb autoescala — cistella i/o llitera, incloent gruatge lleuger (§2.3.8), 9) Rescat amb escala colissa i/o de ganxos (§2.3.9) i 10) Ràpel del bomber (§2.3.10, punt fix en risc vital imminent).",
+            "Seguretat en AEA (§2.4.2): per moure's pels trams de l'escala cal fer-ho amb el MOTOR ATURAT i assegurant-se amb el sistema MGO (Mosquetons de Gran Obertura, mantenint sempre un punt connectat i les mans lliures). En maniobres de càrrega o accés a plataforma s'ha d'aturar el motor, mantenir un bomber a la torreta, confirmar comunicacions i dur les eines en bosses penjades."
           ]
         },
         {
           type: 'mnemonic',
           variant: 'mnemonic',
-          title: 'Regla Mnemotècnica · Seguretat de Cordes en Autoescala (AEA)',
-          acronym: 'SEGURETAT CORDA EN AEA: 1. Operador a TORRETA  +  2. MOTOR ATURAT (quan s’ancora)  +  3. Mode MGO',
+          title: 'Regla Mnemotècnica · Sistema MGO i Seguretat en Autoescala (AEA)',
+          acronym: 'MGO = Mosquetons de Gran Obertura  |  AEA: Bomber a TORRETA + MOTOR ATURAT + MGO (mans lliures)',
           trick:
-            "• Per què s'atura el motor de l'AEA quan s'hi ancoren cordes? Per evitar qualsevol moviment hidràulic accidental que estiri la corda i provoqui un accident fatal.\n• Sempre un bomber vigilant a la torreta principal i respectant els límits de càrrega del mode MGO.",
-          example: 'Si una corda està ancorada a la cistella de l’AEA i a la paret d’un edifici, un moviment accidental del braç de l’AEA trencaria la corda o l’estructura → per això s’atura el motor!'
+            "• MGO NO és un mode de la màquina AEA: són els Mosquetons de Gran Obertura (doble cap d'ancoratge de progressió, mantenint sempre mínim 1 punt connectat).\n• Per moure's pels trams o en maniobres de càrrega/accés a plataforma: MOTOR ATURAT i assegurament amb sistema MGO.",
+          example: 'Un bomber que puja pels trams de l’AEA ho fa amb el motor aturat, mans lliures i progressant assegurat amb els dos mosquetons de gran obertura (MGO).'
         }
       ]
     },
@@ -116,9 +116,9 @@ export const tema15RescatUrba = {
           subtitle: 'Com funcionen i com es mou la cabina manualment en cas d’atrapament de persones',
           headers: ['Tipus d’Ascensor (Secció)', 'Mecanisme de Tracció', 'Com es Mou la Cabina en la Maniobra de Socors? (PARANY!)'],
           rows: [
-            ['3.1.1. Ascensor Electromecànic d’Adherència (Amb cambra de màquines)', 'Motor elèctric + politja tractora + cables d’acer que uneixen la CABINA amb un CONTRAPÈS (el contrapès pesa igual que la cabina buida + el 50% de la càrrega màxima!).', 'A la cambra de màquines: 1) Tallar l’interruptor general de força (deixant encesa la llum de cabina!), 2) Obrir el fre mecànic amb la palanca i girar el VOLANT D’INÈRCIA a mà cap a la planta més propera.\n• ATENCIÓ: Si la cabina va buida o amb 1 sola persona, el CONTRAPÈS pesa més que la cabina → en alliberar el fre, la cabina PUJARÀ sola cap amunt!'],
+            ['3.1.1. Ascensor Electromecànic d’Adherència (inclou inclinats/funiculars)', 'Motor elèctric + politja tractora + cables d’acer que uneixen la CABINA amb un CONTRAPÈS (el contrapès pesa igual que la cabina buida + el 50% de la càrrega màxima!).', 'A la cambra de màquines: 1) Tallar l’interruptor general de força (deixant encesa la llum de cabina!), 2) Obrir el fre mecànic amb la palanca i girar el VOLANT D’INÈRCIA a mà cap a la planta més propera.\n• ATENCIÓ: Si la cabina va buida o amb 1 sola persona, el CONTRAPÈS pesa més que la cabina → en alliberar el fre, la cabina PUJARÀ sola cap amunt!'],
             ['3.1.2. Ascensor Hidràulic (Pistó d’oli)', 'Central hidràulica amb dipòsit d’oli i grup bomba que impulsa oli a un pistó (directe o indirecte amb cables/politges). Generalment no necessita contrapès (tot i que algunes configuracions d’accionament indirecte poden incorporar-ne).', 'DADA CRÍTICA D’EXAMEN: A l’armari de la central hidràulica, prement el botó o vàlvula vermella de descens manual, l’oli retorna al dipòsit i la cabina NOMÉS POT BAIXAR per gravetat fins a la planta inferior (MAI es pot fer pujar amb la vàlvula d’emergència!).'],
-            ['3.1.3. Ascensor Sense Cambra de Màquines (MRL / Gearless)', 'El motor compacte d’imants permanents (Gearless, sense reductor) està instal·lat a DINS mateix del forat superior de l’ascensor. L’armari de maniobra està al replà de l’última planta.', 'Es mou des del quadre exterior del replà mitjançant la botonera elèctrica de socors (alimentada per bateria SAI) o l’alliberament del fre a polsacions controlant els LED indicadors de nivell de planta.']
+            ['3.1.3. Ascensor Sense Cambra de Màquines (MRL / Gearless)', 'El motor compacte d’imants permanents (Gearless, sense reductor) està instal·lat a DINS mateix del forat superior de l’ascensor. L’armari de control se situa a la planta superior o en una planta intermèdia, depenent del fabricant i l’edifici.', 'Es mou des del quadre exterior mitjançant la botonera elèctrica de socors (alimentada per bateria SAI) o l’alliberament del fre a polsacions controlant els LED indicadors de nivell de planta.']
           ],
           footnote: 'Memoritza aquesta diferència: Electromecànic amb contrapès = pot pujar o baixar (si hi ha poc pes a la cabina, en obrir fre PUJA!) | Hidràulic = amb la vàlvula manual NOMÉS POT BAIXAR!'
         },
@@ -127,8 +127,8 @@ export const tema15RescatUrba = {
           heading: '⚠️ No confondre! Electromecànic vs. Hidràulic vs. MRL (Gearless)',
           paragraphs: [
             "• ELECTROMECÀNIC (amb cambra de màquines): Té contrapès (cabina buida + 50% càrrega màxima). Si la cabina té poca càrrega (1 persona), en obrir el fre manualment la cabina tendirà a PUJAR sola!",
-            "• HIDRÀULIC (pistó d'oli, sense contrapès): Accionant la vàlvula vermella d'emergència, l'oli retorna al dipòsit i la cabina NOMÉS POT BAIXAR per gravetat (mai pujar manualment).",
-            "• MRL (Gearless sense cambra de màquines): El motor és dins el forat superior i el quadre al replà de l'última planta (es mou amb botonera de socors alimentada per SAI)."
+            "• HIDRÀULIC (pistó d'oli, generalment sense contrapès, tot i que algun d'indirecte pot dur-ne): Accionant la vàlvula vermella d'emergència, l'oli retorna al dipòsit i la cabina NOMÉS POT BAIXAR per gravetat (mai pujar manualment).",
+            "• MRL (Gearless sense cambra de màquines): El motor és dins el forat superior i el quadre a la planta superior o en una planta intermèdia."
           ]
         }
       ]
@@ -184,17 +184,17 @@ export const tema15RescatUrba = {
           subtitle: 'Les 14 dades exactes del manual MAN.SVXX.000 que has de clavar al test',
           headers: ['Concepte / Sistema', 'Valor Oficial Exacte (MAN.SVXX.000)', 'Clau per a l’Examen'],
           rows: [
-            ['1. Les 3 Tipologies de Rescat Urbà', '1. En alçada | 2. Sota rasant / pous | 3. En ascensors', 'Classificació del Capítol 1 del manual'],
+            ['1. Les 3 Tipologies de Rescat Urbà (§1.3)', '1. Intervencions en alçada | 2. Rescats en ascensors | 3. Altres tipus de salvament urbà', 'Classificació del Capítol 1 del manual'],
             ['2. Llindar legal de Treball en Alçada', '> 2 metres d’alçada amb risc de caiguda (RD 2177/2004)', 'Marc legal: Llei 31/1995, RD 486/1997, RD 1215/1997 i RD 2177/2004'],
             ['3. Homologació de la Corda de Bombers', 'DOBLE HOMOLOGACIÓ: Semiestàtica (EN 1891 A) + Dinàmica simple (EN 892)', 'Combina baix allargament en treball i absorció en caiguda'],
-            ['4. Pèrdua de resistència d’una corda per un Nus', 'Entre el 20% i el 50% de pèrdua', 'Nus d’ancoratge: Vuit | Amarratge: Ballestrinca | Fre: Dinàmic'],
+            ['4. Pèrdua de resistència d’una corda per un Nus', 'Entre el 20% i el 50% de pèrdua', 'Ancoratge: Vuit (i vuit simple de topall) | Amarratge: Ballestrinca o pardal'],
             ['5. Nusos Autoblocants del Manual', 'Nus PRUSIK i Nus MACHARD (amb cordino auxiliar)', 'Bloqueig sota tensió i lliscament quan s’allibera la càrrega'],
             ['6. Avantatge Mecànic dels Polispasts', 'Politja fixa = 1:1 | Polispast simple = 2:1 | En "Z" = 3:1 | Compost = 6:1', 'Amb un 3:1 per hissar 120 kg només cal fer 40 kg de força'],
-            ['7. Punts mínims d’un SAS (Ancoratge)', 'Mínim 2 punts d’ancoratge independents (triangulats)', 'Angle òptim ≤ 60° (prohibit superar 90°–120°)'],
-            ['8. Nombre de Maniobres en Alçada al Manual', '10 maniobres estandarditzades (Secció 2.3)', 'Des de retenció i ràpel fins a polispasts i rescat amb AEA'],
-            ['9. Els 3 Sistemes Contra Caigudes', '1. Retenció | 2. Posicionament / Suspensió | 3. Anticaigudes', 'El sistema Anticaigudes es connecta SEMPRE a una anella "A"'],
+            ['7. SAS (6 modalitats, §2.2.5)', 'Mínim 2 punts independents (simple, en línia, triangulat, corda, vehicle, bomber)', 'Angle òptim ≤ 60° (prohibit superar 90°–120°)'],
+            ['8. Nombre de Maniobres en Alçada al Manual', '10 maniobres estandarditzades (§2.3.1–2.3.10)', 'Inclou sistema MGO, gruatge lleuger AEA i ràpel del bomber'],
+            ['9. Els 3 Sistemes Contra Caigudes (§2.4.1)', '1. Retenció | 2. Sistema de suspensió | 3. Anticaigudes', 'El sistema Anticaigudes es connecta SEMPRE a una anella "A"'],
             ['10. Factor de Caiguda (FC = h / L)', 'Entre 0 (ancoratge a dalt, corda tensa) i 2 (ancoratge als peus)', 'Força de xoc màxima admissible sobre el cos < 6 kN'],
-            ['11. Les 3 Regles de Seguretat de Cordes en AEA', '1. Operador a TORRETA | 2. MOTOR ATURAT (quan està ancorada) | 3. Mode MGO', 'El motor s’atura perquè cap moviment hidràulic trenqui la corda'],
+            ['11. Seguretat en AEA (§2.4.2)', 'Bomber a la torreta | Motor aturat per moure’s pels trams | Sistema MGO (mans lliures)', 'MGO = Mosquetons de Gran Obertura (mai deixar els 2 punts lliures)'],
             ['12. Pes del Contrapès d’Ascensor Electromecànic', 'Pes Cabina buida + 50% de la Càrrega Màxima', 'Si hi ha 1 sola persona a la cabina, en obrir fre la cabina PUJA!'],
             ['13. Maniobra Manual en Ascensor Hidràulic', 'Amb la vàlvula manual d’emergència NOMÉS POT BAIXAR', 'L’oli retorna al tanc per gravetat; mai pot pujar manualment'],
             ['14. Sèries Elèctriques de Seguretat en Ascensor', 'Activar MÍNIM 2 de les 3 sèries (1. Porta planta | 2. STOP fossat | 3. STOP sostre)', 'Obligatori abans d’entrar al forat, fossat o sostre de cabina']
@@ -216,7 +216,7 @@ export const tema15RescatUrba = {
           title: 'Els 5 Paranys del Tribunal al Tema 33 (Rescat Urbà)',
           acronym: 'DOBLE HOMOLOGACIÓ | RETENCIÓ vs ANTICAIGUDES (A) | AEA MOTOR ATURAT | HIDRÀULIC NOMÉS BAIXA | 2 DE 3 SÈRIES',
           trick:
-            "1) CORDA DE BOMBERS: Doble homologació (Semiestàtica EN 1891 Tipus A + Dinàmica simple EN 892).\n2) PROTECCIÓ CONTRA CAIGUDES: Retenció (impedeix caure, FC=0) | Suspensió (requereix 2a corda anticaigudes) | Anticaigudes (anella 'A', calcula alçada lliure).\n3) AEA AMB CORDES: Operador a torreta + MOTOR ATURAT un cop ancorada + mode MGO.\n4) ASCENSORS: Electromecànic amb poca càrrega PUJA en obrir fre; Hidràulic amb vàlvula manual NOMÉS BAIXA.\n5) 3 SÈRIES ASCENSOR: Cal activar-ne mínim 2 de 3 (Porta planta, STOP fossat, STOP sostre cabina).",
+            "1) CORDA DE BOMBERS: Doble homologació (Semiestàtica EN 1891 Tipus A + Dinàmica simple EN 892).\n2) PROTECCIÓ CONTRA CAIGUDES (§2.4.1): Retenció (impedeix caure, FC=0) | Sistema de suspensió (requereix 2a corda anticaigudes) | Anticaigudes (anella 'A', calcula alçada lliure).\n3) AEA (§2.4.2): bomber a la torreta + MOTOR ATURAT per moure's pels trams + sistema MGO (Mosquetons de Gran Obertura, mans lliures).\n4) ASCENSORS: Electromecànic amb poca càrrega PUJA en obrir fre; Hidràulic amb vàlvula manual NOMÉS BAIXA.\n5) 3 SÈRIES ASCENSOR: Cal activar-ne mínim 2 de 3 (Porta planta, STOP fossat, STOP sostre cabina).",
           example: 'Si un bomber puja al sostre d’una cabina d’ascensor: obre i bloqueja la porta de planta (Sèrie 1) i prem el botó STOP del sostre de cabina (Sèrie 3) → ja té 2 de les 3 sèries activades!'
         }
       ]
@@ -252,15 +252,15 @@ export const tema15RescatUrba = {
     {
       id: 'q33-3',
       difficulty: 'Mitjà',
-      question: "Segons l'apartat 2.4.2 del manual MAN.SVXX.000, quines mesures de seguretat són obligatòries quan s'utilitza l'Autoescala Automàtica (AEA) com a punt d'ancoratge d'un sistema de cordes?",
+      question: "Segons l'apartat 2.4.2 del manual MAN.SVXX.000, quines mesures de seguretat són obligatòries en moure's pels trams o operar amb l'Autoescala Automàtica (AEA)?",
       options: [
-        'Mantenir el motor en marxa al ralentí accelerat per garantir la pressió hidràulica del tram i moure l’escala de manera contínua durant el descens.',
-        'Mantenir sempre un operador a la torreta, tenir el motor aturat un cop ancorades les cordes (per evitar moviments accidentals) i operar dins dels límits MGO.',
-        'Desplegar només els 2 estabilitzadors del costat de treball, mantenir la torreta desocupada per reduir càrrega i operar fora dels límits MGO en emergència.',
-        'No cal cap operador a la torreta un cop bloquejats els estabilitzadors, però s’ha de mantenir el motor encès per poder corregir la posició si la corda cedeix.'
+        'Mantenir el motor en marxa al ralentí accelerat mentre el bomber puja pels trams sense assegurar-se.',
+        'Moure’s pels trams amb el motor aturat i assegurant-se amb el sistema MGO (Mosquetons de Gran Obertura) mantenint sempre les mans lliures, i disposar d’un bomber a la torreta.',
+        'Desplegar només els 2 estabilitzadors del costat de treball i mantenir la torreta desocupada.',
+        'Utilitzar un sol mosquetó simple sense doblar el punt d’ancoratge durant la progressió.'
       ],
       correctIndex: 1,
-      explanation: "Quan s'ancoren cordes a l'AEA que també estan lligades a l'estructura o al rescatador, cal aturar el motor per impedir moviments hidràulics involuntaris i mantenir un bomber a la torreta."
+      explanation: "Apartat 2.4.2 de MAN.SVXX.000: MGO significa Mosquetons de Gran Obertura (sistema de progressió i assegurament). Per moure’s pels trams de l’AEA cal fer-ho amb el motor aturat i assegurant-se amb el sistema MGO mantenint les mans lliures, i sempre amb un bomber a la torreta."
     },
     {
       id: 'q33-4',
@@ -343,15 +343,15 @@ export const tema15RescatUrba = {
     {
       id: 'q33-10',
       difficulty: 'Mitjà',
-      question: "Quines són les 3 tipologies de rescat urbà que recull el capítol 1 de MAN.SVXX.000 i entre quins valors oscil·la el Factor de Caiguda (FC = altura caiguda / longitud corda)?",
+      question: "Quines són les 3 tipologies de rescat urbà que recull l'apartat 1.3 de MAN.SVXX.000 i entre quins valors oscil·la el Factor de Caiguda (FC = altura caiguda / longitud corda)?",
       options: [
-        '1) Incendis en edificis d’altura, 2) Rescats forestals i 3) Rescat aquàtic en aigües braves | FC entre 1 (mínim) i 10 (màxim teòric).',
-        '1) Treballs en façanes, 2) Grues torre i 3) Bastides tubulars | FC sempre igual a 5 en sistemes amb corda semiestàtica de 10,5 mm.',
-        '1) En alçada, 2) Sota rasant / espais confinats verticals i 3) Aparells elevadors (ascensors) | FC entre 0 (ancoratge a sobre) i 2 (ancoratge als peus).',
-        '1) Accidents viaris amb turismes, 2) Riscos tecnològics NRBQ i 3) Allaus de neu | FC entre -1 (ancoratge lateral) i +1 (ancoratge vertical).'
+        '1) Incendis en edificis d’altura, 2) Rescats forestals i 3) Rescat aquàtic | FC entre 1 i 10.',
+        '1) Treballs en façanes, 2) Grues torre i 3) Bastides tubulars | FC sempre igual a 5.',
+        '1) Intervencions en alçada, 2) Rescats en ascensors i 3) Altres tipus de salvament urbà | FC entre 0 (ancoratge a sobre) i 2 (ancoratge als peus).',
+        '1) Accidents viaris, 2) Riscos NRBQ i 3) Allaus de neu | FC entre -1 i +1.'
       ],
       correctIndex: 2,
-      explanation: "Les 3 tipologies de rescat urbà són: intervencions en alçada, sota rasant/pous i ascensors. El Factor de Caiguda va de 0 (corda tensa per sobre) a 2 (caiguda del doble de la longitud de corda per ancoratge als peus)."
+      explanation: "Segons §1.3 de MAN.SVXX.000, les 3 tipologies són: intervencions en alçada, rescats en ascensors i altres tipus de salvament urbà. El Factor de Caiguda va de 0 a 2."
     },
     {
       id: 'q33-11',
@@ -372,7 +372,7 @@ export const tema15RescatUrba = {
       question: "Si en un ascensor el paracaigudes mecànic s'ha encunyat i la cabina ha quedat aturada MÉS ALTA que el replà de la planta (sense poder anivellar-la), quina mesura de seguretat crítica és obligatòria abans de treure les víctimes? I on es troba el motor en un ascensor MRL (Gearless)?",
       options: [
         'Fer sortir les víctimes ràpidament d’una en una saltant cap al replà sense necessitat de cobrir el buit inferior | En un MRL (sense cambra de màquines) el motor compacte és sempre en un soterrani annex al fossat.',
-        'Tapar i bloquejar físicament el buit obert que queda sota la cabina cap al fossat (amb tauler, escala o bomber assegurat) | En un MRL (sense cambra de màquines) el motor compacte és dins del propi forat superior i el quadre al replà de l’última planta.',
+        'Tapar i bloquejar físicament el buit obert que queda sota la cabina cap al fossat (amb tauler, escala o bomber assegurat) | En un MRL (sense cambra de màquines) el motor compacte és dins del propi forat superior i el quadre a la planta superior o en una planta intermèdia.',
         'Retirar el faldó metàl·lic inferior de la cabina amb una palanca per ampliar l’espai lliure de sortida cap al replà | En un MRL no hi ha quadre de maniobra perquè tota la gestió és mecànica dins la cabina.',
         'Desactivar totes les sèries elèctriques de seguretat i obrir el fre manual perquè la cabina baixi per gravetat | El motor d’un ascensor MRL funciona sempre mitjançant un pistó d’oli hidràulic sense contrapès.'
       ],
@@ -408,15 +408,15 @@ export const tema15RescatUrba = {
     {
       id: 'q33-15',
       difficulty: 'Fàcil',
-      question: "En la tècnica de nusos reglamentaris (apartat 2.2.2 de MAN.SVXX.000), quin nus s'empra per a bloqueig/amarratge a una estructura, quin per a fre/assegurament i quins dos són nusos autoblocants?",
+      question: "En la tècnica de nusos reglamentaris (§2.2.2 de MAN.SVXX.000), quin nus s'usa per a amarratge a una estructura, quin com a nus de topall i quins dos són autoblocants?",
       options: [
-        "Amarratge = Ballestrinca | Fre/assegurament = Dinàmic (UIAA) | Autoblocants = Prusik i Machard.",
-        "Amarratge = Prusik | Fre = Nus del vuit | Autoblocants = Ballestrinca i pla.",
-        "Amarratge = Dinàmic UIAA | Fre = Machard | Autoblocants = Nus del vuit i ballestrinca.",
+        "Amarratge = Ballestrinca o pardal | Nus de topall = Vuit simple | Autoblocants = Prusik i Machard.",
+        "Amarratge = Prusik | Nus de topall = Nus pla | Autoblocants = Ballestrinca i vuit.",
+        "Amarratge = Machard | Nus de topall = Ballestrinca | Autoblocants = Nus del vuit i vuit simple.",
         "Tots els nusos augmenten un 25% la resistència nominal de la corda."
       ],
       correctIndex: 0,
-      explanation: "Ballestrinca = amarratge a estructura; Dinàmic (UIAA) = fre/assegurament; Prusik i Machard = nusos autoblocants amb cordino; Vuit = ancoratge/encordament."
+      explanation: "Apartat 2.2.2 de MAN.SVXX.000: ballestrinca o pardal = amarratge; nus de vuit simple = topall; Prusik i Machard = autoblocants amb cordino; nus del vuit = ancoratge/encordament."
     },
     {
       id: 'q33-16',

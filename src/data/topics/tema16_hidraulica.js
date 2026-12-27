@@ -11,11 +11,11 @@ export const tema16Hidraulica = {
     summary:
       "Aquest manual és la bíblia del bomber conductor i de punta de llança. Inclou 5 pàgines de càlcul (1 pàgina per teorema: Pressió i Stevin, Pascal, Aspiració màxima i Cavitació, Continuïtat i Bernoulli/Venturi, i Pèrdues de càrrega Darcy-Weisbach + Pressió en Bomba), 2 pàgines d'operativa (Bombes centrífugues vs. volumètriques + Mànegues Ø25/45/70 i Llances) i la Pàgina 8 amb el Formulari Resum Final.",
     hotTopics: [
-      'Cap. 2-3 (Càlcul): Pressió de vapor aigua a 25 °C (0,0316 bar), viscositat (Pa·s), Teorema de Stevin (P = ρ·g·h → +1 bar cada 10 m) i Premsa de Pascal (F₁/S₁ = F₂/S₂).',
-      'Cap. 3.4 (Càlcul): Aspiració màxima teòrica (10,328 m.c.a. a 1 atm) vs. pràctica (7 a 8 m) i pèrdua per altitud (-0,129 m.c.a. per cada +100 m).',
-      'Cap. 4 (Càlcul): Equació de Continuïtat (Q = S·v), Teorema de Bernoulli i Efecte Venturi (proporcionador d’escuma i hidroerenjador), Darcy-Weisbach (J ∝ L·v²/D) i Mànegues en Sèrie vs. Paral·lel.',
-      'Cap. 5 (Bombes): Bombes centrífugues (rodet obert/tancat + voluta, turbobomba) vs. volumètriques (engranatges, lòbuls, paletes, peristàltica, membrana, pistó i pistons axials del BRP Scania) i Punt de funcionament.',
-      'Cap. 6 (Instal·lacions): Mànegues de 4 capes (Ø25 = 40 bar i 0,5 L/m [10 L/20m]; Ø45 = 20 bar i 1,5 L/m [30 L/20m]; Ø70 = 18 bar i 4 L/m [77 L/20m]), manegots Storz Ø110/Ø80, llances a 6 bar i monitors a 30°–35°.'
+      'Cap. 2-3 (Càlcul): Pressió de vapor aigua a 25 °C (0,0316 bar), viscositat (Pa·s), capil·laritat (§2.5), Teorema de Stevin (P = ρ·g·h → +1 bar cada 10 m), Premsa de Pascal (F₁/S₁ = F₂/S₂) i Principi d’Arquímedes (§3.4).',
+      'Cap. 3.1.2 i 4.5.3 (Càlcul): Aspiració màxima teòrica (10,328 m.c.a. a 1 atm) vs. pràctica (7 a 8 m) i pèrdua per altitud (-0,129 m.c.a. per cada +100 m).',
+      'Cap. 4 (Càlcul): Equació de Continuïtat (Q = S·v), Teorema de Bernoulli i Efecte Venturi, Darcy-Weisbach (J ∝ L·v²/D), Mànegues en Sèrie vs. Paral·lel i Cop d’ariet (§4.6: vàlvules de bola Ø70 en ~8 s).',
+      'Cap. 5 (Bombes): Bombes centrífugues (rodet obert/tancat + voluta, turbobomba) vs. volumètriques (engranatges, lòbuls, paletes, peristàltica, membrana, pistó —depressor Godiva— i pistons axials de la transmissió hidrostàtica del BRP Scania) i Punt de funcionament.',
+      'Cap. 6 (Instal·lacions): Mànegues flexibles de 4 capes (Ø25 = treball 40 bar i ~0,5 L/m [10 L/20m]; Ø45 = prova 20 bar i ~1,5 L/m [30 L/20m]; Ø70 = prova 18 bar i gairebé 4 L/m [77 L/20m]), manegots Storz Ø110/Ø80, llances a 6 bar (3 tipus §6.3.3) i monitors (límit inferior 30°–35°).'
     ],
     traps: [
       'Recordar que la bomba NO "xucla" l’aigua: fa el buit i és la pressió atmosfèrica exterior (1 atm = 10,33 m.c.a.) qui empeny l’aigua cap amunt!',
@@ -38,7 +38,8 @@ export const tema16Hidraulica = {
             "• Densitat (ρ = m/V): massa per unitat de volum. L'aigua dolça té ρ = 1.000 kg/m³ (1 kg/L), mentre que l'aigua de mar és lleugerament més densa (1.025–1.030 kg/m³).",
             "• Pressió de vapor (Pv): pressió a la qual un líquid comença a bullir (passa a gas) a una temperatura donada. Per a l'aigua a 25 °C és de 0,0316 bar, i a 100 °C arriba a 1,013 bar (1 atm).",
             "• Viscositat dinàmica (Pa·s): resistència interna del fluid a fluir per fregament entre capes. En els líquids, la viscositat DISMINUEIX quan puja la temperatura (al contrari que en els gasos).",
-            "• Tensió superficial: força de cohesió entre molècules a la superfície (per ponts d'hidrogen). Els escumògens i tensioactius la redueixen per crear 'aigua humectant' que penetra millor en combustibles sòlids."
+            "• Tensió superficial (§2.4): força de cohesió entre molècules a la superfície. Els escumògens i tensioactius la redueixen per penetrar millor en materials sòlids porosos i formar bombolles (escumes).",
+            "• Capil·laritat (§2.5): capacitat d'un líquid d'ascendir o descendir per un tub molt estret (capil·lar) gràcies a la tensió superficial i l'adhesió a les parets (ex.: penetració d'un líquid inflamable com benzina en cartró o teixits)."
           ]
         },
         {
@@ -55,14 +56,6 @@ export const tema16Hidraulica = {
           paragraphs: [
             "• Pressió Manomètrica o Relativa (P_rel) vs. Absoluta (P_abs): Els manòmetres dels camions de bombers mesuren sempre pressió relativa (prenen com a zero la pressió atmosfèrica exterior; si el circuit és obert, marquen 0 bar). La pressió absoluta parteix del buit perfecte: P_abs = P_atm + P_rel.",
             "• Pressió Estàtica vs. Pressió Dinàmica: La pressió estàtica és la força perpendicular que exerceix el fluid contra les parets de la mànega (hi és tant si l'aigua està quieta com si circula). La pressió dinàmica (½·ρ·v²) només existeix quan el fluid es mou i representa l'energia cinètica del cabal circulant."
-          ]
-        },
-        {
-          type: 'text',
-          heading: 'No confondre! Cavitació vs. Cop d’ariet',
-          paragraphs: [
-            "• Cavitació (problema de DEPRESSIÓ a l'aspiració): Quan la pressió absoluta dins del rodet cau fins a la pressió de vapor (0,0316 bar a 25 °C), l'aigua bull en fred i forma bombolles de vapor que implosionen violentament contra els àleps, fent soroll de 'grava' i picant el metall.",
-            "• Cop d'ariet (problema de SOBREPRESSIÓ a la impulsió): Es produeix per un tancament o obertura brusca d'una llança o vàlvula. La columna d'aigua en moviment frena de cop i transforma tota l'energia cinètica en una ona de sobrepressió destructiva que pot rebentar mànegues i bombes. S'evita obrint i tancant les llances lentament."
           ]
         },
         {
@@ -115,10 +108,10 @@ export const tema16Hidraulica = {
         },
         {
           type: 'text',
-          heading: 'No confondre! Cavitació vs. Cop d’ariet',
+          heading: '3.4. Principi d’Arquímedes (Flotabilitat i Empenta)',
           paragraphs: [
-            "• Cavitació (problema de DEPRESSIÓ a l'aspiració): Quan la pressió absoluta dins del rodet cau fins a la pressió de vapor (0,0316 bar a 25 °C), l'aigua bull en fred i forma bombolles de vapor que implosionen violentament contra els àleps, fent soroll de 'grava' i picant el metall.",
-            "• Cop d'ariet (problema de SOBREPRESSIÓ a la impulsió): Es produeix per un tancament o obertura brusca d'una llança o vàlvula. La columna d'aigua en moviment frena de cop i transforma tota l'energia cinètica en una ona de sobrepressió destructiva que pot rebentar mànegues i bombes. S'evita obrint i tancant les llances lentament."
+            "Tot cos total o parcialment submergit en un fluid experimenta una empenta vertical cap amunt igual al pes del fluid que desplaça: E = ρ · g · V (en N).",
+            "Això explica per què un vaixell d'acer sura (desplaça prou aigua per equilibrar el seu pes) mentre que un tros d'acer massís s'enfonsa. En recuperació de vehicles submergits, el pes aparent sota l'aigua és menor que el real; a mesura que el vehicle emergeix de la superfície, cada vegada «pesa» més!"
           ]
         },
         {
@@ -150,13 +143,13 @@ export const tema16Hidraulica = {
     },
     {
       pageNumber: 3,
-      shortLabel: 'Pàg. 3 · Cap. 3.4 Aspiració',
-      title: '3.4. Pressió Atmosfèrica, Aspiració Màxima (10,33 m vs. 7–8 m) i Cavitació',
-      subtitle: 'Experiment de Torricelli, pèrdua d’aspiració amb l’altitud (-0,129 m/100m), cop d’ariet i cavitació.',
+      shortLabel: 'Pàg. 3 · Cap. 3.1.2 / 4.5.3 Aspiració',
+      title: '3.1.2 i 4.5.3. Pressió Atmosfèrica, Aspiració Màxima (10,33 m vs. 7–8 m) i Cavitació',
+      subtitle: 'Experiment de Torricelli, pèrdua d’aspiració amb l’altitud (-0,129 m/100m), cop d’ariet (§4.6) i cavitació (§4.7).',
       blocks: [
         {
           type: 'text',
-          heading: '3.4. Per què una bomba mai no pot aspirar a més de 10,33 metres?',
+          heading: '4.5.3. Per què una bomba mai no pot aspirar a més de 10,33 metres?',
           paragraphs: [
             "Una bomba d'incendis NO 'xucla' l'aigua per si mateixa: el seu sistema d'encebament extreu l'aire del manegot d'aspiració per crear una depressió (buit), i és la PRESSIÓ ATMOSFÈRICA exterior que actua sobre la superfície de la bassa o piscina qui empeny l'aigua cap amunt per dins del manegot.",
             "A nivell del mar (1 atm = 101.325 Pa = 1,013 bar = 760 mmHg), la columna màxima d'aigua que l'atmosfera pot sostenir en un buit perfecte és de 10,328 metres (10,33 m.c.a.). A la pràctica operativa, a causa de la pressió de vapor de l'aigua, les pèrdues de càrrega al manegot i que el buit mai és del 100%, l'alçada màxima d'aspiració real d'una autobomba és de 7 a 8 metres.",
@@ -165,10 +158,10 @@ export const tema16Hidraulica = {
         },
         {
           type: 'text',
-          heading: 'No confondre! Cavitació vs. Cop d’ariet',
+          heading: 'No confondre! Cavitació (§4.7) vs. Cop d’ariet (§4.6)',
           paragraphs: [
-            "• Cavitació (problema de DEPRESSIÓ a l'aspiració): Quan la pressió absoluta dins del rodet cau fins a la pressió de vapor (0,0316 bar a 25 °C), l'aigua bull en fred i forma bombolles de vapor que implosionen violentament contra els àleps, fent soroll de 'grava' i picant el metall.",
-            "• Cop d'ariet (problema de SOBREPRESSIÓ a la impulsió): Es produeix per un tancament o obertura brusca d'una llança o vàlvula. La columna d'aigua en moviment frena de cop i transforma tota l'energia cinètica en una ona de sobrepressió destructiva que pot rebentar mànegues i bombes. S'evita obrint i tancant les llances lentament."
+            "• Cavitació (problema de DEPRESSIÓ a l'aspiració): Quan la pressió absoluta dins del rodet cau fins a la pressió de vapor (0,0316 bar a temperatura ambient), l'aigua bull en fred i forma bombolles de vapor que implosionen violentament contra els àleps (sobretot a l'entrada axial i al dors dels àleps), arrencant material, generant soroll/vibracions i reduint el rendiment.",
+            "• Cop d'ariet (problema de SOBREPRESSIÓ a la impulsió): Es produeix a causa de reduccions brusques de cabal (tancament brusc d'una vàlvula o llança). L'energia cinètica del fluid es transforma en energia de pressió creant una ona de xoc destructiva. Amb vàlvules de rosca no sol haver-hi problema, però les vàlvules de bola s'han de tancar lenta i progressivament (uns 8 segons en mànegues de Ø70 mm!)."
           ]
         },
         {
@@ -180,7 +173,7 @@ export const tema16Hidraulica = {
             { symbol: '10,328 m', meaning: 'Alçada teòrica màxima d’aspiració d’aigua a nivell del mar (0 m, 1 atm)' },
             { symbol: '7 a 8 m', meaning: 'Alçada màxima d’aspiració PRÀCTICA / REAL en operativa de Bombers' },
             { symbol: 'Cavitació', meaning: 'Formació i implosió violenta de bombolles de vapor al rodet quan P_absoluta ≤ P_vapor (0,0316 bar a 25 °C)' },
-            { symbol: 'Cop d’ariet', meaning: 'Sobrepressió brusca destructiva per tancament sobtat d’una llança o vàlvula (energia cinètica → pressió)' }
+            { symbol: 'Cop d’ariet', meaning: 'Sobrepressió destructiva per reduccions brusques de cabal / tancament brusc (vàlvules de bola Ø70: ~8 segons!)' }
           ],
           trick:
             "Com evitar els 2 grans enemics de la bomba:\n• Contra la CAVITACIÓ: reduir l'alçada geomètrica d'aspiració (apropar camió a l'aigua), usar manegots curts i amples (Ø110 mm), netejar el filtre de la carxofa, evitar aigua calenta i no demanar més cabal del que entra.\n• Contra el COP D'ARIET: obrir i tancar SEMPRE les llances i vàlvules de manera LENTA i PROGRESSIVA!",
@@ -190,7 +183,7 @@ export const tema16Hidraulica = {
         {
           type: 'table',
           title: 'Variació de la Pressió Atmosfèrica i l’Alçada Teòrica d’Aspiració amb l’Altitud',
-          subtitle: 'Valors de referència del manual MAN.GRAL.009 (Capítol 3.4)',
+          subtitle: 'Valors de referència del manual MAN.GRAL.009 (§3.1.2 i §4.5.3)',
           headers: ['Altitud sobre el nivell del mar', 'Pressió Atmosfèrica (mbar / hPa)', 'Alçada Teòrica Màxima (m.c.a.)', 'Alçada Pràctica Operativa (m)'],
           rows: [
             ['0 m (Nivell del mar)', '1.013 mbar (1 atm)', '10,33 m', '7,0 – 8,0 m'],
@@ -233,14 +226,6 @@ export const tema16Hidraulica = {
           caption: 'En paral·lel cada línia porta la meitat del cabal (Q/2), fent caure les pèrdues de càrrega a una quarta part (1/4).'
         },
         {
-          type: 'text',
-          heading: 'No confondre! Cavitació vs. Cop d’ariet',
-          paragraphs: [
-            "• Cavitació (problema de DEPRESSIÓ a l'aspiració): Quan la pressió absoluta dins del rodet cau fins a la pressió de vapor (0,0316 bar a 25 °C), l'aigua bull en fred i forma bombolles de vapor que implosionen violentament contra els àleps, fent soroll de 'grava' i picant el metall.",
-            "• Cop d'ariet (problema de SOBREPRESSIÓ a la impulsió): Es produeix per un tancament o obertura brusca d'una llança o vàlvula. La columna d'aigua en moviment frena de cop i transforma tota l'energia cinètica en una ona de sobrepressió destructiva que pot rebentar mànegues i bombes. S'evita obrint i tancant les llances lentament."
-          ]
-        },
-        {
           type: 'mnemonic',
           variant: 'formula',
           title: 'Càlcul 4: Equació de Continuïtat, Teorema de Bernoulli i Velocitat de Torricelli',
@@ -280,14 +265,6 @@ export const tema16Hidraulica = {
             'La bomba (PB) ha de vèncer 3 sumands: la pressió requerida a la punta de llança (PL = 6 bar), les pèrdues per fregament a les mànegues (ΔPf) i el desnivell geomètric (+1 bar per cada 10 m de pujada).'
         },
         {
-          type: 'text',
-          heading: 'No confondre! Cavitació vs. Cop d’ariet',
-          paragraphs: [
-            "• Cavitació (problema de DEPRESSIÓ a l'aspiració): Quan la pressió absoluta dins del rodet cau fins a la pressió de vapor (0,0316 bar a 25 °C), l'aigua bull en fred i forma bombolles de vapor que implosionen violentament contra els àleps, fent soroll de 'grava' i picant el metall.",
-            "• Cop d'ariet (problema de SOBREPRESSIÓ a la impulsió): Es produeix per un tancament o obertura brusca d'una llança o vàlvula. La columna d'aigua en moviment frena de cop i transforma tota l'energia cinètica en una ona de sobrepressió destructiva que pot rebentar mànegues i bombes. S'evita obrint i tancant les llances lentament."
-          ]
-        },
-        {
           type: 'mnemonic',
           variant: 'formula',
           title: 'Càlcul 5: Equació de Darcy-Weisbach i Equació General de la Pressió en Bomba (PB)',
@@ -318,7 +295,7 @@ export const tema16Hidraulica = {
             "Les bombes hidràuliques es classifiquen en dos grans grups segons com transfereixen l'energia al fluid: turbobombes (centrífugues) i bombes volumètriques (de desplaçament positiu).",
             "1) Bombes Centrífugues (Turbobombes): són les bombes principals d'impulsió d'aigua dels camions i les turbobombes d'achique. L'aigua entra axialment al RODET (obert per a aigües brutes; tancat per a màxim rendiment en aigua neta).",
             "El rodet l'accelera cap a la perifèria fins a la VOLUTA (carcassa en espiral de secció creixent) que transforma la velocitat en pressió estàtica. Per assolir alta pressió (40 bar), s'acoblen diversos rodets en sèrie (bomba multicel·lular).",
-            "2) Bombes Volumètriques (Desplaçament Positiu): capturen i empenyen un volum fix de fluid en cada cicle. Es divideixen en ROTATIVES (engranatges, lòbuls, paletes lliscants, peristàltica) i ALTERNATIVES (membrana, pistó i la bomba de PISTONS AXIALS dels BRP Scania). A Bombers s'usen per fer el buit a l'encebament, dosificar escumogen i en grups hidràulics.",
+            "2) Bombes Volumètriques (Desplaçament Positiu): capturen i empenyen un volum fix de fluid en cada cicle. Es divideixen en ROTATIVES (engranatges, lòbuls, paletes lliscants, peristàltica) i ALTERNATIVES (membrana, pistó —com el depressor de pistons de les bombes Godiva per fer el buit— i la bomba de PISTONS AXIALS de desplaçament variable de la transmissió hidrostàtica de la bomba d'extinció del BRP Scania, §5.2.2).",
             "No confondre! Una bomba centrífuga NO és autoencebant (si entra aire perd la impulsió), però permet tancar les llances breument sense rebentar el circuit. En canvi, una bomba volumètrica SÍ que és autoencebant, però si obstruïm la sortida sense vàlvula de descàrrega pot rebentar per sobrepressió."
           ]
         },
@@ -337,7 +314,7 @@ export const tema16Hidraulica = {
           rows: [
             ['Centrífuga (Turbomàquina)', 'Rodet (obert o tancat) + Voluta / Multicel·lular (BP + AP)', 'Bomba principal d’autobombes (BUP, BRP, BUL), motobombes, electrobombes i turbobomba', 'No és autoencebant (necessita bomba d’encebament si aspira); permet tancar llances breument sense rebentar'],
             ['Volumètrica Rotativa', 'D’engranatges, de lòbuls, de paletes (excèntrica) o peristàltica', 'Dosificadors electrònics d’escumogen, bombes d’oli i encebament d’anell líquid/paletes', 'Autoencebants; cabal proporcional a les rpm i gairebé independent de la pressió'],
-            ['Volumètrica Alternativa', 'De membrana/diafragma, de pistó/èmbol i de Pistons Axials', 'Bomba d’encebament per buit dels BRP Scania (pistons axials) i bombes d’alta pressió', 'Autoencebants; no s’ha d’obstruir totalment la sortida sense vàlvula de descàrrega/seguretat']
+            ['Volumètrica Alternativa', 'De membrana/diafragma, de pistó/èmbol i de Pistons Axials (desplaçament variable)', 'Depressor de pistons de les bombes Godiva (buit) · Transmissió hidrostàtica de la bomba d’extinció del BRP Scania (pistons axials, §5.2.2) · Furgó risc químic (2 de membrana)', 'Autoencebants; no s’ha d’obstruir totalment la sortida sense vàlvula de descàrrega/seguretat']
           ],
           footnote: 'En les corbes característiques d’una bomba centrífuga (Pressió P vs. Cabal Q a rpm constants): quan el cabal Q augmenta, la pressió P disminueix i la potència absorbida (N) augmenta.'
         }
@@ -347,40 +324,32 @@ export const tema16Hidraulica = {
       pageNumber: 7,
       shortLabel: 'Pàg. 7 · Cap. 6 Instal·lacions',
       title: '6. Instal·lacions d’Aigua: Mànegues (Ø25, Ø45, Ø70), Accessoris i Llances',
-      subtitle: 'Les 4 capes de les mànegues, pressions i volums d’aigua per metre, manegots Storz i monitors.',
+      subtitle: 'Les 4 capes de les mànegues, pressions i volums d’aigua per metre, manegots Storz, 3 tipus de llances (§6.3.3) i monitors.',
       blocks: [
         {
           type: 'text',
-          heading: '6.1–6.5. Estructura de les Mànegues, Raccords, Llances i Monitors',
+          heading: '6.1–6.3. Estructura de les Mànegues, Ràcords, Llances i Monitors',
           paragraphs: [
-            "Les mànegues d'impulsió modernes de Bombers tenen 4 CAPES (de dins cap a fora): 1) Recobriment intern llis (cautxú/EPDM que redueix el fregament), 2) Capa intermèdia d'adherència, 3) Teixit tèxtil trenat d'alta tenacitat (suporta la pressió) i 4) Recobriment extern protector contra abrasió, calor i químics.",
-            "No confondre els raccords! Les mànegues flexibles d'impulsió (Ø25, Ø45 i Ø70) porten raccords BARCELONA (3 patilles simètriques), mentre que els manegots rígids d'aspiració (Ø110 mm en camions i Ø80 mm en motobombes) porten raccords STORZ (2 ganxos amb millor estanquitat al buit).",
-            "Les llances combinades treballen a una pressió nominal de 6 bar (amb selecció de cabal i con: doll ple per a abast, con d'atac de 30°–45° per refredar gasos i pantalla de 120° per a protecció tèrmica).",
-            "Quan el cabal supera els 500 L/min (llança de Ø70), la força de reacció supera l'esforç segur de 2 bombers i és obligatori emprar MONITORS (portàtils o de sostre, de fins a 2.000–4.000 L/min). L'abast horitzontal màxim real d'un monitor en aire s'aconsegueix amb un angle de 30° a 35° (en el buit teòric seria 45°)."
+            "Les mànegues flexibles d'impulsió de Bombers (§6.1) tenen 4 CAPES: 1a i 3a capes (en color vermell) impermeables i flexibles (acabat llis interior per minimitzar pèrdues de càrrega), 2a capa de fibres sintètiques d'alta resistència (suporta les elevades pressions de treball) i 4a capa exterior (de color groc per visibilitat) que protegeix de talls i abrasió i facilita el lliscament amb estries longitudinals.",
+            "No confondre els ràcords! Les mànegues flexibles d'impulsió (Ø25, Ø45 i Ø70, normalment trams de 20 m) porten ràcords BARCELONA (simètrics), mentre que els manegots semirígids d'aspiració (Ø110 mm en autobombes i Ø80 mm en motobombes) porten ràcords STORZ (2 claus de ganxo per treballar amb depressió).",
+            "Tipus de raig (§6.3.1, pressió nominal habitual = 6 bar): 1) Raig tens (màxima distància i força d'impacte), 2) Con d'atac (fins a uns 50° d'obertura; màxima absorció de calor a curta distància) i 3) Cortina de protecció / ventall / pantalla (a partir dels 50° fins a 120°–130°, protecció contra radiació).",
+            "Els 3 tipus de llances segons regulació del cabal (§6.3.3): a) Cabal variable (un sol comandament modifica alhora cabal i forma del raig), b) Selectora de cabal (3 comandaments independents: vàlvula de bola, capçal de forma i selector de cabal; inclou posició FLUSH de màxima obertura per neteja, NO és cabal de treball) i c) Automàtica (evolució de la selectora amb regulació que manté constant la pressió a punta de llança).",
+            "Monitors (§6.3.4): s'utilitzen amb grans cabals quan la força de reacció és massa elevada per controlar-la manualment; els portàtils s'han d'ancorar a un punt fix o estaca. El seu moviment vertical té un límit INFERIOR d'entre 30° i 35° respecte a l'horitzontal: NO poden treballar per sota d'aquest angle perquè per sobre de 30°–35° la component vertical de la reacció empeny el monitor contra el terra i el fregament evita que llisqui cap enrere!"
           ]
         },
         {
           type: 'table',
-          title: 'Taula Oficial de Mànegues d’Impulsió i Aspiració (MAN.GRAL.009 Cap. 6.1)',
-          subtitle: 'Diàmetres, pressions de treball i capacitat exacta d’aigua per metre i per tram (15 m / 20 m / 25 m)',
-          headers: ['Tipus i Diàmetre', 'Pressió de Treball', 'Volum per Metre (L/m)', 'Volum per Tram (15 m / 20 m / 25 m)', 'Raccord / Ús'],
+          title: 'Taula Oficial de Mànegues d’Impulsió i Aspiració (MAN.GRAL.009 Cap. 6.1–6.2)',
+          subtitle: 'Diàmetres, pressions (treball / prova) i capacitat aproximada d’aigua per metre i per tram de 20 m',
+          headers: ['Tipus i Diàmetre', 'Pressió (Manual §6.1)', 'Volum per Metre (L/m)', 'Volum per Tram (20 m)', 'Ràcord / Ús'],
           rows: [
-            ['Semirígida Ø 25 mm (Pronto Socors)', '40 bar (Alta Pressió)', '0,49 L/m (≈ 0,5 L/m)', '15 m: 7,4 L · 20 m: 9,8 L (≈10 L) · 25 m: 12,3 L', 'Barcelona · Devanadora (20 o 40 m)'],
-            ['Mànega Ø 40 mm (referència càlcul)', '18–20 bar', '1,26 L/m (≈ 1,25 L/m)', '15 m: 18,9 L · 20 m: 25,1 L · 25 m: 31,4 L', 'Fórmula: V = π·(0,2 dm)²·L(dm)'],
-            ['Flexible Ø 45 mm (Atac interior)', '20 bar (Baixa Pressió)', '1,59 L/m (≈ 1,6 L/m)', '15 m: 23,9 L · 20 m: 31,8 L (≈32 L) · 25 m: 39,8 L', 'Barcelona · Atac interior'],
-            ['Flexible Ø 70 mm (Alimentació / Monitor)', '18 bar (Baixa Pressió)', '3,85 L/m (≈ 4,0 L/m)', '15 m: 57,7 L · 20 m: 77,0 L · 25 m: 96,2 L', 'Barcelona · Alimentació / Monitor'],
-            ['Manegot rígid Ø 80 mm (Motobomba)', 'Depressió (Buit)', '5,03 L/m (≈ 5,0 L/m)', '2 m: 10,1 L · 2,5 m: 12,6 L', 'STORZ · Aspiració motobomba'],
-            ['Manegot rígid Ø 110 mm (Aspiració camió)', 'Depressió / 15 bar', '9,50 L/m (≈ 9,5 L/m)', '2 m: 19,0 L · 2,5 m: 23,8 L', 'STORZ · Aspiració camió']
+            ['Flexible Ø 25 mm (20 m)', 'Pressió de treball: 40 bar', '≈ 0,5 L/m (mig litre)', '≈ 10 L / 20 m', 'Barcelona · Focs forestals / urbans poc cabal'],
+            ['Flexible Ø 45 mm (20 m)', 'Pressió de prova: 20 bar', '≈ 1,5 L/m', '≈ 30 L / 20 m', 'Barcelona · Incendis industrials (BP)'],
+            ['Flexible Ø 70 mm (20 m)', 'Pressió de prova: 18 bar', 'gairebé 4 L/m', '77 L / 20 m', 'Barcelona · Alimentació cisternes i monitors'],
+            ['Manegot semirígid Ø 80 mm', 'Depressió (buit)', '5,03 L/m (≈ 5,0 L/m)', '2 m: 10,1 L · 2,5 m: 12,6 L', 'STORZ · Aspiració motobomba'],
+            ['Manegot semirígid Ø 110 mm', 'Depressió (buit)', '9,50 L/m (≈ 9,5 L/m)', '2 m: 19,0 L · 2,5 m: 23,8 L', 'STORZ · Aspiració autobomba']
           ],
-          footnote: 'Memoritza per 20 m: Ø25 = ~10 L | Ø40 = ~25 L | Ø45 = ~32 L | Ø70 = ~77 L! Fórmula ràpida: L/m ≈ 0,785 × D(dm)².'
-        },
-        {
-          type: 'text',
-          heading: 'No confondre! Cavitació vs. Cop d’ariet',
-          paragraphs: [
-            "• Cavitació (problema de DEPRESSIÓ a l'aspiració): Quan la pressió absoluta dins del rodet cau fins a la pressió de vapor (0,0316 bar a 25 °C), l'aigua bull en fred i forma bombolles de vapor que implosionen violentament contra els àleps, fent soroll de 'grava' i picant el metall.",
-            "• Cop d'ariet (problema de SOBREPRESSIÓ a la impulsió): Es produeix per un tancament o obertura brusca d'una llança o vàlvula. La columna d'aigua en moviment frena de cop i transforma tota l'energia cinètica en una ona de sobrepressió destructiva que pot rebentar mànegues i bombes. S'evita obrint i tancant les llances lentament."
-          ]
+          footnote: 'Memoritza MAN.GRAL.009 §6.1: les TRES mànegues (Ø25, Ø45, Ø70) són flexibles (4 capes)! Volum per 20 m: Ø25 = 10 L | Ø45 = 30 L | Ø70 = 77 L.'
         },
         {
           type: 'mnemonic',
@@ -424,11 +393,11 @@ export const tema16Hidraulica = {
           subtitle: 'Valors numèrics exactes del manual MAN.GRAL.009',
           headers: ['Element / Concepte', 'Valor Oficial Exacte', 'Detall Tècnic Operatiu'],
           rows: [
-            ['Mànega Ø 25 mm (20 m)', '40 bar | 0,5 L/m (10 L / tram)', 'Semirígida d’alta pressió (devanadora Pronto Socors)'],
-            ['Mànega Ø 45 mm (20 m)', '20 bar | 1,5 L/m (30 L / tram)', 'Flexible de 4 capes per a atac interior (raccord Barcelona)'],
-            ['Mànega Ø 70 mm (20 m)', '18 bar | 4,0 L/m (77 L / tram)', 'Flexible de 4 capes per a alimentació i monitors (Barcelona)'],
-            ['Manegots d’aspiració', 'Ø 110 mm (camió) i Ø 80 mm (motobomba)', 'Rígids amb espiral i raccords STORZ (2 ganxos)'],
-            ['Llances i Monitors', 'Llança = 6 bar | Monitor si Q > 500 L/min', 'Angle d’abast màxim real del monitor = 30° a 35°']
+            ['Mànega Ø 25 mm (20 m)', 'Treball: 40 bar | ≈ 0,5 L/m (10 L / tram)', 'Flexible de 4 capes (ràcord Barcelona; focs forestals/urbans)'],
+            ['Mànega Ø 45 mm (20 m)', 'Prova: 20 bar | ≈ 1,5 L/m (30 L / tram)', 'Flexible de 4 capes (ràcord Barcelona; incendis industrials)'],
+            ['Mànega Ø 70 mm (20 m)', 'Prova: 18 bar | gairebé 4 L/m (77 L / tram)', 'Flexible de 4 capes (ràcord Barcelona; alimentació i monitors)'],
+            ['Manegots d’aspiració', 'Ø 110 mm (autobomba) i Ø 80 mm (motobomba)', 'Semirígids amb espiral d’acer i ràcords STORZ (2 claus de ganxo)'],
+            ['Llances i Monitors', 'Llança = 6 bar (3 tipus §6.3.3) | Monitor: límit mín. 30°–35°', 'No baixar de 30°–35° per mantenir estabilitat i evitar lliscament enrere']
           ]
         },
         {
@@ -470,20 +439,20 @@ export const tema16Hidraulica = {
         'No varia amb l’altitud, només depèn de la potència del motor.'
       ],
       correctIndex: 1,
-      explanation: 'Segons la taula del Capítol 3.4 del manual MAN.GRAL.009, la pressió atmosfèrica cau amb l’altitud a raó d’uns -0,129 m.c.a. per cada 100 m d’ascens.'
+      explanation: 'Segons el manual MAN.GRAL.009 (§3.1.2 i §4.5.3), la pressió atmosfèrica cau amb l’altitud a raó d’uns -0,129 m.c.a. per cada 100 m d’ascens.'
     },
     {
       id: 't13-q3',
       difficulty: 'Mitjà',
-      question: 'Quina és la pressió nominal de treball i quants litres d’aigua caben aproximadament en un tram de 20 metres de mànega flexible de Ø 45 mm i de Ø 70 mm?',
+      question: 'Segons el manual MAN.GRAL.009 (§6.1.1–6.1.3), quines característiques corresponen a les mànegues flexibles de 20 m de Ø 25 mm, Ø 45 mm i Ø 70 mm?',
       options: [
-        'Ø45: 40 bar i ≈ 10 L (0,5 L/m) | Ø70: 20 bar i ≈ 30 L (1,5 L/m).',
-        'Ø45: 20 bar i ≈ 30 L (1,5 L/m) | Ø70: 18 bar i ≈ 77–80 L (4 L/m).',
-        'Ø45: 18 bar i ≈ 45 L (2,25 L/m) | Ø70: 12 bar i ≈ 70 L (3,5 L/m).',
-        'Ø45: 25 bar i ≈ 20 L (1,0 L/m) | Ø70: 25 bar i ≈ 50 L (2,5 L/m).'
+        'Ø25: prova 20 bar i ≈ 30 L | Ø45: treball 40 bar i ≈ 10 L | Ø70: prova 18 bar i 77 L.',
+        'Ø25: treball 40 bar i ≈ 10 L (0,5 L/m) | Ø45: prova 20 bar i ≈ 30 L (1,5 L/m) | Ø70: prova 18 bar i 77 L (gairebé 4 L/m).',
+        'Ø25: treball 18 bar i ≈ 45 L | Ø45: prova 25 bar i ≈ 20 L | Ø70: prova 40 bar i 50 L.',
+        'Ø25 és semirígida (no flexible) de 40 bar | Ø45: prova 20 bar i ≈ 32 L | Ø70: prova 25 bar i 80 L.'
       ],
       correctIndex: 1,
-      explanation: 'Taula 6.1 del manual: Ø25 = 40 bar i 0,5 L/m (10 L/20m); Ø45 = 20 bar i 1,5 L/m (≈30 L/20m); Ø70 = 18 bar i 4 L/m (≈77 L/20m).'
+      explanation: 'Segons §6.1 de MAN.GRAL.009, totes tres són mànegues flexibles de 4 capes (20 m): Ø25 = pressió de treball 40 bar (~0,5 L/m, 10 L/20 m); Ø45 = pressió de prova 20 bar (~1,5 L/m, 30 L/20 m); Ø70 = pressió de prova 18 bar (gairebé 4 L/m, 77 L/20 m).'
     },
     {
       id: 't13-q4',
@@ -501,15 +470,15 @@ export const tema16Hidraulica = {
     {
       id: 't13-q5',
       difficulty: 'Mitjà',
-      question: 'Quin tipus de bomba d’encebament incorporen els nous vehicles BRP Scania segons el Capítol 5 del manual MAN.GRAL.009?',
+      question: 'Segons el Capítol 5 (§5.2.2) del manual MAN.GRAL.009, per a quina aplicació s’utilitza la bomba volumètrica alternativa de pistons axials en els BRP Scania, i quin exemple de bomba de pistó posa el manual per fer el buit?',
       options: [
-        'Una bomba centrífuga multicel·lular d’alta pressió.',
-        'Una bomba volumètrica alternativa de pistons axials.',
-        'Una bomba peristàltica rotativa d’anell líquid.',
-        'Un hidroinjector d’efecte Venturi de doble etapa.'
+        'Encebament per buit del BRP Scania | Bomba centrífuga multicel·lular.',
+        'Transmissió hidrostàtica de la bomba d’extinció del BRP Scania | El depressor de pistons de les bombes Godiva.',
+        'Dosificació d’escumogen del furgó químic | Bomba peristàltica.',
+        'Buidatge de soterranis del BRP Scania | Turbobomba submergible.'
       ],
       correctIndex: 1,
-      explanation: 'El manual especifica a l’apartat 5.2.2 que el sistema d’encebament dels BRP Scania utilitza una bomba volumètrica alternativa de pistons axials per fer el buit.'
+      explanation: 'Segons §5.2.2 de MAN.GRAL.009: la bomba de pistons axials de desplaçament variable s’utilitza a la transmissió hidrostàtica de la bomba d’extinció del BRP Scania (p. 34), mentre que l’exemple de bomba de pistó per al buit/encebament és el depressor de pistons de les bombes Godiva (p. 32).'
     },
     {
       id: 't13-q6',
@@ -540,15 +509,15 @@ export const tema16Hidraulica = {
     {
       id: 't13-q8',
       difficulty: 'Mitjà',
-      question: 'A partir de quin cabal i amb quin angle d’inclinació s’utilitzen els monitors per obtenir el màxim abast horitzontal real en l’aire?',
+      question: 'Segons l’apartat 6.3.4 del manual MAN.GRAL.009, per què els monitors portàtils limiten el seu moviment vertical i no poden treballar per sota d’uns 30°–35° respecte a l’horitzontal?',
       options: [
-        'A partir de 150 L/min i amb un angle de 45°.',
-        'A partir de > 500 L/min i amb un angle d’entre 30° i 35°.',
-        'A partir de 2.500 L/min i amb un angle de 60°.',
-        'A partir de 250 L/min i amb un angle de 15°.'
+        'Perquè per sota de 30°–35° la bomba centrífuga entra en cavitació immediata.',
+        'Per mantenir el monitor estable i evitar que llisqui cap enrere, ja que per sobre d’aquest angle la component vertical de la reacció l’empeny contra el terra augmentant el fregament.',
+        'Perquè és l’angle que garanteix exactament el màxim abast horitzontal en el buit.',
+        'Per reduir la pèrdua de càrrega dins la mànega de Ø70 mm.'
       ],
       correctIndex: 1,
-      explanation: 'Quan se superen els 500 L/min la força de reacció fa necessari un monitor, i a causa del fregament de l’aire l’abast màxim real s’obté entre 30° i 35° (no a 45°).'
+      explanation: 'Segons §6.3.4 (p. 48) de MAN.GRAL.009, el límit inferior de 30°–35° serveix per mantenir el monitor estable i evitar que llisqui cap enrere: per sobre d’aquest angle, la component vertical de la força de reacció empeny el monitor contra el terra i el fregament evita el lliscament.'
     },
     {
       id: 't13-q9',
@@ -587,7 +556,7 @@ export const tema16Hidraulica = {
         'El cabal o la velocitat de circulació del fluid.'
       ],
       correctIndex: 2,
-      explanation: 'Les pèrdues de càrrega per fregament depenen de la longitud, el diàmetre, la rugositat de la paret i la velocitat/cabal (i la viscositat), però són independents de la pressió estàtica a què treballa el fluid.'
+      explanation: 'Teòricament (canonada rígida), les pèrdues de càrrega per fregament depenen de la longitud, el diàmetre, la rugositat de la paret i la velocitat/cabal (i la viscositat), però són independents de la pressió estàtica. MATÍS PRÀCTIC (§4.4, p. 22): les mànegues flexibles de bombers són elàstiques i en treballar a més pressió augmenten lleugerament el seu diàmetre, cosa que redueix una mica la pèrdua de càrrega (per això existeixen corbes de pèrdues a diferents pressions o una corba mitjana).'
     },
     {
       id: 't13-q12',

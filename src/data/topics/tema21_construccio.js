@@ -11,9 +11,9 @@ export const tema21Construccio = {
     summary:
       "Aquest manual ensenya a 'llegir' un edifici abans d'entrar-hi o d'apuntalar-lo: accions (permanents, variables, accidentals), els 6 esforços mecànics (tracció, compressió, flexió, torsió, tallant i vinclament), la taula de tensions de ruptura (formigó, acer, fusta i maó), conglomerants (guix, calç, ciment), mesures del maó català (30×15 cm) vs. castellà (25×12,5 cm), fonaments (superficials ≤3 m vs. profunds >3 m), el principi de jerarquia estructural (Biguetes → Bigues → Jàsseres → Pilars/Murs → Fonaments) i l'evolució dels sistemes constructius. Inclou 4 pàgines d'estudi i 2 pàgines finals de Resum.",
     hotTopics: [
-      'Cap. 2: Accions (Permanents, Variables, Accidentals), els 6 Esforços (Tracció, Compressió, Flexió, Torsió, Tallant i Vinclament/pandeig) i Taula de tensions de ruptura en kg/cm².',
-      'Cap. 3: Conglomerants (Pasta = +aigua; Morter = +sorra; Formigó = +grava; Guix expansiu vs. Calç neutra/flexible vs. Ciment retracció/alta resistència) i Maons (Format Català = 30 × 15 cm vs. Castellà = 25 × 12,5 cm).',
-      'Cap. 4: Fonaments superficials (≤ 3 m: sabates aïllades, corregudes, llosa, encepats) vs. profunds (> 3 m: pilots, micropilots, murs pantalla) i diferència entre Biga i Jàssera (biga mestra principal).',
+      'Cap. 2: 2.1 Estabilitat (acció-reacció / 3a llei de Newton), 2.2 Accions (Permanents, Variables, Accidentals), 2.3 Reaccions, 2.4 Esforços (Tracció, Compressió, Flexió, Torsió, Tallant i Vinclament/pandeig) i Tensions de ruptura en kg/cm².',
+      'Cap. 3: 3.1 Conglomerants (Pasta = +aigua; Morter = +sorra; Formigó = +grava; Guix expansiu vs. Calç neutra/flexible vs. Ciment retracció/alta resistència), 3.2 Pedra i 3.3 Ceràmica / Maons (Format Català = 30 × 15 cm vs. Castellà = 25 × 12,5 cm).',
+      'Cap. 4: Fonaments superficials (sabates aïllades, corregudes, llosa), encepats i bigues de lligam (§4.1.4: uneixen diverses sabates o pilots entre sí), profunds (pilots, micropilots, murs pantalla) i diferència entre Biga i Jàssera (biga mestra principal).',
       'Cap. 5: Principi de Jerarquia Estructural (Biguetes → Bigues → Jàsseres → Pilars/Murs → Fonaments → Terreny) i Sistemes constructius (Murs de càrrega = sistema UNITARI fins anys 1960–70; Casa de cos 3,5–4,5 m entre mitgeres; Pilars i forjats = sistema SEPARAT des d’anys 1970; Pòrtics de gran llum > 8 m).'
     ],
     traps: [
@@ -31,15 +31,15 @@ export const tema21Construccio = {
       blocks: [
         {
           type: 'text',
-          heading: '2.1. Accions (Càrregues) sobre l’Edifici',
+          heading: '2.1–2.3. Principi de l’Estabilitat, Accions i Reaccions',
           paragraphs: [
-            "Les càrregues que suporta una edificació es classifiquen en tres grups: 1) Permanents (actuen sempre amb el mateix valor: pes propi de l'estructura, forjats, murs i paviments), 2) Variables (oscil·len amb el temps: sobrecàrrega d'ús, vent, neu i variacions tèrmiques) i 3) Accidentals (curta durada però gran intensitat: incendi, explosió, impacte o sisme).",
-            "Perquè l'edifici es mantingui estable en equilibri estàtic, els suports i el terreny han de generar reaccions iguals i de sentit contrari (∑F = 0 i ∑M = 0)."
+            "Segons el principi d'acció-reacció (tercera llei de Newton, §2.1 i §2.3), qualsevol força exercida sobre l'estructura provoca una reacció contrària i equivalent de resistència als punts de recolzament o unió dels elements estructurals (bigues, pilars, murs) per mantenir l'equilibri del sistema.",
+            "Les accions (càrregues, §2.2) es classifiquen en tres grups: 1) Permanents (pes propi de l'edifici), 2) Variables (ocupació de persones, mobiliari, vent o neu) i 3) Accidentals (explosions, impactes o sismes)."
           ]
         },
         {
           type: 'text',
-          heading: '2.2. Els 6 Esforços Mecànics Estructurals',
+          heading: '2.4. Els 6 Esforços Mecànics Estructurals (2.4.1–2.4.6)',
           paragraphs: [
             "Les càrregues externes generen sis tipus d'esforços interns dins dels elements constructius:",
             "• Tracció: forces que estiren i allarguen la peça (cables, tirants, tensor d'encavallada). L'acer i la fusta hi treballen molt bé.",
@@ -67,7 +67,7 @@ export const tema21Construccio = {
         },
         {
           type: 'table',
-          title: 'Taula Oficial de Tensions de Ruptura dels Materials Estructurals (MAN.GRAL.006 Cap. 2.3)',
+          title: 'Taula Oficial de Tensions de Ruptura dels Materials Estructurals (MAN.GRAL.006 Cap. 2.4, pàg. 9)',
           subtitle: 'Resistència a Tracció vs. Compressió en kg/cm² — Clau per entendre el Formigó Armat',
           headers: ['Material Estructural', 'Resistència a TRACCIÓ (kg/cm²)', 'Resistència a COMPRESSIÓ (kg/cm²)', 'Comportament en Incendi i Conclusió'],
           rows: [
@@ -107,7 +107,7 @@ export const tema21Construccio = {
       blocks: [
         {
           type: 'text',
-          heading: '3.1–3.2. Conglomerants (Pasta, Morter i Formigó) i Mesures dels Maons',
+          heading: '3.1–3.3. Conglomerants (3.1), Pedra (3.2) i Ceràmica / Maons (3.3)',
           paragraphs: [
             "Els conglomerants són materials en pols que s'endureixen en barrejar-los amb aigua: 1) PASTA = Conglomerant + Aigua; 2) MORTER = Conglomerant + Aigua + Sorra (àrid fi, per unir maons o arrebossar); 3) FORMIGÓ = Ciment + Aigua + Sorra + Grava (àrid gros; amb barres d'acer és formigó armat, i amb cables tesats prèviament és pretensat).",
             "Les 3 dimensions del maó ceràmic són: LLARG (soga), TRAVÉS (tizón, la meitat del llarg menys 1 cm de junta) i GRUIX (canto). Les 3 cares són: PLA (tabla, cara gran), CANTELL (canto, llarga i estreta) i CAP o TESTA (cara curta).",
@@ -116,7 +116,7 @@ export const tema21Construccio = {
         },
         {
           type: 'table',
-          title: 'Comparativa Oficial de Conglomerants i Formats de Maó (MAN.GRAL.006 Cap. 3.1 i 3.2)',
+          title: 'Comparativa Oficial de Conglomerants i Formats de Maó (MAN.GRAL.006 Cap. 3.1 i 3.3)',
           subtitle: 'Guix vs. Calç vs. Ciment i Format Català vs. Format Castellà',
           headers: ['Material / Format', 'Propietats i Dimensions Exactes', 'Aplicació Constructiva i Lectura de Parets'],
           rows: [
@@ -159,7 +159,7 @@ export const tema21Construccio = {
           type: 'text',
           heading: '4.1–4.2. Fonaments (≤ 3 m vs. > 3 m) i Elements Verticals',
           paragraphs: [
-            "1) FONAMENTS (transmeten les càrregues al terreny ferm): Es divideixen segons la profunditat en SUPERFICIALS o directes (profunditat ≤ 3 metres: sabates aïllades, sabates combinades/corregudes, lloses de fonamentació, encepats i bigues de lligam o centradores) i PROFUNDS (profunditat > 3 metres quan la roca ferma és avall: pilots i micropilots per punta o fregament, murs pantalla per a soterranis i murs de contenció).",
+            "1) FONAMENTS (transmeten les càrregues al terreny ferm): Es divideixen en SUPERFICIALS o directes (sabates aïllades, sabates corregudes i lloses de fonamentació) i PROFUNDS (pilots i micropilots, murs pantalla i murs de contenció). Els ENCEPATS i BIGUES DE LLIGAM (§4.1.4) s'utilitzen per unir diverses sabates o pilots entre sí, millorant la rigidesa global de la fonamentació i ajudant a compensar moviments del terreny i esforços horitzontals.",
             "2) ELEMENTS VERTICALS (treballen a compressió i risc de vinclament): Murs de càrrega (gruix 20–60 cm de pedra, tàpia, maó massís o bloc), Pilars (elements lineals de formigó armat, acer HEB o fusta), Pantalles estructurals (murs de formigó armat contra vent i sisme al nucli d'escales/ascensors) i Pilastres (pilars adossats a un mur)."
           ]
         },
@@ -177,8 +177,9 @@ export const tema21Construccio = {
           subtitle: 'Criteri de classificació, esforç principal i exemples',
           headers: ['Família d’Elements', 'Criteri / Subtipus Oficial', 'Esforç Principal i Funció'],
           rows: [
-            ['Fonaments Superficials', 'Profunditat ≤ 3 metres: Sabates (aïllades/corregudes), Llosa, Encepats i Bigues de lligam', 'Compressió (i flexió a la llosa) · Reparteixen la càrrega a poca profunditat'],
-            ['Fonaments Profunds', 'Profunditat > 3 metres: Pilots, Micropilots, Murs pantalla i Murs de contenció', 'Compressió per punta i fregament lateral (i empenta de terres al mur pantalla)'],
+            ['Fonaments Superficials', 'Sabates aïllades, sabates corregudes i llosa de fonamentació (§4.1.1–4.1.3)', 'Compressió (i flexió a la llosa) · Reparteixen la càrrega a poca profunditat'],
+            ['Encepats i Bigues de Lligam (§4.1.4)', 'Uneixen diverses sabates o pilots entre sí (tant en fonamentació superficial com profunda)', 'Milloren la rigidesa global i compensen moviments del terreny i esforços horitzontals'],
+            ['Fonaments Profunds', 'Pilots, micropilots, murs pantalla i murs de contenció (§4.1.5–4.1.6)', 'Compressió cap a capes profundes resistents (i retenció de terres en pantalles/murs)'],
             ['Verticals Portants', 'Murs de càrrega (20–60 cm), Pilars, Pantalles (vent/sisme) i Pilastres', 'Compressió i risc de VINCLAMENT (pandeig lateral en incendi)'],
             ['Horitzontals Portants', 'Forjats (biguetes + revoltons), Lloses, Bigues i JÀSSERES (bigues mestres)', 'FLEXIÓ al centre del tram i TALLANT (cisallament) als extrems/recolzaments']
           ]
@@ -274,7 +275,7 @@ export const tema21Construccio = {
           subtitle: 'Totes les dades tècniques dels Capítols 4 i 5',
           headers: ['Àmbit Estructural', 'Xifres i Classificació Oficial', 'Regla Operativa per a Bombers'],
           rows: [
-            ['Fonaments Superficials vs. Profunds', 'Superficials: ≤ 3 m (sabates, llosa, encepats) | Profunds: > 3 m (pilots, micropilots, mur pantalla)', 'Les bigues de lligam uneixen sabates o encepats'],
+            ['Fonaments (Superficials, Encepats i Profunds)', 'Superficials (sabates, llosa) · Profunds (pilots, micropilots, mur pantalla)', 'Encepats i bigues de lligam (§4.1.4): uneixen diverses sabates o pilots entre sí'],
             ['Elements Verticals i Horitzontals', 'Verticals: Murs càrrega (20–60 cm), Pilars, Pantalles | Horitzontals: Forjats, Bigues, Jàsseres', 'La Jàssera és la biga mestra principal que recull altres bigues'],
             ['Jerarquia Estructural', '1. Biguetes → 2. Bigues → 3. Jàsseres → 4. Pilars/Murs → 5. Fonaments → Terreny', 'Com més avall en la jerarquia, més greu i global és el col·lapse'],
             ['Murs de Càrrega (Unitari)', 'Llums petites (4–8 m) · Fins anys 1960–70 · Casa de cos = 3,5 a 4,5 m entre mitgeres', 'Estructura i tancament són el mateix; estabilitat per trava i cantonades'],
@@ -308,7 +309,7 @@ export const tema21Construccio = {
         'Català: 25 × 12,5 cm (24 × 11,5 cm reals) | Castellà: 20 × 10 cm (19 × 9 cm reals).'
       ],
       correctIndex: 1,
-      explanation: 'Apartat 3.2 del manual MAN.GRAL.006: el maó de format català té unes mides modulades de 30 × 15 cm i el de format castellà de 25 × 12,5 cm (el través sempre és la meitat del llarg).'
+      explanation: 'Apartat 3.3 del manual MAN.GRAL.006 (Ceràmica): el maó de format català té unes mides modulades de 30 × 15 cm i el de format castellà de 25 × 12,5 cm (el través sempre és la meitat del llarg).'
     },
     {
       id: 't15-q2',
@@ -352,7 +353,7 @@ export const tema21Construccio = {
     {
       id: 't15-q5',
       difficulty: 'Mitjà',
-      question: 'Segons la taula de tensions de ruptura del Capítol 2.3, quina és la resistència aproximada del Formigó en massa a Tracció i a Compressió?',
+      question: 'Segons la taula de tensions de ruptura del Capítol 2.4 (pàg. 9), quina és la resistència aproximada del Formigó en massa a Tracció i a Compressió?',
       options: [
         'Tracció: fins a 1.000 kg/cm² (molt alta) | Compressió: < 25 kg/cm² (molt baixa).',
         'Tracció: < 25 kg/cm² (molt baixa) | Compressió: fins a 1.000 kg/cm² (molt alta).',
@@ -430,67 +431,67 @@ export const tema21Construccio = {
     {
       id: 't15-q11',
       difficulty: 'Mitjà',
-      question: 'Com treballen estructuralment els murs de contenció o parets per gravetat (de pedra, maó o formigó en massa sense armar)?',
+      question: 'Segons l’apartat 4.1.6 i 4.2.3 del manual MAN.GRAL.006, quina funció compleixen els murs de contenció o pantalles i les pantalles estructurals?',
       options: [
-        'Resisteixen les empentes laterals del terreny gràcies a la seva gran capacitat d’absorbir esforços de flexió composta i tracció pura a la cara exterior.',
-        'Contraresten les empentes mitjançant el seu propi pes i treballen bàsicament a compressió, ja que no resisteixen bé les traccions ni la flexió.',
-        'Transmeten tota la càrrega horitzontal per esforç tallant cap a la coberta i els forjats superiors sense necessitat de fonamentació pròpia.',
-        'Funcionen exclusivament mitjançant cables d’acer posttesats a tracció ancorats al rerefons del terreny sense aprofitar el pes propi del mur.'
+        'Són elements lleugers de divisió interior que no suporten esforços horitzontals ni càrregues de vent o sisme.',
+        'Els murs de contenció o pantalles retenen terres, sostenen soterranis o treballen en terrenys inclinats (les pantalles contínues també poden ser portants); les pantalles estructurals de formigó armat aporten rigidesa i resisteixen vent i sismes.',
+        'S’empren exclusivament com a bigues secundàries en cobertes inclinades de fusta.',
+        'Substitueixen les llances d’impermeabilització i només es col·loquen en edificis anteriors al segle XIX.'
       ],
       correctIndex: 1,
-      explanation: 'Les estructures per gravetat s’estabilitzen pel seu pes propi i treballen a compressió; com que els materials petris o el formigó en massa no resisteixen traccions ni flexió rellevants, la resultant de forces ha de caure dins el nucli central de la base.'
+      explanation: 'Segons §4.1.6 i §4.2.3 de MAN.GRAL.006, els murs de contenció/pantalles retenen terres i sostenen soterranis, i les pantalles estructurals (més esveltes que els murs de càrrega) resisteixen esforços horitzontals com el vent i els sismes.'
     },
     {
       id: 't15-q12',
       difficulty: 'Mitjà',
-      question: 'En una encavallada triangular clàssica de fusta per a cobertes inclinades, a quin esforç treballen els pendelons (elements verticals que enllacen els parells amb el tirant)?',
+      question: 'Segons l’apartat 2.4.4 del manual MAN.GRAL.006, en què consisteix l’esforç de torsió i en quins elements constructius apareix habitualment?',
       options: [
-        'A compressió pura.',
-        'A flexió composta.',
-        'A tracció.',
-        'A torsió.'
+        'Consisteix a aixafar la peça i apareix únicament en fonaments superficials.',
+        'Consisteix a un gir que tendeix a retorçar l’element; el resisteixen bé l’acer i, segons la secció, la fusta, i apareix en pals o mastelers, banderes, cercles perimetrals i elements asimètrics.',
+        'Consisteix a estirar un cable o tirant sense cap component de gir.',
+        'Consisteix a la deformació lateral sobtada d’un pilar esvelt comprimit.'
       ],
-      correctIndex: 2,
-      explanation: 'En una encavallada, els parells (inclinats) treballen a compressió, el tirant (horitzontal inferior) treballa a tracció, i tant el monjo central com els pendelons verticals treballen a tracció sostenint el tirant per evitar que s’enfonsi.'
+      correctIndex: 1,
+      explanation: 'Apartat 2.4.4: la torsió és un gir que tendeix a retorçar l’element; apareix en pals/mastelers, banderes, cercles perimetrals i elements asimètrics, i pot fallar sobtadament si l’element perd rigidesa.'
     },
     {
       id: 't15-q13',
       difficulty: 'Mitjà',
-      question: 'En el càlcul d’estructures, quin principi físic fonamental permet resoldre directament les estructures isostàtiques?',
+      question: 'Segons els apartats 2.1 i 2.3 del manual MAN.GRAL.006, en quin principi físic fonamental es basa el comportament estructural d’un edifici davant les accions que rep?',
       options: [
-        'La primera llei de Newton (equilibri estàtic: sumatori de forces i moments igual a zero).',
-        'La llei de Hooke de deformació elàstica i plàstica aplicada al mòdul de Young del material.',
-        'El principi de conservació de l’energia potencial elàstica en sistemes hiperestàtics.',
-        'La tercera llei de la dinàmica (principi d’acció i reacció sense equacions de moments).'
+        'En el principi d’acció i reacció (tercera llei de Newton): tota força aplicada a una estructura genera una reacció contrària i equivalent als punts de recolzament o unió per mantenir l’equilibri.',
+        'En la llei de Boyle-Mariotte de compressibilitat dels gasos aplicada als pilars de formigó.',
+        'En el principi d’Arquimedes d’empenta hidrostàtica aplicat a les biguetes ceràmiques.',
+        'En l’exclusió de reaccions als punts d’unió per evitar la transmissió de càrregues als fonaments.'
       ],
       correctIndex: 0,
-      explanation: 'Una estructura isostàtica té el nombre just d’enllaços i incògnites perquè es pugui calcular únicament aplicant les equacions d’equilibri estàtic derivades de la primera llei de Newton (ΣF = 0 i ΣM = 0).'
+      explanation: 'Segons §2.1 i §2.3 de MAN.GRAL.006, el comportament estructural es basa en el principi físic d’acció i reacció (3a llei de Newton): qualsevol força aplicada genera una força contrària i equivalent que manté l’equilibri del sistema.'
     },
     {
       id: 't15-q14',
       difficulty: 'Fàcil',
-      question: 'Com s’anomena la peça vertical central d’una encavallada de coberta que penja del vèrtex superior (cimal) i sosté el centre del tirant?',
+      question: 'Segons l’apartat 4.1.4 del manual MAN.GRAL.006, quina és la funció dels encepats i bigues de lligam en una fonamentació?',
       options: [
-        'Jàssera.',
-        'Monjo.',
-        'Llinda.',
-        'Cartela.'
+        'Separar completament els pilars de la façana en un sistema porticat.',
+        'Unir diverses sabates o pilots entre sí, millorant la rigidesa global de la fonamentació i ajudant a compensar moviments del terreny i esforços horitzontals.',
+        'Actuar com a aïllant tèrmic projectat sota els envans interiors.',
+        'Substituir les jàsseres mestres en els forjats de coberta.'
       ],
       correctIndex: 1,
-      explanation: 'El monjo (o pendeló principal) és la peça vertical central de l’encavallada que treballa a tracció per subjectar el tirant al seu punt mitjà i rebre les tornapuntes.'
+      explanation: 'Apartat 4.1.4: els encepats i bigues de lligam uneixen diverses sabates o pilots entre sí (sense limitar-se només a fonaments superficials!), augmentant la rigidesa global i compensant moviments del terreny i esforços horitzontals.'
     },
     {
       id: 't15-q15',
       difficulty: 'Difícil',
-      question: 'Respecte a les parets de càrrega i als sistemes constructius tradicionals, quina de les afirmacions següents és INCORRECTA?',
+      question: 'Respecte als sistemes estructurals de grans llums (superiors a 8 m, apartat 5.4.2 de MAN.GRAL.006), quina de les afirmacions següents és INCORRECTA?',
       options: [
-        'Les fàbriques de maó o pedra tenen poca cohesió i molt baixa resistència a tracció davant d’empentes horitzontals fora del seu pla.',
-        'Els àbacs són elements de reforç característics dels murs de càrrega per repartir les càrregues dels sostres de biguetes de fusta.',
-        'L’obertura de grans buits en una paret de càrrega sense apunterament previ compromet l’estabilitat del mur i dels forjats que hi recolzen.',
-        'La substitució o enderroc d’un envà de distribució no afecta l’estructura portant, a diferència d’una paret de càrrega.'
+        'S’utilitzen en naus industrials, magatzems, pavellons esportius o centres logístics mitjançant pòrtics (pilars + jàsseres inclinades o corbades).',
+        'En els pòrtics metàl·lics, l’acer perd resistència ràpidament en cas d’incendi, amb risc de col·lapse sobtat.',
+        'En els pòrtics prefabricats de formigó, la seva resistència al foc és bona i la fallada de les unions o recolzaments mai pot desencadenar un col·lapse greu.',
+        'Els pòrtics de fusta laminada tenen un comportament més previsible al foc que l’acer, però exigeixen proteccions adequades.'
       ],
-      correctIndex: 1,
-      explanation: 'Afirmació incorrecta: els àbacs NO pertanyen a les parets de càrrega, sinó als forjats reticulars de formigó armat (són les zones massissades al voltant dels pilars per absorbir el punxonament i els moments negatius).'
+      correctIndex: 2,
+      explanation: 'Afirmació incorrecta: segons §5.4.2 i §5.5.3, tot i que els pòrtics prefabricats de formigó són robustos i tenen bona resistència al foc, el seu pes elevat pot generar col·lapses molt greus si falla algun punt crític com els recolzaments o les unions.'
     }
   ]
 };

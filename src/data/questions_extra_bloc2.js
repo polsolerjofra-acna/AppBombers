@@ -763,15 +763,15 @@ export const QUESTIONS_EXTRA_BLOC2 = [
     "id": "ex-b2-t16-5",
     "topic": 16,
     "difficulty": "Difícil",
-    "question": "Com s'immobilitza correctament un porc o senglar (suid) i com s'han de subjectar les ovelles o cabres (òvids) en un rescat animal?",
+    "question": "Davant d'animals gregaris com porcs, senglars, ovelles o cabres en un rescat animal, quin és el perill principal que cal prevenir i quins mètodes de contenció o conducció són preferibles?",
     "options": [
-      "Porc: cintes amples sota l'abdomen i hissat amb grua pel coll | Ovella/cabra: llaç al morro.",
-      "Porc: subjectat per les orelles i la cua | Ovella/cabra: estirar fortament per les banyes o la llana del llom.",
-      "Porc: lligam al morro (maxil·lar superior, darrere els ullals) | Ovella/cabra: subjectar pel coll/barbeta i la gropa (mai per la llana ni les banyes).",
-      "Tots dos s'immobilitzen sempre dins d'un sac de roba lligat per la boca."
+      "Perill principal: picada verinosa | Mètode preferent: captura individual amb perxa rígida metàl·lica.",
+      "Perill principal: agressió aèria | Mètode preferent: estirar-los per la llana o les orelles cap al vehicle.",
+      "Perill principal: estampida | Mètode preferent: utilitzar tanques, passadissos de conducció o elements dissuasius (sorolls o planxes).",
+      "Perill principal: hipotèrmia instantània | Mètode preferent: ruixar-los amb aigua freda i agafar-los per les banyes."
     ],
     "correctIndex": 2,
-    "explanation": "Secció 2.4.3: el porc s'immobilitza amb un lligam/llaç al morro (estira cap enrere i queda clavat); ovelles i cabres se subjecten pel coll/barbeta i la gropa, MAI per la llana ni les banyes."
+    "explanation": "En porcs, senglars, ovelles i cabres el perill principal és l'estampida; cal evitar la manipulació directa brusca i preferir tanques, passadissos de conducció o elements dissuasius (sorolls o planxes)."
   },
   {
     "id": "ex-b2-t16-6",
@@ -819,15 +819,15 @@ export const QUESTIONS_EXTRA_BLOC2 = [
     "id": "ex-b2-t16-9",
     "topic": 16,
     "difficulty": "Mitjà",
-    "question": "En el maneig d'una serp amb ganxo herpetològic o pinça llarga, quina precaució anatòmica cal respectar i quin contenidor correspon a una serp exòtica o verinosa?",
+    "question": "En el maneig de serps a Catalunya, quines espècies autòctones són verinoses i quina tècnica de manipulació o captura s'ha d'aplicar?",
     "options": [
-      "Agafar-la sempre per la punta de la cua amb la mà nua | Caixa de cartró perforada.",
-      "Subjectar-la fortament pel centre de la columna | Sac de roba lligat.",
-      "No estrènyer la columna vertebral | Recipient rígid tancat (el sac de roba és per a autòctones).",
-      "Immobilitzar-la amb un lligam al morro | Gàbia de malla ampla."
+      "Cap serp autòctona és verinosa | Agafar-la sempre per la cua amb la mà nua.",
+      "Les serps d'aigua són les úniques verinoses | Estrènyer-la fortament pel centre de la columna.",
+      "Els escurçons (pirinenc i ibèric) són verinosos autòctons | Usar ganxos o pinces sense estrènyer la columna, o oferir un recinte fosc perquè s'hi refugiï.",
+      "Només les serps exòtiques tenen verí | Immobilitzar-les sempre amb un llaç rígid al morro."
     ],
     "correctIndex": 2,
-    "explanation": "Secció 2.4.7: usar ganxo o pinça sense estrènyer la columna vertebral; serp autòctona → sac de roba lligat; serp exòtica/verinosa → recipient rígid tancat."
+    "explanation": "Els escurçons autòctons (escurçó pirinenc i escurçó ibèric) són verinosos. Per manipular o capturar serps cal utilitzar ganxos o pinces sense estrènyer la columna vertebral, o bé oferir-los un recinte fosc on puguin refugiar-se."
   },
   {
     "id": "ex-b2-t16-10",
@@ -1033,7 +1033,7 @@ export const QUESTIONS_EXTRA_BLOC2 = [
     "options": [
       "Totes dues espècies s'han d'eliminar sempre amb insecticida a ple migdia.",
       "L'abella és espècie protegida i es recull l'eixam en caixa amb la reina (no es mata amb insecticida, a diferència de la vespa asiàtica en situació de risc).",
-      "L'abella s'elimina amb aigua a pressió i la vespa asiàtica es recull en un sac de roba.",
+      "L'abella s'elimina amb aigua a pressió i la vespa asiàtica només es retira amb mans nues durant el migdia.",
       "Només es necessita careta d'apicultor per a la vespa asiàtica; per a les abelles n'hi ha prou amb el casc estructural."
     ],
     "correctIndex": 1,
@@ -1103,7 +1103,7 @@ export const QUESTIONS_EXTRA_BLOC2 = [
     "options": [
       "1r Rutinaris → 2n Operatius urgents → 3r Emergència / Seguretat vital.",
       "Tots els missatges tenen exactament la mateixa prioritat i s'espera el torn estricte d'arribada.",
-      "1r Operatius de desplaçament (Z-2/Z-4) → 2n Emergència vital → 3r Consultes de cartografia.",
+      "1r Operatius de desplaçament → 2n Emergència vital → 3r Consultes de cartografia.",
       "1r Emergència / Seguretat vital (SOS / Codi Vermell) → 2n Operatius urgents → 3r Rutinaris."
     ],
     "correctIndex": 3,
@@ -1118,7 +1118,7 @@ export const QUESTIONS_EXTRA_BLOC2 = [
       "«Cap d'Intervenció de Sector Nord» (1r Receptor + 'de' + 2n Emissor).",
       "«Sector Nord per a Cap d'Intervenció».",
       "«Aquí Sector Nord cridant a Cap d'Intervenció».",
-      "«Z-3 Sector Nord a Cap d'Intervenció»."
+      "«ZULU Sector Nord a Cap d'Intervenció»."
     ],
     "correctIndex": 0,
     "explanation": "Cap. 3.2: sempre es nomena primer el destinatari (Receptor) i després qui truca (Emissor): «Cap d'Intervenció de Sector Nord»."
@@ -1243,8 +1243,8 @@ export const QUESTIONS_EXTRA_BLOC2 = [
     "options": [
       "El Pont de Ràdio (Gateway), per connectar el grup DMO a la xarxa TMO.",
       "El Mode Repetidor (DMO Repeater), que reemet el senyal DMO → DMO per superar l'obstacle local sense connectar amb TMO.",
-      "La tecla '0' durant 5 segons per forçar l'enllaç via satèl·lit.",
-      "El codi Z-3 de petició d'urgència ràdio."
+      "La tecla '0' durant 2 segons per enviar el missatge d'estat POSICIO.",
+      "El codi ZULU PAPA de petició o presència de policia."
     ],
     "correctIndex": 1,
     "explanation": "Cap. 5.2 i 5.4: el Mode Repetidor (DMO Repeater) amplia el radi d'abast DMO → DMO per superar un turó o obstacle entre portàtils sense connectar amb TMO (el Gateway connecta DMO ↔ TMO)."
@@ -1253,57 +1253,57 @@ export const QUESTIONS_EXTRA_BLOC2 = [
     "id": "ex-b2-t17-15",
     "topic": 17,
     "difficulty": "Mitjà",
-    "question": "Quin codi ZULU envia una dotació just quan rep l'avís de sortida per confirmar que se n'ha assabentat, i quin envia quan ja es troba operativa i disponible dins del parc?",
+    "question": "Segons l'Annex 2 de MAN.COMU.000, quina diferència operativa hi ha entre els codis ZULU 5 i ZULU 55 en una intervenció de Bombers?",
     "options": [
-      "Z-1 (Rebut del servei) i Z-0 (Disponible al parc).",
-      "Z-2 (Rebut del servei) i Z-7 (Disponible al parc).",
-      "Z-0 (Rebut / Assabentat del servei) i Z-1 (Disponible al parc).",
-      "Z-4 (Rebut del servei) i Z-5 (Disponible al parc)."
+      "ZULU 5 significa disponible al parc i ZULU 55 significa arribada al servei.",
+      "ZULU 5 identifica una avaria mecànica i ZULU 55 identifica manca d'aigua a la cisterna.",
+      "ZULU 5 indica una persona ferida greu i ZULU 55 alerta específicament d'un bomber ferit greu (màxima prioritat i silenci ràdio).",
+      "ZULU 5 indica persona èxitus i ZULU 55 indica situació delictiva."
     ],
     "correctIndex": 2,
-    "explanation": "Annex 2: Z-0 = Rebut / Assabentat del servei; Z-1 = Disponible al parc."
+    "explanation": "Annex 2 de MAN.COMU.000: ZULU 5 = persona ferida greu; ZULU 55 = bomber ferit greu (requereix prioritat màxima i silenci ràdio)."
   },
   {
     "id": "ex-b2-t17-16",
     "topic": 17,
     "difficulty": "Mitjà",
-    "question": "Una autobomba acaba un servei d'incendi però torna cap al parc amb els dipòsits d'ERA buits i la cisterna a mitges, de manera que NO pot ser desviada a cap altre incident pel camí. Quin codi ZULU ha de marcar?",
+    "question": "Quin codi sensible de l'Annex 2 de MAN.COMU.000 han d'utilitzar les dotacions per informar per ràdio que una persona és èxitus (morta) sense donar detalls explícits en obert?",
     "options": [
-      "Z-5 (Retorn al parc disponible).",
-      "Z-9 (Sortida en comissió de servei).",
-      "Z-7 (Arribada al parc).",
-      "Z-6 (Retorn al parc NO disponible)."
+      "ZULU ALFA.",
+      "ZULU PAPA.",
+      "ZULU MIKE.",
+      "ZULU 6."
     ],
     "correctIndex": 3,
-    "explanation": "Annex 2: Z-5 = Retorn al parc DISPONIBLE; Z-6 = Retorn al parc NO DISPONIBLE (falta d'aigua/ERA buits, avaria o contaminació)."
+    "explanation": "Annex 2 de MAN.COMU.000: ZULU 6 indica persona èxitus (morta)."
   },
   {
     "id": "ex-b2-t17-17",
     "topic": 17,
     "difficulty": "Mitjà",
-    "question": "Un vehicle surt del parc per portar material a un altre parc i revisar uns hidrants municipals (desplaçament no operatiu i no urgent). Quin codi ZULU li correspon?",
+    "question": "En una intervenció on cal comunicar amb discreció una situació delictiva i, en un altre servei, un intent d'autòlisi (suïcidi), quins codis de l'Annex 2 corresponen respectivament?",
     "options": [
-      "Z-9 (Sortida en comissió de servei - No urgent).",
-      "Z-8 (Fora de servei).",
-      "Z-2 (Sortida cap al servei).",
-      "Z-5 (Retorn disponible)."
+      "ZULU DELTA (situació delictiva) i ZULU ALFA (intent d'autòlisi).",
+      "ZULU ALFA (situació delictiva) i ZULU DELTA (intent d'autòlisi).",
+      "ZULU PAPA (situació delictiva) i ZULU 6 (intent d'autòlisi).",
+      "ZULU MIKE (situació delictiva) i ZULU 5 (intent d'autòlisi)."
     ],
     "correctIndex": 0,
-    "explanation": "Annex 2: Z-9 = Sortida en comissió de servei (No urgent), com ara portar material, revisió d'hidrants o taller."
+    "explanation": "Annex 2 de MAN.COMU.000: ZULU DELTA = situació delictiva; ZULU ALFA = intent d'autòlisi (suïcidi)."
   },
   {
     "id": "ex-b2-t17-18",
     "topic": 17,
     "difficulty": "Difícil",
-    "question": "Quin codi ZULU indica que un vehicle està temporalment inoperatiu (manteniment, repostar o pràctiques) i quins codis corresponen als estats auxiliars de localització o finalització al SIG?",
+    "question": "Segons l'Annex 2 de MAN.COMU.000, quins dos codis operatius identifiquen respectivament la sol·licitud o presència de policia i la de serveis mèdics?",
     "options": [
-      "Z-6 (Fora de servei) i Z-0 / Z-1 (Estats auxiliars).",
-      "Z-8 (Fora de servei / Inoperatiu) i Z-10 / Z-11 (Estats auxiliars de localització / finalització).",
-      "Z-9 (Fora de servei) i Z-3 / Z-4 (Estats auxiliars).",
-      "Z-7 (Fora de servei) i Z-8 / Z-9 (Estats auxiliars)."
+      "ZULU MIKE (policia) i ZULU PAPA (serveis mèdics).",
+      "ZULU PAPA (policia) i ZULU MIKE (serveis mèdics).",
+      "ZULU DELTA (policia) i ZULU 5 (serveis mèdics).",
+      "ZULU ALFA (policia) i ZULU 6 (serveis mèdics)."
     ],
     "correctIndex": 1,
-    "explanation": "Annex 2: Z-8 = Fora de servei (Inoperatiu); Z-10 / Z-11 = Estats auxiliars de localització / finalització per a la gestió interna de flota al SIG."
+    "explanation": "Annex 2 de MAN.COMU.000: ZULU PAPA = policia; ZULU MIKE = serveis mèdics (SEM)."
   },
   {
     "id": "ex-b2-t17-19",
@@ -1325,7 +1325,7 @@ export const QUESTIONS_EXTRA_BLOC2 = [
     "difficulty": "Mitjà",
     "question": "On es troba situat el botó taronja d'emergència en els equips TETRA de Bombers i què fa exactament l'«escolta en calent» que activa?",
     "options": [
-      "A la part inferior de la bateria; envia només un missatge SDS amb el codi Z-3.",
+      "A la part inferior de la bateria; envia només un missatge SDS amb el codi ZULU ALFA.",
       "Només existeix als vehicles UCM i UCP, mai als terminals portàtils individuals.",
       "Al lateral esquerre sota el PTT; canvia el canal de Trànsit a VHF analògic.",
       "A la part superior del terminal portàtil i de l'emissora mòbil; obre el micròfon ambiental automàticament perquè la Sala de Control escolti què passa al voltant del bomber sense que premi el PTT."
@@ -1337,21 +1337,21 @@ export const QUESTIONS_EXTRA_BLOC2 = [
     "id": "ex-b2-t17-21",
     "topic": 17,
     "difficulty": "Difícil",
-    "question": "Un bomber necessita saber les seves coordenades GPS exactes al terminal portàtil RESCAT per passar-les a un helicòpter de rescat. Quina tecla i durant quants segons l'ha de mantenir premuda?",
+    "question": "Com s'envia el missatge d'estat «POSICIO» amb l'última posició GPS coneguda des d'un terminal portàtil RESCAT segons l'apartat 5.3.5 de MAN.COMU.000?",
     "options": [
-      "La tecla «0» durant 5 segons.",
-      "La tecla «*» durant 2 segons.",
-      "El botó taronja SOS durant 10 segons.",
-      "La tecla «#» durant 3 segons."
+      "Mantenint premuda la tecla «0» durant 2 segons.",
+      "Mantenint premuda la tecla «*» durant 5 segons.",
+      "Prement el botó taronja SOS durant 10 segons.",
+      "Mantenint premuda la tecla «#» durant 3 segons."
     ],
     "correctIndex": 0,
-    "explanation": "Taula 5.1–5.3: mantenint premuda la tecla «0» durant 5 segons es mostren a la pantalla del terminal les coordenades GPS exactes."
+    "explanation": "Apartat 5.3.5 de MAN.COMU.000: mantenint premuda la tecla «0» durant 2 segons s'envia el missatge d'estat POSICIO amb l'última posició GPS coneguda."
   },
   {
     "id": "ex-b2-t17-22",
     "topic": 17,
     "difficulty": "Mitjà",
-    "question": "Quin avantatge principal aporta la xarxa digital TETRA RESCAT respecte de l'antiga xarxa analògica VHF apagada a l'abril de 2025?",
+    "question": "Quin avantatge principal aporta la xarxa digital TETRA RESCAT respecte de l'antiga xarxa analògica VHF, especialment rellevant en emergències com l'apagada tecnològica l'abril de 2025?",
     "options": [
       "Permet parlar en dúplex sense prémer el PTT en qualsevol canal de sector.",
       "Evita interferències i aporta privacitat/xifratge, integrant-se a més amb el posicionament GPS al SIG (ArcGIS).",
@@ -1359,7 +1359,7 @@ export const QUESTIONS_EXTRA_BLOC2 = [
       "Funciona exclusivament en una única freqüència simplex per a tot Catalunya."
     ],
     "correctIndex": 1,
-    "explanation": "Cap. 1: l'antiga xarxa analògica VHF patia interferències i manca de privacitat; la xarxa digital TETRA RESCAT resol aquestes mancances i s'integra amb el GPS al SIG (ArcGIS)."
+    "explanation": "Cap. 1: la xarxa digital TETRA RESCAT supera les interferències i manca de privacitat de l'analògica VHF i s'integra amb el GPS al SIG (ArcGIS), demostrant un paper clau en situacions crítiques com l'apagada tecnològica l'abril de 2025 (caiguda elèctrica i de telecomunicacions)."
   },
   {
     "id": "ex-b2-t17-23",
@@ -1393,15 +1393,15 @@ export const QUESTIONS_EXTRA_BLOC2 = [
     "id": "ex-b2-t17-25",
     "topic": 17,
     "difficulty": "Difícil",
-    "question": "Quin és l'ordre cronològic complet dels codis ZULU d'un servei d'emergència ordinari en què el vehicle torna operatiu al parc?",
+    "question": "Segons els apartats 5.3.5 i 5.4 de MAN.COMU.000, quina funció operativa distingeix el mode TMO, el mode DMO, el Gateway i el missatge d'estat «POSICIO»?",
     "options": [
-      "Z-0 (Rebut) → Z-2 (Sortida) → Z-4 (Arribada al lloc) → Z-5 (Retorn disponible) → Z-7 (Arribada al parc).",
-      "Z-1 → Z-2 → Z-3 → Z-6 → Z-7.",
-      "Z-0 (Rebut) → Z-4 (Sortida) → Z-2 (Arribada al lloc) → Z-5 (Retorn disponible) → Z-1 (Arribada al parc).",
-      "Z-2 (Rebut) → Z-0 (Sortida) → Z-4 (Arribada al lloc) → Z-8 (Retorn disponible) → Z-7 (Arribada al parc)."
+      "TMO usa la xarxa troncal RESCAT; DMO comunica terminals directament; Gateway enllaça DMO ↔ TMO; i «POSICIO» s'envia mantenint la tecla «0» durant 2 segons.",
+      "TMO comunica terminals sense estació base; DMO usa satèl·lit; Gateway només repeteix DMO ↔ DMO; i «POSICIO» s'envia amb la tecla «9» durant 5 segons.",
+      "TMO i DMO són idèntics; Gateway bloqueja les trucades SOS; i «POSICIO» es transmet únicament en mode analògic VHF.",
+      "TMO només funciona en interiors; DMO només serveix per a la Sala Central; i «POSICIO» es genera automàticament en prémer «#»."
     ],
     "correctIndex": 0,
-    "explanation": "Taula Resum 5: Z-0 (Rebut) → Z-2 (Sortida) → Z-4 (En lloc) → Z-5 (Retorn disponible) → Z-7 (Arribada al parc)."
+    "explanation": "Apartats 5.3.5 i 5.4 de MAN.COMU.000: TMO treballa mitjançant la infraestructura troncal RESCAT; DMO permet comunicació directa terminal a terminal; Gateway fa de pont DMO ↔ TMO; i la tecla «0» premuda 2 s envia el missatge d'estat POSICIO (última posició GPS)."
   },
   {
     "id": "ex-b2-t18-1",
@@ -1421,7 +1421,7 @@ export const QUESTIONS_EXTRA_BLOC2 = [
     "id": "ex-b2-t18-2",
     "topic": 18,
     "difficulty": "Mitjà",
-    "question": "Quin vehicle autobomba té cabina doble per a 5–6 bombers, dimensions compactes (4×2) i una cisterna d'entre 1.000 i 2.000 litres per a nuclis històrics i carrers estrets?",
+    "question": "Quin vehicle autobomba transporta entre 3 i 6 bombers, té tracció 4×2 (alguns 4×4) i una cisterna d'entre 1.000 i 1.650 litres per a nuclis històrics i carrers estrets?",
     "options": [
       "BUP (Bomba Urbana Pesant).",
       "BNP (Bomba Nodrissa Pesant).",
@@ -1429,7 +1429,7 @@ export const QUESTIONS_EXTRA_BLOC2 = [
       "BUL (Bomba Urbana Lleugera)."
     ],
     "correctIndex": 3,
-    "explanation": "Taula Cap. 3 (3.2): la BUL té cisterna de 1.000 a 2.000 L, xassís urbà compacte i estret (4×2) i cabina doble per a 5–6 bombers."
+    "explanation": "Segons MAN.EQIP.000 (§3.2): la BUL té cisterna de 1.000–1.650 L (taula: 1.000 L), entre 3 i 6 bombers i tracció 4×2 (alguns models 4×4)."
   },
   {
     "id": "ex-b2-t18-3",
@@ -1463,15 +1463,15 @@ export const QUESTIONS_EXTRA_BLOC2 = [
     "id": "ex-b2-t18-5",
     "topic": 18,
     "difficulty": "Mitjà",
-    "question": "Quina configuració de cabina i d'eixos presenta habitualment una Bomba Nodrissa Pesant (BNP) destinada a l'abastament massiu d'aigua (≥ 8.000 litres)?",
+    "question": "Quina capacitat de cisterna, bomba i escumogen caracteritzen una Bomba Nodrissa Pesant (BNP) segons MAN.EQIP.000 (§3.5)?",
     "options": [
-      "Cabina doble (6 places) i xassís compacte 4×2.",
-      "Cabina triple (9 places) i xassís 4×4 amb reductora.",
-      "Cabina simple (2–3 places) i xassís pesant de 2 o 3 eixos.",
-      "No té cabina tancada, sinó plataforma descoberta tipus pick-up."
+      "Cisterna de 1.000–1.650 L i tracció 4×2 compacta.",
+      "Cisterna de 3.000–4.000 L amb barres antibolcada.",
+      "Cisterna de 7.000–10.000 L, bomba fins a 5.000 L/min a 10 bar i 500–1.000 L d'escumogen (4×2 o 6×4).",
+      "No disposa de cisterna, només eines hidràuliques d'excarceració."
     ],
     "correctIndex": 2,
-    "explanation": "Taula Cap. 3 (3.5): la BNP (8.000 a 12.000 L) té xassís pesant de 2 o 3 eixos i cabina simple (2–3 places), ja que la seva funció és l'abastament d'aigua."
+    "explanation": "Segons MAN.EQIP.000 (§3.5): la BNP té cisterna de 7.000–10.000 L (taula: 10.000 L), bomba d'alta capacitat fins a 5.000 L/min a 10 bar, 500–1.000 L d'escumogen multiexpansió i AR, i tracció 4×2 o 6×4."
   },
   {
     "id": "ex-b2-t18-6",
@@ -1939,15 +1939,15 @@ export const QUESTIONS_EXTRA_BLOC2 = [
     "id": "ex-b2-t20-14",
     "topic": 20,
     "difficulty": "Mitjà",
-    "question": "Quin codi de colors mostra la balisa electrònica de l'ERA a mesura que baixa la pressió de l'ampolla (300 → 170 → 110 → 60 bar)?",
+    "question": "Quins avisos acústics oficials emet l'ERA en baixar la pressió de l'ampolla als llindars de 170 bar, 110 bar i 60 bar?",
     "options": [
-      ">170 bar: Groc | 110 bar: Vermell | 60 bar: Intermitent verd.",
-      ">200 bar: Blau | 170 bar: Verd | 110 bar: Vermell | 60 bar: S'apaga la balisa.",
-      ">170 bar: Verd | 170 bar: Groc | 110 bar: Segon avís groc / intermitent | 60 bar: Vermell + alarma acústica.",
-      "Només té llum vermella quan s'arriba a 0 bar."
+      "170 bar: so continu | 110 bar: «Bip-bip» (meitat temps) | 60 bar: silenci total.",
+      "170 bar: «Bip-bip»+«Bip-bip» (sortida) | 110 bar: «Bip-bip» (meitat temps) | 60 bar: un sol bip curt.",
+      "170 bar: «Bip-bip» (meitat temps de treball) | 110 bar: «Bip-bip»+«Bip-bip» (iniciar sortida de la zona calenta) | 60 bar: so continu fins a 0 bar (reserva ~25%).",
+      "Només emet un so continu quan la pressió arriba exactament a 0 bar."
     ],
     "correctIndex": 2,
-    "explanation": "Taula 3.2–3.3: >170 bar Verd; 170 bar passa a Groc; 110 bar segon avís groc/intermitent; 60 bar Vermell + alarma acústica de retirada."
+    "explanation": "Senyals acústics oficials de l'ERA: 170 bar = «Bip-bip» (meitat temps de treball); 110 bar = «Bip-bip»+«Bip-bip» (iniciar sortida de la zona calenta); 60 bar = so continu fins a 0 bar (reserva aproximada del 25%)."
   },
   {
     "id": "ex-b2-t20-15",
@@ -2135,15 +2135,15 @@ export const QUESTIONS_EXTRA_BLOC2 = [
     "id": "ex-b2-t21-3",
     "topic": 21,
     "difficulty": "Mitjà",
-    "question": "Dins la classificació de tipologies de riscos del manual (Cap. 2.2), a quin bloc pertanyen respectivament els riscos d'incendis forestals (INFOCAT) i els d'accidents químics Seveso (PLASEQCAT)?",
+    "question": "Dins la classificació de tipologies de riscos de MAN.GRAL.001 (§2.2), a quin bloc pertanyen respectivament els riscos d'incendis forestals (INFOCAT) i els d'accidents químics Seveso (PLASEQCAT)?",
     "options": [
-      "INFOCAT = Risc natural | PLASEQCAT = Risc antròpic.",
-      "INFOCAT = Risc antròpic | PLASEQCAT = Risc tecnològic.",
-      "Tots dos pertanyen al bloc de riscos naturals geofísics.",
+      "INFOCAT = Risc natural | PLASEQCAT = Risc tecnològic.",
+      "INFOCAT = Risc social o antròpic | PLASEQCAT = Risc tecnològic.",
+      "Tots dos pertanyen al bloc de riscos geològics.",
       "INFOCAT = Risc tecnològic | PLASEQCAT = Risc natural meteorològic."
     ],
-    "correctIndex": 1,
-    "explanation": "Cap. 2.2: Naturals (meteo [INUNCAT, NEUCAT, VENCAT], geofísics [SISMICAT, VOLCAT], biològics); Tecnològics (químic Seveso [PLASEQCAT], MMPP [TRANSCAT], radiològic [RADCAT], aeronàutic [AEROCAT]); Antròpics (incendis forestals [INFOCAT], concentracions humanes, atemptats)."
+    "correctIndex": 0,
+    "explanation": "MAN.GRAL.001 §2.2 (p. 9–11): Naturals (meteorològics [INUNCAT, NEUCAT, VENTCAT], geològics [SISMICAT, ALLAUCAT], biològics [Pla de Pandèmies] i incendis forestals [INFOCAT]); Tecnològics (químic Seveso [PLASEQCAT], MMPP [TRANSCAT], radiològic [RADCAT], aeronàutic [AEROCAT]); Socials o antròpics."
   },
   {
     "id": "ex-b2-t21-4",
@@ -2238,7 +2238,7 @@ export const QUESTIONS_EXTRA_BLOC2 = [
       "Situació 1 = danys importants assumibles amb els mitjans ordinaris del pla | Situació 2 = catàstrofe greu que exigeix mitjans extraordinaris o estatals.",
       "Situació 1 = només seguiment preventiu sense danys | Situació 2 = risc imminent localitzat.",
       "Situació 1 = nivell estatal dirigit pel Ministre | Situació 2 = nivell municipal dirigit per l'Alcalde.",
-      "No hi ha diferència operativa; totes dues corresponen al nivell G0 del PLEGEM."
+      "No hi ha diferència operativa; totes dues corresponen al nivell mínim del PLEGEM estatal."
     ],
     "correctIndex": 0,
     "explanation": "Cap. 4.2–4.4: Prealerta (seguiment preventiu), Alerta (risc imminent/emergència localitzada), Emergència Situació 1 (danys importants assumibles amb mitjans ordinaris del pla) i Emergència Situació 2 (exigeix mitjans extraordinaris o estatals)."
@@ -2247,15 +2247,15 @@ export const QUESTIONS_EXTRA_BLOC2 = [
     "id": "ex-b2-t21-11",
     "topic": 21,
     "difficulty": "Difícil",
-    "question": "Quins nivells d'activació comprèn el PLEGEM (Pla intern del Cos de Bombers de la Generalitat per a Grans Emergències) i què implica el nivell màxim?",
+    "question": "Què és el PLEGEM dins del sistema de protecció civil i quin àmbit i tipologia de riscos abasta?",
     "options": [
-      "Nivells N1, N2 i N3 (equivalents als nivells estatal, autonòmic i local).",
-      "Nivells G0 (ordinari) fins a G4 (amb mobilització forçosa del personal).",
-      "Nivells P1 a P5 segons el nombre d'autoescales activades.",
-      "Nivells de Prealerta, Alerta i Situació 1 i 2 del PROCICAT."
+      "El Pla Local d'Emergències Generals Municipals, exclusiu de municipis de menys de 20.000 habitants.",
+      "El Pla Estatal General d'Emergències de Protecció Civil, d'àmbit estatal i caràcter multirisc per a emergències de baixa probabilitat i gran impacte.",
+      "El Pla Específic d'Intervenció del Cos de Bombers de la Generalitat per a incendis urbans.",
+      "El Pla Autonòmic de Gestió de Mitjans Aeris Forestals de Catalunya."
     ],
     "correctIndex": 1,
-    "explanation": "Cap. 4.2–4.4: el PLEGEM és el pla intern del Cos de Bombers per a Grans Emergències i va del nivell G0 (ordinari) fins al G4 (amb mobilització forçosa)."
+    "explanation": "El PLEGEM és el Pla Estatal General d'Emergències de Protecció Civil, d'àmbit estatal i caràcter multirisc, orientat a afrontar emergències de baixa probabilitat i gran impacte."
   },
   {
     "id": "ex-b2-t21-12",
@@ -2303,29 +2303,29 @@ export const QUESTIONS_EXTRA_BLOC2 = [
     "id": "ex-b2-t21-15",
     "topic": 21,
     "difficulty": "Difícil",
-    "question": "Quin dels 5 Grups d'Actuació s'encarrega de l'atenció psicosocial a víctimes i familiars, la filiació d'afectats i el restabliment dels serveis essencials (aigua, llum, gas)?",
+    "question": "Dins els grups actuants de MAN.GRAL.001 (§5.5), quin grup inclou l'atenció psicològica i quin s'encarrega de l'atenció a la població afectada i de recuperar els serveis bàsics?",
     "options": [
-      "Grup 3: Grup Sanitari.",
-      "Grup 5: Grup d'Assistència Social / Psicològica (o Rehabilitació).",
-      "Grup 4: Grup Logístic.",
-      "Grup 2: Grup d'Ordre."
+      "Atenció psicològica: Grup d'Ordre | Serveis bàsics: Grup d'Intervenció.",
+      "Atenció psicològica: Grup Sanitari (SEM) | Atenció a la població i serveis bàsics: Grup Logístic (DGPC).",
+      "Totes dues funcions corresponen a un cinquè grup exclusiu anomenat «Grup d'Assistència Social».",
+      "Atenció psicològica: Grup Judicial | Serveis bàsics: Grup d'Experts."
     ],
     "correctIndex": 1,
-    "explanation": "Taula 5.5: Grup 5 (Assistència Social / Psicològica o Rehabilitació) inclou treballadors socials, psicòlegs d'emergències (SEM/Col·legi) i companyies de subministraments per a atenció psicosocial, filiació i restabliment de serveis."
+    "explanation": "MAN.GRAL.001 §5.5: el Grup Sanitari (SEM) inclou explícitament l'atenció psicològica; el Grup Logístic (DGPC) inclou l'atenció a la població afectada, refugis/punts d'acollida i la recuperació dels serveis bàsics. No existeix un «Grup d'Assistència Social»."
   },
   {
     "id": "ex-b2-t21-16",
     "topic": 21,
     "difficulty": "Mitjà",
-    "question": "Quina funció té el PAG (Punt d'Acollida General) o Punt de Trànsit en una gran emergència (secció 5.6)?",
+    "question": "Què és el PAG dins l'estructura operativa d'un pla de protecció civil (secció 5.6)?",
     "options": [
-      "És el centre permanent de la Generalitat situat a Barcelona per homologar plans.",
-      "És el vehicle UCP on es reuneixen els caps dels 5 Grups dins la zona calenta.",
-      "És una zona segura fora del radi d'afectació on es concentren i organitzen els recursos pesants abans d'assignar-los sector, o on es reagrupa la població evacuada.",
-      "És el lloc on es realitza el triatge sanitari immediat dins la zona calenta."
+      "El Punt d'Acollida General situat fora del perímetre per a població evacuada.",
+      "El vehicle UCP on es reuneixen els caps dels 5 Grups dins la zona calenta.",
+      "El Pla d'Actuació de Grup, document operatiu específic amb què cada grup d'actuació organitza els seus procediments i recursos dins el pla.",
+      "El Punt d'Assistència Greu on es realitza el triatge sanitari immediat dins la zona calenta."
     ],
     "correctIndex": 2,
-    "explanation": "Taula 5.6: el PAG / Punt de Trànsit és una zona segura fora del radi d'afectació per concentrar i organitzar recursos pesants abans d'assignar-los sector, o per reagrupar població evacuada."
+    "explanation": "Secció 5.6: el PAG és el Pla d'Actuació de Grup, amb què cada grup operatiu (Intervenció, Ordre, Sanitari, Logístic, etc.) desplega els seus procediments i recursos dins del pla de protecció civil."
   },
   {
     "id": "ex-b2-t21-17",
@@ -2333,7 +2333,7 @@ export const QUESTIONS_EXTRA_BLOC2 = [
     "difficulty": "Mitjà",
     "question": "Davant d'un incendi forestal que obliga a tancar els veïns d'una urbanització dins de casa amb portes, finestres i climatització tancades, quina mesura de protecció a la població s'està aplicant?",
     "options": [
-      "Evacuació al PAG.",
+      "Evacuació preventiva.",
       "Triatge al PMA.",
       "Restabliment de serveis essencials.",
       "Confinament."
@@ -2376,12 +2376,12 @@ export const QUESTIONS_EXTRA_BLOC2 = [
     "question": "Quin pla especial de protecció civil de Catalunya s'activa davant d'una ventada extrema i quin davant d'un despreniment de neu en zona de muntanya?",
     "options": [
       "INUNCAT (ventades) i SISMICAT (allaus).",
-      "NEUCAT (ventades) i VOLCAT (allaus).",
-      "VENCAT (ventades) i ALLAUCAT (allaus).",
+      "NEUCAT (ventades) i VENTCAT (allaus).",
+      "VENTCAT (ventades) i ALLAUCAT (allaus).",
       "AEROCAT (ventades) i RADCAT (allaus)."
     ],
     "correctIndex": 2,
-    "explanation": "Taula 4.1: VENCAT (ventades), ALLAUCAT (allaus), NEUCAT (nevades), INUNCAT (inundacions), SISMICAT (sismes), VOLCAT (volcànic)."
+    "explanation": "MAN.GRAL.001 §4.1.1: VENTCAT (ventades), ALLAUCAT (allaus), NEUCAT (nevades), INUNCAT (inundacions), SISMICAT (sismes) i Pla de Pandèmies (biològic)."
   },
   {
     "id": "ex-b2-t21-21",
@@ -2462,7 +2462,7 @@ export const QUESTIONS_EXTRA_BLOC2 = [
       "El programa FEMA-911, arran d'un terratrèmol urbà a San Francisco l'any 1989.",
       "El programa FIRESCOPE, arran d'una sèrie d'incendis forestals devastadors on van fallar la coordinació i les comunicacions entre agències.",
       "El programa UCPM, arran d'accidents químics industrials a Europa.",
-      "El programa RESCAT, arran de l'apagada de les xarxes analògiques VHF."
+      "El programa RESCAT, arran de la implantació de la xarxa digital TETRA."
     ],
     "correctIndex": 1,
     "explanation": "Cap. 1–2 de MAN.COMD.001: als anys 1970 a Califòrnia (EUA), arran d'incendis forestals devastadors amb fallades de coordinació i comunicacions entre agències, es va crear el programa FIRESCOPE i va néixer l'ICS."

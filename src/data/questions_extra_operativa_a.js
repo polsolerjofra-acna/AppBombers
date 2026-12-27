@@ -157,15 +157,15 @@ export const QUESTIONS_EXTRA_OPERATIVA_A = [
     "id": "ex-opa-12",
     "topic": 17,
     "difficulty": "Mitjà",
-    "question": "Dins dels estats de flota SDS (Z-0 a Z-9) de la xarxa RESCAT, quin codi envia una dotació que inicia el retorn cap al parc però NO està operativa per rebre un nou servei (per ex., per manca d'aigua o recàrrega d'ERA)?",
+    "question": "Dins dels codis operatius de l'Annex 2 de MAN.COMU.000, quina combinació identifica correctament la policia, els serveis mèdics i un bomber ferit greu?",
     "options": [
-      "Z-6",
-      "Z-5",
-      "Z-4",
-      "Z-9"
+      "ZULU PAPA = policia; ZULU MIKE = serveis mèdics; ZULU 55 = bomber ferit greu",
+      "ZULU MIKE = policia; ZULU PAPA = serveis mèdics; ZULU 5 = bomber ferit greu",
+      "ZULU ALFA = policia; ZULU DELTA = serveis mèdics; ZULU 6 = bomber ferit greu",
+      "ZULU 5 = policia; ZULU 6 = serveis mèdics; ZULU PAPA = bomber ferit greu"
     ],
     "correctIndex": 0,
-    "explanation": "Z-5 indica retorn al parc DISPONIBLE i Z-6 indica retorn al parc NO DISPONIBLE (aigua esgotada, ERA buits, contaminació o avaria)."
+    "explanation": "A l'Annex 2 de MAN.COMU.000: ZULU PAPA = policia; ZULU MIKE = serveis mèdics (SEM); ZULU 5 = ferit greu; ZULU 55 = bomber ferit greu (prioritat màxima i silenci ràdio)."
   },
   {
     "id": "ex-opa-13",
@@ -213,15 +213,15 @@ export const QUESTIONS_EXTRA_OPERATIVA_A = [
     "id": "ex-opa-16",
     "topic": 17,
     "difficulty": "Difícil",
-    "question": "Com es poden consultar ràpidament les coordenades GPS a la pantalla d'un terminal portàtil RESCAT i quin és el límit màxim de caràcters d'un missatge curt SDS?",
+    "question": "Com s'envia el missatge d'estat «POSICIO» amb l'última posició GPS en un terminal portàtil RESCAT (§5.3.5) i quin és el límit màxim de caràcters d'un missatge curt SDS?",
     "options": [
-      "Prement la tecla «0» durant 5 segons; màxim 120 caràcters",
-      "Prement la tecla «#» durant 2 segons; màxim 256 caràcters",
+      "Prement la tecla «0» durant 2 segons; màxim 120 caràcters",
+      "Prement la tecla «0» durant 5 segons; màxim 256 caràcters",
       "Prement el botó d'emergència taronja 3 vegades; màxim 160 caràcters",
       "Prement la tecla «9» durant 3 segons; màxim 64 caràcters"
     ],
     "correctIndex": 0,
-    "explanation": "Al manual MAN.COMU.000 consta que mantenir premuda la tecla «0» durant 5 segons mostra les coordenades GPS i que un missatge SDS admet fins a 120 caràcters."
+    "explanation": "Al manual MAN.COMU.000 (§5.3.5) consta que mantenir premuda la tecla «0» durant 2 segons envia el missatge d'estat POSICIO amb l'última posició GPS, i que un missatge SDS admet fins a 120 caràcters."
   },
   {
     "id": "ex-opa-17",
@@ -260,10 +260,10 @@ export const QUESTIONS_EXTRA_OPERATIVA_A = [
       "Accedir a nuclis històrics de carrers molt estrets amb una cisterna compacta de 1.200 litres",
       "Transportar exclusivament equips de descontaminació NRBQ i vestits Tipus 1",
       "Realitzar rescats en alçada fins a 30 metres mitjançant cistella articulada",
-      "Abastament massiu d'aigua al lloc de la intervenció amb una cisterna igual o superior a 8.000 litres (habitualment 8.000–12.000 L)"
+      "Abastament massiu d'aigua al lloc de la intervenció amb una cisterna de 7.000–10.000 L (bomba fins a 5.000 L/min a 10 bar)"
     ],
     "correctIndex": 3,
-    "explanation": "La BNP (Bomba Nodrissa Pesant) disposa de cisternes de 8.000 a 12.000 L sobre xassís de 2 o 3 eixos i cabina simple (2–3 places) per garantir el subministrament d'aigua."
+    "explanation": "Segons MAN.EQIP.000 (§3.5): la BNP (Bomba Nodrissa Pesant) disposa de cisterna de 7.000–10.000 L (taula: 10.000 L), bomba fins a 5.000 L/min a 10 bar i 500–1.000 L d'escumogen."
   },
   {
     "id": "ex-opa-20",

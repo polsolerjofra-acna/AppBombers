@@ -45,15 +45,15 @@ export const QUESTIONS_EXTRA_BLOC3 = [
     "id": "ex-b3-t23-4",
     "topic": 23,
     "difficulty": "Mitjà",
-    "question": "En un edifici d'oficines amb escala protegida conforme al CTE DB-SI i a la ITC SP-133, quina és la distància màxima des de la porta de l'escala fins a l'accés a qualsevol local, quina resistència al foc té el recinte i quina superfície mínima de finestra practicable es requereix per planta?",
+    "question": "En un edifici d'oficines amb escala protegida conforme al CTE DB-SI, quina distància màxima pot haver-hi a la planta de sortida fins a la sortida de l'edifici, quina resistència al foc té el recinte i quina superfície mínima de finestra practicable es requereix per planta? (I què regula la ITC SP-133?)",
     "options": [
-      "Distància ≤ 25 m, paret EI-60, porta EI₂ 30-C5 i finestra practicable de ≥ 0,5 m² per planta.",
-      "Distància ≤ 15 m, paret EI-90, porta EI₂ 45-C5 i finestra practicable de ≥ 2,0 m² per planta.",
-      "Distància ≤ 30 m, paret REI-180, porta EI₂ 90-C5 i sistema obligatori de sobrepressió a 150 Pa.",
-      "Distància ≤ 15 m, paret EI-120, porta EI₂ 60-C5 i finestra practicable de ≥ 1 m² a cada planta."
+      "Recorregut ≤ 25 m a la planta de sortida, paret EI-60, porta EI₂ 30-C5 i finestra practicable de ≥ 0,5 m² per planta.",
+      "Recorregut ≤ 15 m a la planta de sortida, paret EI-90, porta EI₂ 45-C5 i finestra practicable de ≥ 2,0 m² per planta.",
+      "Recorregut ≤ 30 m a la planta de sortida, paret REI-180, porta EI₂ 90-C5 i sistema obligatori de sobrepressió a 150 Pa.",
+      "Recorregut ≤ 15 m a la planta de sortida, paret EI-120, porta EI₂ 60-C5 i finestra practicable de ≥ 1 m² a cada planta."
     ],
     "correctIndex": 3,
-    "explanation": "L'escala protegida (Secció 2.2 i ITC SP-133) exigeix ≤ 15 m des de la porta fins a qualsevol punt d'accés, recinte EI-120 amb portes EI₂ 60-C5 i ventilació mitjançant finestres practicables de ≥ 1 m² per planta (o conductes / pressió diferencial EN 12101-6 de ~50 Pa)."
+    "explanation": "L'escala protegida (Secció 2.2, CTE DB-SI) exigeix ≤ 15 m a la planta de sortida fins a la sortida de l'edifici, recinte EI-120 amb portes EI₂ 60-C5 i ventilació mitjançant finestres practicables de ≥ 1 m² per planta (o conductes / pressió diferencial EN 12101-6 de ~50 Pa). La ITC SP-133 regula específicament la compartimentació a la planta de sortides entre escales ascendents i descendents."
   },
   {
     "id": "ex-b3-t23-5",
@@ -67,7 +67,7 @@ export const QUESTIONS_EXTRA_BLOC3 = [
       "Pressurització a 250 Pa mitjançant exutoris passius de coberta sense ventiladors elèctrics."
     ],
     "correctIndex": 0,
-    "explanation": "D'acord amb la ITC SP-133 i la norma EN 12101-6 recollida a MAN.SP.000, el sistema de pressió diferencial manté una sobrepressió d'uns ~50 Pa a la caixa d'escala per mantenir la Ruta Freda lliure de fum."
+    "explanation": "D'acord amb la norma EN 12101-6 recollida a MAN.SP.000, el sistema de pressió diferencial manté una sobrepressió d'uns ~50 Pa a la caixa d'escala per mantenir la Ruta Freda lliure de fum."
   },
   {
     "id": "ex-b3-t23-6",
@@ -171,15 +171,15 @@ export const QUESTIONS_EXTRA_BLOC3 = [
     "id": "ex-b3-t23-13",
     "topic": 23,
     "difficulty": "Difícil",
-    "question": "A quina alçada sobre el paviment s'ha de situar la presa d'alimentació en façana (2 × Ø 70 mm) d'una columna seca i a quines dues pressions es realitzen les proves de resistència mecànica i estanquitat?",
+    "question": "A quina alçada sobre el paviment s'ha de situar la presa d'alimentació en façana (2 × Ø 70 mm) d'una columna seca i a quines dues pressions de prova (durant 2 hores) se sotmet segons l'alçada de l'edifici?",
     "options": [
-      "Presa a 0,90 m; proves a 1.470 kPa (15 bar) la canonada i 2.450 kPa (25 bar) amb vàlvules.",
-      "Presa a 1,20 m; proves a 1.200 kPa (12 bar) i 2.000 kPa (20 bar).",
-      "Presa a 0,50 m; proves a 1.000 kPa (10 bar) i 1.500 kPa (15 bar).",
-      "Presa a 1,50 m; proves a 2.000 kPa (20 bar) i 3.000 kPa (30 bar)."
+      "Presa a 0,90 m; 1.470 kPa (15 kg/cm²) fins a 30 m d'alçada i 2.450 kPa (25 kg/cm²) per sobre de 30 m (durant 2 h).",
+      "Presa a 1,20 m; proves a 1.200 kPa (12 kg/cm²) fins a 30 m i 2.000 kPa (20 kg/cm²) per sobre de 30 m.",
+      "Presa a 0,50 m; proves a 1.000 kPa (10 kg/cm²) fins a 30 m i 1.500 kPa (15 kg/cm²) per sobre de 30 m.",
+      "Presa a 1,50 m; proves a 2.000 kPa (20 kg/cm²) fins a 30 m i 3.000 kPa (30 kg/cm²) per sobre de 30 m."
     ],
     "correctIndex": 0,
-    "explanation": "D'acord amb l'apartat 4.2.4 de MAN.SP.000, la presa d'alimentació en façana (2 × Ø70) se situa a 0,90 m d'alçada i la columna seca se sotmet a prova de 1.470 kPa (15 bar) i 2.450 kPa (25 bar) amb les vàlvules."
+    "explanation": "D'acord amb l'apartat 4.2.4 de MAN.SP.000, la presa d'alimentació en façana (2 × Ø70) se situa a 0,90 m d'alçada i la columna seca se sotmet a prova hidrostàtica durant 2 hores a 1.470 kPa (15 kg/cm²) en edificis fins a 30 m d'alçada i a 2.450 kPa (25 kg/cm²) per sobre de 30 m."
   },
   {
     "id": "ex-b3-t23-14",
@@ -227,15 +227,15 @@ export const QUESTIONS_EXTRA_BLOC3 = [
     "id": "ex-b3-t23-17",
     "topic": 23,
     "difficulty": "Difícil",
-    "question": "Dins dels llindars oficials de les Construccions d'Especial Risc (CER) establerts a l'apartat 5.1 del manual MAN.SP.000, quins quatre valors numèrics determinen la classificació d'EGA, túnels, soterranis i aparcaments?",
+    "question": "Dins dels criteris oficials del Catàleg d'elements de risc (CER) establerts a l'apartat 5.1 del manual MAN.SP.000, quins llindars determinen la inclusió d'EGA, túnels, residencial públic, càmpings i ús hospitalari?",
     "options": [
-      "EGA ≥ 50 m | Túnels ≥ 400 m | Soterranis P1 ≥ 3.000 m² | Aparcaments ≥ 2.500 m².",
-      "EGA ≥ 28 m | Túnels ≥ 200 m | Soterranis P1 ≥ 1.500 m² | Aparcaments ≥ 1.000 m².",
-      "EGA ≥ 42 m | Túnels ≥ 500 m | Soterranis P1 ≥ 2.500 m² | Aparcaments ≥ 3.000 m².",
-      "EGA ≥ 30 m | Túnels ≥ 1.000 m | Soterranis P1 ≥ 5.000 m² | Aparcaments ≥ 2.000 m²."
+      "EGA ≥ 50 m | Túnels ≥ 400 m | Residencial públic > 20 places | Càmpings < 500 m de zona forestal o inundable | Hospitalització 24 h.",
+      "EGA ≥ 28 m | Túnels ≥ 200 m | Residencial públic > 50 places | Càmpings < 100 m de zona forestal | Hospitalització diürna.",
+      "EGA ≥ 42 m | Túnels ≥ 500 m | Residencial públic > 10 places | Càmpings < 1.000 m de zona forestal | Consultoris locals.",
+      "EGA ≥ 30 m | Túnels ≥ 1.000 m | Residencial públic > 100 places | Càmpings < 250 m de zona inundable | Farmàcies de guàrdia."
     ],
     "correctIndex": 0,
-    "explanation": "Els 4 llindars numèrics oficials de CER a l'apartat 5.1 de MAN.SP.000 són: EGA ≥ 50 m d'alçada d'evacuació, túnels ≥ 400 m de longitud, soterranis P1 ≥ 3.000 m² i aparcaments soterrats ≥ 2.500 m² (o robotitzats SP-109)."
+    "explanation": "El Catàleg d'elements de risc (CER) de l'apartat 5.1 de MAN.SP.000 inclou, entre d'altres: EGA ≥ 50 m, Túnels ≥ 400 m, Residencial públic > 20 places, Càmpings a < 500 m de zona forestal o inundable, i edificis d'hospitalització 24 h."
   },
   {
     "id": "ex-b3-t23-18",
@@ -423,15 +423,15 @@ export const QUESTIONS_EXTRA_BLOC3 = [
     "id": "ex-b3-t24-6",
     "topic": 24,
     "difficulty": "Mitjà",
-    "question": "Quin diàmetre de mànega, cabal mínim operatiu i pes aproximat de línia plena (40 m) selecciona el manual MAN.INES.000 per atacar un incendi generalitzat en una nau comercial o aparcament de gran càrrega tèrmica?",
+    "question": "Quin diàmetre de mànega i cabal genèric esmenta el manual MAN.INES.000 (§4.1.3) per a locals comercials, magatzems, indústries, pàrquings o incendis desenvolupats respecte d'habitatges?",
     "options": [
-      "Mànega Ø 25 mm | 250 L/min | ~150 kg de pes.",
-      "Mànega Ø 70 mm | 800 L/min | ~500 kg de pes.",
-      "Mànega Ø 45 mm | 400 L/min | ~250 kg de pes.",
-      "Mànega Ø 45 mm | 250 L/min | ~150 kg de pes."
+      "Ø 25 mm: ~100 L/min | Ø 45 mm: ~250 L/min.",
+      "Ø 70 mm: 800 L/min com a línia estàndard d'atac interior en habitatges.",
+      "Ø 25 mm: 250 L/min (habitatges) | Ø 45 mm: ~400 L/min (locals, indústries, pàrquings, foc desenvolupat).",
+      "Ø 45 mm: 150 L/min | Ø 25 mm: 400 L/min."
     ],
     "correctIndex": 2,
-    "explanation": "L'apartat 4.1.3 estableix Ø 25 mm (250 L/min, ~150 kg) per a habitatges de càrrega moderada, i Ø 45 mm (400 L/min, ~250 kg) obligatòria en locals comercials, magatzems, indústries, pàrquings o incendis totalment desenvolupats."
+    "explanation": "Segons MAN.INES.000 §4.1.3, les línies de 25 mm aporten 250 L/min i les de 45 mm aporten sobre 400 L/min de forma genèrica (no s'hi especifiquen pesos de 150/250 kg)."
   },
   {
     "id": "ex-b3-t24-7",
@@ -591,15 +591,15 @@ export const QUESTIONS_EXTRA_BLOC3 = [
     "id": "ex-b3-t24-18",
     "topic": 24,
     "difficulty": "Difícil",
-    "question": "Durant un incendi en un tercer pis, el comandament declara 'SOS' per ràdio en quedar un binomi desorientat i atrapat a l'interior, mentre que en un altre sector un cap de guàrdia declara 'Codi Vermell' per esfondrament imminent del forjat. Quina diferència operativa hi ha entre tots dos avisos?",
+    "question": "Durant un incendi interior en un tercer pis, un binomi pateix una incidència greu (atrapament, desorientació o lesió). Quina relació existeix entre el «Codi Vermell» i l'«Equip SOS» segons el manual MAN.INES.000?",
     "options": [
-      "Tots dos codis signifiquen exactament el mateix i impliquen abandonar totes les línies d'aigua sense rescatar ningú.",
-      "El 'SOS' ordena la retirada immediata de tot el personal de l'edifici i el 'Codi Vermell' només afecta el binomi que ha perdut la pressió d'aire.",
-      "El 'SOS' activa el Binomi de Seguretat (Equip SOS) per rescatar el binomi atrapat sense evacuar la resta de sectors; el 'Codi Vermell' ordena la retirada immediata de TOT el personal del sector/intervenció.",
-      "El 'Codi Vermell' només es declara quan arriba el SEM i el 'SOS' només s'utilitza en incendis forestals."
+      "Tots dos impliquen abandonar immediatament l'edifici i no enviar cap equip de rescat.",
+      "L'Equip SOS és l'únic que pot declarar un Codi Vermell quan arriba el SEM a la zona freda.",
+      "El Codi Vermell és el protocol que s'activa quan un binomi pateix una incidència greu, i desencadena la intervenció de l'Equip SOS de rescat.",
+      "El Codi Vermell només s'aplica a incendis forestals i l'Equip SOS només intervé en accidents de trànsit."
     ],
     "correctIndex": 2,
-    "explanation": "Segons l'apartat 5.4 de MAN.INES.000: SOS = emergència individual d'un bomber/binomi (s'activa l'Equip SOS); Codi Vermell = emergència col·lectiva per a tot el sector/intervenció (evacuació immediata de tothom)."
+    "explanation": "Segons MAN.INES.000, el Codi Vermell és el protocol que s'activa quan un binomi pateix una incidència greu, mobilitzant immediatament l'Equip SOS de rescat."
   },
   {
     "id": "ex-b3-t24-19",
@@ -619,15 +619,15 @@ export const QUESTIONS_EXTRA_BLOC3 = [
     "id": "ex-b3-t24-20",
     "topic": 24,
     "difficulty": "Mitjà",
-    "question": "Quin element és obligatori col·locar a la porta en la Fase 4 del Procediment d'Entrada Segura abans de progressar cap a l'interior d'un habitatge incendiat?",
+    "question": "En el Procediment d'Entrada Segura (apartat 5.7 de MAN.INES.000), què ha de fer el binomi amb la porta just després d'accedir a l'interior de l'habitatge incendiat?",
     "options": [
-      "Una falca a la porta perquè no es pugui tancar de cop darrere el binomi i aixafar o bloquejar la mànega.",
-      "Una cortina bloquejadora de fum totalment tancada que impedeixi el retorn.",
-      "Un motoventilador de pressió positiva dins del passadís interior.",
-      "La bifurcació de Ø 70 mm just al llindar de la porta d'entrada."
+      "Tancar immediatament la porta al darrere per controlar l'entrada d'aire i evitar la propagació de fum i flames cap a la zona segura.",
+      "Deixar la porta oberta de bat a bat per ventilar naturalment tot el replà d'escala.",
+      "Col·locar un motoventilador de pressió positiva dins del passadís interior.",
+      "Desmuntar la fulla de la porta per facilitar la retirada ràpida."
     ],
     "correctIndex": 0,
-    "explanation": "En la Fase 4 (Progressió interior), el binomi entra ajupit sota el pla neutre posant sempre una falca a la porta perquè no es tanqui darrere seu."
+    "explanation": "En el Procediment d'Entrada Segura cal tancar immediatament la porta al darrere del binomi per controlar la ventilació i impedir que el fum i l'aire alimentin l'incendi o comprometin la via d'evacuació."
   },
   {
     "id": "ex-b3-t24-21",
@@ -927,15 +927,15 @@ export const QUESTIONS_EXTRA_BLOC3 = [
     "id": "ex-b3-t25-17",
     "topic": 25,
     "difficulty": "Difícil",
-    "question": "En la Situació 3 d'atrapament en autobomba (impacte directe imminent del front sense possibilitat de defensa exterior), quines mesures dins la cabina són obligatòries segons l'apartat 5.5 de MAN.INVE.000?",
+    "question": "Segons l'apartat 5.5 de MAN.INVE.000, quina diferència fonamental hi ha entre la Situació 2 i la Situació 3 d'atrapament en autobomba, i quin missatge exacte s'emet en Situació 3?",
     "options": [
-      "Baixar les finestres per equilibrar pressions, apagar els llums i treure's l'ERA per estalviar aire.",
-      "Mantenir el motor aturat i sortir pel costat contrari al foc just quan les flames arribin als vidres.",
-      "Entrar tota la dotació amb EPI complet, casc, guants, sotacasc i ERA posat, tancar finestres i entrades d'aire, encendre llums, activar ruixadors d'autoprotecció i ajupir-se sota el nivell dels vidres.",
-      "Col·locar les motxilles d'aigua sobre el sostre de la cabina i esperar dret davant del parabrisa."
+      "En Sit. 2 la dotació abandona el vehicle i corre carena amunt; en Sit. 3 es tanca dins la cabina sense ruixadors.",
+      "En Sit. 2 i Sit. 3 s'actua de manera idèntica dins la cabina, sense sortir mai del vehicle.",
+      "En Sit. 2 el vehicle es col·loca a 45°–60° amb la dotació dins la cabina i ruixadors («CODI VERMELL»); en Sit. 3 (fase crítica) cal sortir del vehicle (línies de protecció a l'ombra del vehicle o a terra amb EPI/aïllants) i transmetre «CODI VERMELL, dotacions atrapades en fase crítica».",
+      "En Sit. 3 es baixen les finestres per equilibrar pressions i es manté la dotació dreta sobre el sostre de la cabina."
     ],
     "correctIndex": 2,
-    "explanation": "En Situació 3, el fum i el CO entren a la cabina: cal EPI complet + ERA posat, finestres i entrades d'aire tancades, llums encesos, activar ruixadors d'autoprotecció al pas del front (1–2 min) i ajupir-se sota el nivell dels vidres."
+    "explanation": "Segons el Punt 5.5 de MAN.INVE.000: Situació 2 = vehicle posicionat a 45°–60°, dotació dins la cabina amb ruixadors i avís «CODI VERMELL»; Situació 3 = fase crítica, sortir del vehicle (línies de protecció a l'ombra del vehicle o a terra amb EPI/aïllants) i transmetre exactament «CODI VERMELL, dotacions atrapades en fase crítica»."
   },
   {
     "id": "ex-b3-t25-18",
@@ -1672,7 +1672,7 @@ export const QUESTIONS_EXTRA_BLOC3 = [
     "question": "En quin ordre i amb quines condicions d'accés s'organitza el corredor d'entrada i sortida cap a la Zona Calenta (Vermella) en un incident NRBQ?",
     "options": [
       "Múltiples accessos lliures per tots els costats a sotavent per accelerar el rescat.",
-      "Accés directe des del CCA sense passar per la Zona Temperada.",
+      "Accés directe des del CCA sense passar per la Zona Tèbia.",
       "Un corredor d'entrada a sotavent i un de sortida a sobrevent sense registre CACE.",
       "Un únic corredor d'entrada/sortida controlat amb CACE situat a sobrevent, amb l'ABD muntada a la vora interior de la Zona Calenta abans que entri el primer binomi."
     ],
@@ -1741,13 +1741,13 @@ export const QUESTIONS_EXTRA_BLOC3 = [
     "difficulty": "Mitjà",
     "question": "Quina unitat especialitzada de Bombers de la Generalitat s'encarrega de l'assessorament químic, detecció Raman/FTIR i taponaments complexos, i quan va entrar en servei operatiu?",
     "options": [
-      "El GRIT (Grup de Riscos Tecnològics), creat el 2020 i operatiu des de l'1 de maig de 2021.",
+      "El GRIT (Grup de Recolzament en Intervencions Tecnològiques), creat el 2020 (desplegament previst l'1/01/2021, avançat al febrer de 2020 per la Covid-19).",
       "El GRAF, operatiu des de l'1 de març de 1999.",
       "El GREC, operatiu des de l'1 de gener de 2021.",
-      "El GROS, creat arran del terratrèmol de Mèxic de 1985."
+      "El GROS, format per un bomber i un infermer per a suport sanitari operatiu."
     ],
     "correctIndex": 0,
-    "explanation": "El GRIT (Grup de Riscos Tecnològics) es va crear el 2020 i va entrar en servei operatiu l'1 de maig de 2021."
+    "explanation": "El GRIT (Grup de Recolzament en Intervencions Tecnològiques) es va crear el 2020; el seu desplegament estava previst per a l'1/01/2021, però es va avançar al febrer de 2020 per la pandèmia de la Covid-19."
   },
   {
     "id": "ex-b3-t28-1",
@@ -1756,26 +1756,26 @@ export const QUESTIONS_EXTRA_BLOC3 = [
     "question": "Segons l'apartat 1.3 de MAN.SANI.000 V.3, quines són les 4 baules de la Cadena de Supervivència de l'European Resuscitation Council (ERC)?",
     "options": [
       "1) Triatge START → 2) Torniquet → 3) Trasllat urgent → 4) Rehabilitació.",
-      "1) Reconeixement precoç i alerta al 112 → 2) RCP precoç per testimonis → 3) Desfibril·lació precoç (DEA) → 4) Suport Vital Avançat (SVA) i cures post-ressuscitació.",
+      "1) Prevenció de l'aturada cardíaca, reconeixement precoç i demanda d'ajuda (112) → 2) RCP i desfibril·lació precoces → 3) Suport vital avançat i cures postressuscitació → 4) Supervivència i recuperació.",
       "1) Protegir → 2) Alertar → 3) Socórrer → 4) Transferir al SEM.",
       "1) X Hemorràgia → 2) A Via aèria → 3) B Respiració → 4) C Circulació."
     ],
     "correctIndex": 1,
-    "explanation": "La Versió 3 de MAN.SANI.000 estructura la Cadena de Supervivència ERC en 4 baules: 1) Reconeixement precoç i alerta 112, 2) RCP precoç, 3) Desfibril·lació precoç (DEA) i 4) SVA i cures post-ressuscitació."
+    "explanation": "La Versió 3 de MAN.SANI.000 estructura la Cadena de Supervivència ERC en 4 baules: 1) Prevenció de l'aturada cardíaca, reconeixement precoç i demanda d'ajuda (112), 2) RCP i desfibril·lació precoces, 3) Suport vital avançat i cures postressuscitació, i 4) Supervivència i recuperació."
   },
   {
     "id": "ex-b3-t28-2",
     "topic": 28,
     "difficulty": "Mitjà",
-    "question": "Quin grup sanitari especialitzat de Bombers de la Generalitat va néixer arran del terratrèmol de l'Índia i quina llei catalana atribueix als bombers l'assistència sanitària inicial de socors fins a la transferència al SEM?",
+    "question": "Com està compost el GROS (Grup Operatiu de Suport sanitari) de Bombers de la Generalitat i quina llei catalana atribueix als bombers l'assistència sanitària inicial fins a la transferència al SEM?",
     "options": [
-      "El GRIT; Llei 3/2010.",
-      "El GREC; Llei 4/1997.",
-      "El GROS (Grup Operatiu de Suport sanitari); Llei 5/1994.",
-      "El GRAF; Reial Decret 513/2017."
+      "Dos bombers rescatadors; Llei 3/2010.",
+      "Un metge i un tècnic del SEM; Llei 4/1997.",
+      "Unitat específica mixta formada per un bomber i un infermer; Llei 5/1994.",
+      "Un cap de guàrdia i un tècnic especialista NBQR; Reial Decret 513/2017."
     ],
     "correctIndex": 2,
-    "explanation": "El Capítol 1 de MAN.SANI.000 V.3 recull que la Llei 5/1994 atribueix el salvament i assistència sanitària inicial als bombers, i que el Cos disposa del GEM i del GROS (nascut arran del terratrèmol de l'Índia)."
+    "explanation": "El Capítol 1 de MAN.SANI.000 V.3 recull que la Llei 5/1994 atribueix el salvament i assistència sanitària inicial als bombers, i que el GROS és una unitat específica mixta formada per un bomber i un infermer."
   },
   {
     "id": "ex-b3-t28-3",
@@ -1977,15 +1977,15 @@ export const QUESTIONS_EXTRA_BLOC3 = [
     "id": "ex-b3-t28-17",
     "topic": 28,
     "difficulty": "Mitjà",
-    "question": "Una víctima d'un incendi domèstic presenta cremades a tot el braç dret complet, tota la part anterior del tronc (pit i abdomen) i la cara/cap complets. Quin percentatge de superfície corporal cremada (% SCQ) té segons la Regla dels 9 de Wallace?",
+    "question": "Dins de la valoració secundària de MAN.SANI.000 V.3 (§3.2), què significa la sigla «S» de la regla mnemotècnica SPUMA?",
     "options": [
-      "27%.",
-      "36%.",
-      "45%.",
-      "54%."
+      "Símptomes.",
+      "Succés (què ha passat? com es troba? mecanisme de lesió o inici del malestar).",
+      "Signes vitals.",
+      "Saturació d'oxigen."
     ],
     "correctIndex": 1,
-    "explanation": "Cap i coll (9%) + un braç complet (9%) + tronc anterior complet (18%) = 36% de SCQ."
+    "explanation": "Segons MAN.SANI.000 V.3 §3.2 (p. 18), SPUMA correspon a: Succés, Patologies prèvies, Última ingesta, Medicació habitual i Al·lèrgies."
   },
   {
     "id": "ex-b3-t28-18",
@@ -2245,13 +2245,13 @@ export const QUESTIONS_EXTRA_BLOC3 = [
     "difficulty": "Mitjà",
     "question": "En quin lloc de la zonificació d'un IMV realitza el SEM el 2n triatge mèdic avançat (mètode META) i quin nom rep la instal·lació sanitària desplegada?",
     "options": [
-      "A l'Àrea Sanitària / Centre Mèdic Avançat (CMA) ubicat a la Zona Freda (2n Cercle de Seguretat).",
+      "A l'Àrea Sanitària ubicada a la Zona Freda (2n Cercle de Seguretat), gestionada pel SEM amb suport logístic de Bombers.",
       "Dins de la Zona Calenta (1r Cercle), a peu d'impacte.",
-      "A la Zona Tèbia, al costat de la 1a noria de rescat.",
+      "A la Zona Tèbia, al costat del lloc d'impacte.",
       "Dins dels vehicles de bombers abans de treure les víctimes."
     ],
     "correctIndex": 0,
-    "explanation": "El 1r triatge (START) es fa a la zona d'impacte (1r Cercle = Zona Calenta + Tèbia). El 2n triatge mèdic avançat (META) el fa el SEM a l'Àrea Sanitària / CMA en Zona Freda (2n Cercle)."
+    "explanation": "El 1r triatge (START) es fa a la zona d'impacte (1r Cercle = Zona Calenta + Tèbia). El 2n triatge mèdic avançat el fa el SEM a l'Àrea Sanitària en Zona Freda (2n Cercle), amb un únic accés controlat (MAN.SANI.001 §3.4–3.7)."
   },
   {
     "id": "ex-b3-t29-12",
@@ -2273,8 +2273,8 @@ export const QUESTIONS_EXTRA_BLOC3 = [
     "difficulty": "Difícil",
     "question": "En un IMV per atemptat terrorista a una estació de tren, quin cos assumeix el Comandament Operatiu global, on s'integren tots els cossos i qui filia les persones il·leses que no han requerit atenció del SEM?",
     "options": [
-      "Comandament: Bombers | Integració: PMA | Filiació d'il·lesos: SEM.",
-      "Comandament: SEM | Integració: CMA | Filiació d'il·lesos: Bombers.",
+      "Comandament: Bombers | Integració: Àrea Sanitària | Filiació d'il·lesos: SEM.",
+      "Comandament: SEM | Integració: Àrea Sanitària | Filiació d'il·lesos: Bombers.",
       "Comandament: Mossos d'Esquadra (per il·lícit penal/atemptat) | Integració: Centre de Comandament Avançat (CCA) | Filiació d'il·lesos: Grup d'Ordre (Mossos / Policia).",
       "Comandament: Protecció Civil | Integració: OSOCC | Filiació d'il·lesos: Creu Roja."
     ],
@@ -2287,7 +2287,7 @@ export const QUESTIONS_EXTRA_BLOC3 = [
     "difficulty": "Mitjà",
     "question": "Quina actuació s'ha de seguir amb les víctimes mortals (targeta NEGRA) trobades a la zona d'impacte durant un IMV, segons la taula de filiació (pàg. 20) del manual MAN.SANI.001?",
     "options": [
-      "Traslladar-les immediatament dins del CMA del SEM per fer-ne la filiació mèdica.",
+      "Traslladar-les immediatament dins de l'Àrea Sanitària del SEM per fer-ne la filiació mèdica.",
       "Realitzar 30 minuts de RCP avançada abans d'assignar la targeta negra.",
       "Agrupar-les juntament amb els ferits Verds a la Zona Freda per facilitar el recompte.",
       "No moure-les del lloc tret que hi hagi perill imminent; el recompte, custòdia i identificació correspon al Grup d'Ordre (Mossos / Policia Judicial i Forenses)."
@@ -2332,7 +2332,7 @@ export const QUESTIONS_EXTRA_BLOC3 = [
       "Verd = Prioritat 1 | Groc = Prioritat 2 | Vermell = Prioritat 3 | Negre = Prioritat 4.",
       "Negre = Prioritat 1 | Vermell = Prioritat 2 | Groc = Prioritat 3 | Verd = Prioritat 4.",
       "Vermell = Prioritat 1 | Groc = Prioritat 2 | Verd = Prioritat 3 | Negre = Prioritat 4.",
-      "Vermell = Prioritat 0 | Groc = Prioritat 1 | Verd = Prioritat 2 | Negre = Prioritat 3."
+      "Vermell = Prioritat 4 | Groc = Prioritat 3 | Verd = Prioritat 2 | Negre = Prioritat 1."
     ],
     "correctIndex": 2,
     "explanation": "La taula oficial de MAN.SANI.001 ordena: VERMELL (Prioritat 1 - immediata), GROC (Prioritat 2 - demorable), VERD (Prioritat 3 - lleu/deambulant) i NEGRE (Prioritat 4 - exitus/expectant)."
@@ -2374,7 +2374,7 @@ export const QUESTIONS_EXTRA_BLOC3 = [
       "El triatge és estàtic i irreversible; manté el color Groc fins a l'hospital.",
       "El triatge és un procés dinàmic i continu; en deixar d'obeir ordres simples passa de GROC a VERMELL (Prioritat 1).",
       "En perdre la consciència passa directament a NEGRE sense comprovar la respiració.",
-      "Es deixa sense targeta fins que acabi la 1a noria de rescat."
+      "Es deixa sense targeta fins que acabi l'evacuació."
     ],
     "correctIndex": 1,
     "explanation": "El triatge és un procés dinàmic i continu (2.1). Si l'estat clínic empitjora i deixa d'obeir ordres simples (Pas 4 START), s'actualitza de GROC a VERMELL."
@@ -2610,12 +2610,12 @@ export const QUESTIONS_EXTRA_BLOC3 = [
     "question": "Un equip de rescat troba amb geòfons 2 víctimes vives i 1 víctima morta sota un forjat col·lapsat. Com es marca aquest punt segons el sistema INSARAG de víctimes i què es fa quan s'han rescatat les 2 vives però encara queda la morta?",
     "options": [
       "Es pinta 'L - 1' i 'D - 2' en un cercle de 20 cm.",
-      "Es pinta un rombe amb 'C' des del primer moment que s'han rescatat les vives.",
-      "Es pinta 'V' (50 cm) + fletxa, 'L - 2' i 'D - 1'; en rescatar les vives es ratlla la fila 'L - 2', i només quan s'extreu també la morta ('D - 1') es dibuixa un rombe amb 'C' (Clear).",
+      "Es ratllen alhora 'L - 2' i 'D - 1' abans d'extreure la víctima morta.",
+      "Es pinta 'V' (50 cm) + fletxa, 'L - 2' i 'D - 1'; en rescatar les vives es ratlla la línia 'L - 2', i quan també s'extreu la morta es ratlla 'D - 1' (totes ratllades = revisada / «Clear»).",
       "S'esborra tota la pintura de la paret sense ratllar res."
     ],
     "correctIndex": 2,
-    "explanation": "Sistema INSARAG de víctimes: V (50 cm) + fletxa → L-2 (vives) i D-1 (mortes). En rescatar les vives es ratlla L-2, i quan totes les víctimes (vives i mortes) s'han extret es dibuixa el rombe amb 'C' (Clear)."
+    "explanation": "Sistema INSARAG de víctimes: V (50 cm) + fletxa → L-2 (vives) i D-1 (mortes). En rescatar les vives es ratlla la línia L-2, i quan també s'extreu la morta es ratlla D-1; quan totes les línies L/D estan ratllades es considera revisada («Clear»)."
   },
   {
     "id": "ex-b3-t30-13",
@@ -2635,15 +2635,15 @@ export const QUESTIONS_EXTRA_BLOC3 = [
     "id": "ex-b3-t30-14",
     "topic": 30,
     "difficulty": "Mitjà",
-    "question": "Un edifici de 15 metres d'alçada ha patit un col·lapse parcial en un carrer amb pendent pronunciat. A quina distància mínima de la façana i en quina posició del pendent s'han d'emplaçar els vehicles de bombers?",
+    "question": "Un edifici ha patit un col·lapse parcial en un carrer amb pendent pronunciat. Quina distància mínima de separació i quina posició respecte del pendent s'han de respectar per emplaçar els vehicles de bombers?",
     "options": [
-      "A mínim 30 metres (2 × h, o dues edificacions no afectades) i sempre a la part ALTA del pendent.",
-      "A mínim 15 metres (1 × h) i a la part baixa del pendent.",
+      "A una distància mínima de dues edificacions no afectades i sempre a la part ALTA del pendent.",
+      "A una distància d'una sola edificació no afectada i a la part baixa del pendent.",
       "A mínim 25 metres fixos sense tenir en compte el pendent.",
       "A mínim 10 metres de la façana per desplegar ràpidament els puntals."
     ],
     "correctIndex": 0,
-    "explanation": "Segons l'apartat 6.1, els vehicles s'emplacen sempre a la part ALTA del pendent i a ≥ 2 × h (2 × 15 = 30 m) o dues edificacions no afectades."
+    "explanation": "Segons l'apartat 6.1, els vehicles s'emplacen sempre a la part ALTA del pendent i amb una separació mínima de dues edificacions no afectades."
   },
   {
     "id": "ex-b3-t30-15",

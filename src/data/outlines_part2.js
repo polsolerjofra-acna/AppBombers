@@ -54,7 +54,7 @@ export const OUTLINES_PART2 = {
               children: [
                 '1. Escomesa (companyia) → 2. CGP (Caixa General de Protecció: fusibles generals, frontera propietat) → 3. LGA',
                 '4. IGM (Interruptor General de Maniobra: obligatori si > 2 usuaris, talla tot l’edifici)',
-                '5. Centralització de Comptadors (o CPM si 1–2 usuaris) → 6. DI (Derivació Individual) → 7. Quadre General Interior'
+                '5. Centralització de Comptadors (o CPM si un únic usuari, MAN.GRAL.007 §2.2.6) → 6. DI (Derivació Individual) → 7. Quadre General Interior'
               ]
             }
           ]
@@ -137,7 +137,7 @@ export const OUTLINES_PART2 = {
             {
               label: 'Sifó Hidràulic',
               children: [
-                'Reté un tap d’aigua permanent de 5 cm sota cada aparell per bloquejar olors i gasos de claveguera'
+                'Tub en forma d’«U» invertida que permet desguassar un líquid per gravetat (cal que estigui ple per funcionar)'
               ]
             }
           ]
@@ -366,7 +366,7 @@ export const OUTLINES_PART2 = {
               children: [
                 'Autoencebants; cabal proporcional a les rpm i gairebé independent de la pressió; no obstruir sortida sense vàlvula de seguretat',
                 'Rotatives: engranatges, lòbuls, paletes lliscants/anell líquid i peristàltica (dosificadors d’escumogen, oli i encebament)',
-                'Alternatives: membrana/diafragma, pistó/èmbol i pistons axials (bomba d’encebament per buit dels BRP Scania)'
+                'Alternatives: membrana/diafragma, pistó/èmbol (depressor de pistons de les bombes Godiva) i pistons axials (transmissió hidrostàtica de la bomba d’extinció dels BRP Scania)'
               ]
             }
           ]
@@ -377,7 +377,7 @@ export const OUTLINES_PART2 = {
             {
               label: 'Estructura i Taula Oficial (Regla 0,5 – 1,5 – 4 L/m)',
               children: [
-                '4 capes en impulsió: recobriment intern EPDM llis → adherència → teixit polièster/poliamida → recobriment extern protector',
+                '4 capes en impulsió: 1a i 3a capes (vermelles) impermeables/flexibles → 2a capa fibres sintètiques d’alta resistència → 4a capa (exterior, groga) protecció talls/abrasió amb estries longitudinals',
                 'Ø 25 mm (semirígida 20/40 m): 40 bar · ≈ 0,5 L/m (10 L / 20 m) · raccord Barcelona',
                 'Ø 45 mm (flexible atac, 20 m): 20 bar · ≈ 1,5 L/m (30 L / 20 m) · raccord Barcelona',
                 'Ø 70 mm (flexible alimentació, 20 m): 18 bar · ≈ 4,0 L/m (77–80 L / 20 m) · raccord Barcelona',
@@ -398,8 +398,8 @@ export const OUTLINES_PART2 = {
             {
               label: 'Llances Combinades i Monitors',
               children: [
-                'Llança combinada a 6 bar: doll ple d’abast, con d’atac (30°–45° per refredar gasos) i pantalla de protecció (120°)',
-                'Monitor obligatori quan Q > 500 L/min (fins 2.000–4.000 L/min) · Angle d’abast màxim real = 30° a 35° (45° teòric al buit)'
+                'Llança combinada (§6.3.1): con d’atac fins a ~50° · cortina/pantalla a partir de 50° fins a 120°–130°',
+                'Monitor (§6.3.4): limitació d’angle mínim d’elevació de 30° a 35° per estabilitat (la component vertical de reacció evita que llisqui enrere!)'
               ]
             }
           ]
@@ -824,8 +824,8 @@ export const OUTLINES_PART2 = {
               children: [
                 'Captura física (perxa, xarxa, mantes) vs. química (només personal veterinari qualificat)',
                 'Gossos: aproximació lateral sense mirar als ulls, perxa/morrió cinta (GPP en binomi) · Gats: manta (foscor calma) i REGLA 24 HORES abans d’activar rescat en alçada sense perill imminent',
-                'Porcs/senglars: lligam al MORRO (maxil·lar superior) · Ovelles/cabres: coll/barbeta i gropa (MAI llana ni banyes)',
-                'Cavalls/vaques: tapar ulls, cintes amples sota tòrax i abdomen (PROHIBIT hissar per coll, potes o cua; evitar part posterior)'
+                'Porcs i ovelles: el perill principal és l’estampida; manipulació directa només en joves o tècniques de granja; preferir tanques, passadissos de conducció o elements dissuasius (sorolls/planxes)',
+                'Cavalls/vaques: aproximar-se pel lateral fora de l’angle cec (bovins: coces també laterals); tapar ulls o travons; hissar amb eslingues adaptades (MAI arrossegar per les extremitats posteriors)'
               ]
             }
           ]
@@ -837,8 +837,8 @@ export const OUTLINES_PART2 = {
               label: 'Manipulació Específica i Contenció',
               children: [
                 'Fauna salvatge: minimitzar sorolls/llums i cobrir el cap per evitar miopatia de captura (coordinar amb Agents Rurals)',
-                'Aus: manta lleugera, subjectar ales plegades, bec i urpes · Serps: AUTÒCTONA → sac de roba lligat vs. EXÒTICA/VERINOSA → recipient rígid tancat!',
-                'Abelles (Apis mellifera, protegides) i vespes: EPI complet apicultor, actuar al capvespre o DE NIT; recollir l’eixam en caixa amb la reina (no insecticida, a diferència de Vespa velutina en risc)'
+                'Aus: manta lleugera, subjectar ales plegades, bec i urpes · Serps: a Catalunya hi ha escurçons verinosos autòctons (pirinenc i ibèric); ganxos/pinces o oferir recinte fosc (sauris: darrere extremitats anteriors controlant cua; quelonis: costats closca)',
+                'Himenòpters (abelles, vespes, Vespa velutina): criteris d’intervenció vs. derivació apícola; en risc elevat afegir ús de l’ERA (MAN.ATXX.000 §2.6.1)'
               ]
             }
           ]
@@ -914,7 +914,7 @@ export const OUTLINES_PART2 = {
               children: [
                 'Regla jeràrquica (+1 / -1): comunicació només amb 1 nivell superior (+1) o 1 nivell inferior (-1)',
                 'Prioritat: 1r Emergència / seguretat vital (SOS / Codi Vermell) → 2n Operatius urgents → 3r Rutinaris',
-                'Ordre estricte de crida: sempre "RECEPTOR de EMISSOR" · Màxim 30 segons en "Espereu" abans de tornar a interpel·lar'
+                'Ordre estricte de crida: sempre "RECEPTOR de EMISSOR" · Regla dels 30 segons (§3.5.3): si l’emissor no rep resposta immediata, esperar 30 s abans de repetir'
               ]
             },
             {
@@ -969,15 +969,14 @@ export const OUTLINES_PART2 = {
           ]
         },
         {
-          title: 'Taula Completa dels Codis ZULU (Z-0 a Z-11)',
+          title: 'Codis Operatius i Sensibles (Annex 2 Oficial)',
           items: [
             {
-              label: 'Seqüència Operativa i Estats Oficials',
+              label: 'Codis ZULU de MAN.COMU.000 (Annex 2)',
               children: [
-                'Z-0 Rebut / Assabentat · Z-1 Disponible al parc · Z-2 Sortida cap al servei · Z-3 Urgència ràdio (demana parlar amb Sala)',
-                'Z-4 Arribada al lloc ("En lloc") · Z-5 Retorn al parc DISPONIBLE · Z-6 Retorn al parc NO DISPONIBLE (aigua/ERA/avaria/contaminació)',
-                'Z-7 Arribada al parc · Z-8 Fora de servei · Z-9 Comissió de servei (no urgent) · Z-10 / Z-11 Estats auxiliars SIG',
-                'Seqüència cronològica estàndard: Z-0 → Z-2 → Z-4 → Z-5/Z-6 → Z-7'
+                'ZULU PAPA (pèrdua de comunicació / no es localitza) · ZULU MIKE (mobilització d’efectius / seguretat) · ZULU DELTA · ZULU ALFA',
+                'ZULU 5 (persona ferida greu) · ZULU 55 (bomber ferit greu) · ZULU 6 (persona èxitus)',
+                'Missatges d’estat (mode xarxa TMO, §5.3.5): tecla «0» premuda 2 segons per enviar última posició GPS / «POSICIO» (coordenades en pantalla via GPS Info §5.3.9)'
               ]
             }
           ]
@@ -1016,10 +1015,10 @@ export const OUTLINES_PART2 = {
             {
               label: 'Capacitats, Xassís i Bomba Combinada',
               children: [
-                'BUL (Bomba Urbana Lleugera): 1.000–2.000 L · 4×2 compacte per a nuclis històrics i carrers estrets (cabina doble 5–6 places)',
-                'BUP (Bomba Urbana Pesant): > 3.000 L (3.000–4.000 L + escumogen) · 4×2 urbà/carretera · excarceració, ERA i bomba combinada (BP 10–15 bar / AP 35–40 bar)',
-                'BRP (Bomba Rural Pesant): ~3.000–3.500 L · 4×4 amb reductora i bloqueig diferencials · ruixadors d’autoprotecció amb dipòsit propi (~300–500 L)',
-                'BNP (Bomba Nodrissa Pesant): ≥ 8.000 L (8.000–12.000 L) · 2–3 eixos · abastament massiu d’aigua (cabina simple 2–3 places)'
+                'BUL (Bomba Urbana Lleugera, §3.2): 1.000–1.650 L (taula: 1.000 L) · 3–6 bombers · 4×2 (alguns 4×4)',
+                'BUP (Bomba Urbana Pesant, §3.3): 3.000–4.000 L · 3–6 bombers · 4×2 (alguns 4×4)',
+                'BRP (Bomba Rural Pesant, §3.4): 3.000–4.000 L (taula: 3.000 L) · 3–6 bombers · mànegues 25 mm, ruixadors d’autoprotecció i barres antibolcada',
+                'BNP (Bomba Nodrissa Pesant, §3.5): 7.000–10.000 L (taula: 10.000 L) · bomba fins a 5.000 L/min a 10 bar · 500–1.000 L escumogen · 4×2 o 6×4'
               ]
             }
           ]
@@ -1028,10 +1027,10 @@ export const OUTLINES_PART2 = {
           title: 'Vehicles Especials: Alçada, Grues i Furgons',
           items: [
             {
-              label: 'Alçada (AEA/ABA) i Grues de Rescat',
+              label: 'Alçada (AEA) i Modes de Grua (§4.2.1)',
               children: [
-                'AEA (Autoescala Automàtica) / ABA (Autobraç Articulat): abast 20 a 42 m (habitual = 30 m ≈ Planta 8), 4 estabilitzadors hidràulics, comandament torreta/cistella',
-                'Grua Pesada (camions, autobusos, vagons) vs. Grua Lleugera (rescat d’animals pesants en pous i càrregues mitjanes)'
+                'AEA (Autoescala Automàtica): alçada útil de 20 a 42 m (sense braç articulat o amb braç articulat)',
+                'Grua pesada (1r tram d’escala amb la resta recollits, només emergència) i Grua lleugera (tot el braç): són DOS modes de l’AEA (§4.2.1)!'
               ]
             },
             {
@@ -1125,12 +1124,12 @@ export const OUTLINES_PART2 = {
           title: 'Dates d’Obligatorietat de Seguretat a la UE',
           items: [
             {
-              label: 'Activa, Passiva i Terciària (2004–2018)',
+              label: 'Activa i Passiva (2004–2018)',
               children: [
                 '2004 — ABS (Seguretat Activa): evita el bloqueig de rodes en frenada màxima per conservar la direcció',
                 '2006 — Airbags (Seguretat Passiva): actuen conjuntament amb cinturó i pretensors pirotècnics',
                 '2014 — ESP (Seguretat Activa): frena selectivament cada roda per corregir subviratge i sobreviratge',
-                '2018 — eCall 112 (Seguretat Terciària): trucada automàtica d’emergència amb enviament de coordenades GPS'
+                '2018 — eCall 112 (Seguretat Passiva, MAN.EQIP.002 §6.1): trucada automàtica d’emergència amb enviament de coordenades GPS'
               ]
             }
           ]
@@ -1268,8 +1267,8 @@ export const OUTLINES_PART2 = {
             {
               label: 'Botes, Guants, Sotacasc i Alta Visibilitat',
               children: [
-                'Botes (UNE-EN 15090): F1 (exterior/forestal) · F2 (estructural/rescat; F2A antiestàtica, F2I elèctrica) · F3 (risc químic)',
-                'Guants foc: UNE-EN 659 (mecànics EN 388) · Sotacasc: UNE-EN 13911 · Alta visibilitat: UNE-EN ISO 20471'
+                'Botes de cuir estructurals (§2.3.4): pictogrames «F» (foc), «P» (plantilla anti-perforació) i «A» (antiestàtica)',
+                'Categories (§2.3.2–2.3.3): vestit i guant pesant = Cat. III · vestit lleuger (forestal) i guant forestal = Cat. II!'
               ]
             }
           ]
@@ -1340,7 +1339,7 @@ export const OUTLINES_PART2 = {
               label: 'Escala de Pressions i Llindars d’Avís',
               children: [
                 'Alta pressió: 300 bar · Mitjana pressió (1a etapa): 6–8 bar constants (vàlvula seguretat ~11–12 bar) · Baixa pressió: +1,5 a +3,9 mbar',
-                'Balisa electrònica: > 170 bar Verd → 170 bar Groc 1 → 110 bar Groc 2 intermitent → 60 bar Vermell + alarma retirada',
+                'Avisos acústics oficials (MAN.SEGU.000 §3.2): 170 bar («Bip-bip» = meitat temps treball) → 110 bar («Bip-bip» + «Bip-bip» = iniciar sortida zona calenta) → 60 bar (so continu fins a 0 bar = reserva ~25% en ampolles de 300 bar)',
                 'Xiulet acústic EN 137: s’activa a 55 ± 5 bar amb potència ≥ 90 dB (consum ~5 L/min si és pneumàtic)'
               ]
             }
@@ -1394,7 +1393,7 @@ export const OUTLINES_PART2 = {
       shortLabel: 'Gestió d\'Emergències i Protecció Civil',
       title: 'Gestió d’Emergències, Sistema de Protecció Civil i Operativa',
       overview:
-        'Cicle de l’emergència, resiliència i equació del risc, marc normatiu (Lleis 5/1994, 4/1997, 17/2015 i UCPM), plans PROCICAT/Especials/DUPROCIM/PAU, CCA, 5 grups d’actuació i centres (MAN.GRAL.001).',
+        'Cicle de l’emergència, resiliència i equació del risc, marc normatiu (Lleis 5/1994, 4/1997, 17/2015 i UCPM), plans PROCICAT/Especials/DUPROCIM/PLEGEM, CCA, grups actuants (§5.5) i centres (MAN.GRAL.001).',
       branches: [
         {
           title: 'Cicle de l’Emergència, Resiliència i Risc',
@@ -1415,10 +1414,10 @@ export const OUTLINES_PART2 = {
             {
               label: 'Fites Històriques i Lleis Clau',
               children: [
-                '1986 (Els Alfacs) → Llei 5/1994 de Bombers → 1995 creació DGEiSC → Llei 4/1997 de Protecció Civil de Catalunya',
+                '1986 (creació del Cos de Bombers de la Generalitat) → Llei 5/1994 de Bombers → 1995 (aprovació progressiva de plans, inclòs PROCICAT) → Llei 4/1997 de Protecció Civil de Catalunya',
                 'Nivell Local: Alcalde · servei propi de PC i PAM/DUPROCIM obligatori en municipis > 20.000 habitants (o risc especial)',
-                'Autonòmic: Conseller d’Interior + Comissió de PC · Estatal: Llei 17/2015 SNPC (Nivell 3 Interès Nacional → Ministre Interior, UME, CENEM)',
-                'Mecanisme Europeu UCPM (3 passos): 1. Estat afectat sol·licita ajuda a l’ERCC → 2. ERCC activa pool ECPP → 3. Estat afectat accepta i dirigeix'
+                'Autonòmic: Conseller d’Interior + Comissió de PC · Estatal: Llei 17/2015 SNPC i PLEGEM (emergència d’interès nacional art. 28 → Ministre Interior, UME)',
+                'Mecanisme Europeu UCPM (4 eixos: Activació, ERCC Brussel·les 24 h, Mòduls ECPP, Formació/Copernicus) · Certificació ECPP en 3 passos: visita consultiva → exercici de taula (table-top) → exercici real de camp'
               ]
             }
           ]
@@ -1430,22 +1429,22 @@ export const OUTLINES_PART2 = {
               label: 'Territorials, Especials, DUPROCIM i PAU',
               children: [
                 'Territorials: PROCICAT, PBEM/PAM i DUPROCIM (unifica PBEM + tots els PAM especials municipals)',
-                'Especials: INFOCAT, INUNCAT, PLASEQCAT/PLASEQTA, TRANSCAT, NEUCAT, SISMICAT, RADCAT, AEROCAT, CAMCAT, ALLAUCAT, VENCAT, VOLCAT',
-                'Autoprotecció (PAU, Decret 30/2015, registre Hermes): responsabilitat del titular, revisió màxima cada 4 ANYS',
-                'Cicle de vida (5 fases): Elaboració → Aprovació → Homologació (Comissió PC) → Implantació → Manteniment (≤ 4 anys) · Activació: Prealerta → Alerta → Emergència 1 → 2 (+ PLEGEM)'
+                'Especials: INFOCAT, INUNCAT, PLASEQCAT/PLASEQTA, TRANSCAT, NEUCAT, SISMICAT, RADCAT, AEROCAT, CAMCAT, ALLAUCAT, VENTCAT i Pla de Pandèmies',
+                'PLEGEM: Pla Estatal General d’Emergències de Protecció Civil (estatal, integra plans estatals i autonòmics per a emergències multirisc)',
+                'Cicle de vida (5 fases, MAN.GRAL.001 §4.3): Redacció → Aprovació → Implantació → Manteniment (revisió mínim cada 4 anys) → Simulacres i avaluació'
               ]
             }
           ]
         },
         {
-          title: 'Estructura Operativa: CCA i els 5 Grups Actuants',
+          title: 'Estructura Operativa: CCA i els Grups Actuants (§5.5)',
           items: [
             {
-              label: 'Direcció, CCA i Coordinació al Terreny',
+              label: 'Direcció, Comitè d’Emergències, CCA i PAG',
               children: [
-                'Direcció del Pla (Conseller/Alcalde) + Comitè Assessor + Gabinet d’Informació · PAG / Punt de Trànsit fora del radi d’afectació',
+                'Direcció del Pla + Comitè d’Emergències (Consell assessor, Gabinet d’informació i CECAT/CECOPAL) · PAG = Pla d’Actuació de Grup (§5.6)',
                 'CCA (Centre de Comandament Avançat): dirigit pel Cap de Bombers, EXCEPTE en acte intencionat/criminal (dirigeix Mossos!)',
-                'Els 5 Grups d’Actuació: 1. Intervenció (Bombers/ADF) · 2. Ordre (Mossos/PL) · 3. Sanitari (SEM) · 4. Logístic (PC/Ajuntaments/Creu Roja) · 5. Assistència Social/Psicològica i Rehabilitació'
+                'Grups d’actuació (§5.5): 1. Intervenció (Bombers) · 2. Sanitari (SEM — inclou atenció psicològica!) · 3. Ordre (Mossos) · 4. Logístic (DGPC — atenció a població i recuperació de serveis bàsics!) · 5. Grup d’experts i Grup judicial'
               ]
             }
           ]

@@ -207,11 +207,11 @@ export const tema7GuardiaOrganigrama = {
           type: 'table',
           title: '4.3. Matriu Comparativa dels 4 Comandaments Operatius (Decret 276/2016)',
           subtitle: 'Què fa cadascú en guàrdia: funcions comunes vs exclusives',
-          headers: ['Funció / Requisit', 'Cap Operatiu (9)', 'Cap Territorial (11)', 'Sotscap Territorial (8)', 'Cap de Sortida (7)'],
+          headers: ['Funció / Requisit', 'Cap Operatiu (9)', 'Cap Territorial (11)', 'Sotscap Territorial (9)', 'Cap de Sortida (7)'],
           rows: [
             ['Rang / Torn rotatori', 'Inspector · Torn I', 'Inspector o Sotsinspector · Torn I-SI', 'Sotsinspector / Oficial / Sergent · SI-O-S', 'Sergent / Caporal / Bomber 1a · S-C-B1'],
             ['Modalitat de guàrdia', 'Localitzable (DLMI)', 'Presencial (DI) o Localitzable', 'NOMÉS Presencial (DI)', 'NOMÉS Presencial (DI) al parc'],
-            ['Habilitació Ordre Conseller', 'SÍ (obligatòria)', 'SÍ (obligatòria)', 'No (curs ISPC / aval)', 'No'],
+            ['Habilitació Ordre Conseller', 'SÍ (obligatòria)', 'SÍ (obligatòria)', 'SÍ (obligatòria)', 'No'],
             ['Reportar temps real, informes i investigar sinistres', 'Funcions comunes (SÍ)', 'Funcions comunes (SÍ)', 'Funcions comunes (SÍ)', 'Funcions comunes (SÍ)'],
             ['Seguiment sense el seu nivell', 'SÍ (fa seguiment)', 'SÍ (supervisa)', 'SÍ (fa seguiment)', '—'],
             ['PAGI i Brífings diaris SCB', 'SÍ (ambdós)', 'SÍ (ambdós)', '—', '—'],
@@ -231,7 +231,7 @@ export const tema7GuardiaOrganigrama = {
           headers: ['Supòsit real', 'Anàlisi pas a pas', 'Resolució jurídica'],
           rows: [
             ['Trucada d’incendi d’habitatge (Nivell 1): qui fixa el nivell i qui comanda al lloc?', '1. La Sala de Control Territorial (SCT) determina el nivell de comandament inicial (art. 22).\n2. En Nivell 1 actua el Cap de sortida (sergent, caporal o bomber de 1a al mateix nivell).', 'La SCT fixa el Nivell 1; el Cap de sortida assumeix el comandament al lloc SENSE necessitat d’habilitació prèvia (art. 7).'],
-            ['L’incendi escala a industrial multi-parc: intervenció del Sotscap i del Cap Territorial', '1. S’activa el Sotscap territorial (sotsinspector/oficial/sergent amb habilitació): NOMÉS fa guàrdia en disponibilitat immediata.\n2. Si escala a Nivell 4, s’activa el Cap territorial (inspector/sotsinspector amb habilitació).', 'El Sotscap territorial surt des del parc/centre (disponibilitat immediata); el Cap territorial assumeix la direcció amb PAGI assignat i realitzant brífings (només ell i el Cap operatiu en tenen).']
+            ['L’incendi escala a industrial multi-parc: intervenció del Sotscap i del Cap Territorial', '1. S’activa el Sotscap territorial (sotsinspector/oficial/sergent amb habilitació): NOMÉS fa guàrdia en disponibilitat immediata.\n2. Si escala a Nivell 3, s’activa el Cap territorial (inspector/sotsinspector amb habilitació).', 'El Sotscap territorial surt des del parc/centre (disponibilitat immediata); el Cap territorial assumeix la direcció amb PAGI assignat i realitzant brífings (només ell i el Cap operatiu en tenen).']
           ]
         }
       ]

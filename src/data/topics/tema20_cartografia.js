@@ -9,13 +9,13 @@ export const tema20Cartografia = {
     title: "Radar d'Examen — Tema 14 (MAN.GRAL.002 v.1): Cartografia, UTM i Codi SOC",
     frequency: 'Molt Alta (3-4 preguntes fixes sobre zona 31T, ETRS89, camins COE, PAIF i Codi SOC)',
     summary:
-      "Aquest manual cobreix les coordenades UTM (Catalunya = zona 31T, X de 6 xifres i Y de 7 xifres, Datum ETRS89), l'orientació diürna i nocturna (hora solar -2h estiu / -1h hivern, rellotge, Estrella Polar i Lluna), els sistemes GNSS (mínim 4 satèl·lits) i la Cartografia Operativa d'Emergències (COE 1:25.000, equidistància 10 m, camins Primari/Secundari/Terciari, PAIF > 200 m³ i Codi SOC). Inclou 4 pàgines d'estudi i 2 pàgines finals de Resum.",
+      "Aquest manual cobreix les coordenades UTM (Catalunya = zona 31T, X de 6 xifres i Y de 7 xifres, Datum ETRS89), l'orientació diürna i nocturna (hora solar -2h estiu / -1h hivern, rellotge, Estrella Polar i Lluna), els sistemes GNSS (mínim 4 satèl·lits) i la Cartografia Operativa d'Emergències (COE 1:25.000, equidistància 10 m, camins Primari/Secundari/Terciari/No accessible/No classificades, PAIF > 200 m³ i Codi SOC). Inclou 6 pàgines d'estudi i 2 pàgines finals de Resum.",
     hotTopics: [
       'Cap. 2: UTM (60 fusos de 6° i 20 bandes C a X sense I ni O; des de la N = hemisferi Nord). Catalunya = 31T. Coordenada X = 6 xifres (Est-Oest, meridià central 500.000 m); Y = 7 xifres (Nord-Sud). Datum oficial = ETRS89 (antic ED50 desfasat ~200 m).',
-      'Cap. 2.3: Escales (1:25.000 ⇒ 1 cm = 250 m), corbes de nivell (corba mestra cada 5 corbes) i ombrejat (llum simulada des del Nord-Oest).',
+      'Cap. 2.3: Escales (1:25.000 ⇒ 1 cm = 250 m), corbes de nivell (corba mestra cada 5 corbes) i ombrejat (llum simulada generalment des del nord-oest, orientació arbitrària).',
       'Cap. 3: Hora solar (estiu -2 h, hivern -1 h), mètode del rellotge (agulla petita al Sol → bisectriu amb les 12 = Sud), Estrella Polar (4× Ossa Major / bisectriu Cassiopea) i Lluna (Creixent = panxa a l’Oest; Minvant = panxa a l’Est).',
       'Cap. 4: GNSS (3 segments: Espacial, Control, Usuari; trilateració amb mínim 4 satèl·lits per a 3D; GPS, Galileo, GLONASS, BeiDou) i drons (RTH/RTL i Geofence).',
-      'Cap. 5: COE (Escala 1:25.000, equidistància 10 m, ETRS89), Camins (Primari ≥6 m groc continu; Secundari 3–5 m amb sobreamples cada 100–150 m; Terciari ≥3 m 1 sentit), PAIF (>200 m³, lletra "T" helicòpter) i Codi SOC (quadrant 5×5 km + 25 seccions 1×1 km del 01 al 25).'
+      'Cap. 5: COE (Escala 1:25.000, equidistància 10 m, ETRS89), Camins (Primari ≥6 m groc continu; Secundari 3–5 m amb sobreamples cada 100–150 m; Terciari ≥3 m 1 sentit; No accessibles BRP; No classificades traç negre continu), PAIF (>200 m³, lletra "T" helicòpter), hidrants (aspa = fa temps no revisat) i Codi SOC (quadrant 5×5 km + 25 seccions 1×1 km del 01 al 25).'
     ],
     traps: [
       'Confondre el nombre de xifres a Catalunya: la coordenada X (Est-Oest) té sempre 6 xifres en metres (ex. 425.000 m), mentre que la Y (Nord-Sud, distància a l’Equador) té sempre 7 xifres (ex. 4.615.000 m)!',
@@ -51,7 +51,7 @@ export const tema20Cartografia = {
             ['Mapa Ràster vs. Vectorial', 'Ràster = matriu de píxels (ortofoto) | Vectorial = punts, línies i polígons', 'El vectorial no es pixela en fer zoom i permet càlculs en SIG'],
             ['Escala Numèrica (1 : E)', '1 : 25.000 ⇒ 1 cm al mapa = 25.000 cm = 250 m a la realitat', 'Com més GRAN és el denominador E, més PETITA és l’escala!'],
             ['Corbes de Nivell (Isohipses)', 'Equidistància = desnivell constant entre corbes (10 m a la COE)', 'Corba Mestra: cada 5 corbes (més gruixuda i amb la cota escrita)'],
-            ['Carena vs. Vall (Tàlveg) i Ombrejat', 'Carena (divisòria): la V apunta cap a cotes BAIXES | Vall: la V apunta cap a cotes ALTES', 'L’ombrejat del mapa simula sempre un focus de llum des del NORD-OEST (NO)']
+            ['Carena vs. Vall (Tàlveg) i Ombrejat', 'Carena (divisòria): la V apunta cap a cotes BAIXES | Vall: la V apunta cap a cotes ALTES', 'L’ombrejat simula un focus de llum generalment des del nord-oest (orientació arbitrària)']
           ]
         },
         {
@@ -74,9 +74,9 @@ export const tema20Cartografia = {
           type: 'text',
           heading: '3. Orientació Instrumental, Rumb vs. Azimut i Mitjans Naturals',
           paragraphs: [
-            "Per orientar-nos amb precisió sobre el mapa i el terreny cal distingir els tres Nords: Nord Geogràfic o vertader (eix de rotació terrestre), Nord Magnètic (on apunta la brúixola) i Nord de Quadrícula o UTM (línies verticals del mapa).",
-            "No confondre! Declinació Magnètica vs. Convergència de Meridians: La Declinació Magnètica és l'angle entre el Nord Geogràfic i el Nord Magnètic (a Catalunya és molt petita, < 2°). La Convergència de Meridians és l'angle entre el Nord Geogràfic i el Nord de la Quadrícula UTM (causada per projectar una esfera sobre un pla).",
-            "No confondre! Azimut vs. Rumb: L'AZIMUT és l'angle mesurat en sentit horari de 0° a 360° des del Nord fins a l'objectiu (ex. 225°). El RUMB per quadrants es mesura de 0° a 90° partint del Nord o Sud cap a l'Est o Oest (ex. S 45° O = azimut 225°). Per triangular una columna de fum calen com a mínim 2 observadors.",
+            "Per orientar-nos amb precisió sobre el mapa i el terreny cal distingir el Nord Geogràfic o vertader (indicat per la quadrícula o vores del mapa) del Nord Magnètic (on apunta l'agulla imantada de la brúixola). La desviació entre tots dos (declinació magnètica) varia segons el lloc i els anys, però a Catalunya és molt petita (no arriba als 2°), de manera que a efectes pràctics fem coincidir el nord del mapa amb l'agulla.",
+            "Important amb la brúixola (§3.1.1): cal mantenir-la sempre horitzontal (si s'inclina massa, l'agulla es pot travar) i allunyada de camps magnètics o objectes metàl·lics (torres elèctriques, cotxes, dispositius electrònics, estructures d'acer/formigó armat).",
+            "Azimut o rumb (§3.1.1): el manual utilitza els termes «azimut» o «rumb» indistintament per referir-se a l'angle mesurat respecte al Nord que indica la direcció cap a un objectiu. Per localitzar un punt llunyà (com una columna de fum) per triangulació calen com a mínim 2 observadors ben separats que prenguin la visual des de posicions conegudes.",
             "Orientació amb el Sol i rellotge analògic: A Catalunya, per passar de l'hora oficial a l'HORA SOLAR cal restar -2 HORES a l'estiu i -1 HORA a l'hivern. A les 12:00 h solars el Sol és al Sud. Amb rellotge d'agulles en hora solar, apuntem l'agulla petita (hores) al Sol i la BISECTRIU entre aquesta agulla i les 12 assenyala el SUD.",
             "Orientació nocturna: 1) L'Estrella Polar (Nord) es troba prolongant 4 vegades la distància entre les dues últimes estrelles del carro de l'Ossa Major (Merak i Dubhe) o amb la bisectriu de la 'W' de Cassiopea. 2) La Lluna en Quart Creixent ('D') té la panxa il·luminada cap a l'OEST; en Quart Minvant ('C') té la panxa cap a l'EST.",
             "Indicis naturals: la molsa i els anells d'arbre més junts indiquen el NORD; l'absis de les esglésies romàniques mira cap a l'EST; les plaques solars miren cap al SUD."
@@ -141,7 +141,7 @@ export const tema20Cartografia = {
           type: 'text',
           heading: '5.1–5.3. La Cartografia Operativa d’Emergències (COE) i el Codi SOC',
           paragraphs: [
-            "La COE és la cartografia oficial dissenyada pel GRAF i la Sala Central amb base de l'ICGC. Té 5 característiques clau: cobertura de tot Catalunya, escala 1:25.000 (1 cm = 250 m), equidistància de 10 metres (corbes mestres cada 50 m), coordenades UTM/geogràfiques en Datum ETRS89 i quadrícula del Codi SOC amb xarxa de camins BRP i PAIF.",
+            "La COE és la cartografia oficial desplegada pel Cos de Bombers de la Generalitat de Catalunya a partir de la base cartogràfica de l'ICGC (també disponible en format digital al SIG-Bombers). Té 7 característiques clau: cobertura de tot Catalunya, escala 1:25.000 (1 cm = 250 m), equidistància de 10 metres (corbes mestres cada 50 m), doble sistema de coordenades (UTM i geogràfiques), Datum ETRS89, codi SOC i representació clara de les infraestructures operatives.",
             "Codificació MTN: cada full del Mapa Topogràfic Nacional 1:50.000 (identificat per un número de 3 xifres, ex. 522) es divideix en 4 quarts a escala 1:25.000 numerats de l'1 al 4 (1 i 2 a dalt; 3 i 4 a baix → ex. 522-1).",
             "El CODI SOC (Sistema d'Orientació Cartogràfica) permet donar una posició per emissora en segons: divideix el mapa en QUADRANTS vermells de 5 × 5 km (2 números d'Oest a Est + 2 lletres de Nord a Sud, ex. '22AP').",
             "Cada quadrant de 5 × 5 km se subdivideix internament en 25 SECCIONS grises d'1 × 1 km numerades del '01' al '25' d'esquerra a dreta i de dalt a baix (ex. '22AP06')."
@@ -163,47 +163,51 @@ export const tema20Cartografia = {
             ['Camí Primari', 'Amplada ≥ 6 m · Es poden CREUAR 2 camions BRP en qualsevol punt', 'Traç GROC continu (o marró si és pavimentat)'],
             ['Camí Secundari', 'Amplada 3 a 5 m · Amb sobreamples (> 5 m) cada 100–150 m per creuar-se (marxa enrere màx. 150 m)', 'Traç groc amb puntejat verd al damunt'],
             ['Camí Terciari', 'Amplada ≥ 3 m SENSE sobreamples · Circulació d’1 sol sentit per a BRP (no es poden creuar)', 'Alternança de trams grocs i verds foscos'],
-            ['Camí NO accessible a BRP', 'No apte per a autobomba BRP (només vehicles lleugers UPC o a peu)', 'Traç discontinu VERMELL sobre fons blanc amb vores vermelles'],
-            ['Vores del camí (Asfaltat vs. Terra)', 'Indica el ferm del vial', 'Vores NEGRES = pavimentat/asfaltat | Vores VERDES = terra/no asfaltat'],
-            ['Punts d’Aigua i PAIF', 'PAIF = Capacitat > 200 m³ (200.000 L; inclou antics > 120 m³), apte per a camions i helicòpters', 'Quadrat = bassa/piscina | Triangle = natural | Quadrat ple = dipòsit cobert | Lletra "T" a sobre = càrrega d’helicòpter | Fons groc = públic']
+            ['Camí NO accessible a BRP', 'No apte per a autobomba BRP (en general sí per a vehicle lleuger)', 'Traç discontinu VERMELL sobre fons blanc amb vores vermelles'],
+            ['No classificades (5a categoria)', 'Camins de la base cartogràfica no revisats (característiques desconegudes; cal revisar abans d’entrar-hi)', 'Traç NEGRE continu'],
+            ['Vores del camí (Asfaltat vs. Terra)', 'Indica el ferm del vial', 'Vores NEGRES = pavimentat (asfalt/formigó; primàries canvien el centre de groc a marró) | Vores VERDES = no pavimentat'],
+            ['Carreteres simplificades (Llegenda operativa)', 'No segueix els criteris de l’ICGC per facilitar la lectura de pistes i camins forestals', 'Color BLAU = xarxa de carreteres/autopistes i autovies | Color VERMELL = nacionals, comarcals i locals'],
+            ['Punts d’Aigua, PAIF i Hidrants', 'PAIF = Capacitat > 200 m³ (inclou antics > 120 m³), accessible a mitjans aeris (helicòpters) i terrestres', 'Quadrat = bassa/piscina | Triangle = natural | Quadrat ple = dipòsit cobert | Lletra "T" = helicòpter | Fons groc = públic | Hidrant amb ASPA = fa temps que no ha estat revisat (no és garantia de funcionament)']
           ]
         }
       ]
     },
     {
       pageNumber: 4,
-      shortLabel: 'Pàg. 4 · Cap. 6 SIG i Aplicacions',
-      title: '6. Sistemes d’Informació Geogràfica (SIG / GIS) i Eines Digitals a Bombers',
-      subtitle: 'Capes vectorials i ràster, ortofotos, models digitals del terreny (MDT) i navegació tàctica.',
+      shortLabel: 'Pàg. 4 · Cap. 6 SIG',
+      title: '6. Sistemes d’Informació Geogràfica (SIG) a Bombers (§6.1–6.5)',
+      subtitle: 'Mapes base, capes per nivell de zoom, elements puntuals, edició col·laborativa i eines disponibles.',
       blocks: [
         {
           type: 'text',
-          heading: '6.1–6.2. Què és un SIG, Components i Capes Vectorials vs Ràster',
+          heading: '6.1–6.4. Funcionalitats Clau dels SIG en Emergències',
           paragraphs: [
-            "Un Sistema d'Informació Geogràfica (SIG o GIS, com QGIS o ArcGIS utilitzats a les sales de control i a la Unitat de Comandament / PMA) és una eina informàtica que integra dades espacials georeferenciades amb bases de dades alfanumèriques (atributs com la capacitat d'un hidrant, amplada d'un camí COE o titularitat d'un PAIF).",
-            "Un SIG s'estructura en 5 components (dades, programari, maquinari, mètodes i personal) i superposa dos grans tipus de capes sobre una base comuna (ETRS89 / UTM 31T):",
-            "• Capes VECTORIALS (geometria exacta + taula d'atributs): 1) Punts (hidrants, PAIF, PMA, punt de trobada Zulu Papa, víctimes); 2) Línies (xarxa de camins COE, línies elèctriques, rius, tracks GPX); 3) Polígons (perímetres d'incendi, sectors de treball, zones inundables, isocrones).",
-            "• Capes RÀSTER (matriu de píxels continus): Ortofotomapes aeris i Models Digitals d'Elevacions/Terreny (MDE/MDT), a partir dels quals el SIG calcula automàticament mapes de pendents (%), mapes d'orientacions (solana/obaga) i conques visuals."
+            "Els SIG són eines informàtiques que permeten recollir, emmagatzemar, analitzar i representar informació geogràfica, combinant dades cartogràfiques (mapes, coordenades, imatges de satèl·lit) amb dades descriptives (població, usos del sòl, infraestructures...). Tant en treball de camp com en centres de comandament i sales de control, faciliten el treball col·laboratiu i simultani en temps real per construir una consciència situacional comuna (si bé cal tenir present l'elevada dependència del sistema).",
+            "• 6.1. Mapes base: permeten escollir entre una gran varietat de mapes base sobre els quals es carreguen les diferents capes d'informació, adaptant-los a les necessitats de cada moment.",
+            "• 6.2. Capes: la informació s'estructura de forma jeràrquica i modular en capes temàtiques (hidrografia, xarxa de camins, posicionament dels vehicles, etc.). Es poden activar o desactivar i configurar perquè només es mostrin a partir d'un determinat nivell d'escala o de zoom, evitant sobrecàrrega visual.",
+            "• 6.3. Elements puntuals i maniobres: capes de punts concrets amb interès específic (hidrants, fàbriques, túnels, urbanitzacions) que incorporen informació addicional mitjançant atributs associats.",
+            "• 6.4. Edició d’elements gràfics: permet representar sobre el mapa maniobres, punts d'interès, accessos o zones d'evacuació i compartir-los en temps real perquè diferents usuaris (equips de camp, centres de comandament i altres organismes) els actualitzin i consultin simultàniament."
           ]
         },
         {
           type: 'table',
-          title: '6.3. Funcions d’Anàlisi Espacial i Formats SIG Operatius',
-          subtitle: 'Eines clau per a PMA, Sala Central i equips de recerca/GRAF',
-          headers: ['Funció / Format SIG', 'Aplicació directa en emergències'],
+          title: '6.5. Eines Disponibles als SIG Operatius (MAN.GRAL.002 p. 37–38)',
+          subtitle: 'Funcionalitats integrades per al treball de camp i la coordinació des de sales/centres de comandament',
+          headers: ['Eina SIG (§6.5)', 'Aplicació directa en emergències'],
           rows: [
-            ['Àrees d’influència (Buffers)', 'Delimitar radis de seguretat (ex. zones NRBQ de 100 m / 500 m) o àrees de cobertura d’hidrants/PAIF.'],
-            ['Anàlisi de xarxes i Isocrones', 'Calcular rutes òptimes i temps d’arribada (isocrones) per a camions BRP/BUP segons la jerarquia de camins COE.'],
-            ['Conques visuals (Viewshed)', 'Determinar quines zones són visibles o queden en ombra des d’un punt de guaita, dron o repetidor RESCAT/TETRA.'],
-            ['Superposició de capes (Overlay)', 'Creuar el perímetre d’un incendi o zona inundable amb la capa de masies, línies elèctriques o població vulnerable.'],
-            ['Formats d’intercanvi habituals', 'GPX (tracks/waypoints de GPS i recerca) · KML/KMZ (Google Earth) · Shapefile (.shp) · GeoJSON · Serveis web WMS/WMTS (ICGC).']
+            ['Cerca d’actuacions urgents', 'Localitzar ràpidament les actuacions urgents actives dins la zona visualitzada al mapa.'],
+            ['Seguiment en temps real', 'Visualitzar la posició actualitzada d’unitats i recursos sobre el territori.'],
+            ['Funció de rastre', 'Registrar i consultar el recorregut/moviments efectuats pels recursos.'],
+            ['Conversions de coordenades', 'Garantir la compatibilitat entre diferents sistemes de referència (UTM, geogràfiques, etc.).'],
+            ['Filtres per a gestió de flotes', 'Visualitzar i analitzar únicament els recursos seleccionats segons la necessitat operativa.'],
+            ['Eines d’anàlisi de població', 'Planificar actuacions tenint en compte la distribució i la densitat demogràfica.']
           ]
         },
         {
           type: 'diagram',
           title: 'Esquema Visual: Arquitectura per Capes d’un SIG Operatiu (Vectorial, Ràster i Anàlisi)',
           diagramType: 't14_sig_capes_esquema',
-          caption: 'Integració de capes vectorials (punts, línies, polígons) i ràster (ortofoto, MDT) sobre base ETRS89 UTM 31T.'
+          caption: 'Integració de mapes base i capes temàtiques configurables per nivell de zoom i edició col·laborativa en temps real.'
         }
       ]
     },
@@ -226,7 +230,7 @@ export const tema20Cartografia = {
           heading: '7.2. Càlcul de Pendents (%) i Formes del Relleu',
           paragraphs: [
             "El pendent es calcula com Pendent (%) = (Desnivell Δh / Distància horitzontal d) × 100. Per exemple, pujar 25 m de desnivell en 100 m horitzontals equival a un pendent del 25% (a les pistes forestals, pendents > 15–20% comprometen vehicles pesants i pendents > 30% acceleren dràsticament el foc).",
-            "Interpretació ràpida de les corbes de nivell: 1) Vaguada o barranc: les corbes fan forma de «V» amb el vèrtex apuntant cap a les cotes ALTAS (per on baixa l'aigua; perill d'efecte xemeneia en incendis i riuades); 2) Carener o esperó: les corbes fan forma de «U» apuntant cap a les cotes BAIXES; 3) Coll: depressió entre dos cims que accelera el vent i canalitza el foc."
+            "Interpretació ràpida de les corbes de nivell: 1) Vaguada o barranc: les corbes fan forma de «V» amb el vèrtex apuntant cap a les cotes ALTES (per on baixa l'aigua; perill d'efecte xemeneia en incendis i riuades); 2) Carener o esperó: les corbes fan forma de «U» apuntant cap a les cotes BAIXES; 3) Coll: depressió entre dos cims que accelera el vent i canalitza el foc."
           ]
         },
         {
@@ -291,7 +295,7 @@ export const tema20Cartografia = {
           rows: [
             ['Divisió UTM Mundial', '60 fusos de 6° (1 a 60) · 20 bandes de 8° (C a X, sense I ni O)', 'Banda N a X = Hemisferi Nord | C a M = Hemisferi Sud'],
             ['Catalunya en UTM', 'Zona 31T íntegra · Datum oficial ETRS89 (antic ED50 desfasat ~200 m)', 'X (Est-Oest) = 6 xifres (centre 500.000 m) | Y (Nord-Sud) = 7 xifres'],
-            ['Corbes i Ombrejat', 'Corba mestra cada 5 corbes · Ombrejat des del Nord-Oest (NO)', 'Distància UTM: d = √(ΔX² + ΔY²)'],
+            ['Corbes i Ombrejat', 'Corba mestra cada 5 corbes · Ombrejat generalment des del nord-oest (orientació arbitrària)', 'Distància UTM: d = √(ΔX² + ΔY²)'],
             ['Hora Solar i Rellotge', 'Estiu: Hora oficial - 2 h | Hivern: Hora oficial - 1 h', 'Agulla d’hores al Sol → bisectriu amb les 12 = SUD'],
             ['Orientació Nocturna', 'Estrella Polar = NORD (4× Ossa Major / bisectriu Cassiopea)', 'Lluna Creixent (D) = panxa OEST | Minvant (C) = panxa EST'],
             ['Indicis Naturals', 'Molsa i anells d’arbre més junts = NORD | Absis romànic = EST', 'Plaques solars = SUD | Declinació magnètica a Catalunya < 2°'],
@@ -318,8 +322,10 @@ export const tema20Cartografia = {
             ['Camí Primari COE', 'Amplada ≥ 6 metres (es creuen 2 camions BRP en qualsevol punt)', 'Línia GROGA contínua (marró si és pavimentat)'],
             ['Camí Secundari COE', 'Amplada 3 a 5 m amb sobreamples (> 5 m) cada 100–150 m', 'Marxa enrere màxima 150 m · Groc amb puntejat verd'],
             ['Camí Terciari COE', 'Amplada ≥ 3 m SENSE sobreamples (1 sol sentit per a BRP)', 'Alternança de trams grocs i verds foscos'],
-            ['No accessible a BRP', 'Vial no apte per a BRP', 'Traç discontinu vermell sobre blanc amb vores vermelles'],
-            ['Punts d’Aigua i PAIF', 'PAIF: Capacitat > 200 m³ (200.000 L; inclou antics > 120 m³)', 'Lletra "T" = Helicòpter | Fons groc = públic | Quadrat/Triangle'],
+            ['No accessible a BRP', 'Vial no apte per a BRP (sovint apte per a lleuger)', 'Traç discontinu vermell sobre blanc amb vores vermelles'],
+            ['No classificades', 'Camins no revisats (característiques desconegudes; revisar abans d’entrar)', 'Traç negre continu'],
+            ['Carreteres simplificades', 'Llegenda operativa específica de Bombers (no segueix ICGC)', 'Blau = carreteres/autopistes i autovies | Vermell = nacionals, comarcals i locals'],
+            ['Punts d’Aigua, PAIF i Hidrants', 'PAIF: > 200 m³ (inclou antics > 120 m³), helicòpter i terrestre', 'Lletra "T" = helicòpter | Fons groc = públic | Hidrant amb aspa = fa temps no revisat'],
             ['Codi SOC (ex. 22AP06)', 'Quadrant vermell de 5 × 5 km (2 núm. O→E + 2 lletres N→S)', 'Dividit en 25 seccions grises d’1 × 1 km numerades del 01 al 25']
           ]
         }
@@ -403,7 +409,7 @@ export const tema20Cartografia = {
         'Cap al SUD (i si és Quart Minvant, amb forma de "C", la panxa apunta cap al NORD).'
       ],
       correctIndex: 2,
-      explanation: 'Apartat 3.3 del manual: en Quart Creixent les banyes apunten a l’Est i la panxa il·luminada apunta a l’Oest; en Quart Minvant la panxa il·luminada apunta a l’Est.'
+      explanation: 'Apartat 3.2.3 del manual: en fase creixent el cantó il·luminat (panxa) assenyala cap a l’Oest; en fase minvant o decreixent, el cantó il·luminat assenyala cap a l’Est.'
     },
     {
       id: 't14-q7',
@@ -434,15 +440,15 @@ export const tema20Cartografia = {
     {
       id: 't14-q9',
       difficulty: 'Mitjà',
-      question: 'Des de quina direcció se simula el focus de llum en l’ombrejat dels mapes topogràfics per generar la sensació visual de relleu 3D?',
+      question: 'Des de quina direcció se simula habitualment el focus de llum en l’ombrejat dels mapes topogràfics per generar sensació visual de relleu 3D?',
       options: [
-        'Des del Sud-Est.',
-        'Des del Nord-Oest (NO).',
-        'Verticalment des del zenit.',
-        'Des del Sud.'
+        'Sempre exactament des del Sud-Est real del solstici d’hivern.',
+        'Generalment des del nord-oest (tot i que l’orientació d’aquest «sol» és arbitrària).',
+        'Obligatòriament de forma vertical des del zenit.',
+        'Sempre des del Sud magnètic.'
       ],
       correctIndex: 1,
-      explanation: 'Per convenció cartogràfica (apartat 2.3.5 del manual), l’ombrejat del relleu simula una font de llum situada al Nord-Oest.'
+      explanation: 'Segons l’apartat 2.3.5 del manual, l’ombrejat enfosqueix àrees com si la llum provingués generalment del nord-oest, però remarca que l’orientació d’aquest «sol» és totalment arbitrària i no sempre correspon a una posició real.'
     },
     {
       id: 't14-q10',
@@ -460,28 +466,28 @@ export const tema20Cartografia = {
     {
       id: 't14-q11',
       difficulty: 'Mitjà',
-      question: 'Quina diferència hi ha entre la declinació magnètica i la convergència de meridians en un mapa topogràfic UTM?',
+      question: 'Segons l’apartat 3.1.1 del manual MAN.GRAL.002 sobre la brúixola, quina afirmació sobre la desviació entre Nord magnètic i Nord geogràfic i les precaucions d’ús és correcta?',
       options: [
-        'La declinació magnètica és l’angle entre el Nord Geogràfic i el Nord Magnètic; la convergència de meridians és l’angle entre el Nord Geogràfic i el Nord de la Quadrícula UTM.',
-        'Són dos termes equivalents per designar l’angle entre el Nord Magnètic i el Nord de la Quadrícula UTM, que varia en funció de l’escala del mapa topogràfic.',
-        'La declinació magnètica només s’aplica en projeccions cilíndriques de mapes ràster i la convergència de meridians només es produeix a les zones polars de l’hemisferi Sud.',
-        'La convergència de meridians és l’error altimètric acumulat pel receptor GNSS quan treballa amb menys de 4 satèl·lits o amb un datum geodèsic desactualitzat (ED50).'
+        'La desviació supera sempre els 15° a Catalunya i obliga a corregir qualsevol orientació ràpida del mapa amb brúixola.',
+        'La desviació és molt petita (no arriba als 2°), per la qual cosa a efectes pràctics fem coincidir el nord del mapa amb l’agulla; cal mantenir la brúixola horitzontal i allunyada de camps magnètics i objectes metàl·lics.',
+        'Cal inclinar la brúixola uns 45° per facilitar el gir de l’agulla imantada a prop de torres elèctriques i vehicles.',
+        'La brúixola indica sempre el Nord geogràfic vertader i no es veu afectada per estructures d’acer ni formigó armat.'
       ],
-      correctIndex: 0,
-      explanation: 'La declinació magnètica separa el Nord Geogràfic del Nord Magnètic (a Catalunya < 2°), mentre que la convergència de meridians és l’angle entre els meridians geogràfics i les línies verticals de la quadrícula UTM.'
+      correctIndex: 1,
+      explanation: 'Apartat 3.1.1: la desviació entre Nord magnètic i Nord geogràfic no arriba als 2°, i a efectes pràctics s’alinea el nord del mapa amb l’agulla. És essencial mantenir la brúixola horitzontal i allunyada de camps magnètics o objectes metàl·lics.'
     },
     {
       id: 't14-q12',
       difficulty: 'Mitjà',
-      question: 'Quina afirmació és correcta respecte a la distinció clàssica entre azimut i rumb?',
+      question: 'Segons l’apartat 3.1.1 del manual MAN.GRAL.002, com s’obté l’angle respecte al Nord (azimut o rumb) cap a una columna de fum i quants observadors calen com a mínim per triangular-ne la posició?',
       options: [
-        'L’azimut es mesura sempre de 0° a 90° partint del Nord o del Sud cap a l’Est o l’Oest, mentre que el rumb topogràfic es mesura de 0° a 360° en sentit antihorari.',
-        'L’azimut es mesura en sentit horari de 0° a 360° des del Nord, mentre que el rumb topogràfic per quadrants es mesura de 0° a 90° partint del Nord o del Sud cap a l’Est o l’Oest.',
-        'El rumb sempre s’expressa mitjançant coordenades UTM de 7 xifres en metres i l’azimut s’expressa en tant per cent de pendent respecte al nivell del mar.',
-        'L’azimut només es pot determinar respecte al Nord Magnètic amb brúixola de limb fix, mentre que el rumb sempre es refereix exclusivament al Nord Geogràfic.'
+        'Es gira la brúixola fins que l’agulla apunti al Sud i calen com a mínim 4 observadors simultanis.',
+        'Es dirigeix la fletxa de direcció cap a l’objectiu, es gira el limbe fins alinear l’agulla amb el nord del limbe (l’angle indicat és l’azimut o rumb) i calen com a mínim 2 observadors separats per triangular.',
+        'Es mesura únicament la distància en metres amb l’escala gràfica; un sol observador pot triangular sense cap altra visual.',
+        'El manual estableix que l’azimut i el rumb són conceptes incompatibles i que només es pot triangular mitjançant GPS amb 3 satèl·lits.'
       ],
       correctIndex: 1,
-      explanation: 'En topografia i orientació, l’azimut va de 0° a 360° en sentit horari des del Nord (ex. 225°), mentre que el rumb clàssic per quadrants s’expressa de 0° a 90° des de N o S cap a E o O (ex. S 45° O).'
+      explanation: 'El manual (apartat 3.1.1) utilitza indistintament «azimut o rumb» per designar l’angle respecte al nord indicat al limbe de la brúixola, i estableix que per triangular una posició calen com a mínim dos observadors prou separats.'
     },
     {
       id: 't14-q13',
@@ -616,15 +622,15 @@ export const tema20Cartografia = {
     {
       id: 't14-q23',
       difficulty: 'Mitjà',
-      question: 'En un Sistema d’Informació Geogràfica (SIG) aplicat a emergències, quins elements corresponen a capes vectorials i quins a capes ràster?',
+      question: 'Segons el Capítol 6 (apartats 6.1–6.5) del manual MAN.GRAL.002 sobre els SIG a Bombers, quina afirmació descriu correctament les seves funcionalitats?',
       options: [
-        'Les capes vectorials són píxels continus com ortofotos i MDT; les ràster són punts, línies i polígons.',
-        'Les capes vectorials representen punts (hidrants/PAIF), línies (camins COE/tracks GPX) i polígons (perímetres); les ràster són matrius de píxels com ortofotos i Models Digitals del Terreny (MDT).',
-        'Un SIG només treballa amb capes vectorials en format GPX i mai admet ortofotos ni models d’elevacions.',
-        'Les conques visuals i els mapes de pendents només es poden generar sense MDT utilitzant únicament punts vectorials.'
+        'No permeten triar mapes base ni amagar capes segons el nivell de zoom, i només admeten consulta individual sense edició col·laborativa.',
+        'Permeten escollir mapes base, activar/desactivar capes configurables per escala/zoom, gestionar elements puntuals amb atributs, editar elements gràfics col·laborativament en temps real i disposar d’eines com cerca d’actuacions, seguiment, rastre, filtres de flota i anàlisi de població.',
+        'Només s’utilitzen fora de línia en paper imprès i no integren posicionament d’unitats en temps real ni conversions de coordenades.',
+        'Els elements puntuals (hidrants, fàbriques, túnels) no poden incorporar informació addicional mitjançant atributs associats.'
       ],
       correctIndex: 1,
-      explanation: 'En un SIG, les capes vectorials usen punts, línies i polígons amb taules d’atributs, mentre que les ràster són matrius de píxels continus (ortofotos, MDE/MDT, pendents, orientacions).'
+      explanation: 'Segons §6.1–6.5 del manual, els SIG integren mapes base, capes temàtiques configurables per nivell de zoom, elements puntuals amb atributs, edició col·laborativa en temps real i eines de cerca d’actuacions urgents, seguiment, rastre, conversions de coordenades, filtres de flotes i anàlisi de població.'
     },
     {
       id: 't14-q24',

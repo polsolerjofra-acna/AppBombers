@@ -129,29 +129,29 @@ export const QUESTIONS_EXTRA_MIL_09 = [
     "id": "ex-m09-10",
     "topic": 28,
     "difficulty": "Mitjà",
-    "question": "Segons la regla dels 9 de Wallace per calcular la superfície corporal cremada (SCC) en un adult, quin percentatge correspon a tota una extremitat inferior completa?",
+    "question": "Segons MAN.SANI.000 V.3 (§4.5), durant quant de temps s'han de comprovar les constants vitals en una víctima d'hipotèrmia severa abans de concloure que està en aturada cardiorespiratòria?",
     "options": [
-      "9 %",
-      "18 %",
-      "27 %",
-      "36 %"
+      "10 segons.",
+      "1 minut.",
+      "2 minuts.",
+      "5 minuts."
     ],
     "correctIndex": 1,
-    "explanation": "A la regla dels 9 de Wallace en adults: cap i coll (9 %), cada extremitat superior (9 %), tronc anterior (18 %), tronc posterior (18 %), cada extremitat inferior (18 %) i perineu/genitals (1 %)."
+    "explanation": "Segons MAN.SANI.000 V.3 §4.5 (doc p. 24 / PDF p. 25): en hipotèrmia severa cal comprovar les constants vitals durant 1 minut i protegir la víctima del fred. A més, ofegats i hipotèrmics es consideren víctimes traumàtiques."
   },
   {
     "id": "ex-m09-11",
     "topic": 28,
     "difficulty": "Mitjà",
-    "question": "Un adult pateix cremades a tota la cara anterior del tronc, a tot el braç dret i als genitals. Quin percentatge total de superfície corporal cremada presenta segons la regla dels 9 de Wallace?",
+    "question": "Quins dos grups especials de víctimes es consideren SEMPRE «víctimes traumàtiques» en el protocol de RCP de MAN.SANI.000 V.3 (§4.5)?",
     "options": [
-      "19 %",
-      "27 %",
-      "28 %",
-      "37 %"
+      "Ofegats i hipotèrmics.",
+      "Víctimes amb cremades lleus i picades d'abella.",
+      "Pacients amb hipertensió i febre.",
+      "Víctimes conscients amb ferides superficials."
     ],
-    "correctIndex": 2,
-    "explanation": "Tronc anterior (18 %) + extremitat superior dreta completa (9 %) + àrea genital/perineu (1 %) = 28 %."
+    "correctIndex": 0,
+    "explanation": "Segons MAN.SANI.000 V.3 §4.5 (doc p. 24 / PDF p. 25), tant els ofegats com els hipotèrmics es consideren víctimes traumàtiques."
   },
   {
     "id": "ex-m09-12",
@@ -568,7 +568,7 @@ export const QUESTIONS_EXTRA_MIL_09 = [
       "VERMELL (Prioritat 1).",
       "GROC (Prioritat 2).",
       "VERD (Prioritat 3).",
-      "NEGRE (Prioritat 0 / Èxitus)."
+      "NEGRE (Prioritat 4 / Èxitus)."
     ],
     "correctIndex": 0,
     "explanation": "Una freqüència respiratòria superior a 30 respiracions per minut classifica automàticament la víctima com a VERMELL (Prioritat 1, atenció immediata)."
@@ -703,15 +703,15 @@ export const QUESTIONS_EXTRA_MIL_09 = [
     "id": "ex-m09-51",
     "topic": 29,
     "difficulty": "Difícil",
-    "question": "Quina és la diferència principal entre la «primera noria» (o noria de rescat) i la «segona noria» (o noria d’evacuació) en un IMV?",
+    "question": "Segons MAN.SANI.001 (§3.4–3.7), on s'ubica l'Àrea Sanitària en un IMV i quins tres nivells d'hospitals s'utilitzen per derivar les víctimes?",
     "options": [
-      "La primera noria la fan els helicòpters i la segona les ambulàncies.",
-      "La primera noria només transporta víctimes verdes i la segona només negres.",
-      "La primera noria mou les víctimes des del punt d’impacte (zona calenta) fins al Niu de Ferits o PMA; la segona les evacua des del PMA cap als centres hospitalaris.",
-      "No hi ha cap diferència; són sinònims."
+      "A la Zona Calenta; hospitals privats, clíniques i CAP.",
+      "A la Zona Freda (2n Cercle, amb accés únic controlat); hospitals comarcals/bàsics, de referència i d'alta tecnologia.",
+      "A la Zona Tèbia sense control d'accés; només hospitals comarcals.",
+      "No existeix Àrea Sanitària ni derivació per nivells."
     ],
-    "correctIndex": 2,
-    "explanation": "La primera noria (rescat/recollida) opera dins l’escenari entre el focus i el PMA; la segona noria (evacuació) connecta el lloc de càrrega d’ambulàncies del PMA amb els hospitals."
+    "correctIndex": 1,
+    "explanation": "Segons MAN.SANI.001 §3.4–3.7, l'Àrea Sanitària s'ubica a la Zona Freda (2n Cercle) amb accés únic controlat, gestionada pel SEM amb suport logístic de Bombers, i els hospitals es classifiquen en comarcals/bàsics, de referència i d'alta tecnologia."
   },
   {
     "id": "ex-m09-52",

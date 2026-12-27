@@ -17,9 +17,13 @@ import {
   BookOpen,
   CheckCircle2,
   FolderOpen,
-  RotateCw
+  RotateCw,
+  Hand,
+  List,
+  X
 } from 'lucide-react';
 import { OFFICIAL_MANUALS } from '../data/manualsData';
+import { MANUAL_TOC_BY_ID } from '../data/manualTocData';
 
 const MANUALS_ANNOTATIONS_STORAGE_KEY = 'bombers_manual_annotations_v1';
 
@@ -121,10 +125,13 @@ function ManualPdfEditor({ manual, savedStore, onUpdateManualStore, onBack, onOp
   const [activeSearchQuery, setActiveSearchQuery] = useState(initialSearchQuery || '');
   const [matchedPages, setMatchedPages] = useState([]);
 
-  const [tool, setTool] = useState('highlighter'); // 'highlighter' | 'pen' | 'eraser'
+  const [tool, setTool] = useState('hand'); // 'hand' | 'highlighter' | 'pen' | 'eraser'
   const [highlightColor, setHighlightColor] = useState('#facc15');
   const [penColor, setPenColor] = useState('#dc2626');
   const [showNotesPanel, setShowNotesPanel] = useState(true);
+  const [showTocPanel, setShowTocPanel] = useState(false);
+  const [tocFilter, setTocFilter] = useState('');
+  const [isPanning, setIsPanning] = useState(false);
 
   const viewerContainerRef = useRef(null);
   const pdfCanvasRef = useRef(null);
@@ -132,6 +139,24 @@ function ManualPdfEditor({ manual, savedStore, onUpdateManualStore, onBack, onOp
   const renderTaskRef = useRef(null);
   const isDrawingRef = useRef(false);
   const activeStrokeRef = useRef(null);
+  const isPanningRef = useRef(false);
+  const panStartRef = useRef({ x: 0, y: 0, scrollLeft: 0, scrollTop: 0 });
+
+  const tocItems = useMemo(() => MANUAL_TOC_BY_ID[manual.id] || [], [manual.id]);
+  const activeTocIdx = useMemo(() => {
+    let idx = -1;
+    for (let i = 0; i < tocItems.length; i++) {
+      if (tocItems[i].page <= pageNum) idx = i;
+    }
+    return idx;
+  }, [tocItems, pageNum]);
+  const filteredTocItems = useMemo(() => {
+    const q = tocFilter.trim().toLowerCase();
+    if (!q) return tocItems.map((it, idx) => ({ ...it, origIdx: idx }));
+    return tocItems
+      .map((it, idx) => ({ ...it, origIdx: idx }))
+      .filter((it) => it.title.toLowerCase().includes(q) || String(it.page).includes(q));
+  }, [tocItems, tocFilter]);
 
   const manualData = savedStore[manual.id] || { pages: {}, notes: {}, rotation: 0 };
   const currentStrokes = (manualData.pages && manualData.pages[pageNum]) || [];
@@ -149,6 +174,9 @@ function ManualPdfEditor({ manual, savedStore, onUpdateManualStore, onBack, onOp
     setPdfDoc(null);
     setPageNum(1);
     setPageInput('1');
+    setTool('hand');
+    setShowTocPanel(false);
+    setTocFilter('');
 
     const pdfjsLib = window.pdfjsLib;
     if (!pdfjsLib) {
@@ -341,6 +369,12 @@ function ManualPdfEditor({ manual, savedStore, onUpdateManualStore, onBack, onOp
   }, [fitWidth, renderCurrentPage]);
 
   useEffect(() => {
+    if (!fitWidth || !pdfDoc) return;
+    const id = requestAnimationFrame(() => renderCurrentPage());
+    return () => cancelAnimationFrame(id);
+  }, [showTocPanel, fitWidth, pdfDoc, renderCurrentPage]);
+
+  useEffect(() => {
     setPageInput(String(pageNum));
   }, [pageNum]);
 
@@ -385,7 +419,7 @@ function ManualPdfEditor({ manual, savedStore, onUpdateManualStore, onBack, onOp
   };
 
   const handlePointerDown = (e) => {
-    if (!annotCanvasRef.current) return;
+    if (tool === 'hand' || !annotCanvasRef.current) return;
     e.preventDefault();
     annotCanvasRef.current.setPointerCapture(e.pointerId);
     isDrawingRef.current = true;
@@ -400,7 +434,7 @@ function ManualPdfEditor({ manual, savedStore, onUpdateManualStore, onBack, onOp
   };
 
   const handlePointerMove = (e) => {
-    if (!annotCanvasRef.current) return;
+    if (tool === 'hand' || !annotCanvasRef.current) return;
     const pt = getNormalizedPoint(e);
     if (showReadingGuide) {
       setGuideY(pt.y);
@@ -438,6 +472,59 @@ function ManualPdfEditor({ manual, savedStore, onUpdateManualStore, onBack, onOp
   const handleClearPage = () => {
     if (currentStrokes.length === 0) return;
     commitPageStrokes([]);
+  };
+
+  const handlePanPointerDown = (e) => {
+    if (tool !== 'hand' || e.pointerType !== 'mouse' || e.button !== 0) return;
+    const el = viewerContainerRef.current;
+    if (!el) return;
+    isPanningRef.current = true;
+    setIsPanning(true);
+    panStartRef.current = {
+      x: e.clientX,
+      y: e.clientY,
+      scrollLeft: el.scrollLeft,
+      scrollTop: el.scrollTop,
+    };
+    try {
+      el.setPointerCapture(e.pointerId);
+    } catch {
+      // ignore
+    }
+  };
+
+  const handlePanPointerMove = (e) => {
+    if (!isPanningRef.current || tool !== 'hand') return;
+    const el = viewerContainerRef.current;
+    if (!el) return;
+    const dx = e.clientX - panStartRef.current.x;
+    const dy = e.clientY - panStartRef.current.y;
+    el.scrollLeft = panStartRef.current.scrollLeft - dx;
+    el.scrollTop = panStartRef.current.scrollTop - dy;
+  };
+
+  const handlePanPointerUp = (e) => {
+    if (!isPanningRef.current) return;
+    isPanningRef.current = false;
+    setIsPanning(false);
+    const el = viewerContainerRef.current;
+    if (el) {
+      try {
+        el.releasePointerCapture(e.pointerId);
+      } catch {
+        // ignore
+      }
+    }
+  };
+
+  const handleSelectTocItem = (targetPage) => {
+    const clamped = Math.max(1, Math.min(numPages || targetPage, targetPage));
+    setPageNum(clamped);
+    setPageInput(String(clamped));
+    viewerContainerRef.current?.scrollTo({ top: 0, behavior: 'smooth' });
+    if (typeof window !== 'undefined' && window.innerWidth < 1024) {
+      setShowTocPanel(false);
+    }
   };
 
   const handleJumpPage = (e) => {
@@ -631,8 +718,21 @@ function ManualPdfEditor({ manual, savedStore, onUpdateManualStore, onBack, onOp
       {/* Barra d'eines d'edició i navegació */}
       {pdfDoc && (
         <div className="sticky top-2 z-20 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md p-3 shadow-md">
-          {/* Eines de dibuix i subratllat */}
+          {/* Eines de navegació, dibuix i subratllat */}
           <div className="flex flex-wrap items-center gap-2">
+            <button
+              onClick={() => setTool('hand')}
+              className={`inline-flex items-center gap-1.5 rounded-xl px-3 py-1.5 text-xs font-bold transition ${
+                tool === 'hand'
+                  ? 'bg-slate-900 dark:bg-white text-white dark:text-slate-950 shadow-sm'
+                  : 'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200'
+              }`}
+              title="Navegar i desplaçar-se pel manual sense subratllar ni pintar"
+            >
+              <Hand className="w-4 h-4" />
+              <span>Mà</span>
+            </button>
+
             <button
               onClick={() => setTool('highlighter')}
               className={`inline-flex items-center gap-1.5 rounded-xl px-3 py-1.5 text-xs font-bold transition ${
@@ -705,29 +805,33 @@ function ManualPdfEditor({ manual, savedStore, onUpdateManualStore, onBack, onOp
               <span>Goma</span>
             </button>
 
-            <button
-              onClick={() => setStraightLine((v) => !v)}
-              className={`inline-flex items-center gap-1.5 rounded-xl px-2.5 py-1.5 text-xs font-bold transition border ${
-                straightLine
-                  ? 'bg-amber-50 dark:bg-amber-950/40 border-amber-300 dark:border-amber-700 text-amber-800 dark:text-amber-300'
-                  : 'bg-slate-100 dark:bg-slate-800 border-transparent text-slate-600 dark:text-slate-300'
-              }`}
-              title="Fa que el subratllador i el llapis dibuixin línies rectes automàticament"
-            >
-              <span>{straightLine ? '— Línia recta' : '〰 Traç lliure'}</span>
-            </button>
+            {tool !== 'hand' && (
+              <>
+                <button
+                  onClick={() => setStraightLine((v) => !v)}
+                  className={`inline-flex items-center gap-1.5 rounded-xl px-2.5 py-1.5 text-xs font-bold transition border ${
+                    straightLine
+                      ? 'bg-amber-50 dark:bg-amber-950/40 border-amber-300 dark:border-amber-700 text-amber-800 dark:text-amber-300'
+                      : 'bg-slate-100 dark:bg-slate-800 border-transparent text-slate-600 dark:text-slate-300'
+                  }`}
+                  title="Fa que el subratllador i el llapis dibuixin línies rectes automàticament"
+                >
+                  <span>{straightLine ? '— Línia recta' : '〰 Traç lliure'}</span>
+                </button>
 
-            <button
-              onClick={() => setShowReadingGuide((v) => !v)}
-              className={`inline-flex items-center gap-1 rounded-xl px-2.5 py-1.5 text-xs font-bold transition border ${
-                showReadingGuide
-                  ? 'bg-sky-50 dark:bg-sky-950/40 border-sky-300 dark:border-sky-700 text-sky-800 dark:text-sky-300'
-                  : 'bg-slate-100 dark:bg-slate-800 border-transparent text-slate-600 dark:text-slate-300'
-              }`}
-              title="Mostra una guia horitzontal per seguir la línia del text"
-            >
-              <span>Guia</span>
-            </button>
+                <button
+                  onClick={() => setShowReadingGuide((v) => !v)}
+                  className={`inline-flex items-center gap-1 rounded-xl px-2.5 py-1.5 text-xs font-bold transition border ${
+                    showReadingGuide
+                      ? 'bg-sky-50 dark:bg-sky-950/40 border-sky-300 dark:border-sky-700 text-sky-800 dark:text-sky-300'
+                      : 'bg-slate-100 dark:bg-slate-800 border-transparent text-slate-600 dark:text-slate-300'
+                  }`}
+                  title="Mostra una guia horitzontal per seguir la línia del text"
+                >
+                  <span>Guia</span>
+                </button>
+              </>
+            )}
 
             <div className="h-5 w-px bg-slate-200 dark:bg-slate-700 mx-1" />
 
@@ -827,6 +931,21 @@ function ManualPdfEditor({ manual, savedStore, onUpdateManualStore, onBack, onOp
               </button>
             </form>
 
+            {tocItems.length > 0 && (
+              <button
+                onClick={() => setShowTocPanel((v) => !v)}
+                className={`inline-flex items-center gap-1.5 rounded-xl px-3 py-1.5 text-xs font-bold border transition ${
+                  showTocPanel
+                    ? 'bg-red-50 dark:bg-red-950/50 border-red-300 dark:border-red-800 text-red-700 dark:text-red-300'
+                    : 'border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800'
+                }`}
+                title="Obrir índex interactiu del manual"
+              >
+                <List className="w-4 h-4" />
+                <span>Índex ({tocItems.length})</span>
+              </button>
+            )}
+
             <button
               onClick={() => setShowNotesPanel((v) => !v)}
               className={`rounded-xl px-3 py-1.5 text-xs font-bold border ${
@@ -922,38 +1041,119 @@ function ManualPdfEditor({ manual, savedStore, onUpdateManualStore, onBack, onOp
           />
         </div>
       ) : (
-        <div
-          ref={viewerContainerRef}
-          className="overflow-auto rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-200/70 dark:bg-slate-950 p-3"
-        >
+        <div className="flex flex-col lg:flex-row gap-4 items-start">
+          {showTocPanel && tocItems.length > 0 && (
+            <aside className="w-full lg:w-80 shrink-0 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm lg:sticky lg:top-24 max-h-[65vh] lg:max-h-[78vh] flex flex-col overflow-hidden">
+              <div className="p-3 border-b border-slate-200 dark:border-slate-800 space-y-2">
+                <div className="flex items-center justify-between gap-2">
+                  <div className="flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-slate-800 dark:text-slate-100">
+                    <List className="w-4 h-4 text-red-600 dark:text-red-400" />
+                    <span>Índex del manual</span>
+                  </div>
+                  <button
+                    type="button"
+                    onClick={() => setShowTocPanel(false)}
+                    className="p-1 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-500 dark:text-slate-400"
+                    title="Tancar índex"
+                  >
+                    <X className="w-4 h-4" />
+                  </button>
+                </div>
+                <div className="relative">
+                  <Search className="w-3.5 h-3.5 text-slate-400 absolute left-2.5 top-1/2 -translate-y-1/2" />
+                  <input
+                    type="text"
+                    value={tocFilter}
+                    onChange={(e) => setTocFilter(e.target.value)}
+                    placeholder="Filtrar apartat..."
+                    className="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 pl-8 pr-3 py-1.5 text-xs text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-red-500"
+                  />
+                </div>
+              </div>
+              <nav className="overflow-y-auto p-2 space-y-0.5">
+                {filteredTocItems.length === 0 ? (
+                  <p className="text-xs text-slate-500 dark:text-slate-400 p-3 text-center">
+                    Cap apartat coincideix amb la cerca.
+                  </p>
+                ) : (
+                  filteredTocItems.map((item) => {
+                    const isActive = item.origIdx === activeTocIdx;
+                    const indentCls =
+                      item.level === 0
+                        ? 'pl-2.5 font-bold text-slate-900 dark:text-white'
+                        : item.level === 1
+                        ? 'pl-5 font-medium text-slate-700 dark:text-slate-200'
+                        : 'pl-8 text-[11px] text-slate-600 dark:text-slate-300';
+                    return (
+                      <button
+                        key={`${item.origIdx}-${item.page}`}
+                        type="button"
+                        onClick={() => handleSelectTocItem(item.page)}
+                        className={`w-full flex items-start justify-between gap-2 text-left rounded-lg py-1.5 pr-2 text-xs transition ${indentCls} ${
+                          isActive
+                            ? 'bg-red-50 dark:bg-red-950/50 text-red-700 dark:text-red-300 border-l-2 border-red-600'
+                            : 'hover:bg-slate-100 dark:hover:bg-slate-800 border-l-2 border-transparent'
+                        }`}
+                      >
+                        <span className="leading-snug">{item.title}</span>
+                        <span
+                          className={`shrink-0 rounded-md px-1.5 py-0.5 text-[10px] font-bold ${
+                            isActive
+                              ? 'bg-red-600 text-white'
+                              : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300'
+                          }`}
+                        >
+                          p. {item.page}
+                        </span>
+                      </button>
+                    );
+                  })
+                )}
+              </nav>
+            </aside>
+          )}
+
           <div
-            className="relative mx-auto shadow-xl bg-white"
-            style={
-              renderDims.width
-                ? { width: `${renderDims.width}px`, height: `${renderDims.height}px` }
-                : undefined
-            }
+            ref={viewerContainerRef}
+            onPointerDown={handlePanPointerDown}
+            onPointerMove={handlePanPointerMove}
+            onPointerUp={handlePanPointerUp}
+            onPointerCancel={handlePanPointerUp}
+            className={`flex-1 min-w-0 w-full overflow-auto rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-200/70 dark:bg-slate-950 p-3 ${
+              tool === 'hand' ? (isPanning ? 'cursor-grabbing select-none' : 'cursor-grab') : ''
+            }`}
           >
-            <canvas
-              ref={pdfCanvasRef}
-              className="block w-full h-full"
-            />
-            {showReadingGuide && guideY !== null && (
-              <div
-                style={{ top: `${guideY * 100}%` }}
-                className="pointer-events-none absolute left-0 right-0 border-t-2 border-dashed border-sky-500/60"
+            <div
+              className="relative mx-auto shadow-xl bg-white"
+              style={
+                renderDims.width
+                  ? { width: `${renderDims.width}px`, height: `${renderDims.height}px` }
+                  : undefined
+              }
+            >
+              <canvas
+                ref={pdfCanvasRef}
+                className="block w-full h-full"
               />
-            )}
-            <canvas
-              ref={annotCanvasRef}
-              onPointerDown={handlePointerDown}
-              onPointerMove={handlePointerMove}
-              onPointerUp={handlePointerUp}
-              onPointerCancel={handlePointerUp}
-              onPointerLeave={() => setGuideY(null)}
-              style={{ touchAction: 'none' }}
-              className="absolute inset-0 w-full h-full cursor-crosshair"
-            />
+              {tool !== 'hand' && showReadingGuide && guideY !== null && (
+                <div
+                  style={{ top: `${guideY * 100}%` }}
+                  className="pointer-events-none absolute left-0 right-0 border-t-2 border-dashed border-sky-500/60"
+                />
+              )}
+              <canvas
+                ref={annotCanvasRef}
+                onPointerDown={handlePointerDown}
+                onPointerMove={handlePointerMove}
+                onPointerUp={handlePointerUp}
+                onPointerCancel={handlePointerUp}
+                onPointerLeave={() => setGuideY(null)}
+                style={tool === 'hand' ? undefined : { touchAction: 'none' }}
+                className={`absolute inset-0 w-full h-full ${
+                  tool === 'hand' ? 'pointer-events-none' : 'cursor-crosshair'
+                }`}
+              />
+            </div>
           </div>
         </div>
       )}

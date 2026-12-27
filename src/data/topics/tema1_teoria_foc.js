@@ -11,16 +11,16 @@ export const tema1TeoriaFoc = {
     summary:
       "Manual de 13 capítols que defineix tota la fisicoquímica de l'incendi. Estudia els 6 blocs teòrics seguint l'índex oficial del PDF i repassa les 2 últimes pàgines (Pàg. 7 i 8) amb el Resum Executiu de totes les xifres i paranys d'examen.",
     hotTopics: [
-      'Cap. 2-4: Velocitat d’oxidació (lenta, simple, deflagració subsònica cm/s-m/s, detonació supersònica km/s) i Triangle vs. Tetraedre.',
-      'Cap. 5-8: Classes UNE-EN 2 (A, B, C, D, F), punts d’inflamació/combustió/autoignició, LII-LSI, % d’O₂ (21%, >21%, 16%, <15%, <5%) i ILC vs. ILV.',
-      'Cap. 9-10: Transmissió (Conducció, Convecció, Radiació T⁴) i efectes en Acer (300 °C inici pèrdua / 550 °C crítica), Formigó (Spalling) i Fusta.',
-      'Cap. 11-12: Flashover (combustió generalitzada sobtada, 500-600 °C i 20 kW/m²) vs. Backdraft (explosió de fums per entrada d’O₂), Boil-over, BLEVE i gasos (CO, HCN, CO₂).',
-      'Cap. 13: Mecanismes d’extinció, Aigua (1 L → 1.700 L vapor a 100 °C), Escuma (baixa <20, mitjana 20-200, alta >200 i prohibició PFAS 4/07/2025), Pols (10-20 µm) i CO₂.'
+      'Cap. 2-4: Velocitat de combustió (§3.1.1: lenta sense flama, ràpida amb flama, explosió: deflagració >1 m/s subsònica vs. detonació supersònica amb ona de xoc) i Triangle vs. Tetraedre.',
+      'Cap. 5-8: Estat físic (§5.1) i reacció al foc / Euroclasses EN-13501-1 (§5.2), punts d’inflamació/combustió/autoignició, LII-LSI, % d’O₂ (≥16% flama, <14% extinció flama, 5–8% brases; 24% ×2 i 40% ×4) i ILC vs. ILV.',
+      'Cap. 9-10: Transmissió (Conducció, Convecció, Radiació T⁴), cicle de propagació en 4 passos (§9.2) i efectes en Acer (pèrdua ràpida des de 300 °C, pràcticament inútil >550–600 °C), Formigó (Spalling) i Fusta.',
+      'Cap. 11-12: Flashover (tant en bona ventilació com en ventilació limitada) vs. Backdraft (reignició explosiva per entrada d’O₂), gasos (CO, HCN, CO₂) i Boil-over (§13.2.1).',
+      'Cap. 13: Mecanismes d’extinció, classes UNE-EN 2 (A, B, C, D, F — §13.2), Aigua (1 L → 1.700 L vapor a 100 °C), Escuma (baixa ≤20:1, mitjana 20:1–200:1, alta >200:1; 3F/FFF; prohibició PFAS/AFFF/FFFP 4/07/2025), Pols (10-20 µm) i Gasos (sufocació vs. inhibició).'
     ],
     traps: [
-      'Confondre Deflagració (subsònica, ona de pressió 1-10 vegades P inicial) amb Detonació (supersònica >340 m/s, fins a 100 vegades P inicial).',
-      'Confondre Punt d’Inflamació o Flash Point (no manté flama si es retira la font) amb Punt de Combustió o Fire Point (manté flama ≥ 5 s) i Autoignició (sense font externa).',
-      'Data normativa del manual: prohibició d’escumes amb PFAS a partir del 4 de juliol de 2025.'
+      'Confondre Deflagració (> 1 m/s però subsònica, sense ona de xoc d’alta energia) amb Detonació (supersònica, creant una potent ona de xoc).',
+      'Confondre Punt d’Inflamació o Flash Point (no manté flama de forma continuada) amb Punt de Combustió o Fire Point (manté la flama de forma continuada) i Autoignició (sense font externa).',
+      'Data normativa del manual: prohibició d’escumes amb PFAS (AFFF i FFFP) a partir del 4 de juliol de 2025.'
     ]
   },
   pages: [
@@ -36,22 +36,22 @@ export const tema1TeoriaFoc = {
           paragraphs: [
             "El foc és la manifestació visual i tèrmica d'una reacció química d'oxidació-reducció (REDOX) fortament exotèrmica entre una substància reductora (el combustible, que s'oxida perdent electrons) i una substància oxidant (el comburent, generalment l'O₂, que es redueix guanyant electrons). L'incendi és un foc no controlat en l'espai ni en el temps.",
             "Segons la quantitat de comburent disponible (secció 3.1.2), la combustió és COMPLETA quan hi ha suficient O₂ i els productes s'oxiden al seu grau màxim (CO₂, H₂O, SO₂; flama blavosa i poc fum), o INCOMPLETA quan hi ha dèficit d'O₂, generant productes parcialment oxidats, tòxics i inflamables (monòxid de carboni CO, sutge C, cianur d'hidrogen HCN; flama groga/ataronjada).",
-            "Oxidació termita (reacció aluminotèrmica): és una reacció REDOX fortament exotèrmica entre un metall molt reductor (alumini en pols, Al) i un òxid metàl·lic oxidant (habitualment òxid de ferro(III), Fe₂O₃): 2 Al + Fe₂O₃ → Al₂O₃ + 2 Fe + calor (~2.200–2.500 °C). Com que l'oxigen ja forma part de l'òxid metàl·lic, NO necessita oxigen atmosfèric per cremar: no es pot extingir per sufocació (CO₂ o escuma) i l'aigua pot descompondre's tèrmicament generant hidrogen explosiu.",
+            "Oxidació termita (reacció aluminotèrmica): és una reacció REDOX fortament exotèrmica entre un metall molt reductor (alumini en pols, Al) i un òxid metàl·lic oxidant (habitualment òxid de ferro(III), Fe₂O₃): 2 Al + Fe₂O₃ → Al₂O₃ + 2 Fe + calor (superant els 2.500 ºC). Com que l'oxigen ja forma part de l'òxid metàl·lic, NO necessita oxigen atmosfèric per cremar: no es pot extingir per sufocació (CO₂ o escuma) i l'aigua pot descompondre's tèrmicament generant hidrogen explosiu.",
             "Reacció EXOTÈRMICA vs. ENDOTÈRMICA: Tota combustió és una reacció EXOTÈRMICA (allibera calor al medi, ΔH < 0). En canvi, la piròlisi dels sòlids i el canvi d'estat de l'aigua líquida a vapor són processos ENDOTÈRMICS (absorbeixen calor del medi, ΔH > 0), fet que permet extingir per refredament."
           ]
         },
         {
           type: 'table',
-          title: '3.1.1. Classificació de les Reaccions d’Oxidació segons la Velocitat',
-          subtitle: 'Valors literals del manual MAN.GRAL.008',
-          headers: ['Tipus de Reacció', 'Velocitat del Front', 'Ona de Pressió Associada', 'Característiques i Exemples'],
+          title: '3.1.1. Classificació de les Combustions segons la Velocitat de Propagació',
+          subtitle: 'Classificació exacta del manual MAN.GRAL.008 (§3.1.1)',
+          headers: ['Tipus de Combustió', 'Velocitat del Front', 'Ona de Xoc / Pressió', 'Característiques i Exemples'],
           rows: [
-            ['1. Oxidació lenta', ' Sense flama (hores/anys)', 'Nul·la', 'La calor es dissipa a l’ambient sense emissió de llum (rovell del ferro, respiració cel·lular, fermentació).'],
-            ['2. Combustió simple (normal)', 'mm/s a pocs cm/s', 'Nul·la (P = constant)', 'Foc habitual de fusta, paper o bassal de líquid obert a l’atmosfera.'],
-            ['3. Deflagració', 'Subsònica (< 340 m/s: cm/s a m/s)', '1 a 10 vegades la pressió inicial', 'Propagació per conductivitat tèrmica i difusió (explosió de núvol de gas propà o pols de farina).'],
-            ['4. Detonació', 'Supersònica (> 340 m/s: km/s)', 'Fins a 100 vegades la pressió inicial', 'Ona de xoc supersònica que comprimeix i inflama el material instantàniament (dinamita, TNT, hidrogen confinat).']
+            ['1. Combustió lenta', 'Molt baixa (sense flama visible)', 'Nul·la', 'Despreniment de calor molt gradual, sense flama visible (soca/brasa, cigarreta).'],
+            ['2. Combustió ràpida', 'Velocitat moderada (amb flama)', 'Sense augment brusc destructiu', 'El que coneixem com a foc, amb flama, calor i llum intenses.'],
+            ['3. Explosió — Deflagració', '> 1 m/s però inferior a la velocitat del so en el medi (subsònica)', 'Pressió notable per expansió ràpida de gasos calents, sense ona de xoc d’alta energia', 'Augment brusc de temperatura, volum i pressió (ex.: explosió de núvol de gas o pols).'],
+            ['3. Explosió — Detonació', 'Supersònica (superior a la velocitat del so en el medi)', 'Potent i destructiva ona de xoc', 'Tota la massa del combustible entra gairebé instantàniament en combustió.']
           ],
-          footnote: 'Diferència clau d’examen: Deflagració = SUBSÒNICA (1-10×P) | Detonació = SUPERSÒNICA (fins a 100×P).'
+          footnote: 'Diferència clau de MAN.GRAL.008 §3.1.1: Deflagració = > 1 m/s però subsònica (sense ona de xoc d’alta energia) | Detonació = supersònica (amb potent ona de xoc).'
         },
         {
           type: 'easy',
@@ -87,41 +87,48 @@ export const tema1TeoriaFoc = {
       subtitle: 'Paràmetres tèrmics (Flash Point, Fire Point, Autoignició), rang d’inflamabilitat, comburents i fonts d’ignició.',
       blocks: [
         {
-          type: 'table',
-          title: '5.1. Classificació Europea de Focs segons Norma UNE-EN 2 (i Classe L del Glossari)',
-          subtitle: 'Tipus de combustible i comportament davant dels agents extintors',
-          headers: ['Classe de Foc', 'Naturalesa del Combustible', 'Exemples Típics', 'Agent Extintor més Adeqüat'],
-          rows: [
-            ['Classe A', 'Sòlids (generalment orgànics) que formen brases', 'Fusta, paper, cartró, carbó, teixits, plàstics termoestables', 'Aigua (raig/polvoritzada amb humectant), escuma, pols ABC'],
-            ['Classe B', 'Líquids inflamables o sòlids que es fonen (sense brasa)', 'Gasolina, gasoil, alcohol, pintura, cera, parafina, asfalt', 'Escuma física, pols ABC/BC, CO₂ (MAI aigua a raig!)'],
-            ['Classe C', 'Gasos inflamables', 'Metà (gas natural), propà, butà, hidrogen, acetilè', 'Tallar subministrament (tancar vàlvula) / pols ABC o BC'],
-            ['Classe D', 'Metalls combustibles i reactius', 'Magnesi, sodi, potassi, alumini en pols, titani, liti metàl·lic', 'Pols específica Classe D (clorur sòdic, grafit, coure). MAI aigua ni CO₂!'],
-            ['Classe F', 'Olis i greixos de cocció en aparells de cuina', 'Fregidores industrials i olis vegetals/animals a >300 °C', 'Agents químics humits Classe F (acetat de potassi per saponificació)'],
-            ['Classe L (Nou SGO)', 'Bateries d’ió liti (Li-ion) en embalatge tèrmic', 'Patinet elèctric, vehicle EV, sistemes d’emmagatzematge', 'Refrigeració massiva prolongada amb aigua / manta ignífuga']
-          ],
-          footnote: 'Nota: L’antiga "Classe E" (foc elèctric) NO existeix a la UNE-EN 2; és qualsevol foc (A o B) amb presència de tensió elèctrica.'
+          type: 'text',
+          heading: '5.1. Estat Físic i 5.2. Reacció al Foc (Euroclasses EN-13501-1)',
+          paragraphs: [
+            "• §5.1 Segons l'estat físic (a temperatura i pressió ambient): 1) Gasosos (ja en fase gasosa, propagació molt ràpida i risc d'explosió: metà, propà, butà, hidrogen, acetilè), 2) Líquids (el que crema són els vapors que desprenen: gasolina, dièsel, alcohol, querosè, olis de cuina) i 3) Sòlids (es fonen i emeten vapors com cera/plàstics, o pateixen piròlisi com fusta, paper, carbó).",
+            "• §5.2 Segons la reacció al foc dels materials: No combustibles/incombustibles (roca, vidre, ceràmica, metalls en massa), Combustibles (fusta, cartró, plàstics, gasoil), Inflamables (alcohol, acetona) i Molt inflamables (gasolina, gas natural, cel·luloide, porexpan, pols de farina/sucre glaç). En construcció s'apliquen les Euroclasses (norma EN-13501-1)."
+          ]
         },
         {
           type: 'table',
-          title: '5.3. Paràmetres Fisicoquímics dels Combustibles (Definició Literal d’Examen)',
+          title: '13.2. Classificació Europea de Focs segons Norma UNE-EN 2 (A, B, C, D, F)',
+          subtitle: 'Recollida a la secció 13.2 del manual MAN.GRAL.008 (no inclou Classe L ni Classe E)',
+          headers: ['Classe de Foc', 'Naturalesa del Combustible', 'Exemples Típics', 'Agent Extintor més Adeqüat'],
+          rows: [
+            ['Classe A', 'Sòlids (generalment orgànics) que formen brases', 'Fusta, paper, cartró, carbó, teixits, palla, plàstics que deixen brases', 'Aigua (raig/polvoritzada amb humectant), escuma, pols ABC'],
+            ['Classe B', 'Líquids inflamables o sòlids liquables', 'Gasolina, gasoil, olis, dissolvents, alcohols, pintures, vernissos, quitrà, ceres', 'Escuma física, pols ABC/BC, gasos (CO₂/agents nets)'],
+            ['Classe C', 'Gasos inflamables', 'Propà, butà, gas natural (metà), acetilè, hidrogen', 'Tallar subministrament / pols ABC o BC / gasos'],
+            ['Classe D', 'Metalls combustibles', 'Magnesi, alumini, sodi, potassi, titani, zirconi', 'Pols química especial Classe D. MAI aigua!'],
+            ['Classe F (abans K)', 'Olis i greixos d’origen animal o vegetal en aparells de cuina', 'Restaurants i cuines industrials (alt punt d’autoignició)', 'Agents que actuen per saponificació (transformen el greix en sabó)']
+          ],
+          footnote: 'Nota literal del manual (§13.2): NO existeix una Classe E de focs elèctrics (l’electricitat no crema; hi ha focs A, B, C... amb presència d’electricitat). La norma UNE-EN 2 tampoc defineix cap Classe L.'
+        },
+        {
+          type: 'table',
+          title: '5.3. Paràmetres Fisicoquímics dels Combustibles (Definició Literal MAN.GRAL.008)',
           subtitle: 'Els 6 indicadors que determinen la perillositat d’un líquid o gas inflamable',
           headers: ['Paràmetre', 'Definició Exacta (MAN.GRAL.008)', 'Detall / Exemple Operatiu'],
           rows: [
-            ['1. Punt d’Inflamació (Flash Point)', 'Tª mínima a la qual un combustible emet prou vapors per inflamar-se en presència d’una font d’ignició externa, però s’apaga si es retira la font.', 'Gasolina ≈ -40 °C (ja emet vapors inflamables sota zero!) | Gasoil > 60 °C.'],
-            ['2. Punt de Combustió (Fire Point)', 'Tª mínima (uns graus superior al Flash Point) a la qual els vapors continuen cremant de forma sostinguda (mínim 5 segons) un cop retirada la font d’ignició.', 'Sol estar entre 5 °C i 20 °C per sobre del punt d’inflamació.'],
-            ['3. Punt d’Autoignició', 'Tª mínima a la qual una substància s’inflama espontàniament per si sola SENSE necessitat de cap flama o espurna externa.', 'Paradoxalment, la gasolina té autoignició (~280 °C) superior al gasoil (~220 °C).'],
-            ['4. LII i LSI (Rang d’Inflamabilitat)', 'LII (Límit Inferior) = % mínim de vapor en aire (sota el LII la mescla és massa pobra). LSI (Límit Superior) = % màxim (sobre el LSI és massa rica i falta O₂).', 'Propà: 2,1%–9,5% | Metà: 5%–15% | CO: 12,5%–74% | Hidrogen: 4%–75% | Acetilè: 2,5%–82%.'],
-            ['5. Densitat Relativa de Vapor (d)', 'Relació entre el pes molecular del gas/vapor i l’aire (Aire = 1).', 'd < 1 puja al sostre (H₂, CH₄, NH₃, CO lleugerament) | d > 1 baixa a terra (Propà 1,5, Butà 2,0, vapors de gasolina 3-4).'],
-            ['6. Poder Calorífic (PCS vs. PCI)', 'Quantitat de calor alliberada per unitat de massa (kcal/kg o MJ/kg).', 'El PCS inclou la calor latent de condensació del vapor d’aigua format; el PCI no la inclou (fusta ≈ 4.000 kcal/kg; hidrocarburs ≈ 10.000-11.000 kcal/kg).']
+            ['1. Punt d’Inflamació (Flash Point)', 'Tª mínima a la qual un combustible emet prou vapors per formar una barreja inflamable amb l’aire que s’encén momentàniament amb font externa, però la flama no es manté de forma continuada i s’apaga.', 'Gasolina < -20 °C | Gasoil 60 °C | Alcohol etílic 12 °C | Acetona -19 °C | Aiguarràs 35 °C.'],
+            ['2. Punt de Combustió (Fire Point)', 'Tª mínima (sempre lleugerament superior al punt d’inflamació, normalment uns pocs graus més alt) a la qual emet prou vapors per mantenir la combustió (flama) de forma continuada un cop encesa amb font externa.', 'Sòlids i líquids (no aplica a gasos).'],
+            ['3. Punt d’Autoinflamació o Autoignició', 'Tª a la qual un combustible s’encén espontàniament SENSE necessitat de cap font d’ignició externa (aplica a sòlids, líquids i gasos).', 'Gasolina ≈ 220 °C | Gasoil 220–300 °C | Alcohol etílic 370 °C | Acetona 465 °C | Metà 540 °C | Propà 465 °C | Butà 360 °C | Hidrogen 560 °C | Acetilè 350 °C.'],
+            ['4. LII i LSI (Rang d’Inflamabilitat)', 'LII (Límit Inferior) = % mínim en volum (sota el LII és massa pobra). LSI (Límit Superior) = % màxim (sobre el LSI és massa rica i falta O₂).', 'Propà: 2,1%–9,5% | Butà: 1,8%–8,4% | Gasolina: 1,4%–7,6% | Metà: 5%–15% | CO: 12,5%–74% | Hidrogen: 4%–75%.'],
+            ['5. Densitat Relativa de Vapor (d)', 'Relació entre la massa d’un volum de gas/vapor i el mateix volum d’aire a la mateixa T i P (Aire = 1).', 'd < 1 puja al sostre (H₂ ≈ 0,07, Metà ≈ 0,55) | d ≈ 1 (CO ≈ 0,97) | d > 1 baixa a terra (Propà ≈ 1,55, Butà ≈ 2,0, Gasolina ≈ 3–4, Acetona ≈ 2,0, Toluè ≈ 3,1).'],
+            ['6. Poder Calorífic (PCI)', 'Quantitat d’energia (calor) alliberada per la combustió completa d’una unitat de massa (MJ/kg).', 'Hidrogen 120 | Metà 50 | Propà 46,3 | Butà 45,7 | Gasolina 44 | Gasoil 43 | Polietilè 43 | Fusta de pi seca 18,5 MJ/kg.']
           ],
-          footnote: 'Efecte de la Temperatura sobre el rang LII-LSI: Si augmenta la temperatura, el rang s’EIXAMPLA (baixa el LII i puja el LSI)!'
+          footnote: 'Els punts d’inflamació i combustió només apliquen a sòlids i líquids; l’autoinflamació aplica a sòlids, líquids i gasos (taula §5.3.1).'
         },
         {
           type: 'text',
-          heading: '6. Comburents i 7. Fonts d’Ignició (4 orígenes)',
+          heading: '6. Comburents i 7. Fonts d’Ignició (4 orígens)',
           paragraphs: [
-            "6. Comburents: L'aire sec conté un 21% d'O₂, un 78% de N₂ i un 1% d'altres gasos (argó, CO₂). Existeixen substàncies que porten oxigen a la seva estructura molecular (peròxids orgànics, nitrats, clorats, hipoclorits) i poden cremar sense aire exterior.",
-            "7. Fonts d'ignició: Es classifiquen en 4 orígens: 1) Tèrmiques (flama oberta, superfícies calentes, radiació solar), 2) Elèctriques (efecte Joule I²·R·t, curtcircuit, arc voltaic, electricitat estàtica i llamps), 3) Mecàniques (fricció, impacte/espurnes mecàniques i compressió adiabàtica d'un gas) i 4) Químiques (reaccions exotèrmiques espontànies, autohumectació de fenc/carbó)."
+            "6. Comburents: L'aire sec conté aproximadament un 21% d'O₂. La majoria de materials necessiten almenys un 16% d'oxigen per mantenir una flama. Alguns compostos porten oxigen integrat a la seva estructura química (càtodes de bateries d'ió liti en Thermal Runaway, nitrats com nitrat d'amoni, clorats, peròxids) i existeixen altres comburents gasosos (clor Cl₂, o nitrogen N₂ amb alumini/magnesi).",
+            "7. Fonts d'ignició: Es classifiquen en 4 orígens: 1) Tèrmiques (flames obertes, materials incandescents, superfícies calentes, soldadura/oxitall i fenòmens naturals: radiació solar concentrada i els llamps), 2) Mecàniques (fricció/fregament i guspires mecàniques per impacte), 3) Elèctriques (sobrecàrregues, curtcircuits, guspires elèctriques, arcs voltaics i descàrregues d'electricitat estàtica) i 4) Químiques (reaccions exotèrmiques i combustió espontània)."
           ]
         }
       ]
@@ -134,17 +141,17 @@ export const tema1TeoriaFoc = {
       blocks: [
         {
           type: 'table',
-          title: '8.1. Efectes de la Concentració d’Oxigen (O₂) sobre el Foc i el Bomber',
-          subtitle: 'Escala crítica de percentatges d’oxigen en aire (MAN.GRAL.008 Secció 8.1)',
-          headers: ['% d’Oxigen (O₂) en Aire', 'Comportament de la Combustió', 'Efecte Fisiològic / Operatiu'],
+          title: '8.1. Efectes de la Concentració d’Oxigen (O₂) sobre el Foc',
+          subtitle: 'Escala crítica de percentatges d’oxigen en aire (MAN.GRAL.008 Seccions 4.1, 6 i 8.1)',
+          headers: ['% d’Oxigen (O₂) en Aire', 'Comportament de la Combustió', 'Detall Operatiu / Manual'],
           rows: [
-            ['> 21% (> 23% Atm. sobreoxigenada)', 'Augmenta dràsticament la velocitat de combustió, la Tª de flama i s’eixampla el rang LII-LSI (el LSI puja moltíssim).', 'Materials ignífugs a 21% cremen amb violència; greixos i olis s’autoinflamen en contacte amb O₂ pur!'],
-            ['21% (Atmosfera normal)', 'Combustió ordinària amb flama i brasa.', 'Respiració normal.'],
-            ['16% – 17%', 'Disminueix la lluminositat i velocitat de les flames.', 'Inici d’hipòxia en humans (augment de FR i FC, pèrdua de coordinació).'],
-            ['< 15% (14% – 15%)', 'Cessa la combustió amb FLAMA de la majoria de líquids i sòlids (sufocació de flama).', 'Mareig greu, confusió i pèrdua de consciència ràpida sense ERA.'],
-            ['< 5% (0% – 5%)', 'S’extingeix fins i tot la combustió incandescent (BRASA) en focs profunds.', 'Mort per asfíxia en pocs minuts. (Excepció: alguns metalls Classe D i peròxids cremen a 0% d’O₂!).']
+            ['> 21% (Atm. rica en oxigen)', 'Accelera la velocitat de combustió, intensitat de flames i Tª; amplia el rang LII-LSI (sobretot el LSI).', '24% O₂ → velocitat ×2 | 40% O₂ → velocitat ×4! Materials com llana d’acer o pols d’Al cremen vivament.'],
+            ['21% (Atmosfera normal)', 'Combustió ordinària amb flama i brasa.', 'Aire atmosfèric normal.'],
+            ['≥ 16%', 'Mínim necessari en la majoria de focs per mantenir una flama (§4.1 i §6).', 'En reduir-se per sota del 21%, disminueixen la intensitat i la mida de les flames.'],
+            ['< 14%', 'Per la majoria de combustibles, s’extingeix la flama (§8.1.2).', 'Però una baixa [O₂] no garanteix l’extinció total del foc!'],
+            ['5% – 8%', 'Els materials poden continuar cremant sense flama (foc latent / brases).', 'Risc greu en espais confinats: segueix la piròlisi i una entrada sobtada d’aire pot causar Backdraft!']
           ],
-          footnote: 'Memoritza: < 15% O₂ s’apaga la FLAMA | < 5% O₂ s’apaga la BRASA.'
+          footnote: 'Memoritza MAN.GRAL.008: ≥ 16% O₂ per mantenir la flama en la majoria de focs | < 14% O₂ s’extingeix la flama | 5–8% O₂ persisteixen brases (foc latent) | 24% → ×2 i 40% → ×4.'
         },
         {
           type: 'text',
@@ -157,26 +164,24 @@ export const tema1TeoriaFoc = {
         },
         {
           type: 'table',
-          title: '9. Els Mecanismes de Transmissió de la Calor i la Propagació',
-          subtitle: 'Conducció, Convecció, Radiació i Desplaçament de partícules (Secció 9 de MAN.GRAL.008)',
+          title: '9.1. Els 3 Mecanismes de Transmissió de la Calor',
+          subtitle: 'Conducció, Convecció i Radiació (Secció 9.1 de MAN.GRAL.008)',
           headers: ['Mecanisme', 'Física del Transport', 'Llei i Impacte en l’Incendi'],
           rows: [
-            ['9.1.1. Conducció', 'Contacte directe molècula a molècula sense desplaçament de matèria (propi dels sòlids).', 'Bigues metàl·liques o canonades que travessen un mur tallafoc i encenen l’habitació contigua. L’aigua condueix 20 vegades més que l’aire.'],
-            ['9.1.2. Convecció', 'Moviment real de massa d’un fluid calent (gasos o líquids) per diferència de densitat.', 'Principal mecanisme de propagació VERTICAL i interior (efecte xemeneia per buits d’escala i patis de llums; mou el 70-80% de la calor del plomall).'],
-            ['9.1.3. Radiació', 'Ones electromagnètiques (infraroges) a la velocitat de la llum; NO necessita medi material (viatja pel buit).', 'Llei de Stefan-Boltzmann: l’energia radiada creix amb la QUARTA POTÈNCIA de la Tª absoluta (E ∝ T⁴). Si T(K) es duplica, la radiació es multiplica per 16 (2⁴)! ÉS la causa del Flashover i la propagació entre façanes.'],
-            ['9.1.4. Desplaçament de Partícules (Brases / Paveses)', 'Transport físic de partícules enceses (espurnes, brases) o projecció de líquids inflamables per corrents d’aire o vessaments.', 'Genera focus secundaris a distància (clau en incendis forestals —focus secundaris— i en vessaments de líquids en pendent).']
+            ['9.1.1. Conducció', 'Contacte directe molècula a molècula sense desplaçament significatiu de matèria (principal en sòlids).', 'Parets, bigues metàl·liques o conductes que escalfen combustibles al costat oposat. No és el mecanisme més important en incendis.'],
+            ['9.1.2. Convecció', 'Moviment real d’un fluid calent (gasos o líquids) per diferència de densitat.', 'Capa de fums calents al sostre que s’estén horitzontalment i es propaga per portes, finestres, escales i conductes.'],
+            ['9.1.3. Radiació', 'Ones electromagnètiques en línia recta i en totes direccions; NO necessita medi material (viatja pel buit).', 'Llei de Stefan-Boltzmann: potència proporcional a la quarta potència de la Tª absoluta (T⁴) i inversament proporcional al quadrat de la distància (1/d²). Un dels mecanismes més importants!']
           ],
-          footnote: 'A més de l’atenuació amb el quadrat de la distància (1/d²), la radiació viatja en línia recta en totes direccions (360°).'
+          footnote: 'El manual MAN.GRAL.008 §9.1 només estableix 3 mecanismes de transmissió de calor: conducció, convecció i radiació (la projecció de partícules enceses es tracta dins el pas 4 de §9.2!).'
         },
         {
           type: 'text',
-          heading: '9.2. Seqüència Completa de Propagació i Evolució d’un Incendi Interior',
+          heading: '9.2. Cicle de Propagació en 4 Passos Seqüencials (MAN.GRAL.008)',
           paragraphs: [
-            "1) IGNICIÓ I FASE INICIAL (ILC): El foc comença localitzat amb oxigen abundant (21%). Predomina la convecció ascendent del plomall tèrmic cap al sostre, formant el coixí de fums calents.",
-            "2) CREIXEMENT I PROPAGACIÓ: La calor es transmet per conducció (elements constructius), convecció (70–80% del plomall cap a sostres i plantes superiors) i radiació progressiva des del coixí de fums cap al mobiliari inferior.",
-            "3) INFLAMACIÓ GENERALITZADA SOBTADA (FLASHOVER): Transició brusca on la radiació del coixí de fums (≥ 20 kW/m²) i la temperatura (500–600 °C) pirolitzen i inflamen simultàniament totes les superfícies combustibles del recinte.",
-            "4) INCENDI PLENAMENT DESENVOLUPAT (ILV): L'incendi queda limitat per la ventilació (O₂ < 15%), amb temperatures màximes, flames per obertures i risc màxim de propagació a altres sectors/façanes.",
-            "5) DECAÏMENT I RISC DE BACKDRAFT: En esgotar-se l'oxigen disminueix la flama però romanen gasos de piròlisi molt calents (> temperatura d'autoignició) per sobre del LSI; una entrada sobtada d'aire desencadena una explosió de fum (Backdraft)."
+            "1) Transmissió de calor: els combustibles adjacents reben calor, principalment per radiació (flames i gasos calents) i per convecció (contacte amb gasos de combustió calents).",
+            "2) Augment de la temperatura: la calor rebuda eleva la temperatura del combustible no cremat.",
+            "3) Emissió de gasos combustibles: el combustible s'escalfa i allibera vapors i gasos inflamables per piròlisi o evaporació.",
+            "4) Ignició dels gasos: s'encenen per contacte directe amb la flama, per autoignició (si assoleixen la temperatura d'autoignició) o per projecció de partícules enceses (brases arrossegades pel vent, degoteig de materials fosos encesos o caiguda de materials encesos col·lapsats)."
           ]
         }
       ]
@@ -200,11 +205,11 @@ export const tema1TeoriaFoc = {
           subtitle: 'Temperatures crítiques i fenòmens de col·lapse (Capítol 10 de MAN.GRAL.008)',
           headers: ['Material Constructiu', 'Temperatures Crítiques', 'Comportament i Fenomen Característic', 'Risc per al Bomber'],
           rows: [
-            ['Acer estructural', '300 °C (inici pèrdua) | 550 °C (Tª crítica: perd el 50% de resistència)', 'Alta conductivitat tèrmica i gran dilatació (~1,2 cm per cada metre a 1.000 °C). Es deforma plàsticament i perd rigidesa.', 'Col·lapse sobtat per pandeig o empenta lateral sobre murs. Si es refreda bruscament amb raig d’aigua es contrau de cop!'],
+            ['Acer estructural', '300 °C (pèrdua ràpida) | > 550–600 °C (pràcticament inútil)', 'Perd ràpidament la seva capacitat de càrrega a partir dels 300 °C i esdevé pràcticament inútil per sobre dels 550–600 °C. Gran dilatació tèrmica i deformació.', 'Col·lapse estructural per debilitament i deformació o empenta lateral sobre murs i unions.'],
             ['Formigó armat', '> 300 °C (microfissures) | > 500 °C (descomposició hidròxid càlcic)', 'Baixa conductivitat tèrmica (protegeix l’armadura), però pateix SPALLING (esclats o desconxats explosius de la capa superficial pel vapor d’aigua atrapat als porus).', 'Quan salta el recobriment per Spalling, les barres d’acer interiors queden nues al foc i l’estructura cau ràpidament.'],
             ['Fusta (Massissa)', '~200-280 °C (piròlisi) | ~300 °C (carbonització)', 'És combustible (Classe A), però la capa exterior de carbó vegetal formada (~0,6-0,8 mm/min) actua com a excel·lent AÏLLANT tèrmic que protegeix el nucli sa interior.', 'Comportament molt previsible en bigues gruixudes, però les unions metàl·liques fallen abans que la fusta.']
           ],
-          footnote: 'Pregunta clàssica d’examen: A quina temperatura crítica l’acer estructural perd prop del 50% de la seva capacitat portant? A ~550 °C (iniciant la caiguda a partir dels 300 °C).'
+          footnote: 'Segons MAN.GRAL.008 §10.2: l’acer perd ràpidament la seva capacitat de càrrega a partir dels 300 °C i esdevé pràcticament inútil a temperatures superiors als 550–600 °C.'
         }
       ]
     },
@@ -216,17 +221,16 @@ export const tema1TeoriaFoc = {
       blocks: [
         {
           type: 'table',
-          title: '11. Comparativa Crítica: Flashover vs. Backdraft (i altres fenòmens extrems)',
-          subtitle: 'Diferències físiques, indicadors previs i règim de ventilació (Capítol 11 MAN.GRAL.008)',
+          title: '11. Fenòmens Extrems: Backdraft vs. Flashover (i Boil-over de §13.2.1)',
+          subtitle: 'Nota: el Capítol 11 de MAN.GRAL.008 tracta exclusivament Backdraft i Flashover; Boil-over es descriu a §13.2.1 (BLEVE, Slop-over i Froth-over no figuren al Cap. 11)',
           headers: ['Fenomen Extrem', 'Definició i Règim (ILC / ILV)', 'Indicadors i Valors Crítics', 'Actuació Operativa'],
           rows: [
-            ['Flashover (Combustió Generalitzada Sobtada)', 'Transició ràpida on TOTS els combustibles d’un recinte ventilat s’inflamen gairebé alhora per RADIACIÓ tèrmica des del coixí de fums del sostre. (Passa d’ILC a incendi totalment desenvolupat).', 'Tª al sostre ≈ 500–600 °C i flux radiant al terra ≈ 20 kW/m². Aparició de llengües de foc al sostre (Rollover / Ángeles bailando).', 'Refredament dels gasos del sostre amb polsacions curtes d’aigua polvoritzada i mantenir-se ajupit sota el pla neutre.'],
-            ['Backdraft (Explosió de Fums)', 'Deflagració violenta en un recinte TANCAT en règim ILV (O₂ < 15%, gasos calents per sobre del LSI) quan s’obre una porta/finestra i entra aire fresc que porta la mescla dins del rang LII-LSI.', 'Fum groguenc/marró dens que surt a polsacions ("l’incendi respira"), vidres negres de sutge i molt calents, absència de flames visibles, silenci o xiulets d’aspiració.', 'NO obrir la porta! Ventilar per la part més alta (coberta) o refredar des de l’exterior abans de qualsevol aportació d’aire.'],
-            ['Boil-over (Rebrollada)', 'Projecció violenta d’un tanc obert de petroli cru o hidrocarbur pesant amb un fons d’aigua quan l’ona de calor (150-300 °C) arriba al fons i vaporitza l’aigua de cop (×1.700 volum).', 'Només passa en hidrocarburs de destil·lació àmplia (cru, fueloil) amb coixí d’aigua al fons del tanc.', 'Controlar l’ona de calor amb càmera tèrmica o pintura termosensible i evacuar si l’ona toca l’aigua del fons.'],
-            ['Slop-over i Froth-over', 'Vessament menys violent d’oli/asfalt calent pel contacte superficial amb aigua.', 'Slop-over: quan tirem aigua/escuma sobre la superfície d’un tanc en flames. Froth-over: espumeig sense incendi quan entra aigua a asfalt calent.', 'Aplicar escuma suaument per les parets del tanc.'],
-            ['BLEVE', 'Boiling Liquid Expanding Vapor Explosion: explosió física (i bola de foc si és inflamable) per ruptura catastròfica d’un recipient tancat que conté un líquid sobreescalfat molt per sobre del seu punt d’ebullició a 1 atm.', 'Flama dardo incidint sobre la FASE GAS de la cisterna (on l’acer no està refrigerat pel líquid interior), xiulets de la vàlvula d’alleujament.', 'Refrigerar intensivament la FASE GAS de la cisterna des de lluny amb monitors (>100-500 m).']
+            ['Flashover (§11.2)', 'Transició ràpida d’un incendi localitzat a totalment desenvolupat on totes les superfícies combustibles s’encenen gairebé alhora per acumulació de calor i radiació. Pot produir-se TANT en espais amb bona ventilació COM amb ventilació limitada (en aquests, una entrada d’aire pot accelerar-lo!).', 'Elevada càrrega de foc i combustibles amb baix punt d’ignició; radiació intensa dels gasos del sostre i flames (orientativament ~500–600 °C i ~20 kW/m²).', 'Refredament dels gasos del sostre amb aigua polvoritzada i mantenir-se ajupit sota el pla neutre.'],
+            ['Backdraft (§11.1)', 'Reignició explosiva d’un incendi en fase de ventilació limitada (compartiment tancat sense flama activa però amb gasos de piròlisi calents) quan s’obre una porta o finestra i entra oxigen sobtadament.', 'Fum espès i sense moviment de color marronós o groguenc, "respiracions" a les escletxes (fum pulsant).', 'Controlar la ventilació abans d’obrir; evitar aportació sobtada i no controlada d’aire.'],
+            ['Boil-over (§13.2.1)', 'En focs de líquids inflamables menys densos que l’aigua continguts en recipients (hidrocarburs), l’aigua d’extinció s’enfonsa al fons sota el combustible, se sobreescalfa per sobre de 100 °C sense bullir per la pressió hidroestàtica del combustible superior, i en baixar el nivell del combustible bull de cop i projecta el combustible en flames fora del recipient.', 'Es produeix de cop, massivament i sense senyals d’avís quan baixa la pressió del combustible sobre l’aigua sobreescalfada.', 'Evitar projectar aigua a l’interior de recipients amb hidrocarburs menys densos que l’aigua.'],
+            ['BLEVE / Slop-over / Froth-over (Annex complementari)', 'Conceptes complementaris fora del Cap. 11 de MAN.GRAL.008: BLEVE = explosió física de líquid sobreescalfat en recipient tancat a pressió; Slop-over/Froth-over = vessaments o espumejos per contacte d’aigua amb líquid/asfalt calent.', 'No es desenvolupen al Cap. 11 del manual oficial.', 'En risc de BLEVE, refrigerar la fase gas de la cisterna des de lluny.']
           ],
-          footnote: 'Regla mnemotècnica: FLASHOVER = Calor/Radiació (500-600°C, 20 kW/m², recinte ventilat) | BACKDRAFT = Oxigen (recinte tancat ILV que s’obre).'
+          footnote: 'FLASHOVER (§11.2) = fenomen tèrmic (radiació i calor), possible tant en bona ventilació com en ventilació limitada | BACKDRAFT (§11.1) = reignició explosiva per entrada d’O₂ en fase de ventilació limitada | BOIL-OVER (§13.2.1) = aigua d’extinció sobreescalfada >100 °C sota hidrocarbur menys dens.'
         },
         {
           type: 'table',
@@ -236,7 +240,7 @@ export const tema1TeoriaFoc = {
           rows: [
             ['Monòxid de Carboni (CO)', 'Incolor, inodor, insípid, inflamable (LII 12,5% - LSI 74%), d ≈ 0,97.', 'Asfixiant químic: s’uneix a l’hemoglobina formant Carboxihemoglobina (COHb) amb una afinitat 200-250 VEGADES superior a l’O₂! Es forma en tota combustió incompleta.'],
             ['Àcid Cianhídric (HCN)', 'Incolor, olor d’ametlles amargues, molt volàtil i inflamable.', 'Asfixiant cel·lular fulminant (inhibeix el citocrom oxidasa; 20-30 vegades més tòxic que el CO). Prové de cremar plàstics amb nitrogen: poliuretà (escuma de sofàs/matalassos), niló, llana, acrílics.'],
-            ['Diòxid de Carboni (CO₂)', 'Incolor, inodor, no inflamable, més pesant que l’aire (d ≈ 1,52).', 'Asfixiant simple (desplaça l’O₂) i estimulant del centre respiratori (provoca hiperventilació que fa inhalar més CO i HCN!).'],
+            ['Diòxid de Carboni (CO₂)', 'Incolor, inodor, no inflamable, més pesant que l’aire (d ≈ 1,52).', 'En concentracions moderades pot ser lleugerament tòxic (mal de cap, falta de concentració, somnolència); a concentracions extintores és extremadament perillós tant per la seva TOXICITAT DIRECTA (mal de cap, desorientació, pèrdua de consciència) com per desplaçar l’O₂ (asfíxia).'],
             ['Fum i Fibrociment', 'Suspensió de partícules sòlides (sutge C) i gotes líquides en gasos.', 'Redueix visibilitat i irrita vies. En cobertes de fibrociment (uralita), el foc fa esclatar el ciment i allibera fibres d’AMIANT (risc d’asbestosi i càncer de pleura → obligatori ERA i descontaminació).']
           ],
           footnote: 'El binomi letal dels incendis d’habitatge moderns ("Bessons Tòxics") és la combinació sinèrgica de CO + HCN.'
@@ -257,7 +261,7 @@ export const tema1TeoriaFoc = {
           rows: [
             ['1. Refredament (Refrigeració)', 'Calor (Energia d’activació)', 'Roba calor fins a baixar la Tª sota el punt d’inflamació/piròlisi.', 'AIGUA polvoritzada (absorbeix 619 kcal/L evaporat).'],
             ['2. Sufocació', 'Comburent (Oxigen O₂)', 'Aïlla el combustible de l’aire o dilueix l’O₂ per sota del 15%.', 'ESCUMA física (manta), CO₂ i vapor d’aigua en espai tancat (1 L → 1.700 L).'],
-            ['3. Eliminació / Dilució (Desalimentació)', 'Combustible', 'Retira el combustible, tanca la vàlvula de gas o dilueix líquids polars.', 'Tancament de clau de pas, tallafocs forestal, dilució d’alcohol en aigua.'],
+            ['3. Eliminació del combustible (Inanició o separació)', 'Combustible', 'Retira o separa el material que crema o podria cremar (tallar gas/líquid, cremes d’eixamplament).', 'Tancament de clau de pas, retirada de combustible, cremes d’eixamplament.'],
             ['4. Inhibició (Catalítica negativa)', 'Reacció en Cadena (Radicals lliures)', 'Captura químicament els radicals lliures (OH*, H*) de la flama.', 'POLS QUÍMICA SECA (BC/ABC) i agents gasosos halogenats.']
           ],
           footnote: 'Cada agent combina diversos mecanismes, però sempre en té un de PRINCIPAL i un de SECUNDARI.'
@@ -265,15 +269,15 @@ export const tema1TeoriaFoc = {
         {
           type: 'table',
           title: '13.2. Dades Tècniques Oficials dels Agents Extintors (MAN.GRAL.008 Secció 13.2)',
-          subtitle: 'Valors numèrics exactes que exigeix el tribunal',
+          subtitle: 'Valors numèrics i classificacions literals del manual',
           headers: ['Agent Extintor', 'Dades Numèriques i Classificació del Manual', 'Incompatibilitats i Normativa 2025'],
           rows: [
-            ['13.2.1. Aigua', '• Calor específica = 1 kcal/(kg·°C) = 4,186 kJ/(kg·°C) (molt elevada: absorbeix molta calor abans de bullir).\n• Calor latent de vaporització (procés endotèrmic) = 540 kcal/kg (539 cal/g).\n• Expansió líquid → vapor a 100 °C: 1 L = 1.700 L de vapor (a 650 °C s’expandeix > 4.000 vegades!).\n• Additius: Humectants (baixen tensió superficial), Espessidors/Retardants (polifosfats d’amoni).', 'PROHIBIDA a raig en tensió elèctrica, en líquids Classe B no miscibles (escampa el foc) i prohibida del tot en metalls Classe D (allibera H₂ explosiu!).'],
-            ['13.2.2. Escuma Física (Aigua + Escumogen + Aire)', '• Coeficient d’expansió (Volum escuma / Volum escumant):\n  - Baixa expansió: < 20 (abast llarg, focs Classe B exteriors).\n  - Mitjana expansió: 20 a 200.\n  - Alta expansió: > 200 (inundació total de soterranis/naus).\n• Tipus: Proteínica (P), Fluoroproteínica (FP), Sintètica (S), AFFF (film aquós) i AR (Antialcohol per a líquids polars com alcohol o acetona).', 'NORMATIVA CLAU DEL MANUAL: A partir del 4 de juliol de 2025 queda PROHIBIT l’ús d’escumes que continguin compostos fluorats PFAS (substituïdes per escumes F3 lliures de fluor!). Incompatible amb pols química normal si no porta estearats.'],
-            ['13.2.3. Pols Química Seca', '• Mida de partícula òptima: entre 10 i 20 micròmetres (µm).\n• Pols BC (Convencional): Bicarbonat sòdic o potàssic (la de potassi és més eficaç que la de sodi).\n• Pols ABC (Polivalent / Antibrasa): Fosfat monoamònic (es fon i crea una crosta vítria d’àcid metafosfòric sobre les brases Classe A).\n• Pols Especial Classe D: Clorur sòdic, grafit o pols de coure.', 'Bruta i corrosiva per a quadres electrònics; nul poder de refredament (risc de reignició si s’escampa el núvol).'],
-            ['13.2.4. Agents Gasosos (CO₂ i Gasos Nets)', '• CO₂: S’emmagatzema liquat a alta pressió (~60 bar a 20 °C). En sortir pel difusor pateix expansió adiabàtica i es refreda a -78,5 °C formant "neu carbònica" (gel sec que sublima). Actua per SUFOCACIÓ (i lleu refredament).\n• Gasos Nets (Inergen, Argonite, FM-200, Novec 1230): No deixen residu i són dielèctrics (Sales CPD i museus).', 'El CO₂ és ineficaç a l’exterior (el vent se l’emporta) i perillós en locals ocupats perquè desplaça l’O₂ (asfíxia). El difusor de CO₂ pot produir cremades per fred i descàrregues d’electricitat estàtica.']
+            ['13.2.1. Aigua', '• Mecanismes: Refredament (principal: elevada calor específica i latent de vaporització) + Sufocació (secundari: 1 L → ~1.700 L de vapor a 100 °C).\n• Additius: agents humectants/tensioactius (baixen tensió superficial), espessidors (augmenten viscositat), agents escumògens (per generar escuma en B i A) i agents encapsulants (ex.: F-500, eFP-600).', 'Conductora de l’electricitat: «No s’ha d’utilitzar en presència de tensió elèctrica». En líquids Classe B menys densos que l’aigua pot provocar escampament o Boil-over. Prohibida en metalls Classe D (allibera H₂).'],
+            ['13.2.2. Escuma Física (Aigua + Escumogen + Aire)', '• Coeficient d’expansió: Baixa (fins a 20:1), Mitjana (20:1 a 200:1), Alta (> 200:1) i multi-expansió.\n• Composició química: Proteíniques (P), Fluoroproteíniques (FP i FFFP), Sintètiques (S), AFFF i Lliures de fluor (3F o FFF - Fluorine-Free Foams); també AR (resistents a alcohols) i polivalents.\n• Aplicació: prebarrejadors/dosificació en bomba (1%, 3% o 6%), generadors amb ventilador (alta expansió) i sistemes CAF (Compressed Air Foam).', 'PROHIBICIÓ 4 DE JULIOL DE 2025 (PFAS): prohibides les escumes amb tensioactius fluorats (FFFP i AFFF), substituïdes per escumes 3F o FFF (i AR-FFF). Pols incompatible pot trencar la manta d’escuma.'],
+            ['13.2.3. Pols Química Seca', '• Mida de partícula: entre 10 i 20 micres (µm).\n• Pols ABC (Polivalent): fosfat monoamònic.\n• Pols BC (Convencional): bicarbonat de sodi o potassi.\n• Pols especials Classe D: específiques per a cada metall o grup de metalls.', 'No adequada per a electrònica delicada; risc de reignició; difícil neteja (ABC enganxosa i corrosiva); baixa visibilitat i risc respiratori en espais tancats.'],
+            ['13.2.4. Agents Extintors Gasosos (2 branques)', '• a) Gasos per SUFOCACIÓ: CO₂ (sufocació principal + refredament secundari; toxicitat directa + desplaçament d’O₂ + possible xoc tèrmic) vs. Gasos inerts (Nitrogen, Argó, IG-55, IG-541: exclusivament sufocació, sense toxicitat directa ni xoc tèrmic; nivell O₂ d’extinció 10–12,5%).\n• b) Gasos per INHIBICIÓ QUÍMICA (agents nets): Halons (prohibits el 1994, Protocol de Montreal, tret d’usos crítics) vs. Substituts dels Halons (HFCs, FK-5-1-12: inhibició principal + refredament secundari).', 'Sense residus i no conductors d’electricitat. Ineficaços en Classe A profunds i en exteriors/molta ventilació. Risc de reignició. Sistemes d’inundació total requereixen alarmes predescàrrega.']
           ],
-          footnote: 'Memoritza: 4 de juliol de 2025 = Prohibició europea d’escumes amb PFAS | Pols química = 10-20 µm | Expansió escuma: <20 / 20-200 / >200.'
+          footnote: 'Memoritza: 4 de juliol de 2025 = Prohibició europea de PFAS (AFFF i FFFP) | 3F o FFF = lliures de fluor | Pols química = 10–20 µm | Expansió: ≤20:1 / 20:1–200:1 / >200:1.'
         }
       ]
     },
@@ -290,13 +294,13 @@ export const tema1TeoriaFoc = {
           subtitle: 'Repàs ultra-ràpid de les 18 xifres que cauen als qüestionaris oficials',
           headers: ['Concepte / Fenomen', 'Xifra Exacta del Manual MAN.GRAL.008', 'Observació / Parany del Tribunal'],
           rows: [
-            ['1. Velocitat Deflagració vs. Detonació', 'Deflagració < 340 m/s (1-10×P) | Detonació > 340 m/s (fins a 100×P)', 'Deflagració = subsònica (cm/s-m/s) | Detonació = supersònica (km/s)'],
+            ['1. Deflagració vs. Detonació (§3.1.1)', 'Deflagració: > 1 m/s però subsònica | Detonació: supersònica', 'Detonació crea una potent ona de xoc; deflagració, sense ona de xoc d’alta energia'],
             ['2. Composició de l’Aire Normal', '21% O₂ + 78% N₂ + 1% altres gasos (Argó, CO₂)', 'Referència de densitat de gasos: Aire = 1'],
-            ['3. Atm. Sobreoxigenada', '> 21% O₂ (crític > 23% O₂)', 'Olis i greixos s’autoinflamen espontàniament amb O₂ pur'],
-            ['4. Sufocació de la Flama', '< 15% O₂ (14% – 15%)', 'A 16% O₂ s’inicia la hipòxia humana i es redueix la flama'],
-            ['5. Sufocació de la Brasa', '< 5% O₂', 'Per apagar brases profundes per sufocació cal baixar del 5% d’O₂'],
+            ['3. Atm. rica en O₂ (§8.1.1)', '24% O₂ → velocitat ×2 | 40% O₂ → velocitat ×4', 'Amplia el rang LII-LSI (sobretot el LSI)'],
+            ['4. Mínim per flama / Extinció flama', '≥ 16% O₂ mantenir flama (§4.1, §6) | < 14% s’extingeix la flama (§8.1.2)', 'Per sota de 14% segueix havent-hi risc de foc latent (brases)'],
+            ['5. Foc latent (Brases)', '5% – 8% O₂ (§8.1.2)', 'Pot continuar pirolitzant i desencadenar un Backdraft si entra aire'],
             ['6. Llei de Radiació (Stefan-Boltzmann)', 'E ∝ T⁴ (Quarta potència de la Tª en Kelvin)', 'Si es duplica T (K), l’energia radiada es multiplica per 16 (2⁴)'],
-            ['7. Temperatura Crítica de l’Acer', '300 °C (inici pèrdua) | 550 °C (perd el 50% de resistència)', 'Es dilata ~1,2 cm per metre a 1.000 °C i col·lapsa per pandeig'],
+            ['7. Temperatura Crítica de l’Acer (§10.2)', 'Pèrdua ràpida a partir de 300 °C | Pràcticament inútil > 550–600 °C', 'Gran dilatació tèrmica i col·lapse per deformació'],
             ['8. Formigó i Fusta al Foc', 'Formigó: Spalling (>300-500 °C) | Fusta: carbonitza ~0,7 mm/min', 'La capa carbonitzada de la fusta aïlla el nucli interior'],
             ['9. Condicions del Flashover', '500 – 600 °C al sostre i 20 kW/m² de radiació al terra', 'Passa en recinte ventilat per radiació del coixí de gasos'],
             ['10. Afinitat del CO per l’Hemoglobina', '200 a 250 vegades superior a l’O₂ (forma Carboxihemoglobina)', 'LII-LSI del CO: 12,5% a 74% (és tòxic I inflamable!)'],
@@ -326,7 +330,7 @@ export const tema1TeoriaFoc = {
           title: 'Les 5 Parelles de Conceptes que Mai Has de Confondre a l’Examen',
           acronym: 'FLASH vs FIRE | ILC vs ILV | FLASHOVER vs BACKDRAFT | BOIL-OVER vs BLEVE | BC vs ABC',
           trick:
-            "1) PUNT D'INFLAMACIÓ vs. COMBUSTIÓ vs. AUTOIGNICIÓ:\n• Inflamació (Flash Point): s'encén amb flama externa però S'APAGA si retires la flama.\n• Combustió (Fire Point): es manté encès (≥5 s) quan retires la flama.\n• Autoignició: s'encén sol sense cap espurna externa.\n\n2) ILC vs. ILV:\n• ILC (Limitat pel Combustible): sobra O₂, el foc creix si hi ha més material.\n• ILV (Limitat per la Ventilació): falta O₂ (<15%), el recinte està ple de gasos per sobre del LSI; obrir una porta provoca un Backdraft!\n\n3) FLASHOVER vs. BACKDRAFT:\n• Flashover = induït per la CALOR (radiació 20 kW/m², 500-600 °C) en un recinte que JA té ventilació.\n• Backdraft = induït per l'entrada d'OXIGEN en un recinte tancat i ofegat (ILV).\n\n4) BOIL-OVER vs. BLEVE:\n• Boil-over = tanc OBERT de petroli/cru amb un coixí d'aigua al fons que bull de cop quan hi arriba l'ona de calor.\n• BLEVE = tanc TANCAT a pressió amb líquid sobreescalfat que rebenta mecànicament (típicament perquè una flama escalfa l'acer de la FASE GAS).\n\n5) POLS BC vs. POLS ABC:\n• Pols BC (bicarbonat sòdic/potàssic): només apaga flames (inhibició), NO apaga brases Classe A.\n• Pols ABC (fosfat monoamònic): apaga flames per inhibició I forma una crosta fosa d'àcid metafosfòric que sufoca les brases Classe A.",
+            "1) PUNT D'INFLAMACIÓ vs. COMBUSTIÓ vs. AUTOIGNICIÓ:\n• Inflamació (Flash Point): s'encén momentàniament amb font externa, però la flama no es manté continuada i s'apaga.\n• Combustió (Fire Point): manté la flama de forma continuada un cop encesa amb font externa.\n• Autoignició: s'encén espontàniament sense cap font externa.\n\n2) ILC vs. ILV:\n• ILC (Limitat pel Combustible): sobra O₂, el foc està governat per la disponibilitat de combustible.\n• ILV (Limitat per la Ventilació): falta O₂ (<14%), s'acumulen gasos de piròlisi; una entrada sobtada d'aire pot desencadenar una reignició violenta (Backdraft!).\n\n3) FLASHOVER vs. BACKDRAFT:\n• Flashover (§11.2) = fenomen tèrmic (radiació i calor), que pot produir-se TANT en espais amb bona ventilació COM amb ventilació limitada.\n• Backdraft (§11.1) = reignició explosiva induïda per l'entrada d'OXIGEN en un recinte tancat amb ventilació limitada.\n\n4) BOIL-OVER (§13.2.1) vs. BLEVE:\n• Boil-over = l'aigua d'extinció s'enfonsa sota un hidrocarbur menys dens, se sobreescalfa (>100 °C) per la pressió hidroestàtica del combustible i bull de cop en baixar el nivell.\n• BLEVE (fora del Cap. 11) = tanc TANCAT a pressió amb líquid sobreescalfat que rebenta mecànicament.\n\n5) POLS BC vs. POLS ABC:\n• Pols BC (bicarbonat de sodi o potassi): focs B i C.\n• Pols ABC (fosfat monoamònic): polivalent per a focs A, B i C.",
           example: 'Si en un enunciat llegeixes "tanc obert de cru + aigua al fons + ona de calor" → marca sempre BOIL-OVER.'
         },
         {
@@ -362,36 +366,36 @@ export const tema1TeoriaFoc = {
     {
       id: 'q8-1',
       difficulty: 'Mitjà',
-      question: "Segons el manual MAN.GRAL.008, quina és la diferència fonamental entre una deflagració i una detonació?",
+      question: "Segons el manual MAN.GRAL.008 (§3.1.1), quina és la diferència fonamental entre una deflagració i una detonació?",
       options: [
         'La deflagració es propaga només per conducció tèrmica en líquids pesants i la detonació únicament en mescles gasoses estequiomètriques.',
-        'La deflagració té una velocitat de propagació subsònica (ona de pressió d’1 a 10 vegades la P inicial) i la detonació és supersònica (fins a 100 vegades la P inicial).',
-        'La deflagració es propaga a velocitat supersònica sense generar ona de pressió perceptible i la detonació es propaga a velocitat subsònica (<340 m/s).',
-        'La detonació és una reacció química endotèrmica que absorbeix calor de l’entorn i la deflagració és una reacció exotèrmica sense ona expansiva.'
+        'La deflagració es propaga a més d’1 m/s però per sota de la velocitat del so (subsònica, sense ona de xoc d’alta energia), i la detonació es propaga a velocitat supersònica creant una potent ona de xoc.',
+        'La deflagració es propaga a velocitat supersònica sense generar ona de pressió perceptible i la detonació es propaga a velocitat subsònica.',
+        'La detonació és una reacció química endotèrmica que absorbeix calor de l’entorn i la deflagració és una reacció exotèrmica sense expansió de gasos.'
       ],
       correctIndex: 1,
-      explanation: 'La deflagració viatja a velocitat subsònica (<340 m/s, generant 1-10 vegades la pressió inicial), mentre que la detonació viatja a velocitat supersònica (km/s, fins a 100 vegades la pressió inicial).'
+      explanation: 'Segons MAN.GRAL.008 §3.1.1, ambdues són explosions: la deflagració es propaga a > 1 m/s però subsònica (sense ona de xoc d’alta energia), mentre que la detonació es propaga a velocitat supersònica creant una potent i destructiva ona de xoc.'
     },
     {
       id: 'q8-2',
       difficulty: 'Mitjà',
-      question: "A partir de quina temperatura comença l'acer estructural a perdre les seves propietats mecàniques i quina es considera la seva temperatura crítica on ja ha perdut prop del 50% de resistència?",
+      question: "Segons l’apartat 10.2 del manual MAN.GRAL.008, a partir de quina temperatura perd ràpidament l’acer la seva capacitat de càrrega i a partir de quina esdevé pràcticament inútil?",
       options: [
-        'Inici a 100 °C i crítica a 250 °C',
-        'Inici a 300 °C i crítica al voltant dels 550 °C',
-        'Inici a 600 °C i crítica a 1.000 °C',
-        'Inici a 550 °C i crítica a 1.500 °C'
+        'Perd capacitat a partir de 100 °C i és inútil a 250 °C',
+        'Perd ràpidament capacitat a partir dels 300 °C i esdevé pràcticament inútil per sobre dels 550–600 °C',
+        'Perd capacitat a partir de 600 °C i és inútil a 1.000 °C',
+        'Perd capacitat a partir de 550 °C i és inútil a 1.500 °C'
       ],
       correctIndex: 1,
-      explanation: "Segons el capítol 10 de MAN.GRAL.008, l'acer comença a perdre resistència als 300 °C i assoleix la seva temperatura crítica als ~550 °C."
+      explanation: "Segons el capítol 10.2 de MAN.GRAL.008, l’acer perd ràpidament la seva capacitat de càrrega a partir dels 300 °C i esdevé pràcticament inútil a temperatures superiors als 550–600 °C."
     },
     {
       id: 'q8-3',
       difficulty: 'Mitjà',
-      question: "Quin fenomen es produeix en un dipòsit obert d'hidrocarbur pesant (com petroli cru) quan l'ona de calor descendent arriba al coixí d'aigua acumulat al fons del tanc i el vaporitza bruscament?",
+      question: "Segons l’apartat 13.2.1 del manual MAN.GRAL.008, quin fenomen es produeix quan l’aigua d’extinció s’enfonsa sota un hidrocarbur menys dens, se sobreescalfa per sobre de 100 °C per la pressió hidroestàtica del combustible i bull de cop en baixar-ne el nivell, projectant el combustible en flames?",
       options: ['BLEVE', 'Backdraft', 'Boil-over', 'Froth-over'],
       correctIndex: 2,
-      explanation: "El Boil-over (rebrollada) es produeix en tancs oberts de cru o fueloil quan l'ona de calor arriba a l'aigua decantada al fons i aquesta es transforma en vapor multiplicant el seu volum per 1.700."
+      explanation: "Tal com descriu §13.2.1 de MAN.GRAL.008, el boil-over es produeix quan l’aigua d’extinció va al fons sota un líquid inflamable menys dens, s’escalfa > 100 °C sense bullir per la pressió del combustible superior i, en consumir-se el combustible i baixar aquesta pressió, bull violentament projectant el combustible en flames."
     },
     {
       id: 'q8-4',
@@ -409,15 +413,15 @@ export const tema1TeoriaFoc = {
     {
       id: 'q8-5',
       difficulty: 'Fàcil',
-      question: "Per sota de quin percentatge d'oxigen (O₂) en aire s'extingeix habitualment la combustió amb flama, i per sota de quin valor s'apaguen fins i tot les brases?",
+      question: "Segons el manual MAN.GRAL.008 (§4.1, §6 i §8.1.2), quin % d’oxigen (O₂) necessiten la majoria de focs per mantenir una flama, per sota de quin valor s’extingeix la flama i fins a quin rang poden persistir brases (foc latent)?",
       options: [
-        '< 19% flama i < 12% brasa',
-        '< 15% flama i < 5% brasa',
-        '< 10% flama i < 1% brasa',
-        '< 17% flama i < 10% brasa'
+        '≥ 19% per mantenir flama | < 17% s’extingeix | brases fins al 12%',
+        '≥ 16% per mantenir flama | < 14% s’extingeix la flama | brases fins al 5–8%',
+        '≥ 12% per mantenir flama | < 10% s’extingeix | brases fins al 1%',
+        '≥ 18% per mantenir flama | < 15% s’extingeix | brases fins al 10%'
       ],
       correctIndex: 1,
-      explanation: "Per sota del 14-15% d'O₂ cessa la combustió amb flama, i per sufocar la combustió incandescent (brases) cal baixar per sota del 5% d'O₂."
+      explanation: "Segons MAN.GRAL.008: la majoria de focs necessiten almenys un 16% d’O₂ per mantenir la flama (§4.1 i §6); per sota d’aproximadament el 14% d’O₂ la flama s’extingeix, però la combustió sense flama (brases/foc latent) pot continuar fins al 5–8% d’O₂ (§8.1.2)."
     },
     {
       id: 'q8-6',
@@ -435,15 +439,15 @@ export const tema1TeoriaFoc = {
     {
       id: 'q8-7',
       difficulty: 'Mitjà',
-      question: "Com es defineix el Punt de Combustió (Fire Point) d'un combustible segons l'apartat 5.3 del manual MAN.GRAL.008?",
+      question: "Com es defineix el Punt de Combustió (Fire Point) d'un combustible segons l'apartat 5.3.1 del manual MAN.GRAL.008?",
       options: [
         "Temperatura mínima a la qual la substància s'inflama espontàniament sense cap font d'ignició externa.",
-        'Temperatura mínima a la qual emet vapors que s’inflamen amb font externa però s’apaguen en retirar-la.',
-        "Temperatura mínima a la qual els vapors continuen cremant de forma sostinguda (mínim 5 segons) un cop retirada la font d'ignició.",
+        'Temperatura mínima a la qual emet vapors que s’encenen momentàniament amb font externa, però la flama no es manté i s’apaga.',
+        "Temperatura mínima (lleugerament superior al punt d'inflamació) a la qual emet prou vapors per mantenir la combustió (flama) de forma continuada un cop s'ha encès amb una font externa.",
         'Temperatura fixa de 550 °C a la qual tots els sòlids inicien la seva piròlisi.'
       ],
       correctIndex: 2,
-      explanation: "El Punt de Combustió (Fire Point), situat uns graus per sobre del Punt d'Inflamació (Flash Point), és la temperatura a la qual els vapors continuen cremant ≥ 5 segons en retirar la font d'ignició."
+      explanation: "Segons §5.3.1 de MAN.GRAL.008, el Punt de Combustió (Fire Point) és la temperatura mínima —sempre lleugerament superior al punt d'inflamació— a la qual un combustible emet prou vapors per mantenir la flama de forma continuada un cop encesa amb una font externa."
     },
     {
       id: 'q8-8',
@@ -461,15 +465,15 @@ export const tema1TeoriaFoc = {
     {
       id: 'q8-9',
       difficulty: 'Mitjà',
-      question: 'Quines condicions crítiques i quin mecanisme caracteritzen el fenomen del Flashover (combustió generalitzada sobtada)?',
+      question: 'Segons l’apartat 11.2 del manual MAN.GRAL.008, com es caracteritza el Flashover pel que fa al mecanisme i a la ventilació?',
       options: [
-        "Temperatura al sostre d'uns 500–600 °C i flux radiant al terra d'uns 20 kW/m², produït per radiació en un recinte ventilat.",
+        "És principalment un fenomen tèrmic (acumulació de calor i radiació) i pot produir-se tant en espais amb bona ventilació com en espais amb ventilació limitada.",
         "Concentració d'oxigen inferior al 5% i absència total de radiació tèrmica en un recinte hermètic.",
-        "Entrada sobtada d'oxigen en un recinte ofegat (ILV) que provoca una deflagració de fums.",
+        "Només es pot produir en un recinte hermètic on una entrada sobtada d'aire encén gasos sense flama.",
         "Ruptura catastròfica d'un recipient tancat a pressió amb líquid sobreescalfat per sobre del seu punt d'ebullició."
       ],
       correctIndex: 0,
-      explanation: 'El Flashover passa en un recinte ventilat per radiació tèrmica des del coixí de fums del sostre en assolir 500–600 °C al sostre i ~20 kW/m² al terra.'
+      explanation: 'Segons §11.2 de MAN.GRAL.008, el Flashover és principalment un fenomen tèrmic impulsat per la calor i la radiació, i pot produir-se tant en espais amb bona ventilació (si hi ha prou combustible) com en espais amb ventilació limitada (on una entrada d’aire pot accelerar el procés).'
     },
     {
       id: 'q8-10',
@@ -487,28 +491,28 @@ export const tema1TeoriaFoc = {
     {
       id: 'q8-11',
       difficulty: 'Fàcil',
-      question: "Segons la norma UNE-EN 2 recollida al manual, a quina classe corresponen els focs d'olis i greixos de cocció en aparells de cuina, i quin agent extintor NO s'ha d'utilitzar mai en focs de Classe D (metalls combustibles)?",
+      question: "Segons la norma UNE-EN 2 recollida al manual (§13.2), a quina classe corresponen els focs d'olis i greixos de cocció en aparells de cuina, i quin agent extintor NO s'ha d'utilitzar mai en focs de Classe D (metalls combustibles)?",
       options: [
         'Classe B | Pols química especial de grafit',
         'Classe C | Escumogen antialcohol AR',
-        'Classe F | Aigua ni CO₂',
-        'Classe L | Clorur sòdic'
+        'Classe F | Aigua',
+        'Classe D | Agents per saponificació'
       ],
       correctIndex: 2,
-      explanation: 'Els olis i greixos de cuina són focs Classe F (agents químics humits per saponificació), i en metalls Classe D és prohibit utilitzar aigua o CO₂.'
+      explanation: 'Segons UNE-EN 2 (§13.2 de MAN.GRAL.008), els focs d’olis i greixos de cuina són Classe F (abans Classe K en altres normes; requereixen agents per saponificació) i les classes existents són A, B, C, D i F (no existeix Classe E ni Classe L a la UNE-EN 2). Els metalls Classe D reaccionen violentament amb l’aigua.'
     },
     {
       id: 'q8-12',
       difficulty: 'Difícil',
-      question: "Quins són els rangs del coeficient d'expansió de l'escuma física (baixa, mitjana i alta) i quin compost fonent crea la crosta vítria sobre les brases Classe A en la pols química ABC?",
+      question: "Quins són els rangs del coeficient d'expansió de l'escuma física (baixa, mitjana i alta) segons §13.2.2 i quin és el compost principal de la pols química ABC (polivalent) segons §13.2.3?",
       options: [
-        'Baixa < 10, Mitjana 10–100, Alta > 100 | Bicarbonat sòdic',
-        'Baixa < 50, Mitjana 50–500, Alta > 500 | Clorur sòdic',
-        'Baixa < 20, Mitjana 20–200, Alta > 200 | Bicarbonat potàssic',
-        'Baixa < 20, Mitjana 20–200, Alta > 200 | Fosfat monoamònic'
+        'Baixa fins a 10:1, Mitjana 10:1–100:1, Alta > 100:1 | Bicarbonat de sodi',
+        'Baixa fins a 50:1, Mitjana 50:1–500:1, Alta > 500:1 | Clorur sòdic',
+        'Baixa fins a 20:1, Mitjana 20:1–200:1, Alta > 200:1 | Bicarbonat de potassi',
+        'Baixa fins a 20:1, Mitjana 20:1–200:1, Alta > 200:1 | Fosfat monoamònic'
       ],
       correctIndex: 3,
-      explanation: "L'escuma física es classifica en baixa (<20), mitjana (20-200) i alta (>200) expansió; la pols ABC es basa en fosfat monoamònic, que crea una crosta vítria d'àcid metafosfòric sobre les brases."
+      explanation: "L'escuma física es classifica en baixa (fins a 20:1), mitjana (20:1 a 200:1) i alta (> 200:1) expansió; la pols ABC (polivalent) està composta principalment per fosfat monoamònic (i la BC per bicarbonat de sodi o potassi)."
     },
     {
       id: 'q8-13',
@@ -578,15 +582,15 @@ export const tema1TeoriaFoc = {
     {
       id: 'q8-18',
       difficulty: 'Mitjà',
-      question: "Quina diferència hi ha entre el Punt d'Inflamació (Flash Point), el Punt de Combustió (Fire Point) i el Punt d'Autoignició d'un combustible líquid?",
+      question: "Segons el manual MAN.GRAL.008 (§5.3.1), quina afirmació és CORRECTA sobre els punts d'inflamació, combustió i autoinflamació?",
       options: [
-        "Al punt d'inflamació s'encén amb font externa però s'apaga en retirar-la; al de combustió manté la flama (≥ 5 s) en retirar la font; i a l'autoignició s'inflama sol sense font externa.",
-        "Al punt d'inflamació s'encén espontàniament sense font externa; al de combustió necessita una espurna contínua; i a l'autoignició només crema de manera incandescent sense flama.",
-        "El punt de combustió és sempre inferior al punt d'inflamació en tots els hidrocarburs líquids i requereix una concentració d'oxigen superior al 25% per mantenir-se.",
-        "La gasolina té un punt d'autoignició molt més baix (~100 °C) que el gasoil (~450 °C) perquè el seu punt d'inflamació també és més baix (-40 °C)."
+        "Al punt d'inflamació s'encén momentàniament amb font externa però la flama no es manté; al de combustió manté la flama continuada; i a l'autoinflamació s'encén espontàniament sense font externa.",
+        "Al punt d'inflamació s'encén espontàniament sense font externa; al de combustió necessita una espurna contínua; i a l'autoignició només crema sense flama.",
+        "Els punts d'inflamació i combustió apliquen sobretot als gasos inflamables i no tenen sentit per a líquids o sòlids.",
+        "A la taula del manual (§5.3.1), la gasolina té un punt d'autoinflamació molt més alt (~450 °C) que el gasoil (~220 °C)."
       ],
       correctIndex: 0,
-      explanation: "Flash Point = s'encén amb flama externa però s'apaga si la retires. Fire Point = uns graus per sobre, manté la combustió ≥ 5 s sense la font. Autoignició = s'encén espontàniament sense font externa (gasoil ~220 °C < gasolina ~280 °C)."
+      explanation: "Segons §5.3.1: Flash Point = flama momentània que no es manté; Fire Point = uns graus per sobre, manté la flama de forma continuada; Autoignició = ignició espontània sense font externa. Taula §5.3.1: Gasolina (inflamació < -20 °C, autoinflamació ≈ 220 °C) vs. Gasoil (inflamació 60 °C, autoinflamació 220–300 °C)."
     }
   ]
 };

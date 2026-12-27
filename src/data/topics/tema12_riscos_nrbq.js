@@ -9,32 +9,32 @@ export const tema12RiscosNrbq = {
     title: "Radar d'Examen — Tema 27 (MAN.RRTT.000 v.1): Riscos Tecnològics i NRBQ",
     frequency: 'Molt Alta (5-7 preguntes fixes sobre GRIT, Kemler ADR, Font-Flux-Diana, 12 Maniobres i ABD)',
     summary:
-      "Manual de 5 capítols sobre incidents NRBQ: grup GRIT (2020/2021) i riscos a Catalunya (3 reactors, 234 instal·lacions RADCAT, 164 Seveso), identificació ADR/Kemler/NFPA/Raman-FTIR, ordre d'anàlisi (Font→Flux→Diana) vs. intervenció (Diana→Flux→Font), les 12 maniobres ofensives (<1,5 bar, fase gas) i seguretat (ABD dins Zona Calenta, hipoclorit 0,5%, EN 943).",
+      "Manual de 5 capítols sobre incidents NRBQ: grup GRIT (2020/febrer 2020) i riscos a Catalunya (3 reactors, 234 instal·lacions RADCAT, 164 Seveso), identificació ADR/Kemler/NFPA/Raman-FTIR, ordre d'anàlisi (Font→Flux→Diana) vs. intervenció (Diana→Flux→Font), les 12 maniobres ofensives de contenció/mitigació (taponament a pressió atmosfèrica, coixins < 1,5 bar, fase gas) i seguretat (ABD dins Zona Calenta, hipoclorit 0,5% només biològic, EN 943-2 ET).",
     hotTopics: [
-      'Cap. 1: Creació del GRIT (2020 i operatiu l’1 de maig de 2021), dades de Catalunya (3 reactors nuclears [Ascó I, Ascó II, Vandellòs II], 234 instal·lacions radioactives [RADCAT], 9 milions de tones MMPP/any i 164 establiments Seveso [PLASEQCAT/TRANSCAT]).',
-      'Cap. 2: Panell taronja ADR (40×30 cm: dalt Codi Kemler, baix Codi ONU de 4 xifres), codis Kemler especials (X, 22, 323, 333, X423, 44, 539, 606, 90, 99), secció de cisternes (el·líptica = líquids sense pressió vs. circular = gasos/líquids a pressió), diamant NFPA 704 (Blau-Vermell-Groc-Blanc) i detectors (explosímetre %LII, PID, Raman i FTIR).',
-      'Cap. 3 (PARANY ESTRELLA): L’ordre d’ANÀLISI del sinistre és Font → Flux → Diana, però l’ordre de PRIORITAT D’ACCIÓ / INTERVENCIÓ és l’invers: 1r DIANA (salvar/protegir persones) → 2n FLUX (abatre/contenir núvol o vessament) → 3r FONT (taponar/tallar fuita)!',
-      'Cap. 4: Les 12 maniobres ofensives de contenció i mitigació (taponament amb falques/coixins si P < 1,5 bar, reducció de fuita amb lona, despressurització sempre en FASE GAS, etc.).',
-      'Cap. 5: Zonificació (Calenta/Vermella, Temperada/Groga, Freda/Verda), ubicació de l’ABD (Àrea Bàsica de Descontaminació: muntada DINS la Zona Calenta i operativa ABANS que entri el primer binomi!), lleixiu (hipoclorit sòdic al 0,5%) i normes EN 465 vs. EN 943-1/2.'
+      'Cap. 1: Creació del GRIT — Grup de Recolzament en Intervencions Tecnològiques (2020; desplegament previst 1 de gener de 2021, avançat al febrer de 2020 per la Covid-19), dades de Catalunya (3 reactors nuclears [Ascó I, Ascó II, Vandellòs II], 234 instal·lacions radioactives [RADCAT], 9 milions de tones MMPP/any i 164 establiments Seveso [PLASEQCAT/TRANSCAT]).',
+      'Cap. 2: Panell taronja ADR (codi de perill Kemler a dalt, número ONU de 4 xifres a baix), codis Kemler especials (X, 22, 323, 333, X423, 44, 539, 606, 90, 99), cisternes §2.2.3 (el·líptica, circular, criogènica i cuba acer inox), rombe NFPA 704 i detectors (electroquímics/catalítics, Raman/FTIR, detector d’isòtops §2.3.2).',
+      'Cap. 3 (PARANY ESTRELLA): L’ordre d’ANÀLISI (reconeixement) del sinistre és Font → Flux → Diana, però l’ordre de PRIORITAT D’ACCIÓ / INTERVENCIÓ és l’invers: 1r DIANA (salvar/protegir persones) → 2n FLUX (abatre/contenir núvol o vessament) → 3r FONT (taponar/tallar fuita)!',
+      'Cap. 4: Les 12 maniobres ofensives de contenció (7) i mitigació (5): taponament de líquid a pressió atmosfèrica (coixins d’inflat sovint < 1,5 bar), reducció de fuita de gas liquat amb lona (evitar absorbir calor), despressurització sempre en FASE GAS i ventilació prioritàriament natural en ambients explosius.',
+      'Cap. 5: Zonificació (Calenta, Tèbia, Freda), ubicació de l’ABD (Àrea Bàsica de Descontaminació: obligatòriament DINS la Zona Calenta com a pas de sortida a la Tèbia, operativa ABANS que entri el primer binomi!), descontaminació (§5.2–5.3: hipoclorit sòdic 0,5% NOMÉS per a biològics; sabonoses/amfòters per a químics) i vestits (EN 465 Tipus 3/4 vs. EN 943-2 Tipus 1 ET per a bombers).'
     ],
     traps: [
       'Confondre l’ordre d’Anàlisi (Font → Flux → Diana) amb l’ordre d’Actuació operativa (1r Diana → 2n Flux → 3r Font)!',
-      'Pregunta trampa de l’ABD: On s’ubica i quan es munta l’Àrea Bàsica de Descontaminació (ABD)? S’ubica a la frontera però DINS de la Zona Calenta (abans de passar a la Zona Temperada) i ha d’estar muntada ABANS que el primer binomi entri a intervenir!',
-      'Confondre la secció transversal de les cisternes ADR: El·líptica / Caixa de maleta = hidrocarburs líquids a pressió atmosfèrica (baixa el centre de gravetat) | Circular perfecta = gasos o líquids a pressió!'
+      'Pregunta trampa de l’ABD: On s’ubica i quan es munta l’Àrea Bàsica de Descontaminació (ABD)? Ha d’estar obligatòriament DINS de la Zona Calenta com a pas de sortida a la Zona Tèbia (amb el CACE just davant) i operativa ABANS que el primer binomi entri a intervenir!',
+      'Parany del taponament (§4.2.2) i vestits (§5.5.2): El taponament s’aplica a líquids a pressió atmosfèrica (el < 1,5 bar és la pressió d’aire d’inflat dels coixins!); i els bombers usen Tipus 1 ET segons EN 943-2 (EN 943-1 és per a la indústria química, NO per a bombers!).'
     ]
   },
   pages: [
     {
       pageNumber: 1,
       shortLabel: 'Pàg. 1 · Cap. 1 Context NRBQ i GRIT',
-      title: '1. Context NRBQ a Catalunya, Grup GRIT (2020/2021) i les 4 Amenaces (N-R-B-Q)',
+      title: '1. Context NRBQ a Catalunya, Grup GRIT (2020) i les 4 Amenaces (N-R-B-Q)',
       subtitle: '3 reactors nuclears, 234 instal·lacions radioactives, 9M tones MMPP, 164 Seveso i efecte dòmino.',
       blocks: [
         {
           type: 'text',
           heading: '1.3–1.4. El Grup GRIT i les 4 Amenaces NRBQ a Catalunya',
           paragraphs: [
-            "El Grup de Riscos Tecnològics (GRIT) es va crear el 2020 i va entrar en servei l'1 de maig de 2021 per donar resposta avançada en detecció química (Raman/FTIR), taponaments i descontaminació.",
+            "L'any 2020 es va crear el Grup de Recolzament en Intervencions Tecnològiques (GRIT) dins del Cos de Bombers de la Generalitat. Tot i que estava previst el seu desplegament l'1 de gener de 2021, la irrupció de la pandèmia per Covid-19 al febrer de 2020 va obligar a avançar aquesta acció (residències de gent gran i assessorament en protecció). Des del 2021 participa diàriament donant suport a distància o presencial.",
             "A Catalunya, el risc químic (9 M tones MMPP/any i 164 establiments Seveso) és el més freqüent, seguit del radiològic (234 instal·lacions RADCAT) i el nuclear (3 reactors actius: Ascó I, Ascó II i Vandellòs II)."
           ]
         },
@@ -44,14 +44,14 @@ export const tema12RiscosNrbq = {
           subtitle: 'Xifres literals del primer capítol del manual que cauen als exàmens',
           headers: ['Àmbit / Grup Especial', 'Xifres Oficials de Catalunya al Manual', 'Plans Associats i Característiques'],
           rows: [
-            ['1.3. GRIT (Grup de Riscos Tecnològics)', 'Creat l’any 2020 i operatiu l’1 de maig de 2021', 'Unitat especialitzada de Bombers de la Generalitat en intervenció avançada NRBQ, assessorament químic, detecció Raman/FTIR, taponaments complexos i descontaminació.'],
-            ['1.4.1. Risc Nuclear (N)', '3 reactors nuclears actius a Catalunya (Ascó I, Ascó II i Vandellòs II)', 'Reaccions de fissió nuclear. Pla estatal PENTA (Pla d’Emergència Nuclear de Tarragona). Radiacions ionitzants d’alta energia.'],
-            ['1.4.2. Risc Radiològic (R)', '234 instal·lacions radioactives autoritzades a Catalunya', 'Hospitals (radioteràpia), indústria (gammagrafia) i recerca (Pla RADCAT). Radiació Alfa (α: paper/pell, molt perillosa inhalada), Beta (β: alumini/metacrilat) i Gamma (γ: blindatge plom/formigó).'],
-            ['1.4.3. Risc Biològic (B)', '4 Grups de Risc (Grup 1 lleu a Grup 4 letal sense vacuna)', 'Bacteris (carbunc/àntrax), virus (Ebola), fongs, paràsits o toxines (ricina, botulisme). Caracteritzat pel període d’incubació i contagi.'],
-            ['1.4.4. Risc Químic (Q)', '• 9 milions de tones de MMPP transportades a l’any per Catalunya.\n• 164 establiments industrials afectats per la Directiva Seveso.', 'És el risc tecnològic més freqüent per als bombers. Plans Especials: PLASEQCAT / PLASEQTA (indústria fixa) i TRANSCAT (transport per carretera i ferrocarril).'],
-            ['1.8. Efecte Dòmino', 'Concatenació d’accidents on un primer sinistre (incendi/explosió) n’activa un segon en un dipòsit o planta veïna.', 'Multiplica la gravetat de l’emergència (ex: una BLEVE o dardo de foc que impacta sobre una cisterna contigua).']
+            ['1.3. GRIT (Grup de Recolzament en Intervencions Tecnològiques)', 'Creat el 2020 (desplegament previst 1 de gener de 2021, avançat al febrer de 2020 per la Covid-19)', 'Formalitza el coneixement expert de Bombers en intervencions NRBQ/tecnològiques. Des del 2021 dona suport diari a distància o presencial tant en intervencions ordinàries com en grans emergències.'],
+            ['1.4.1. Risc Nuclear (N)', '3 reactors nuclears actius a Catalunya (Ascó I, Ascó II i Vandellòs II)', 'Reaccions de fissió nuclear o materials fissibles (urani, plutoni) a Tarragona. Pla estatal PENTA. Radiacions ionitzants d’alta energia.'],
+            ['1.4.2. Risc Radiològic (R)', '234 instal·lacions radioactives autoritzades a Catalunya (més de la meitat a Barcelona i rodalia)', 'Hospitals (radioteràpia), indústria (gammagrafia) i recerca (Pla RADCAT), així com transport Classe 7 ADR i obra pública. (Nota complementària: radiació α = paper/pell, β = alumini/metacrilat, γ = plom/formigó.)'],
+            ['1.4.3. Risc Biològic (B)', 'Microorganismes o toxines (bacteris, virus, fongs) — fins i tot en ambients insalubres i salvament d’animals no domèstics', 'Pot tenir origen accidental (laboratoris, abocaments) o intencionat (bioterrorisme). Dificultat principal: no és habitual tenir aparells de mesura.'],
+            ['1.4.4. Risc Químic (Q)', '• 9 milions de tones de MMPP transportades a l’any per Catalunya.\n• 164 establiments industrials afectats per la Directiva Seveso.', 'És el risc tecnològic més freqüent i perillós per als bombers. Plans Especials: PLASEQCAT (indústria fixa) i TRANSCAT (transport per carretera i ferrocarril).'],
+            ['1.8. Efecte Dòmino', 'Concatenació d’accidents on un primer sinistre n’activa de nous en cadena.', 'Propagació per radiació tèrmica, ones de sobrepressió, projecció de fragments o fuites secundàries.']
           ],
-          footnote: 'Memoritza les 5 xifres del Capítol 1: GRIT = creat 2020 / operatiu 01/05/2021 | 3 reactors nuclears | 234 instal·lacions radioactives | 9 milions de tones MMPP/any | 164 indústries Seveso.'
+          footnote: 'Memoritza les 5 xifres del Capítol 1: GRIT = creat 2020 (previst 01/01/2021, avançat al febrer de 2020 per Covid-19) | 3 reactors nuclears | 234 instal·lacions radioactives | 9 milions de tones MMPP/any | 164 indústries Seveso.'
         }
       ]
     },
@@ -78,8 +78,8 @@ export const tema12RiscosNrbq = {
         },
         {
           type: 'table',
-          title: '2.2.1. Classificació CLP / SGA: Els 9 Pictogrames de Perill (1 a 9 · Reglament CE 1272/2008)',
-          subtitle: 'Rombes blancs amb vora vermella i símbol negre per a envasos, ampolles i instal·lacions fixes (MAN.RRTT.000 pàg. 11)',
+          title: '2.2.1. Classificació CLP / SGA: Els 9 Pictogrames de Perill (Referència complementària · Reglament CE 1272/2008)',
+          subtitle: 'Referència normativa complementària als pictogrames CLP citats a MAN.RRTT.000 §2.2.1 (PDF pàg. 12 / doc pàg. 11)',
           headers: ['Codi (1–9)', 'Pictograma CLP', 'Classes de Perill que Identifica', 'Exemples i Paraula d’Advertència'],
           rows: [
             ['1 · GHS01', 'Bomba explotant', 'Explosius inestables/div. 1.1–1.4, autoreactius (tipus A/B) i peròxids orgànics (tipus A/B).', 'Dinamita, pólvora, peròxids orgànics · «Perill».'],
@@ -110,8 +110,8 @@ export const tema12RiscosNrbq = {
         },
         {
           type: 'table',
-          title: '2.2.2b. Exempcions i Excepcions de l’ADR (Secció 1.1.3, LQ/EQ i Combinacions Especials)',
-          subtitle: 'Quan NO porta panell taronja un vehicle amb MMPP i excepcions de lectura dels codis Kemler del manual',
+          title: '2.2.2b. Exempcions ADR (Referència complementària) i Excepcions de lectura Kemler (§2.2.2)',
+          subtitle: 'Nota: les exempcions 1.1.3 / LQ / EQ són referència normativa ADR complementària; les combinacions Kemler consten literalment a MAN.RRTT.000 §2.2.2 (doc pàg. 12)',
           headers: ['Exempció / Excepció ADR', 'Abast i Límits Oficials', 'Implicació Operativa per a Bombers'],
           rows: [
             ['1.1.3.1.a) Particulars', 'Ús domèstic, personal o esportiu/esbarjo en envasos venda al detall (líquids inflamables: màx. 60 L/recipient i 240 L per unitat de transport).', 'Vehicle particular sense panell taronja ni carta de port: no fiar-se només de l’absència de plaques!'],
@@ -130,11 +130,11 @@ export const tema12RiscosNrbq = {
           subtitle: 'Eines de reconeixement visual i instrumental del Capítol 2 de MAN.RRTT.000',
           headers: ['Element / Equip', 'Característica Tècnica Oficial', 'Clau d’Examen'],
           rows: [
-            ['2.2.3. Cisterna de Secció El·líptica (o "Caixa de maleta") vs. Circular', '• Secció EL·LÍPTICA / Policèntrica: Líquids a pressió atmosfèrica (hidrocarburs: gasolina, gasoil). Té taps de càrrega superiors (hombreres/domos) i vàlvula de fons.\n• Secció CIRCULAR perfecta: Gasos liquats a pressió (GLP, amoníac), criogènics o químics corrosius a pressió.', 'Si veus una cisterna rodona perfecta sense taps superiors i amb parasol o fons bombats → és a PRESSIÓ (Classe 2 o 8)! Si és ovalada/aplanada → hidrocarbur líquid a 1 atm.'],
-            ['2.2.4. Diamant NFPA 704 (Norma Americana)', 'Rombe dividit en 4 colors amb escala de 0 (mínim) a 4 (màxim):\n• BLAU (Esquerra) = Salut (Toxicitat).\n• VERMELL (Dalt) = Inflamabilitat.\n• GROC (Dreta) = Reactivitat / Inestabilitat.\n• BLANC (Baix) = Risc Específic (W ratllada = No usar aigua; OX = Oxidant; COR = Corrosiu; BIO; RAD).', 'Truc: Blau = Salut | Vermell = Foc (a dalt) | Groc = Reactivitat | Blanc = Especial (W ratllada = equivalent a la X del Kemler!).'],
-            ['2.3. Detectors de Bombers i del GRIT', '• Explosímetre: mesura en % del LII (alarma al 10%–20% del LII!).\n• Detector multigas electroquímic: O₂, CO, H₂S, NH₃, Cl₂.\n• PID (Fotoionització): Compostos Orgànics Volàtils (COV) en ppm.\n• Espectrometria RAMAN i FTIR (Infraroig): Identificació química exacta de sòlids, líquids i gasos desconeguts (equipament avançat del GRIT).', 'En radiologia s’usen: Dosímetre personal (mesura dosi acumulada en mSv) i Radiàmetre / Intensímetre (mesura taxa de dosi instantània en µSv/h o mSv/h i contaminació superficial).']
+            ['2.2.3. Cisternes i Contenidors (4 tipus al manual)', '• Cisterna EL·LÍPTICA: NO pot estar pressuritzada; abaixa el centre de gravetat i la pressió interior és mínima (líquids).\n• Cisterna CIRCULAR: resisteix millor la pressió interior (GLP, amoníac, clor, etc.).\n• Cisterna CRIOGÈNICA (amb aïllament tèrmic): per a gasos liquats com el nitrogen o l’oxigen.\n• Cuba d’ACER INOXIDABLE petita: habitual per a productes corrosius o tòxics en quantitats moderades.', 'El manual MAN.RRTT.000 §2.2.3 recull exactament 4 tipologies: el·líptica, circular, criogènica i cuba d’acer inoxidable petita!'],
+            ['2.2.4. Rombe NFPA 704 (Instal·lacions fixes · referència complementària de colors)', 'Rombe dividit en 4 colors amb escala de 0 a 4 (permet saber si és incompatible amb l’aigua, però NO identifica l’estat d’agregació com l’ADR):\n• BLAU (Esquerra) = Salut.\n• VERMELL (Dalt) = Inflamabilitat.\n• GROC (Dreta) = Reactivitat / Inestabilitat.\n• BLANC (Baix) = Risc Específic (W ratllada = No usar aigua; OX = Oxidant; COR = Corrosiu; BIO; RAD).', 'Diferència clau de §2.2.4: NFPA 704 indica incompatibilitat amb l’aigua, però NO identifica l’estat d’agregació del producte (cosa que sí que fa el panell taronja ADR).'],
+            ['2.3. Sistemes de detecció in situ (Químics, Radiològics i Biològics)', '• Químics (§2.3.1): Tires o reactius líquids de pH; detectors amb sensors catalítics i/o electroquímics (inflamables, O₂, CO, H₂S…); espectròmetres portàtils (Raman, FTIR); tubs colorimètrics (ppm).\n• Radiològics/Nuclears (§2.3.2): Dosímetres individuals (exposició acumulada), Radiòmetre (nivell de radiació ambiental) i Detector d’isòtops (discrimina el tipus de material radioactiu, ex. cobalt-60, cesi-137).\n• Biològics (§2.3.3): Proves ràpides (antígens, PCR ràpides) i sensors d’aire i superfície.', 'No oblidis el 3r equip de §2.3.2: Detector d’isòtops (ex. cobalt-60, cesi-137)!']
           ],
-          footnote: 'Les Fitxes de Dades de Seguretat (FDS / MSDS, secció 2.4) consten de 16 seccions estandarditzades segons el reglament REACH/CLP.'
+          footnote: 'Documentació complementària (§2.4): FDS/MSDS, projectes/registres industrials (Seveso), plànols actualitzats i contactes tècnics de l’empresa.'
         }
       ]
     },
@@ -142,7 +142,7 @@ export const tema12RiscosNrbq = {
       pageNumber: 3,
       shortLabel: 'Pàg. 3 · Cap. 3-4 Font-Flux-Diana i 12 Man.',
       title: '3–4. Metodologia Font-Flux-Diana i les 12 Maniobres Ofensives de Contenció i Mitigació',
-      subtitle: 'Inversió d’ordre entre Anàlisi i Intervenció, taponament (<1,5 bar), lona i despressurització en fase gas.',
+      subtitle: 'Inversió d’ordre entre Anàlisi i Intervenció, taponament (pressió atmosfèrica / coixins < 1,5 bar), lona per a gas liquat i despressurització en fase gas.',
       blocks: [
         {
           type: 'text',
@@ -164,49 +164,53 @@ export const tema12RiscosNrbq = {
         },
         {
           type: 'table',
-          title: '4.2. Les 12 Maniobres Ofensives de Contenció i Mitigació en Incidents Químics (MAN.RRTT.000 Cap. 4)',
-          subtitle: 'Tècniques sobre el Flux i sobre la Font amb els seus límits operatius exactes',
-          headers: ['Maniobra Ofensiva', 'Actua sobre (Flux / Font)', 'Límits Tècnics i Regles Crítiques del Manual'],
+          title: '4.2. Les 12 Maniobres Ofensives de Contenció (7) i Mitigació (5) — Taula Resum MAN.RRTT.000 Cap. 4',
+          subtitle: 'Classificació exacta de la taula resum de la pàg. 27 del manual (més 2 maniobres de Protecció: Evacuació i Confinament, §4.1)',
+          headers: ['Maniobra Ofensiva (§)', 'Tipus (Taula §4.2)', 'Objectiu i Regles Crítiques del Manual'],
           rows: [
-            ['1. Absorció i 2. Adsorció', 'Sobre el FLUX (líquid en terra)', 'Absorció: el líquid penetra dins del porus del sòlid (sepiolita, vermiculita, coixins absorbents; augmenta el volum). Adsorció: el tòxic s’adhereix químicament a la superfície (carbó actiu).'],
-            ['3. Contenció (Dics / Barreres) i 4. Retenció / Obturació d’embornals', 'Sobre el FLUX', 'Construcció de caballons de terra/sorra i col·locació d’obturadors pneumàtics o catifes de neoprè sobre les reixes del clavegueram.'],
-            ['5. Cobriment amb Escuma (Blanketing)', 'Sobre el FLUX (bassa líquida)', 'Aplicar un mantell d’escuma (AR en polars) sobre un toll de líquid inflamable o tòxic volàtil per frenar la seva taxa d’evaporació.'],
-            ['6. Abatiment i Dilució de Vapors amb Cortina d’Aigua', 'Sobre el FLUX (núvol gasós)', 'Llança en pantalla/con ample per dissoldre i fer caure a terra gasos solubles en aigua (amoníac NH₃, HCl). Atenció: recollir l’aigua contaminada resultant!'],
-            ['7. Neutralització i 8. Dilució líquida', 'Sobre el FLUX', 'Neutralització àcid-base controlada (només sota direcció tècnica/GRIT perquè és fortament exotèrmica i pot esquitxar!).'],
-            ['9. Taponament i Obturació de Fuites (Falques, Coixins, Brides)', 'Sobre la FONT', 'LÍMIT DE PRESSIÓ DEL MANUAL: El taponament directe amb falques de fusta/tefló, pegats o coixins pneumàtics de cinturó NOMÉS és segur en fuites a baixa pressió (< 1,5 bar)!'],
-            ['10. Reducció de Fuita amb Lona i 11. Ventilació forçada ATEX', 'Sobre la FONT / FLUX', 'Cobrir una fuita projectada amb una lona resistent perquè el líquid perdi energia cinètica i caigui verticalment a un recipient col·lector. En interiors amb gas inflamable, usar ventiladors amb certificació antideflagrant ATEX.'],
-            ['12. Transvasament, Cremat Controlat (Flaring) i Despressurització', 'Sobre la FONT', 'REGLA D’OR DE DESPRESSURITZACIÓ: Per baixar la pressió d’una cisterna o recipient, s’ha de purgar/despressuritzar SEMPRE EN FASE GAS (mai en fase líquida, excepte si es fa un transvasament líquid a una altra cisterna buida!).']
+            ['1. Embridament (§4.2.1)', 'CONTENCIÓ (Font)', 'Aturar el flux en canonades o tubs flexibles aplicant mordasses, collarets o pinces sobre la fuita (reforçable amb absorbents).'],
+            ['2. Taponament (§4.2.2)', 'CONTENCIÓ (Font)', 'Tallar la fuita d’un líquid contingut a PRESSIÓ ATMOSFÈRICA dins un recipient/cisterna per una esquerda, amb falques de fusta (maceta) i coixins de taponament (el < 1,5 bar és la pressió d’aire d’inflat dels coixins!). Atenció a no engrandir l’esquerda.'],
+            ['3. Transvasament (§4.2.3)', 'CONTENCIÓ (Font)', 'Eliminar el risc traslladant el producte a un contenidor segur (ex. GRG). Maniobra tècnica de risc elevat amb control d’atmosferes.'],
+            ['4. Abatiment de núvol (§4.2.4)', 'MITIGACIÓ (Flux)', 'Reduir la dispersió de gasos o vapors solubles (ex. amoníac) mitjançant cortina d’aigua polvoritzada (acortinador, llança o monitor) o espumes.'],
+            ['5. Supressió de vapors (§4.2.5)', 'MITIGACIÓ (Flux)', 'Evitar emissió de vapors de gasos liquats o líquids volàtils cobrint amb lones o escuma (escollir escumogen segons polaritat i densitat respecte de l’aigua).'],
+            ['6. Reducció de fuita (§4.2.6)', 'CONTENCIÓ (Font)', 'Limitar la fuita d’un GAS LIQUAT contingut dins un recipient cobrint-lo amb una lona per evitar que absorbeixi calor de l’ambient i mantenir la temperatura interior.'],
+            ['7. Tancament i aïllament (§4.2.7)', 'CONTENCIÓ (Font)', 'Tallar el flux del producte tancant vàlvules, claus de pas o sistemes automàtics (i tall elèctric si hi ha risc d’ignició).'],
+            ['8. Diluir (§4.2.8.1)', 'MITIGACIÓ (Flux)', 'Aplicar aigua a un líquid soluble (que no reaccioni perillosament amb aigua) per reduir-ne la concentració. Poc recomanable: genera molt residu líquid; és més eficient absorbir!'],
+            ['9. Absorbir (§4.2.8.2)', 'MITIGACIÓ (Flux)', 'Facilitar la recollida d’un líquid vessat aplicant materials absorbents (terres i sepiolita). El material utilitzat és residu contaminat.'],
+            ['10. Ventilació (§4.2.9)', 'MITIGACIÓ (Flux)', 'Eliminar gasos/vapors d’espais tancats (ventiladors o obertura estratègica). En ambients potencialment explosius, PRIORITZAR LA VENTILACIÓ NATURAL (els ventiladors no ATEX poden generar ignició o premescles explosives).'],
+            ['11. Despressuritzar (§4.2.10)', 'CONTENCIÓ (Font)', 'Reduir la pressió interna d’un dipòsit de gas liquat sobreescalfat obrint controladament una vàlvula de sortida sempre en FASE GAS.'],
+            ['12. Contenció i reconducció (§4.2.11)', 'CONTENCIÓ (Flux)', 'Evitar la propagació d’un vessament: 1) Dics/barreres amb mànegues, terra o sepiolita; 2) Tap amb lones i sorra sobre clavegueram; 3) Recipient de fortuna (manegots i lones / capses).']
           ],
-          footnote: 'Memoritza les dues regles d’or sobre la FONT: 1) Taponament directe = pressió < 1,5 bar | 2) Despressurització = SEMPRE en FASE GAS!'
+          footnote: 'Memoritza: 7 de Contenció (Embridament, Taponament, Transvasament, Reducció de fuita, Tancament/aïllament, Despressuritzar, Contenció i reconducció) + 5 de Mitigació (Abatiment núvol, Supressió vapors, Diluir, Absorbir, Ventilació) | Taponament = líquid a pressió atmosfèrica (coixins d’aire < 1,5 bar) | Despressurització = FASE GAS.'
         }
       ]
     },
     {
       pageNumber: 4,
       shortLabel: 'Pàg. 4 · Cap. 5 Zonatge, ABD i Vestits',
-      title: '5. Seguretat NRBQ: Zonificació, Àrea Bàsica de Descontaminació (ABD), Hipoclorit 0,5% i Vestits',
-      subtitle: 'Ubicació exacta de l’ABD (dins Zona Calenta abans d’entrar), regla Distancia-Temps-Blindatge i EN 943.',
+      title: '5. Seguretat NRBQ: Zonificació, ABD, Descontaminació (§5.2–5.3) i Vestits (§5.5)',
+      subtitle: 'Ubicació exacta de l’ABD (dins Zona Calenta), 6 passos i 4 tipus de descontaminació, hipoclorit 0,5% (només biològic) i EN 943-2 ET.',
       blocks: [
         {
           type: 'table',
-          title: '5.1–5.5. Zonificació NRBQ, Ubicació de l’ABD, Descontaminació i Vestits (MAN.RRTT.000 Cap. 5)',
+          title: '5.1–5.5. Zonificació NRBQ, ABD, Descontaminació i Vestits (MAN.RRTT.000 Cap. 5)',
           subtitle: 'Protocols estrictes de control de la contaminació i protecció individual',
           headers: ['Element de Seguretat', 'Criteri Oficial del Manual MAN.RRTT.000', 'Detall i Parany d’Examen'],
           rows: [
-            ['5.1. Les 3 Zones Operatives', '• Zona Calenta (Vermella / Exclusió): On hi ha el contaminant. Accés restringit amb EPI específic i CACE per un ÚNIC corredor d’entrada/sortida a sobrevent.\n• Zona Temperada (Groga / Reducció): Franja de transició on hi ha la línia de descontaminació i el binomi SOS.\n• Zona Freda (Verda / Suport): Lliure de contaminació (CCA, SEM, logística).', 'Els vehicles i el CCA s’emplacen sempre en Zona Freda, a SOBREVENT (vent a l’esquena) i a la PART ALTA del pendent!'],
-            ['5.4. ABD (Àrea Bàsica de Descontaminació)', '• QUAN ES MUNTA? Ha d’estar completament muntada i amb línia d’aigua operativa ABANS que el primer binomi entri a la Zona Calenta!\n• ON S’UBICA? Es munta al límit exterior però DINS DE LA ZONA CALENTA (just abans de trepitjar la Zona Temperada)!', 'PARANY D’EXAMEN: L’ABD de primera urgència dels bombers es col·loca a la vora interior de la Zona Calenta perquè el bomber ja surti descontaminat abans de posar un peu a la Zona Temperada!'],
-            ['5.3. Dissolució Descontaminant (Hipoclorit Sòdic)', 'Dissolució aquosa d’hipoclorit sòdic (lleixiu) al 0,5% (o aigua + sabó neutre).', 'El lleixiu comercial (~40-50 g/L ≈ 4-5%) es dilueix aproximadament 1:10 en aigua per obtenir una concentració del 0,5% efectiva contra agents biològics i químics.'],
-            ['5.2. Regla de Protecció Radiològica (3 Pilars)', '1) DISTÀNCIA (la intensitat cau amb el quadrat de la distància: I ∝ 1/d²)\n2) TEMPS (minimitzar el temps d’exposició amb relleus ràpids)\n3) BLINDATGE (interposar pantalles de plom/formigó).', 'Contra la IRRADIACIÓ externa el vestit químic no frena els raigs Gamma (cal Distància + Temps + Blindatge); el vestit hermètic i l’ERA serveixen per evitar la CONTAMINACIÓ (que la pols radioactiva toqui la pell o s’inhali!).'],
-            ['5.5. Normativa de Vestits Químics', '• UNE-EN 465 / EN 14605: Tipus 3 (raig líquid) i Tipus 4 (esprai líquid).\n• UNE-EN 943-1 i EN 943-2 (ET): Vestits Tipus 1 hermètics a gasos (1a = ERA dins del vestit; 1b = ERA fora del vestit; 1c = línia d’aire; ET = Equips d’Emergència).', 'Amb un vestit encapsulat Tipus 1a (EN 943-2 ET), el temps real de treball efectiu és de només ~15-20 minuts perquè cal reservar aire de l’ERA per passar pel passadís de descontaminació abans de treure’s el vestit!']
+            ['5.1. Les 3 Zones Operatives', '• Zona Calenta: On hi ha la font de contaminació. Només equips especialitzats amb EPI complet i CACE. Inclou els punts de descontaminació (ABD).\n• Zona Tèbia: Franja segura i transició entre contaminació i zona freda (preparació logística, recanvi d’EPI, comandaments intermedis, equips de relleu).\n• Zona Freda: Lliure de contaminació (CCA, coordinació altres cossos, personal no operatiu/reserva).', 'El CCA i el personal en reserva sempre en Zona Freda (tenint en compte vent, pendents i drenatges!).'],
+            ['5.4. ABD (Àrea Bàsica de Descontaminació)', '• QUAN ES MUNTA? Una de les primeres accions; operativa ABANS que comencin les tasques dins la zona contaminada!\n• ON S’UBICA? Obligatòriament DINS DE LA ZONA CALENTA, com a pas de sortida a la Zona Tèbia (§5.1.1 i §5.1.4). Just davant hi ha el CACE.', 'PARANY D’EXAMEN: L’ABD és la porta de sortida de la Zona Calenta cap a la Zona Tèbia — sempre dins la Zona Calenta!'],
+            ['5.2.2. Procediment general de descontaminació (6 passos)', '1) Avaluació inicial (tipus i nivell) · 2) Desvestit controlat · 3) Rentat i neutralització · 4) Descontaminació d’equips i materials (inclou rodes de vehicles) · 5) Gestió de residus (Agència Catalana de Residus — ACR, aigües a EDAR, classificació segons Codi Europeu de Residus — CER) · 6) Verificació final (detectors/reactius).', 'No sortir mai de la Zona Calenta sense passar per descontaminació (§5.2.1)!'],
+            ['5.3. Els 4 tipus de descontaminació i Hipoclorit 0,5%', '1) A l’aire (venteig): substàncies molt volàtils o gasos lleugers (ex. amoníac).\n2) Amb aigua: baix cabal (cal recollir l’aigua contaminada) o alt cabal.\n3) Química/biològica: per a contaminants químics = solucions sabonoses o agents amfòters (neutralitzen àcids i bases); per a contaminants BIOLÒGICS = hipoclorit sòdic al 0,5%.\n4) Per encapsulament: embolicar/segellar en materials impermeables (no elimina el contaminant).', 'CLAU D’EXAMEN: L’hipoclorit sòdic al 0,5% és NOMÉS per a contaminants biològics! Per a químics s’usen solucions sabonoses o agents amfòters.'],
+            ['5.5. Normativa de Vestits Químics', '• Vestits antiesquitxos (§5.5.1): Tipus 3 o 4 segons EN 465 (sobre l’EPI habitual; no estancs al gas, no pressuritzats, sense protecció tèrmica).\n• Vestits NRBQ estancs a gasos (§5.5.2): Bombers / equips d’emergència usen TIPUS 1 (ET) segons EN 943-2 (pressió positiva, costures hermètiques). La norma EN 943-1 (1a = ERA dins, 1b = ERA fora, 1c = línia d’aire extern) és per a treballadors de la INDÚSTRIA QUÍMICA, NO per als equips de bombers!', 'No confondre EN 943-2 (Tipus 1 ET, bombers/emergències) amb EN 943-1 (1a/1b/1c, indústria química)!']
           ],
-          footnote: 'Memoritza: ABD = muntada ABANS d’entrar i situada DINS de la Zona Calenta (al límit amb la Temperada) | Hipoclorit sòdic = 0,5%.'
+          footnote: 'Memoritza: ABD = obligatòriament DINS Zona Calenta (sortida a Zona Tèbia) | Hipoclorit sòdic 0,5% = NOMÉS biològic | Bombers = Tipus 1 (ET) EN 943-2.'
         },
         {
           type: 'text',
-          heading: '⚠️ No confondre! Ubicació de l’ABD i Irradiació vs. Contaminació',
+          heading: '⚠️ No confondre! Ubicació de l’ABD i Irradiació vs. Contaminació (nota complementària de radioprotecció)',
           paragraphs: [
-            "• ABD (Àrea Bàsica de Descontaminació): No es munta a la Zona Temperada ni al final, sinó DINS la Zona Calenta (al límit amb la Temperada) i ha d'estar operativa ABANS que entri el primer binomi.",
-            "• IRRADIACIÓ vs. CONTAMINACIÓ: La irradiació és rebre radiació externa (cessa en allunyar-se; es combat amb Distància, Temps i Blindatge). La contaminació implica pols o líquid radioactiu adherit o inhalat (persisteix fins a descontaminar; es prevé amb vestit estanc + ERA)."
+            "• ABD (Àrea Bàsica de Descontaminació): No es munta a la Zona Tèbia ni al final, sinó obligatòriament DINS la Zona Calenta (com a pas de sortida a la Tèbia) i operativa ABANS que entri el primer binomi.",
+            "• IRRADIACIÓ vs. CONTAMINACIÓ (concepte complementari de radioprotecció, no inclòs a §5.2): La irradiació és rebre radiació externa (cessa en allunyar-se; es combat amb Distància, Temps i Blindatge). La contaminació implica partícules o líquid radioactiu adherit o inhalat (persisteix fins a descontaminar; es prevé amb protecció estanca + ERA)."
           ]
         }
       ]
@@ -224,21 +228,21 @@ export const tema12RiscosNrbq = {
           subtitle: 'Les 15 dades exactes del manual MAN.RRTT.000 que has de portar memoritzades a l’examen',
           headers: ['Concepte / Codi', 'Valor Oficial Exacte (MAN.RRTT.000)', 'Significat / Aplicació Operativa'],
           rows: [
-            ['1. Creació i entrada en servei del GRIT', 'Creat el 2020 | Operatiu l’1 de maig de 2021', 'Grup de Riscos Tecnològics de Bombers de la Generalitat'],
+            ['1. Creació i desplegament del GRIT', 'Creat el 2020 | Previst 01/01/2021, avançat al febrer de 2020 (Covid-19)', 'Grup de Recolzament en Intervencions Tecnològiques'],
             ['2. Reactors nuclears i instal·lacions RADCAT', '3 reactors nuclears | 234 instal·lacions radioactives', 'Ascó I, Ascó II i Vandellòs II (PENTA) i 234 instal·lacions (RADCAT)'],
             ['3. Volum MMPP i Indústries Seveso a Catalunya', '9 milions de tones MMPP/any | 164 establiments Seveso', 'Coberts pels plans TRANSCAT (transport) i PLASEQCAT (fix)'],
-            ['4. Panell Taronja ADR', '40 × 30 cm | Dalt: Codi Kemler (perill) | Baix: Codi ONU (4 xifres)', 'Prefix "X" davant del Kemler = Prohibició absoluta d’usar aigua!'],
-            ['5. Codis Kemler Especials (Gas i Líquids)', '22 = Gas liquat refrigerat | 323 = Líquid inflam. + aigua | 333 = Líquid pirofòric', 'El 333 s’inflama espontàniament en contacte amb l’aire'],
-            ['6. Codis Kemler Especials (Sòlids i Altres)', 'X423 = Sòlid + aigua → gas inflam. | 44 = Sòlid fos calent | 539 = Peròxid org. inflam.', '606 = Matèria infecciosa | 90 = Medi ambient | 99 = Matèria calenta'],
-            ['7. Secció Transversal de Cisternes ADR', 'El·líptica (maleta) = Líquids a 1 atm | Circular = Gasos o líquids a pressió', 'La forma el·líptica abaixa el centre de gravetat en hidrocarburs'],
-            ['8. Diamant NFPA 704 (4 Colors, escala 0 a 4)', 'Blau (Esq) = Salut | Vermell (Dalt) = Foc | Groc (Dreta) = Reactivitat | Blanc (Baix) = Especial', 'Al quadrant blanc: W ratllada = No usar aigua; OX = Oxidant'],
-            ['9. Detectors Avançats d’Identificació Química', 'Espectrometria RAMAN i FTIR (Infraroig per transformada de Fourier)', 'Explosímetre mesura % del LII; PID mesura COV en ppm'],
+            ['4. Panell Taronja ADR', 'Dalt: Codi de perill (Kemler) | Baix: Número ONU (4 xifres)', 'Prefix "X" davant del Kemler = reacció violenta amb l’aigua'],
+            ['5. Codis Kemler Especials (Gas i Líquids)', '22 = Gas refrigerat | 323 = Líquid inflam. + aigua | 333 = Líquid pirofòric', 'El 333 és matèria líquida pirofòrica'],
+            ['6. Codis Kemler Especials (Sòlids i Altres)', 'X423 = Sòlid + aigua → gas inflam. | 44 = Sòlid fos calent | 539 = Peròxid org. inflam.', '606 = Matèria infecciosa | 90 = Perillós divers | 99 = Transportat en calent'],
+            ['7. Tipologies de Cisternes (§2.2.3)', 'El·líptica (no pressuritzada, líquids) | Circular (a pressió) | Criogènica | Cuba acer inox petita', '4 tipologies al manual MAN.RRTT.000'],
+            ['8. Rombe NFPA 704 (Referència complementària)', 'Blau (Esq) = Salut | Vermell (Dalt) = Foc | Groc (Dreta) = Reactivitat | Blanc (Baix) = Especial', 'Indica incompatibilitat amb aigua però NO estat d’agregació (§2.2.4)'],
+            ['9. Detectors In Situ (§2.3)', 'Químics: pH, catalítics/electroquímics, Raman/FTIR, tubs colorimètrics | Rad.: dosímetre, radiòmetre, detector d’isòtops', 'Biològics: proves ràpides (antígens, PCR) i sensors aire/superfície'],
             ['10. Ordre d’Anàlisi vs. Ordre d’Intervenció', 'Anàlisi: Font → Flux → Diana | Intervenció: 1r Diana → 2n Flux → 3r Font', 'Primer es protegeixen les persones (Diana), l’últim és taponar la Font'],
-            ['11. Límit de pressió per a Taponament directe', 'Pressió < 1,5 bar', 'Amb falques, pegats o coixins d’obturació sobre la Font'],
-            ['12. Regla de Despressurització d’un Recipient', 'Sempre en FASE GAS (mai en fase líquida)', 'Evita l’expansió líquid-vapor massiva a l’exterior'],
-            ['13. Ubicació i Moment de Muntatge de l’ABD', 'Muntada ABANS d’entrar | Situada DINS de la Zona Calenta (al límit)', 'Àrea Bàsica de Descontaminació obligatòria per al primer binomi'],
-            ['14. Concentració d’Hipoclorit Sòdic en Descont.', '0,5% d’hipoclorit sòdic en aigua', 'Solució desinfectant estàndard per a descontaminació NRBQ'],
-            ['15. Normes de Vestits Químics', 'EN 465 (Tipus 3/4 líquids) | EN 943-1 i EN 943-2 ET (Tipus 1 hermètic a gasos)', 'Tipus 1a = ERA dins del vestit | Tipus 1b = ERA fora del vestit']
+            ['11. Taponament i pressió < 1,5 bar (§4.2.2)', 'Líquid a pressió atmosfèrica | Coixins d’inflat sovint < 1,5 bar', 'Amb falques de fusta i coixins de taponament sobre una esquerda'],
+            ['12. Regla de Despressurització d’un Recipient', 'Obrir controladament vàlvula en FASE GAS', 'Redueix pressió interna de dipòsit de gas liquat sobreescalfat'],
+            ['13. Ubicació i Moment de Muntatge de l’ABD', 'Operativa ABANS d’entrar | Obligatòriament DINS Zona Calenta (sortida a Tèbia)', 'Just davant hi ha el CACE (§5.4)'],
+            ['14. Descontaminació química vs. biològica (§5.3)', 'Biològica: hipoclorit sòdic 0,5% | Química: solucions sabonoses o agents amfòters', 'Aigua baix/alt cabal, aire (venteig) i encapsulament'],
+            ['15. Normes de Vestits Químics (§5.5)', 'EN 465 (Tipus 3/4 antiesquitxos) | EN 943-2 Tipus 1 (ET) per a bombers', 'EN 943-1 (1a, 1b, 1c) és per a indústria química, NO bombers!']
           ],
           footnote: 'Pàgina 1 de 2 del Resum Executiu del Tema 27 (MAN.RRTT.000).'
         }
@@ -255,10 +259,10 @@ export const tema12RiscosNrbq = {
           type: 'mnemonic',
           variant: 'mnemonic',
           title: 'Els 4 Paranys Clàssics del Tribunal al Tema 27 (NRBQ)',
-          acronym: 'DIANA-FLUX-FONT | ABD DINS ZONA CALENTA | IRRADIACIÓ vs CONTAMINACIÓ | ABSORCIÓ vs ADSORCIÓ',
+          acronym: 'DIANA-FLUX-FONT | ABD DINS ZONA CALENTA | EN 943-2 (ET) vs EN 943-1 | HIPOCLORIT 0,5% = BIOLÒGIC',
           trick:
-            "1) FONT-FLUX-DIANA vs. DIANA-FLUX-FONT: Anàlisi = Font → Flux → Diana; Intervenció operativa = 1r Diana → 2n Flux → 3r Font.\n2) UBICACIÓ DE L'ABD: Muntada ABANS d'entrar i situada DINS la Zona Calenta (al límit amb la Temperada).\n3) IRRADIACIÓ vs. CONTAMINACIÓ: Irradiació cessa en allunyar-se (Distància, Temps, Blindatge); Contaminació requereix vestit + ERA + descontaminació.\n4) ABSORCIÓ vs. ADSORCIÓ: Absorció = entra dins la massa (sepiolita); Adsorció = s'adhereix a la superfície (carbó actiu).",
-          example: 'Si un pacient ha estat només IRRADIAT per una font Gamma segellada (sense pols ni contacte físic), NO emet radiació ni contamina els bombers o l’ambulància!'
+            "1) FONT-FLUX-DIANA vs. DIANA-FLUX-FONT: Anàlisi = Font → Flux → Diana; Intervenció operativa = 1r Diana → 2n Flux → 3r Font.\n2) UBICACIÓ DE L'ABD: Operativa ABANS d'entrar i obligatòriament DINS la Zona Calenta (com a pas de sortida a la Zona Tèbia).\n3) VESTITS QUÍMICS: Bombers = Tipus 1 (ET) EN 943-2; EN 943-1 (1a, 1b, 1c) = indústria química, NO bombers!\n4) HIPOCLORIT SÒDIC 0,5%: NOMÉS per a contaminants biològics; per a químics = solucions sabonoses o agents amfòters (i venteig a l'aire en amoníac!).",
+          example: 'En un taponament (§4.2.2), el líquid està a pressió atmosfèrica i el "< 1,5 bar" és la pressió d’aire d’inflat dels coixins de taponament!'
         },
         {
           type: 'table',
@@ -274,7 +278,7 @@ export const tema12RiscosNrbq = {
             [
               '2. Fuita química industrial (PLASEQCAT) amb núvol tòxic (ex. NH₃)',
               'Núvol tòxic que es desplaça a sotavent afectant població propera (Diana) i risc d’inhalació/cremada química.',
-              'Prioritzar confinament de població (1r Diana), abatre el núvol amb cortina d’aigua (2n Flux), entrar amb vestit Tipus 1 hermètic a gasos (EN 943-1/2) + ERA, ABD operativa amb hipoclorit sòdic al 0,5% si escau i taponament només si pressió < 1,5 bar.'
+              'Prioritzar confinament de població (1r Diana), abatre el núvol amb cortina d’aigua (2n Flux), entrar amb vestit Tipus 1 (ET) estanc a gasos (EN 943-2) + ERA, ABD operativa amb descontaminació a l’aire (venteig, citat al manual per a amoníac) i/o aigua i solucions sabonoses/amfòters (MAI hipoclorit 0,5%, que és només per a biològics!).'
             ],
             [
               '3. Exposició a font radioactiva encapsulada (RADCAT)',
@@ -306,8 +310,8 @@ export const tema12RiscosNrbq = {
       question: "Segons l'apartat 5.4 del manual MAN.RRTT.000, en quin moment i en quina zona s'ha d'instal·lar l'Àrea Bàsica de Descontaminació (ABD) dels bombers?",
       options: [
         'Un cop finalitzada la fase de contenció de la fuita, ubicada dins de la Zona Freda per evitar el contacte amb vapors tòxics.',
-        'Abans que el primer binomi entri a intervenir, ubicada dins de la Zona Calenta (al límit amb la Zona Temperada).',
-        'Simultàniament a la sortida del primer binomi d’intervenció, muntada al perímetre exterior de la Zona Temperada.',
+        'Abans que el primer binomi entri a intervenir, ubicada obligatòriament dins de la Zona Calenta (com a pas de sortida a la Zona Tèbia).',
+        'Simultàniament a la sortida del primer binomi d’intervenció, muntada al perímetre exterior de la Zona Tèbia.',
         'Només quan es confirmi contaminació real d’intervinents, ubicada al costat del Centre de Comandament Avançat (CCA).'
       ],
       correctIndex: 1,
@@ -329,28 +333,28 @@ export const tema12RiscosNrbq = {
     {
       id: 'q27-4',
       difficulty: 'Fàcil',
-      question: "Fins a quina pressió màxima interior es recomana realitzar maniobres de taponament directe d'una fuita i en quina fase s'ha de realitzar sempre la despressurització d'un recipient segons el capítol 4 de MAN.RRTT.000?",
+      question: "Segons l'apartat 4.2.2 i 4.2.10 del manual MAN.RRTT.000, a què correspon el límit de '< 1,5 bar' en la maniobra de taponament i per quina vàlvula es despressuritza un dipòsit de gas liquat?",
       options: [
-        'Fins a 10 bar de pressió interior | Despressuritzar sempre en fase líquida',
-        'Per sota d’1,5 bar (< 1,5 bar) | Despressuritzar sempre en fase gas',
-        'Fins a 5 bar de pressió interior | Indiferentment en fase gas o líquida',
-        'Fins a 3,5 bar de pressió interior | Despressuritzar per la vàlvula de fons'
+        'És la pressió interna màxima de líquid dins una cisterna pressuritzada | Despressuritzar sempre en fase líquida.',
+        'El taponament s’aplica a un líquid a pressió atmosfèrica i el < 1,5 bar és la pressió d’aire d’inflat dels coixins de taponament | Despressuritzar obrint vàlvula en fase gas.',
+        'És la pressió mínima de les falques de fusta | Despressuritzar indiferentment en fase gas o líquida.',
+        'És la pressió residual màxima en una canonada de gas natural | Despressuritzar per la vàlvula de fons.'
       ],
       correctIndex: 1,
-      explanation: 'El taponament directe amb falques o coixins es limita a pressions inferiors a 1,5 bar, i la despressurització d’un tanc es fa sempre des de la fase gas.'
+      explanation: 'Segons §4.2.2, el taponament redueix la fuita d’un líquid contingut a pressió atmosfèrica dins un recipient/cisterna; els coixins de taponament funcionen amb pressió d’aire sovint per sota d’1,5 bar. Segons §4.2.10, la despressurització es fa obrint controladament una vàlvula de fase gas.'
     },
     {
       id: 'q27-5',
       difficulty: 'Fàcil',
-      question: "En quin any es va crear el Grup de Riscos Tecnològics (GRIT) de Bombers de la Generalitat i en quina data va entrar en servei operatiu?",
+      question: "Quin és el nom oficial del GRIT dins del Cos de Bombers de la Generalitat, en quin any es va crear i per què es va avançar el seu desplegament respecte a l'1 de gener de 2021?",
       options: [
-        'Creat el 1999 i operatiu l’1 de març de 1999',
-        'Creat el 2020 i operatiu l’1 de maig de 2021',
-        'Creat el 2015 i operatiu l’1 de juny de 2016',
-        'Creat el 2022 i operatiu l’1 de gener de 2023'
+        'Grup de Riscos Tecnològics | Creat el 1999 i desplegat l’1 de març de 1999',
+        'Grup de Recolzament en Intervencions Tecnològiques | Creat el 2020; desplegament previst l’1 de gener de 2021 però avançat al febrer de 2020 per la Covid-19',
+        'Grup de Rescat i Intervenció Tècnica | Creat el 2015 i operatiu l’1 de juny de 2016',
+        'Grup de Recolzament en Incidents Tòxics | Creat el 2022 i operatiu l’1 de gener de 2023'
       ],
       correctIndex: 1,
-      explanation: 'Segons la secció 1.3 del manual, el GRIT es va crear el 2020 i va entrar en servei operatiu l’1 de maig de 2021.'
+      explanation: 'Segons la secció 1.3 de MAN.RRTT.000, el Grup de Recolzament en Intervencions Tecnològiques (GRIT) es crea el 2020 i, tot i tenir previst el desplegament l’1 de gener de 2021, la pandèmia per Covid-19 al febrer de 2020 va obligar a avançar aquesta acció.'
     },
     {
       id: 'q27-6',
@@ -407,46 +411,46 @@ export const tema12RiscosNrbq = {
     {
       id: 'q27-10',
       difficulty: 'Mitjà',
-      question: "A quina concentració s'utilitza la dissolució aquosa d'hipoclorit sòdic (lleixiu) per a la descontaminació NRBQ (apartat 5.3) i on s'han d'ubicar els vehicles i el CCA?",
+      question: "Segons l'apartat 5.3 del manual MAN.RRTT.000, per a quin tipus de contaminants s'utilitzen solucions d'hipoclorit sòdic al 0,5% i què s'empra habitualment per a la descontaminació química?",
       options: [
-        'Hipoclorit sòdic al 5% | Vehicles i CCA dins la Zona Temperada, a sobrevent però a la cota més baixa del terreny.',
-        'Hipoclorit sòdic al 10% | Vehicles i CCA a sotavent i a la part baixa del pendent per facilitar el drenatge d’aigües.',
-        'Hipoclorit sòdic al 0,5% | Vehicles i CCA sempre en Zona Freda (Verda), a sobrevent i a la part alta del pendent.',
-        'Hipoclorit sòdic al 0,05% | Vehicles en Zona Temperada i el CCA dins la Zona Freda, perpendiculars a la direcció del vent.'
+        'Hipoclorit sòdic al 0,5% per a contaminants químics corrosius | Solucions d’amoníac per a contaminants biològics.',
+        'Hipoclorit sòdic al 5% per a tot tipus de contaminants | Només aigua d’alt cabal per a contaminants biològics.',
+        'Hipoclorit sòdic al 0,5% NOMÉS per a contaminants biològics | Solucions sabonoses o agents amfòters (neutralitzen àcids i bases) per a la descontaminació química.',
+        'Hipoclorit sòdic al 0,05% per a gasos volàtils | Encapsulament en sec per a tota contaminació química líquida.'
       ],
       correctIndex: 2,
-      explanation: "El manual fixa la dissolució d'hipoclorit sòdic al 0,5% (dilució ~1:10 del lleixiu comercial) i situa el CCA i els vehicles en Zona Freda, a sobrevent i a la part alta del pendent."
+      explanation: "Segons §5.3, en descontaminació química s'utilitzen habitualment solucions sabonoses o agents amfòters (àcids i bases), mentre que les solucions d'hipoclorit sòdic diluïdes al 0,5% s'empren en el cas de contaminants biològics."
     },
     {
       id: 'q27-11',
       difficulty: 'Difícil',
-      question: "Quina diferència tècnica existeix entre absorció i adsorció en les maniobres sobre el flux (capítol 4) i quins equips avançats del GRIT permeten identificar químicament substàncies desconegudes?",
+      question: "Segons el capítol 4 de MAN.RRTT.000, quin és l'objectiu de cobrir un recipient de gas liquat amb una lona (§4.2.6) i quina precaució s'ha de prendre en la ventilació d'ambients potencialment explosius (§4.2.9)?",
       options: [
-        'En l’absorció el líquid queda retingut a la superfície sense penetrar (carbó actiu) i en l’adsorció entra als porus interns del sòlid (sepiolita) | Termòmetre infraroig i detector multigas PID.',
-        'Tots dos termes són sinònims tècnics referits a la neutralització àcid-base amb bicarbonat sòdic i escumògens fluorats de baixa expansió | Tires reactives de pH i tub colorimètric.',
-        'L’absorció s’aplica únicament a gasos tòxics solubles en aigua i l’adsorció a vessaments d’hidrocarburs amb escuma física | Explosímetre catalític de %LII i càmera tèrmica.',
-        'En l’absorció el líquid penetra dins els porus del sòlid (sepiolita/vermiculita, augmentant el volum) i en l’adsorció s’adhereix a la superfície (carbó actiu) | Espectrometria Raman i FTIR.'
+        'Evitar que el líquid projectat es dispersi horitzontalment | Usar sempre ventiladors mecànics convencionals a màxima potència.',
+        'Evitar que el recipient absorbeixi calor de l’ambient i mantenir la temperatura del producte interior | Prioritzar la ventilació natural (obrint punts alts i baixos) perquè els ventiladors no ATEX poden generar ignició.',
+        'Absorbir la totalitat del gas liquat dins la lona | Segellar totes les obertures altes i baixes i diluir el gas amb aigua a broll ple.',
+        'Refredar el gas liquat mitjançant reacció química exotèrmica | Utilitzar únicament ventilació forçada amb equips de combustió situats dins l’espai confinat.'
       ],
-      correctIndex: 3,
-      explanation: "L'absorbent (sepiolita, vermiculita) incorpora el líquid dins la seva massa; l'adsorbent (carbó actiu) reté molècules a la superfície. El GRIT disposa d'espectròmetres Raman i FTIR per identificar sòlids, líquids i gasos desconeguts."
+      correctIndex: 1,
+      explanation: "Segons §4.2.6, en la reducció de fuita d'un gas liquat contingut en un recipient es cobreix amb una lona per evitar que absorbeixi calor de l'ambient i mantenir la temperatura interior. Segons §4.2.9, en ambients potencialment explosius es recomana prioritzar la ventilació natural."
     },
     {
       id: 'q27-12',
       difficulty: 'Difícil',
-      question: "Segons l'apartat 5.5 de MAN.RRTT.000, quina norma regula els vestits hermètics a gasos (Tipus 1) i quin temps real aproximat de treball efectiu permet un vestit encapsulat Tipus 1a amb ERA interior?",
+      question: "Segons l'apartat 5.5 del manual MAN.RRTT.000, quina norma han de complir els vestits estancs a gasos dels equips de bombers i quina distinció fa el manual respecte a EN 943-1 i EN 465?",
       options: [
-        'UNE-EN 465 | Temps real efectiu d’uns 45-50 minuts, ja que l’ERA es porta per fora del vestit i es pot canviar l’ampolla dins la Zona Temperada.',
-        'UNE-EN 943-1 i EN 943-2 (ET) | Temps real efectiu d’uns 15-20 minuts, ja que cal reservar aire per passar pel passadís de descontaminació abans de treure’s el vestit.',
-        'UNE-EN 14605 (Tipus 3) | Temps real efectiu de 35-40 minuts, perquè el vestit disposa d’una vàlvula externa que permet connectar aire fresc a la sortida.',
-        'UNE-EN 13034 | Temps real efectiu d’uns 60 minuts, atès que el Tipus 1a funciona amb filtre combinat ABEK2P3 i no consumeix aire comprimit de l’ampolla.'
+        'Bombers: Tipus 3/4 segons EN 465 (estancs a gasos) | EN 943-2 és només per a la indústria alimentària.',
+        'Bombers: Tipus 1 (ET) segons EN 943-2 (pressió positiva i costures hermètiques) | EN 943-1 (1a, 1b, 1c) és per a treballadors de la indústria química (NO bombers) | EN 465 és per a vestits antiesquitxos de líquids (Tipus 3 o 4).',
+        'Bombers: Tipus 1a segons EN 943-1 | EN 943-2 (ET) és exclusiu per a laboratoris farmacèutics i EN 465 protegeix contra radiació gamma.',
+        'Bombers: Tipus 1c segons EN 943-1 amb línia d’aire | EN 465 és per a vestits hermètics a gasos pressuritzats amb protecció tèrmica completa.'
       ],
       correctIndex: 1,
-      explanation: "Els vestits Tipus 1 hermètics a gasos es regeixen per EN 943-1 / EN 943-2 ET (1a = ERA dins del vestit). Tot i l'autonomia nominal de l'ampolla, el treball efectiu és d'uns 15-20 minuts perquè cal aire suficient per completar la descontaminació."
+      explanation: "Segons §5.5.2, els equips d'emergència (bombers) utilitzen específicament vestits de Tipus 1 (ET) segons la norma EN 943-2. Els vestits EN 943-1 (1a, 1b, 1c) són per als treballadors de la indústria química, NO per a bombers. Els antiesquitxos (§5.5.1) són Tipus 3 o 4 segons EN 465."
     },
     {
       id: 'q27-13',
       difficulty: 'Fàcil',
-      question: "A l'ADR, com s'identifica visualment l'etiqueta de perill de la Classe 9 (matèries i objectes perillosos diversos)?",
+      question: "A l'ADR (referència complementària), com s'identifica visualment l'etiqueta de perill de la Classe 9 (matèries i objectes perillosos diversos)?",
       options: [
         "Fons taronja amb una bomba explotant a la meitat superior i el número 9.",
         "Fons blanc amb 7 franges verticals negres a la meitat superior i el número 9 subratllat a l'angle inferior.",
@@ -459,7 +463,7 @@ export const tema12RiscosNrbq = {
     {
       id: 'q27-14',
       difficulty: 'Difícil',
-      question: "En una intervenció amb mercaderies perilloses on el panell del Regne Unit (codi Hazchem / EAC) indica '2XE', quines actuacions principals prescriu als bombers?",
+      question: "En una intervenció amb mercaderies perilloses on el panell del Regne Unit (codi Hazchem / EAC, referència complementària externa al manual) indica '2XE', quines actuacions principals prescriu als bombers?",
       options: [
         "Aplicar aigua a broll ple, diluir el vessament al clavegueram amb abundant cabal, protecció estructural bàsica amb ERA i sense necessitat de valorar l'evacuació.",
         "Utilitzar aigua polvoritzada/boira (prohibit aigua a broll), contenir el vessament (no diluir), protecció completa per a líquids amb ERA i valorar l'evacuació (E).",
@@ -472,7 +476,7 @@ export const tema12RiscosNrbq = {
     {
       id: 'q27-15',
       difficulty: 'Fàcil',
-      question: "Quin reglament internacional regula específicament el transport de mercaderies perilloses per ferrocarril?",
+      question: "Quin reglament internacional (referència complementària externa al manual) regula específicament el transport de mercaderies perilloses per ferrocarril?",
       options: [
         "ADR.",
         "IMDG.",
@@ -498,7 +502,7 @@ export const tema12RiscosNrbq = {
     {
       id: 'q27-17',
       difficulty: 'Mitjà',
-      question: "Segons el Reglament CLP (CE núm. 1272/2008) sobre classificació, etiquetatge i envasament de substàncies i mescles, quina de les dades següents NO és obligatòria a l'etiqueta del producte?",
+      question: "Segons el Reglament CLP (CE núm. 1272/2008, referència complementària) sobre classificació, etiquetatge i envasament de substàncies i mescles, quina de les dades següents NO és obligatòria a l'etiqueta del producte?",
       options: [
         "La data de fabricació del producte.",
         "Els pictogrames de perill i la paraula d'advertència ('Perill' o 'Atenció').",
@@ -513,8 +517,8 @@ export const tema12RiscosNrbq = {
       difficulty: 'Difícil',
       question: "En una fuita d'amoníac (NH₃) d'una cisterna industrial, un bomber afirma que l'ordre d'anàlisi del sinistre és Diana → Flux → Font i que l'ABD s'instal·la un cop surt el primer binomi dins la Zona Freda. Què és correcte segons MAN.RRTT.000?",
       options: [
-        "L'afirmació del bomber és correcta pel que fa a l'anàlisi (Diana → Flux → Font), però l'ABD s'ha de muntar dins la Zona Temperada un cop es confirmi que el binomi ha quedat contaminat.",
-        "És doble error: l'ordre d'anàlisi és Font → Flux → Diana (mentre que l'ordre d'intervenció és 1r Diana → 2n Flux → 3r Font), i l'ABD s'ha de muntar dins la Zona Calenta (al límit amb la Temperada) ABANS que entri el primer binomi.",
+        "L'afirmació del bomber és correcta pel que fa a l'anàlisi (Diana → Flux → Font), però l'ABD s'ha de muntar dins la Zona Tèbia un cop es confirmi que el binomi ha quedat contaminat.",
+        "És doble error: l'ordre d'anàlisi és Font → Flux → Diana (mentre que l'ordre d'intervenció és 1r Diana → 2n Flux → 3r Font), i l'ABD s'ha de muntar obligatòriament dins la Zona Calenta (com a pas de sortida a la Zona Tèbia) ABANS que entri el primer binomi.",
         "L'ordre d'anàlisi és efectivament Font → Flux → Diana, però la intervenció segueix exactament el mateix ordre i l'ABD es munta al final dins la Zona Freda al costat del CCA.",
         "L'ordre d'intervenció comença sempre taponant la Font per eliminar el risc en origen, i l'ABD s'instal·la dins la Zona Freda un cop s'ha estabilitzat la fuita de la cisterna."
       ],
@@ -524,9 +528,9 @@ export const tema12RiscosNrbq = {
     {
       id: 'q27-19',
       difficulty: 'Mitjà',
-      question: "Davant d'una font encapsulada de radiació Gamma que no s'ha trencat ni ha alliberat pols radioactiva, un treballador ha rebut irradiació externa. Quina afirmació és INCORRECTA?",
+      question: "Davant d'una font encapsulada de radiació Gamma que no s'ha trencat ni ha alliberat pols radioactiva, un treballador ha rebut irradiació externa (concepte complementari de radioprotecció). Quina afirmació és INCORRECTA?",
       options: [
-        "Un vestit químic hermètic Tipus 1a per si sol no atura la radiació Gamma penetrant, que requereix blindatge de plom o formigó i aplicar Distància, Temps i Blindatge.",
+        "Un vestit químic estanc a gasos Tipus 1 (ET) EN 943-2 per si sol no atura la radiació Gamma penetrant, que requereix blindatge de plom o formigó i aplicar Distància, Temps i Blindatge.",
         "La irradiació externa cessa en el moment en què la persona s'allunya de la font o s'interposa un blindatge adequat.",
         "Com que només ha estat irradiat externament sense contaminació superficial ni interna, el pacient no emet radiació ni contamina l'ambulància.",
         "Tot pacient irradiat externament per una font segellada emet radiació Gamma contínua i contamina qualsevol superfície que toqui encara que no hi hagi partícules adherides."

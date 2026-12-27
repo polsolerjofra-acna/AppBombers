@@ -19,13 +19,13 @@ export const QUESTIONS_EXTRA_BLOC1 = [
     "difficulty": "Mitjà",
     "question": "Quina data marca l'entrada en vigor de la tercera reforma de la Constitució Espanyola (art. 49) i quin canvi terminològic essencial va introduir?",
     "options": [
-      "15 de febrer de 2024, substituint 'disminuïts' per 'persones amb discapacitat'",
+      "17 de febrer de 2024, substituint 'disminuïts' per 'persones amb discapacitat'",
       "27 de setembre de 2011, introduint el principi d'estabilitat pressupostària",
-      "15 de febrer de 2024, ampliant el sufragi passiu dels estrangers a les eleccions autonòmiques",
+      "15 de febrer de 2024, substituint 'disminuïts' per 'persones amb discapacitat'",
       "29 de desembre de 2024, substituint 'minusvàlids' per 'persones vulnerables'"
     ],
     "correctIndex": 0,
-    "explanation": "La tercera reforma constitucional (art. 49 CE) va entrar en vigor el 15/02/2024 per substituir el terme 'disminuïts' per 'persones amb discapacitat'."
+    "explanation": "La tercera reforma constitucional (art. 49 CE) es va sancionar el 15/02/2024 i va entrar en vigor el 17 de febrer de 2024 (BOE núm. 43, 17/02/2024), substituint el terme 'disminuïts' per 'persones amb discapacitat'."
   },
   {
     "id": "ex-b1-t1-3",
@@ -2537,15 +2537,15 @@ export const QUESTIONS_EXTRA_BLOC1 = [
     "id": "ex-b1-t8-7",
     "topic": 8,
     "difficulty": "Difícil",
-    "question": "Comparant la gasolina i el gasoil, quina afirmació sobre el seu Punt d'Inflamació (Flash Point) i el seu Punt d'Autoignició és correcta?",
+    "question": "Comparant la gasolina i el gasoil segons la taula de MAN.GRAL.008 (§5.3.1), quina afirmació sobre el seu Punt d'Inflamació i el seu Punt d'Autoinflamació és correcta?",
     "options": [
-      "El gasoil té un Flash Point negatiu (-40 °C) i la gasolina > 60 °C",
-      "Tots dos tenen exactament el mateix Punt de Combustió (Fire Point)",
-      "La gasolina té un Flash Point molt més baix (≈ -40 °C vs > 60 °C), però paradoxalment té un Punt d'Autoignició superior al gasoil (~280 °C vs ~220 °C)",
-      "La gasolina té tant el Flash Point com l'Autoignició més baixos que el gasoil"
+      "El gasoil té un punt d'inflamació negatiu (-40 °C) i la gasolina > 60 °C",
+      "Tots dos tenen exactament el mateix punt d'inflamació",
+      "La gasolina té un punt d'inflamació molt més baix (< -20 °C vs 60 °C) i un punt d'autoinflamació ≈ 220 °C (mentre que el gasoil té 220–300 °C)",
+      "El punt d'autoinflamació de la gasolina (≈ 280 °C) és sempre clarament superior al del gasoil (≈ 220 °C)"
     ],
     "correctIndex": 2,
-    "explanation": "La gasolina té un Flash Point d'uns -40 °C (gasoil > 60 °C), però el seu Punt d'Autoignició (~280 °C) és superior al del gasoil (~220 °C)."
+    "explanation": "Segons la taula de MAN.GRAL.008 §5.3.1: gasolina = punt d'inflamació < -20 °C i autoinflamació ≈ 220 °C; gasoil = punt d'inflamació 60 °C i autoinflamació 220–300 °C."
   },
   {
     "id": "ex-b1-t8-8",

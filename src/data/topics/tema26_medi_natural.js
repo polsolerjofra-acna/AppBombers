@@ -9,12 +9,12 @@ export const tema26MediNatural = {
     title: "Radar d'Examen — Tema 31 (MAN.SVMN.000 v.1): GRAE, GRCR i Metodologies de Recerca",
     frequency: 'Molt Alta (3-4 preguntes sobre creació GRAE 1997 i les 4 seus, GRCR 2007/2022 i les 2 seus, tipus de recerca i UPA)',
     summary:
-      "Manual de salvaments i recerques al medi natural: història i seus del GRAE (1997: Cerdanyola, Olot, la Seu d'Urgell, Valls) i GRCR (2007/2022: Lleida, Vic), tipologia (Rescat, Evacuació, Guiatge, Acompanyament, Recerca), les 8 maniobres amb cordes, metodologies de recerca (Extensiva, Intensiva, Punts probables, Contenció), Rastreig vs. Venteig i protecció de l'UPA.",
+      "Manual de salvaments i recerques al medi natural: història i seus del GRAE (1997: Cerdanyola, Olot, la Seu d'Urgell, Valls) i GRCR (2007/2022: Lleida, Vic), 4 grans tipus d'intervencions (2.2.1 Rescats, 2.2.2 Evacuacions, 2.2.3 Guiatges i acompanyaments, 2.2.4 Recerques), les 8 maniobres amb cordes (4.2), metodologies de recerca (Extensiva, Intensiva, Punts probables, Contenció), Rastreig vs. Venteig i protecció de l'UPA.",
     hotTopics: [
-      'Cap. 1: Llei 5/1994, plans NEUCAT i ALLAUCAT. GRAE creat l’any 1997 (fusió GRM Muntanya + GRS Subaquàtic) amb 4 seus de muntanya: Cerdanyola, Olot, la Seu d’Urgell i Valls (+ GEM). GRCR (Grup Caní de Recerca) creat el 2007 i consolidat el 2022 amb 2 seus fixes: Lleida i Vic.',
-      'Cap. 2-4: Diferència entre Rescat (ferit o bloquejat), Evacuació (preventiva per risc extern), Guiatge (remot per telèfon a persona il·lesa), Acompanyament (presencial sense maniobra tècnica) i Recerca (sense comunicació). Les 8 maniobres amb cordes (4.2).',
-      'Cap. 5: Metodologies de Recerca: 1) Extensiva (pistes/camins; hipòtesi = persona EN MOVIMENT; poc personal, alta velocitat), 2) Intensiva: a) Per línies naturals (vorals/marges, alta efectivitat nocturna) i b) Per sectors (escombrat lent amb molt personal; hipòtesi = persona ESTÀTICA), 3) Punts probables i 4) Per Contenció (tancar perímetre cap al centre; ideal per a NENS).',
-      'Cap. 5.6-6: Recerca Canina: Rastreig (olor sobre el terra des de l’UPA amb mostra d’olor) vs. Venteig (olor dispersa a l’aire en grans àrees/allaus). UPA (Últim Punt d’Albirament): abalisar i protegir immediatament (el Centre de Comandament s’ubica a prop però ALLUNYAT de l’UPA!).'
+      'Cap. 1: Llei 5/1994, plans NEUCAT i ALLAUCAT. GRAE creat l’any 1997 (fusió GRM Muntanya + GRS Grup de Rescat i Salvaments Subaquàtics) amb 4 seus de muntanya: Cerdanyola, Olot, la Seu d’Urgell i Valls (+ GEM). GRCR (Grup Caní de Recerca, ap. 1.5) creat el 2007 i consolidat el 2022 amb 2 seus fixes: Lleida i Vic.',
+      'Cap. 2-4: 4 grans tipus d’intervencions (ap. 2.2): 2.2.1 Rescats (ferit o bloquejat), 2.2.2 Evacuacions (preventiva per risc extern), 2.2.3 Guiatges (remot per telèfon a persona il·lesa) i acompanyaments (presencial sense maniobra tècnica) i 2.2.4 Recerques (sense comunicació). Les 8 maniobres bàsiques amb cordes (4.2).',
+      'Cap. 5: Metodologies de Recerca: 1) Extensiva (5.1: pistes/camins; víctima EN MOVIMENT; baixa necessitat de personal, alta velocitat), 2) Intensiva (5.2, víctima ESTÀTICA): 5.2.1 Per línies naturals (més personal, alta velocitat d’execució i alta efectivitat nocturna) i 5.2.2 Per sectors (molt personal, baixa velocitat, minuciositat molt alta), 3) Punts probables (5.3: en moviment O estàtica; baix personal, velocitat mitja, efectivitat nocturna alta) i 4) Per Contenció (5.4: tancar perímetre cap al centre; ideal per a NENS).',
+      'Cap. 5.6-6: Recerca Canina: Rastreig (5.6.1: olor al terra, en suspensió i als elements en contacte, des de l’UPA amb mostra d’olor) vs. Venteig (5.6.2: olor dispersa a l’aire en grans àrees/allaus). UPA (6.1): abalisar i protegir immediatament; el Centre de Comandament (6.2) s’ubica a prop però ALLUNYAT de l’UPA!'
     ],
     traps: [
       'Confondre la hipòtesi de la Recerca EXTENSIVA (pressuposa que la persona està EN MOVIMENT per camins/pistes) amb la Recerca INTENSIVA (pressuposa que la persona està ESTÀTICA o inconscient)!',
@@ -34,21 +34,20 @@ export const tema26MediNatural = {
           heading: '1. Història i Seus Oficials del GRAE (1997) i del GRCR (2007 / 2022)',
           paragraphs: [
             "La Llei 5/1994, de 4 de maig, assigna als Bombers de la Generalitat les funcions de salvament i rescat en el medi natural (integrades en plans com el NEUCAT per nevades o l'ALLAUCAT per allaus).",
-            "El GRAE (Grup de Recolzament d'Actuacions Especials) es va crear oficialment l'any 1997 fruit de la unificació de dos grups històrics: el GRM (Grup de Rescat de Muntanya) i el GRS (Grup de Rescat Subaquàtic). Actualment el GRAE Muntanya es distribueix en 4 SEUS operatives a Catalunya: 1) Cerdanyola del Vallès (on també té la base el GRAE Subaquàtic i l'helicòpter de rescat amb grua i metge del GEM), 2) Olot, 3) la Seu d'Urgell i 4) Valls.",
-            "El GRCR (Grup Caní de Recerca) es va crear l'any 2007 i es va consolidar professionalment l'any 2022 amb 2 SEUS fixes a Catalunya: 1) Lleida i 2) Vic."
+            "El GRAE (Grup de Recolzament d'Actuacions Especials) es va crear oficialment l'any 1997 fruit de la unificació de dos grups històrics: el GRM (Grup de Rescat de Muntanya) i el GRS (Grup de Rescat i Salvaments Subaquàtics). Actualment el GRAE Muntanya es distribueix en 4 SEUS operatives a Catalunya: 1) Cerdanyola del Vallès (on també té la base el GRAE Subaquàtic i l'helicòpter de rescat amb grua i metge del GEM), 2) Olot, 3) la Seu d'Urgell i 4) Valls.",
+            "El GRCR (Grup Caní de Recerca, ap. 1.5) es va crear l'any 2007 i es va consolidar professionalment l'any 2022 amb 2 SEUS fixes a Catalunya: 1) Lleida i 2) Vic."
           ]
         },
         {
           type: 'table',
-          title: '2–3. Classificació Oficial de les Intervencions en el Medi Natural (MAN.SVMN.000)',
-          subtitle: 'Diferència exacta entre Rescat, Evacuació, Guiatge, Acompanyament i Recerca',
-          headers: ['Tipus d’Intervenció', 'Definició Oficial al Manual MAN.SVMN.000', 'Exemple / Detall Clau d’Examen'],
+          title: '2.2. Els 4 Grans Tipus d’Intervencions en el Medi Natural (MAN.SVMN.000)',
+          subtitle: '2.2.1 Rescats · 2.2.2 Evacuacions · 2.2.3 Guiatges i acompanyaments · 2.2.4 Recerques',
+          headers: ['Tipus d’Intervenció (ap. 2.2)', 'Definició Oficial al Manual MAN.SVMN.000', 'Exemple / Detall Clau d’Examen'],
           rows: [
-            ['1. Rescat', 'Auxili i extracció d’una persona FERIDA, accidentada o físicament BLOQUEJADA (encigallada)', 'Exigeix maniobres tècniques, sanitàries o grua d’helicòpter'],
-            ['2. Evacuació', 'Trasllat preventiu de persones il·leses amenaçades per un RISC EXTERN (allau, crescuda, incendi)', 'Les persones no estan ferides però l’entorn és perillós'],
-            ['3. Guiatge (Remot!)', 'Orientació a DISTÀNCIA (per telèfon / aplicació) a una persona il·lesa amb qui tenim comunicació', 'Es guia fins a un camí o refugi sense necessitat d’arribar-hi físicament'],
-            ['4. Acompanyament (Presencial!)', 'Auxili PRESENCIAL d’una persona il·lesa o esgotada fins a lloc segur SENSE maniobra tècnica complexa', 'Els bombers caminen amb ella donant-li abric, llum o aigua'],
-            ['5. Recerca', 'Operatiu per localitzar una persona DESAPAREGUDA de qui es desconeix la ubicació i NO hi ha comunicació', 'S’activa l’UPA i les metodologies extensiva, intensiva i canina']
+            ['2.2.1. Rescats', 'Extracció i assistència a persones FERIDES, atrapades o en situació de risc (hipotèrmia, esgotament, bloqueig)', 'A peu/vehicle, parets/cingleres, barrancs/rius, coves o condicions hivernals'],
+            ['2.2.2. Evacuacions', 'Treure persones d’una zona amb risc (esllavissades, tempestes, incendis forestals) abans o quan el perill ja és imminent', 'Segons nombre (1, petits grups, col·lectius) o recurs (autònoma/assistida, llitera, 4x4, helicòpter)'],
+            ['2.2.3. Guiatges i acompanyaments', 'Persona perduda IL·LESA que pot contactar amb Bombers: es dirigeix remotament (guiatge) o amb una dotació presencial sense maniobres tècniques (acompanyament)', 'Guiatge = remot | Acompanyament = presencial amb coneixement de l’entorn i comunicació'],
+            ['2.2.4. Recerques de persones', 'Localitzar persones DESAPAREGUDES, desorientades o que no han tornat, i amb les quals NO es pot establir comunicació', 'S’activa l’UPA (6.1) i les metodologies extensiva, intensiva, punts probables, contenció, aèria i canina']
           ]
         },
         {
@@ -72,8 +71,8 @@ export const tema26MediNatural = {
           heading: '4.1–4.2. Les 8 Maniobres Oficials amb Cordes en Salvament al Medi Natural',
           paragraphs: [
             "Quan els bombers d'un parc convencional (no GRAE) intervenen en un talús, barranc o pista forestal amb desnivell, utilitzen l'equipament de salvament en alçada per garantir la seguretat del binomi i de la víctima.",
-            "El Capítol 4.2 enumera les 8 MANIOBRES AMB CORDES: 1) Ancoratges (naturals com arbres/roques i artificials com vehicles), 2) Ràpel (descens controlat amb davallador), 3) Ascens tipus escalada i 4) Ascens per corda fixa (amb bloquejadors).",
-            "Les quatre restants són: 5) Tirolina (pas aeri tensat reservat a especialistes GRAE per les altes tensions que genera!), 6) Assegurament de víctima (triangle d'evacuació, arnès o llitera), 7) Polispast (hissat amb avantatge mecànic) i 8) Passamans (corda horitzontal/inclinada en cornises o talussos)."
+            "El Capítol 4.2 enumera les 8 MANIOBRES BÀSIQUES AMB CORDES: 1) Instal·lació d'ancoratges (4.2.1: naturals com arbres, blocs de roca o formacions sòlides; i artificials com pitons, parabolts, espits o ancoratges mòbils com friends o tascons), 2) Descens per corda / ràpel (4.2.2), 3) Ascens tipus escalada (4.2.3) i 4) Ascens per corda fixa amb bloquejadors (puny), pedal i arnès (4.2.4).",
+            "Les quatre restants són: 5) Tirolina (4.2.5: una o més cordes fortament tensionades entre dos punts elevats per travessar obstacles com rius, barrancs o pendents amb una politja), 6) Assegurament de la víctima amb llitera o rescatador (4.2.6), 7) Sistemes de politges / polispast (4.2.7) i 8) Passamans (4.2.8: cordes entre dos punts fixos per al desplaçament horitzontal o lleugerament inclinat en zones exposades)."
           ]
         },
         {
@@ -82,11 +81,11 @@ export const tema26MediNatural = {
           subtitle: 'Funció operativa de cada tècnica',
           headers: ['Núm. i Maniobra', 'Funció Tècnica', 'Observació de Seguretat'],
           rows: [
-            ['1. Ancoratges (Naturals / Artificials)', 'Punt de subjecció primari i reassegurança del sistema', 'Sempre redundants (mínim 2 punts) i amb angle < 60° entre cintes'],
-            ['2. Ràpel', 'Descens controlat per corda', 'Amb davallador i nus al final de la corda per no sortir-se’n'],
-            ['3. Ascens tipus escalada / 4. Corda fixa', 'Superar ressalts verticals o remuntar la corda amb bloquejadors', 'Assegurança contínua del rescatador'],
-            ['5. Tirolina / 6. Assegurament víctima', 'Salvar buits aeris (GRAE) / Protegir la víctima amb triangle o llitera', 'La llitera sempre va lligada a una corda de tracció i una de seguretat'],
-            ['7. Polispast / 8. Passamans', 'Multiplicar força d’hissat (AM) / Línia de vida horitzontal en cornises', 'El passamans és la maniobra més ràpida per assegurar un accés per talús']
+            ['4.2.1. Ancoratges (Naturals / Artificials)', 'Naturals: arbres, blocs de roca, formacions sòlides · Artificials: pitons, parabolts, espits, friends o tascons', 'Han de ser sòlids, redundants i testejats abans d’utilitzar-los (ap. 7.1)'],
+            ['4.2.2. Descens per corda (ràpel)', 'Descens controlat per corda amb dispositiu de frenada', 'Inclou punts d’ancoratge sòlids, línia principal i, si escau, línia de seguretat/anticaigudes'],
+            ['4.2.3. Ascens tipus escalada / 4.2.4. Corda fixa', 'Escalada assegurada (quan no es pot instal·lar corda des de dalt) / Ascens amb bloquejador (puny), pedal i arnès', 'Corda de treball i corda de seguretat sempre separades (ap. 7.1)'],
+            ['4.2.5. Tirolina / 4.2.6. Assegurament víctima', 'Cordes fortament tensionades amb politja per travessar rius, barrancs o pendents / Connectar la víctima a llitera o rescatador', 'Prevenir caigudes o desplaçaments incontrolats durant l’estabilització i evacuació'],
+            ['4.2.7. Polispast / 4.2.8. Passamans', 'Multiplicar la força aplicada en càrregues o lliteres / Cordes entre dos punts fixos en zones exposades', 'Al passamans cada membre s’hi assegura amb mosquetons i bagues d’ancoratge']
           ]
         }
       ]
@@ -101,26 +100,26 @@ export const tema26MediNatural = {
           type: 'text',
           heading: '5.1–5.4. Les 4 Metodologies de Recerca Humana en Medi Natural',
           paragraphs: [
-            "1) RECERCA EXTENSIVA (1a fase): Batuda ràpida per pistes, camins principals i carenes. Parteix de la hipòtesi que la víctima està EN MOVIMENT; usa poc personal a alta velocitat.",
-            "2) RECERCA INTENSIVA: Parteix de la hipòtesi que la víctima està ESTÀTICA (ferida o inconscient). Modalitat a) Per Línies Naturals (vorals, marges i barrancs fins a 10–20 m de camins; ALTA EFECTIVITAT NOCTURNA). Modalitat b) Per Sectors (escombrat lent en paral·lel amb molt personal).",
-            "3) PUNTS PROBABLES: Comprovació directa de refugis, masies, coves, fonts o miradors. 4) CONTENCIÓ: Tancar primer un perímetre exterior i reduir el cèrcol cap al centre; ideal quan hi ha molt personal d'inici (ex. NENS PETITS)."
+            "1) RECERCA EXTENSIVA (5.1): Primera batuda ràpida i àmplia per carreteres, pistes i camins. Hipòtesi: víctima EN MOVIMENT; baixa necessitat de personal, gran cobertura i alta velocitat d'execució.",
+            "2) RECERCA INTENSIVA (5.2): Hipòtesi que la víctima està ESTÀTICA. Modalitat 5.2.1 Per Línies Naturals (vorals, marges, zones ombrívoles propers a camins/rieres/barrancs; requereix MÉS PERSONAL, però té ALTA VELOCITAT d'execució i ALTA EFECTIVITAT NOCTURNA). Modalitat 5.2.2 Per Sectors (escombrat en paral·lel amb solapament; quantitat important de personal, baixa velocitat i grau de minuciositat molt alt).",
+            "3) PUNTS PROBABLES (5.3): Revisar ubicacions concretes on és probable que la persona s'hi dirigeixi (EN MOVIMENT) o hi romangui (ESTÀTICA): masies, cases de colònies, punts habituals de fugida... Baixa necessitat de personal, velocitat mitja i EFECTIVITAT NOCTURNA ALTA. 4) CONTENCIÓ (5.4): Tancar progressivament una àrea des del perímetre exterior cap a l'interior per evitar que la persona en moviment en surti; gran volum de personal en poc temps (ex. NENS PETITS)."
           ]
         },
         {
           type: 'text',
-          heading: '5.6. Recerca Canina (GRCR) i 6.1. Protecció de l’UPA',
+          heading: '5.6. Recerca Canina (GRCR) i 6.1–6.2. Protecció de l’UPA i Centre de Comandament',
           paragraphs: [
-            "• Gossos de RASTREIG: Segueixen amb arnès i corretja el rastre d'olor específic sobre el TERRA d'una persona concreta, partint d'una mostra d'olor seva i sortint des de l'UPA.",
-            "• Gossos de VENTEIG: Treballen solts escombrant grans sectors o allaus per detectar olor humana genèrica dispersa a l'AIRE (exigeix zona lliure d'altres cercadors).",
-            "• UPA (Últim Punt d'Albirament): Últim lloc confirmat on es va veure la víctima (o el seu cotxe). Cal abalisar-lo i protegir-lo de seguida; el Centre de Comandament s'ubica a prop però ALLUNYAT de l'UPA per no contaminar l'olor!"
+            "• Gossos de RASTREIG (5.6.1): Segueixen el recorregut de la persona a partir de les partícules d'olor AL TERRA, EN SUSPENSIÓ i ALS ELEMENTS ALS QUÈ HA ESTAT EN CONTACTE. Cal una mostra d'olor (roba, objectes personals) i preservar de contaminacions l'UPA.",
+            "• Gossos de VENTEIG (5.6.2): Detecten l'olor humana dispersa a l'AIRE dins d'un escenari determinat (grans àrees, allaus, entorns aquàtics); imprescindible mantenir la zona al més lliure possible de persones.",
+            "• UPA (6.1 — Últim Punt d'Albirament): Darrer lloc confirmat on es va veure la víctima (vehicle, cruïlla, refugi). Cal localitzar-lo, protegir-lo i senyalitzar-lo immediatament! El Centre de Comandament (6.2) s'ubica a prop de la zona de recerca però ALLUNYAT de l'UPA per no contaminar l'olor!"
           ]
         },
         {
           type: 'text',
           heading: '⚠️ No confondre! Extensiva vs. Intensiva i Rastreig vs. Venteig',
           paragraphs: [
-            "• EXTENSIVA = persona EN MOVIMENT (pistes, ràpida, poc personal) vs. INTENSIVA = persona ESTÀTICA (Línies naturals = nocturna; Sectors = escombrat lent amb molt personal).",
-            "• RASTREIG = olor específica al TERRA des de l'UPA amb peça de roba vs. VENTEIG = olor humana a l'AIRE en sector buit de gent."
+            "• EXTENSIVA (5.1) = persona EN MOVIMENT (pistes, baix personal, alta velocitat) vs. INTENSIVA (5.2) = persona ESTÀTICA (5.2.1 Línies naturals = més personal, alta velocitat, alta efectivitat nocturna; 5.2.2 Sectors = molt personal, baixa velocitat, màxima minuciositat).",
+            "• RASTREIG (5.6.1) = olor AL TERRA, en suspensió i elements en contacte (mostra + UPA) vs. VENTEIG (5.6.2) = olor humana dispersa a l'AIRE en zona lliure de persones."
           ]
         },
         {
@@ -136,12 +135,12 @@ export const tema26MediNatural = {
           subtitle: 'Hipòtesi sobre la víctima, volum de personal, velocitat i efectivitat',
           headers: ['Metodologia de Recerca', 'Hipòtesi sobre la Víctima', 'Personal i Velocitat', 'Característica Clau d’Examen'],
           rows: [
-            ['5.1. Recerca Extensiva', 'Víctima EN MOVIMENT', 'Poc personal · Alta velocitat', '1a resposta ràpida per pistes, camins i punts de pas'],
-            ['5.2.a. Intensiva per Línies Naturals', 'Víctima ESTÀTICA prop d’un camí/riu', 'Personal moderat · Velocitat mitja', 'Explora marges i vorals · ALTA EFECTIVITAT NOCTURNA!'],
-            ['5.2.b. Intensiva per Sectors', 'Víctima ESTÀTICA o inconscient al bosc', 'MOLT personal · Baixa velocitat', 'Batuda en paral·lel d’escombrat total (màxima minuciositat)'],
-            ['5.3. Punts Probables', 'Refugiada o en lloc d’interès', 'Equips ràpids específics', 'Masies, refugis, fonts, barraques o itineraris habituals'],
-            ['5.4. Recerca per Contenció', 'En moviment dins d’una àrea acotada', 'Molt personal immediat', 'Es tanca un perímetre exterior cap al centre (ideal per a NENS!)'],
-            ['5.6. Canina: Rastreig vs. Venteig', 'Rastreig = olor al terra | Venteig = olor a l’aire', 'Binomi guia + gos GRCR', 'Rastreig surt de l’UPA amb mostra d’olor | Venteig exigeix zona sense gent']
+            ['5.1. Recerca Extensiva', 'Víctima EN MOVIMENT', 'Baix personal · Alta velocitat', '1a batuda ràpida per carreteres, pistes i camins (gran cobertura)'],
+            ['5.2.1. Intensiva per Línies Naturals', 'Víctima ESTÀTICA prop d’un recorregut', 'MÉS personal · ALTA velocitat', 'Vorals, marges i zones fosques · ALTA EFECTIVITAT NOCTURNA!'],
+            ['5.2.2. Intensiva per Sectors', 'Víctima ESTÀTICA', 'MOLT personal · Baixa velocitat', 'Escombrat en paral·lel amb solapament (minuciositat molt alta)'],
+            ['5.3. Punts Probables', 'EN MOVIMENT o ESTÀTICA', 'Baix personal · Velocitat mitja', 'Masies, cases de colònies, punts de fugida · EFECTIVITAT NOCTURNA ALTA!'],
+            ['5.4. Recerca per Contenció', 'En moviment dins d’una àrea concreta', 'Gran volum de personal en poc temps', 'Perímetre exterior cap a l’interior (ex. desaparició de NENS PETITS)'],
+            ['5.6. Canina: Rastreig vs. Venteig', 'Rastreig = olor terra/suspensió/contacte | Venteig = aire', 'Binomi guia + gos GRCR', '5.6.1 Rastreig: mostra d’olor + UPA protegit | 5.6.2 Venteig: zona lliure de gent']
           ]
         }
       ]
@@ -184,12 +183,12 @@ export const tema26MediNatural = {
           subtitle: 'Dades clau dels Capítols 1, 2, 3 i 4',
           headers: ['Concepte', 'Dada Oficial Exacta', 'Detall d’Examen'],
           rows: [
-            ['Creació i Fusió del GRAE', 'Creat l’any 1997 de la fusió del GRM (Muntanya) i GRS (Subaquàtics)', 'Treballa conjuntament amb els metges del GEM'],
+            ['Creació i Fusió del GRAE', 'Creat l’any 1997 de la fusió del GRM (Muntanya) i GRS (Grup de Rescat i Salvaments Subaquàtics)', 'Treballa conjuntament amb els metges del GEM'],
             ['Les 4 Seus GRAE Muntanya', '1. Cerdanyola · 2. Olot · 3. La Seu d’Urgell · 4. Valls', 'El GRAE Subaquàtic té la seu a Cerdanyola'],
-            ['Grup Caní de Recerca (GRCR)', 'Creat l’any 2007 i consolidat el 2022 · 2 seus: Lleida i Vic', 'Especialitats canines: Rastreig i Venteig'],
-            ['Rescat vs. Evacuació', 'Rescat = víctima ferida o bloquejada | Evacuació = preventiva per risc extern', 'Marc legal: Llei 5/1994, NEUCAT i ALLAUCAT'],
-            ['Guiatge vs. Acompanyament', 'Guiatge = REMOT per telèfon (il·lès) | Acompanyament = PRESENCIAL sense maniobra tècnica', 'Recerca = persona desapareguda sense comunicació'],
-            ['Les 8 Maniobres amb Cordes', '1. Ancoratges · 2. Ràpel · 3. Escalada · 4. Corda fixa · 5. Tirolina · 6. Assegurament · 7. Polispast · 8. Passamans', 'La tirolina és exclusiva del GRAE per les altes tensions']
+            ['Grup Caní de Recerca (GRCR, ap. 1.5)', 'Creat l’any 2007 i consolidat el 2022 · 2 seus: Lleida i Vic', 'Especialitats canines: Rastreig (5.6.1) i Venteig (5.6.2)'],
+            ['2.2.1 Rescats · 2.2.2 Evacuacions', 'Rescat = ferit, atrapat o en risc | Evacuació = treure d’una zona amb risc imminent', 'Marc legal (1.2): Llei 5/1994, NEUCAT i ALLAUCAT'],
+            ['2.2.3 Guiatges i acompanyaments · 2.2.4 Recerques', 'Guiatge = REMOT (il·lès) | Acompanyament = PRESENCIAL sense maniobra tècnica', 'Recerca (2.2.4) = persona desapareguda sense comunicació'],
+            ['Les 8 Maniobres amb Cordes (4.2)', '1. Ancoratges · 2. Ràpel · 3. Escalada · 4. Corda fixa · 5. Tirolina · 6. Assegurament · 7. Polispast · 8. Passamans', 'Ancoratges naturals (arbres, roques) o artificials (pitons, parabolts, espits, friends, tascons)']
           ]
         }
       ]
@@ -207,12 +206,12 @@ export const tema26MediNatural = {
           subtitle: 'Dades clau dels Capítols 5 i 6',
           headers: ['Metodologia / Concepte', 'Definició i Hipòtesi Oficial', 'Clau Operativa'],
           rows: [
-            ['Recerca Extensiva', 'Hipòtesi: víctima EN MOVIMENT · Poc personal, alta velocitat', '1a batuda ràpida per pistes i camins'],
-            ['Intensiva Línies Naturals', 'Hipòtesi: víctima ESTÀTICA prop de vorals/marges', 'Té una ALTA EFECTIVITAT NOCTURNA'],
-            ['Intensiva per Sectors', 'Hipòtesi: víctima ESTÀTICA al bosc · Molt personal, baixa velocitat', 'Escombrat paral·lel minuciós de tota l’àrea'],
-            ['Punts Probables i Contenció', 'Punts probables = refugis/masies · Contenció = tancar perímetre cap al centre', 'La Contenció és ideal quan hi ha molt personal d’immediat (ex. NENS)'],
-            ['Canina: Rastreig vs. Venteig', 'Rastreig = olor específica al TERRA (mostra + UPA) | Venteig = olor a l’AIRE', 'En Venteig el sector ha d’estar lliure d’altres cercadors'],
-            ['UPA (Últim Punt Albirament)', 'Últim punt confirmat on es va veure la víctima (o el seu cotxe)', 'Abalisar i protegir immediatament! Comandament proper però ALLUNYAT de l’UPA']
+            ['Recerca Extensiva (5.1)', 'Hipòtesi: víctima EN MOVIMENT · Baix personal, alta velocitat', '1a batuda ràpida per carreteres, pistes i camins'],
+            ['Intensiva Línies Naturals (5.2.1)', 'Hipòtesi: víctima ESTÀTICA prop de vorals/marges · Més personal, alta velocitat', 'Té una ALTA EFECTIVITAT NOCTURNA'],
+            ['Intensiva per Sectors (5.2.2)', 'Hipòtesi: víctima ESTÀTICA · Molt personal, baixa velocitat', 'Escombrat paral·lel amb solapament (minuciositat molt alta)'],
+            ['Punts Probables (5.3) i Contenció (5.4)', 'Punts probables = moviment O estàtica (baix personal, vel. mitja, efectivitat nocturna alta) · Contenció = perímetre cap a dins', 'Contenció: gran volum de personal en poc temps (ex. NENS)'],
+            ['Canina: Rastreig (5.6.1) vs. Venteig (5.6.2)', 'Rastreig = olor al terra, en suspensió i elements en contacte (mostra + UPA) | Venteig = olor a l’AIRE', 'En Venteig el sector ha d’estar al més lliure possible de persones'],
+            ['UPA (6.1) i Centre Comandament (6.2)', 'Últim punt confirmat on es va veure la víctima (o el seu vehicle)', 'Protegir i senyalitzar UPA immediatament! Comandament proper però ALLUNYAT de l’UPA']
           ]
         }
       ]
@@ -230,7 +229,7 @@ export const tema26MediNatural = {
         'Creat l’any 2001; les 4 seus del GRAE Muntanya són: Sabadell, Figueres, Tremp i Tortosa (i GRAE Subaquàtic a Badalona).'
       ],
       correctIndex: 1,
-      explanation: 'Capítol 1 del manual MAN.SVMN.000: el GRAE neix l’any 1997 unificant GRM i GRS, i té les seves 4 bases de muntanya a Cerdanyola, Olot, la Seu d’Urgell i Valls.'
+      explanation: 'Apartat 1.4 del manual MAN.SVMN.000: el GRAE neix l’any 1997 unificant GRM (Grup de Rescat de Muntanya) i GRS (Grup de Rescat i Salvaments Subaquàtics), i té les seves 4 bases de muntanya a Cerdanyola, Olot, la Seu d’Urgell i Valls.'
     },
     {
       id: 't31-q2',
@@ -243,7 +242,7 @@ export const tema26MediNatural = {
         'Creat l’any 2015; les seves seus són Girona i Tarragona.'
       ],
       correctIndex: 0,
-      explanation: 'Apartat 1.3 del manual: el GRCR es crea el 2007 i es consolida el 2022 amb dues bases operatives fixes als parcs de Lleida i Vic.'
+      explanation: 'Apartat 1.5 del manual: el GRCR es crea el 2007 i es consolida el 2022 amb dues bases operatives fixes als parcs de Lleida i Vic.'
     },
     {
       id: 't31-q3',
@@ -269,7 +268,7 @@ export const tema26MediNatural = {
         'La recerca de PUNTS PROBABLES executada exclusivament amb helicòpter sense càmera tèrmica ni focus d’il·luminació per evitar enlluernaments.'
       ],
       correctIndex: 1,
-      explanation: 'Apartat 5.2.a del manual: la recerca intensiva per línies naturals (marges i vorals de camins) presenta una alta efectivitat durant la nit.'
+      explanation: 'Apartat 5.2.1 del manual: la recerca intensiva per línies naturals (vorals, marges i zones fosques propers a camins) requereix més personal, però presenta una alta velocitat d’execució i una alta efectivitat en recerca nocturna.'
     },
     {
       id: 't31-q5',
@@ -282,7 +281,7 @@ export const tema26MediNatural = {
         'Tots dos termes són sinònims operatius per a l’auxili presencial d’una persona esgotada en un sender, diferenciant-se únicament en si la víctima disposa o no de cobertura de telefonia mòbil per contactar amb el 112.'
       ],
       correctIndex: 1,
-      explanation: 'Apartat 2.3 del manual: Guiatge = orientació remota per comunicació telefònica; Acompanyament = auxili presencial fins a lloc segur sense maniobres tècniques de rescat.'
+      explanation: 'Apartat 2.2.3 del manual (dins els 4 grans tipus de l’ap. 2.2: 2.2.1 Rescats, 2.2.2 Evacuacions, 2.2.3 Guiatges i acompanyaments, 2.2.4 Recerques): Guiatge = direcció remota; Acompanyament = activació presencial d’una dotació sense maniobres tècniques de rescat.'
     },
     {
       id: 't31-q6',
@@ -290,12 +289,12 @@ export const tema26MediNatural = {
       question: 'Quina diferència hi ha entre la recerca canina per RASTREIG i la recerca canina per VENTEIG (Cap. 5.6)?',
       options: [
         'El Rastreig s’aplica exclusivament en allaus de neu i estructures col·lapsades sense mostra d’olor, mentre que el Venteig segueix la petjada exacta sobre l’asfalt o camins forestals amb corretja curta des de l’UPA.',
-        'El Rastreig segueix el camí exacte d’olor dipositat sobre el TERRA per una persona concreta (a partir d’una mostra d’olor i des de l’UPA), mentre que el Venteig detecta olor humana dispersa a l’AIRE en grans àrees (amb la zona lliure de gent).',
+        'El Rastreig segueix el recorregut a partir de les partícules d’olor de la persona al TERRA, EN SUSPENSIÓ i ALS ELEMENTS en contacte (amb mostra d’olor i preservant l’UPA), mentre que el Venteig detecta olor humana dispersa a l’AIRE en grans àrees (amb la zona al més lliure possible de persones).',
         'El Venteig necessita obligatòriament corretja curta de 2 metres, una peça de roba de la víctima i la presència d’un binomi de bombers caminant al costat del gos, mentre que el Rastreig es fa sempre amb el gos solt.',
         'Els gossos del GRCR només treballen per Rastreig en el medi natural quan ha plogut recentment, i reserven la tècnica de Venteig únicament per a la recerca de víctimes sota runa en edificis urbans col·lapsats.'
       ],
       correctIndex: 1,
-      explanation: 'Rastreig = olor específica al terra des de l’UPA amb peça de roba/olor; Venteig = con d’olor humana genèrica en l’aire dins d’un sector buit de personal.'
+      explanation: 'Apartat 5.6.1 (Rastreig) = partícules d’olor al terra, en suspensió i als elements als què ha estat en contacte (mostra d’olor + UPA protegit). Apartat 5.6.2 (Venteig) = olor humana dispersa a l’aire dins una zona al més lliure possible de persones.'
     },
     {
       id: 't31-q7',
@@ -308,7 +307,7 @@ export const tema26MediNatural = {
         'És el punt de màxima alçada topogràfica de la zona de recerca; cal instal·lar-hi el repetidor de comunicacions i el Centre de Comandament Avançat per garantir la cobertura de ràdio.'
       ],
       correctIndex: 1,
-      explanation: 'Apartat 6.1 del manual: l’UPA s’ha de preservar i abalisar immediatament per no destruir el rastre olfactiu; el Centre de Comandament s’ubica a prop però allunyat de l’UPA.'
+      explanation: 'Apartats 6.1 i 6.2 del manual: l’UPA (6.1) s’ha de protegir i senyalitzar immediatament per evitar la contaminació del rastre; el Centre de Comandament (6.2) ha de situar-se en un punt proper a la zona de recerca però allunyat de l’UPA.'
     },
     {
       id: 't31-q8',
@@ -347,7 +346,7 @@ export const tema26MediNatural = {
         'Recerca intensiva.'
       ],
       correctIndex: 1,
-      explanation: 'Apartat 2.2 del manual: quan les persones no estan ferides ni bloquejades però se les treu preventivament davant d’un perill extern, es tracta d’una Evacuació.'
+      explanation: 'Apartat 2.2.2 del manual: quan les persones s’han de treure d’una zona amb risc abans que es produeixi l’emergència o quan el perill ja és present o imminent, es tracta d’una Evacuació.'
     },
     {
       id: 't31-q11',
@@ -365,15 +364,15 @@ export const tema26MediNatural = {
     {
       id: 't31-q12',
       difficulty: 'Mitjà',
-      question: 'A les 23:30 h, un boletaire sense mòbil ni llanterna no ha tornat al seu cotxe. Després d’una batuda ràpida per pistes sense èxit, el comandament decideix buscar a peu fins a 10–20 m a banda i banda dels marges dels camins i torrents. Quina metodologia s’aplica i per què?',
+      question: 'A les 23:30 h, un boletaire sense mòbil ni llanterna no ha tornat al seu cotxe. Després d’una recerca extensiva sense èxit, el comandament decideix revisar minuciosament a peu els vorals, marges i zones fosques dels camins i rieres. Quina metodologia s’aplica i quines característiques té segons l’apartat 5.2.1?',
       options: [
-        'Recerca extensiva, perquè pressuposa que la víctima es desplaça ràpidament pel bosc i s’executa amb poc personal per pistes principals.',
-        'Recerca intensiva per LÍNIES NATURALS, perquè pressuposa víctima estàtica prop d’un camí/rierol i presenta una alta efectivitat nocturna.',
-        'Recerca per contenció, perquè tanca un perímetre exterior amb poc personal quan la víctima es troba en moviment continu durant la nit.',
-        'Recerca canina per venteig dins de l’edifici del Centre de Comandament per detectar la direcció del vent abans de sortir a peu.'
+        'Recerca extensiva (5.1), perquè pressuposa víctima en moviment i requereix baixa necessitat de personal per pistes principals.',
+        'Recerca intensiva per LÍNIES NATURALS (5.2.1), perquè pressuposa víctima estàtica i requereix més personal, però té alta velocitat d’execució i alta efectivitat nocturna.',
+        'Recerca per contenció (5.4), perquè tanca un perímetre exterior amb poc personal quan la víctima es troba en moviment durant la nit.',
+        'Recerca canina per venteig (5.6.2) dins de l’edifici del Centre de Comandament per detectar la direcció del vent abans de sortir a peu.'
       ],
       correctIndex: 1,
-      explanation: 'La recerca intensiva per línies naturals explora vorals, marges i barrancs propers (10–20 m) sota la hipòtesi de víctima estàtica i destaca per la seva alta efectivitat nocturna amb llanternes i crida i escolta.'
+      explanation: 'Apartat 5.2.1 del manual MAN.SVMN.000: la recerca intensiva per línies naturals explora vorals, marges i zones fosques sota la hipòtesi que la persona es troba estàtica; requereix més personal, però té una alta velocitat d’execució i una alta efectivitat en recerca nocturna.'
     },
     {
       id: 't31-q13',
@@ -393,7 +392,7 @@ export const tema26MediNatural = {
       difficulty: 'Difícil',
       question: 'Sobre l’actuació del Grup Caní de Recerca (GRCR) i la gestió de l’UPA (Últim Punt d’Albirament) al manual MAN.SVMN.000, quina afirmació és INCORRECTA?',
       options: [
-        'Els gossos de rastreig segueixen l’olor específica sobre el terra a partir d’una mostra d’olor de la persona desapareguda i sortint des de l’UPA.',
+        'Els gossos de rastreig segueixen el recorregut a partir de les partícules d’olor al terra, en suspensió i als elements en contacte, amb mostra d’olor i preservant l’UPA.',
         'Els gossos de venteig treballen solts detectant cons d’olor humana genèrica dispersa a l’aire, i requereixen que la zona estigui lliure d’altres cercadors.',
         'La primera dotació que arriba a l’UPA ha d’abalisar-lo i protegir-lo immediatament perquè ningú no contamini el rastre olfactiu.',
         'Per coordinar millor l’operatiu, el Centre de Comandament i l’estacionament de tots els camions s’han d’ubicar just damunt mateix de l’UPA.'
@@ -417,15 +416,15 @@ export const tema26MediNatural = {
     {
       id: 't31-q16',
       difficulty: 'Difícil',
-      question: 'Dins les 8 maniobres amb cordes descrites a l’apartat 4.2 del manual MAN.SVMN.000, quina maniobra queda reservada als especialistes GRAE per les enormes tensions mecàniques que genera sobre els ancoratges, i quin angle màxim s’ha de respectar en la triangulació d’ancoratges?',
+      question: 'Segons les maniobres bàsiques amb cordes de l’apartat 4.2 del manual MAN.SVMN.000, quina classificació d’ancoratges (4.2.1) i quina definició de tirolina (4.2.5) són correctes?',
       options: [
-        'El passamans queda reservat al GRAE | Els ancoratges han de mantenir un angle màxim de 120° entre cintes.',
-        'La tirolina queda reservada al GRAE | Els ancoratges redundants (mínim 2 punts) han de mantenir un angle < 60° entre cintes.',
-        'El ràpel guiat queda reservat al GRAE | Només cal 1 punt d’ancoratge principal amb un angle de treball de 90°.',
-        'El polispast 3:1 queda reservat al GRAE | Els ancoratges redundants han de mantenir un angle òptim de 90° a 110°.'
+        'Ancoratges artificials: exclusivament vehicles i maquinària pesant | Tirolina: descens controlat individual amb bloquejador de puny i pedal.',
+        'Ancoratges naturals (arbres, blocs de roca, formacions sòlides) i artificials (pitons, parabolts, espits, friends o tascons) | Tirolina: una o més cordes fortament tensionades entre dos punts elevats amb una politja per travessar rius, barrancs o pendents.',
+        'Ancoratges naturals: únicament pitons i espits | Tirolina: línia de vida horitzontal perquè cada membre progressi amb baga d’ancoratge.',
+        'Ancoratges artificials: exclusivament arbres caiguts i troncs | Tirolina: ascens pel terreny natural mitjançant tècniques d’escalada assegurada.'
       ],
       correctIndex: 1,
-      explanation: 'Segons el manual, la tirolina (pas aeri tensat) es reserva als especialistes GRAE per les elevades tensions que genera. Els ancoratges han de ser redundants (mínim 2 punts) i amb un angle < 60° entre cintes.'
+      explanation: 'Apartat 4.2.1: els ancoratges poden ser naturals (arbres, blocs de roca, formacions sòlides) o artificials (pitons, parabolts, espits o ancoratges mòbils com friends o tascons). Apartat 4.2.5: la tirolina consisteix en una o més cordes fortament tensionades entre dos punts elevats sobre les quals llisca una politja.'
     },
     {
       id: 't31-q17',

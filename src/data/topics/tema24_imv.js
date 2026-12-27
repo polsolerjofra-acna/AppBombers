@@ -13,7 +13,7 @@ export const tema24Imv = {
     hotTopics: [
       'Cap. 1: Definició d’IMV (desproporció entre necessitats i recursos) i Llindars oficials del Protocol APCAT: ≥ 6 víctimes greus o mortals, O BÉ ≥ 10 víctimes que requereixen trasllat hospitalari.',
       'Cap. 2: Triatge Bàsic START (Simple Triage And Rapid Treatment): temps màxim ≤ 1 minut per víctima. Les 2 ÚNIQUES maniobres salvadores permeses durant el triatge: 1) Obrir la via aèria (i posar cànula de Guedel o PLS) i 2) Controlar una hemorràgia externa greu (compressió / torniquet).',
-      'Cap. 2.4: Algorisme START en 4 passos: 1. Camina? (SÍ = VERD) → 2. Respira? (NO fins i tot obrint via = NEGRE; si arrenca a respirar o FR > 30 rpm = VERMELL) → 3. Perfusió / Pols radial? (NO té pols radial = VERMELL; actualment es prioritza pols radial sobre reompliment capil·lar!) → 4. Estat mental / Ordres simples? (NO obeeix = VERMELL; SÍ obeeix = GROC).',
+      'Cap. 2.2.2: Algorisme START en 4 passos: 1. Camina? (SÍ = VERD) → 2. Respira? (NO fins i tot obrint via = NEGRE [P4]; si arrenca a respirar o FR > 30 rpm = VERMELL [P1]) → 3. Perfusió / Pols radial? (NO té pols radial = VERMELL; es prioritza pols radial sobre reompliment capil·lar!) → 4. Estat mental / Ordres simples? (NO obeeix = VERMELL; SÍ obeeix = GROC [P2]).',
       'Cap. 3-4: Cèl·lula d’Avaluació inicial (3 representants: 1 Bombers + 1 SEM + 1 Mossos/Policia), Comandament operatiu (Mossos si hi ha il·lícit penal/atemptat; Bombers en la resta), Equivalència de Zonatge (1r Cercle Mossos = Zona Calenta + Tèbia; 2n Cercle Mossos = Zona Freda) i Filiació de víctimes (Il·lesos = Grup d’Ordre/Policia; Ferits Verds/Grocs/Vermells = SEM; Morts/Negres = Grup d’Ordre/Mossos).'
     ],
     traps: [
@@ -34,8 +34,8 @@ export const tema24Imv = {
           heading: '1.1–1.2. Què és un IMV i Quins són els Llindars Oficials del Protocol APCAT?',
           paragraphs: [
             "Un Incident de Múltiples Víctimes (IMV) és qualsevol emergència sanitària col·lectiva produïda en un entorn geogràfic limitat on hi ha una DESPROPORCIÓ inicial entre el volum i la gravetat de les víctimes i els recursos assistencials immediatament disponibles, obligant a passar d'una medicina individual a una medicina de catàstrofes basada en el triatge (salvar el màxim nombre de vides possible).",
-            "A Catalunya, el Protocol d'Actuació en Emergències amb Múltiples Víctimes (APCAT) estableix dos llindars objectius: es considera IMV qualsevol incident on es prevegi l'existència de: 1) 6 O MÉS VÍCTIMES GREUS O MORTALS (≥ 6 greus/mortals), O BÉ 2) 10 O MÉS VÍCTIMES QUE REQUEREIXIN TRASLLAT HOSPITALARI (≥ 10 trasllats).",
-            "El manual MAN.SANI.001 cita exemples reals rellevants: l'accident d'autocar amb 55 ocupants a la C-32 a Pineda de Mar (juliol de 2024), l'atemptat de la Rambla de Barcelona (2017), les riuades del riu Francolí (2019), l'incendi de la nau ocupada de Badalona (2020) o el cas del Madrid Arena (2012)."
+            "A Catalunya, el Protocol d'Atenció a les Persones davant Emergències Greus a Catalunya (APCAT) estableix dos llindars objectius: es considera IMV qualsevol incident on es prevegi l'existència de: 1) 6 O MÉS VÍCTIMES GREUS O MORTALS (≥ 6 greus/mortals), O BÉ 2) 10 O MÉS VÍCTIMES QUE REQUEREIXIN TRASLLAT HOSPITALARI (≥ 10 trasllats).",
+            "• 4 característiques fonamentals (§1.2): 1) nombre important de víctimes i afectats; 2) entorn geogràfic limitat; 3) estructures socials i assistencials en situació de normalitat; 4) risc inicial descontrolat o mal definit.\n• 5 causes (§1.6): a) transport col·lectiu (ex. Pineda de Mar C-32, 2024), b) pública concurrència i via pública (ex. Madrid Arena, 2012), c) estructurals i tecnològiques (ex. nau Badalona, 2020), d) catàstrofes naturals (ex. riu Francolí, 2019), e) intencionats amb il·lícit penal / terrorisme (ex. La Rambla, 2017; París, 2015)."
           ]
         },
         {
@@ -78,7 +78,7 @@ export const tema24Imv = {
           paragraphs: [
             "• START (1r Triatge Bàsic): Realitzat a la zona d'impacte per primers intervinents (≤ 1 min) basat en paràmetres funcionals (caminar, respiració, pols radial, ordres).",
             "• META (Model Extrahospitalari de Triatge Avançat): 2n triatge mèdic avançat realitzat pel SEM a l'Àrea Sanitària (Zona Freda) per prioritzar estabilització i evacuació hospitalària.",
-            "• SALT (Sort, Assess, Lifesaving Interventions, Treatment/Transport): Mètode mixt nord-americà que ordena primer per moviments globals abans de valorar individualment. CareFlight és ultraràpid (15 s, sense comptar rpm) i TSI/RTS són índexs hospitalaris anatòmics/fisiològics."
+            "• SALT (Sort, Assess, Lifesaving Interventions, Treatment/Transport): Mètode mixt que combina funcions vitals i lesions (més complet i estructurat, però més lent i tècnic). CareFlight (funcional): avantatge = molt ràpid (valoració per mobilitat); inconvenient = NO valora estat mental. TSI / RTS: mètodes basats en lesions (alta precisió mèdica, però requereixen dades clíniques i temps)."
           ]
         },
         {
@@ -114,20 +114,20 @@ export const tema24Imv = {
           heading: '3.2–3.3. Cèl·lula d’Avaluació (3 Membres) i Comandament Operatiu',
           paragraphs: [
             "En activar-se un IMV sota el Protocol APCAT, el primer pas in situ és constituir la CÈL·LULA D'AVALUACIÓ inicial, formada per 3 representants: 1 comandament de Bombers + 1 comandament del SEM + 1 comandament dels Mossos d'Esquadra (o Policia).",
-            "El Comandament Operatiu global correspon als Mossos d'Esquadra sempre que hi hagi sospita d'il·lícit penal, atemptat o ordre públic, i als Bombers en tota la resta d'escenaris (accidents de trànsit, ferroviaris, incendis, col·lapses o riscos naturals)."
+            "El Comandament Operatiu global correspon als Mossos d'Esquadra sempre que hi hagi presumpte il·lícit penal i existeixi un risc afegit per als operatius (atemptats, tiroteigs, explosions intencionades, agressors actius), i als Bombers en tota la resta d'escenaris (accidents de trànsit, incendis, ensorraments, fenòmens meteorològics extrems o incidents tecnològics)."
           ]
         },
         {
           type: 'text',
           heading: '⚠️ No confondre! Equivalència de Zonatge (Cercles de Mossos vs. Zones de Bombers)',
           paragraphs: [
-            "• 1r CERCLE DE SEGURETAT (Mossos) = ZONA CALENTA + ZONA TÈBIA (Bombers): Àrea d'intervenció directa on es fa el rescat, el triatge bàsic START i la 1a noria de rescat.",
-            "• 2n CERCLE DE SEGURETAT (Mossos) = ZONA FREDA (Bombers): Àrea segura on s'instal·len l'Àrea Sanitària / CMA del SEM (triatge avançat META), el CCA i les nories d'ambulàncies."
+            "• 1r CERCLE DE SEGURETAT (Mossos) = ZONA CALENTA + ZONA TÈBIA (Bombers): Àrea d'intervenció directa (risc immediat i mitjà) on es fa el rescat i el triatge bàsic START.",
+            "• 2n CERCLE DE SEGURETAT (Mossos) = ZONA FREDA (Bombers): Àrea segura on s'instal·len l'Àrea Sanitària (gestionada pel SEM amb suport logístic de Bombers, una única entrada i sortida controlada i triatge avançat META), el CCA i els punts logístics."
           ]
         },
         {
           type: 'table',
-          title: '3.8. Taula Oficial de Responsabilitat en la Filiació de Víctimes (MAN.SANI.001 pàg. 20)',
+          title: '3.8. Taula Oficial de Responsabilitat en la Filiació de Víctimes (MAN.SANI.001 doc pàg. 19 / PDF pàg. 20)',
           subtitle: 'Qui registra i identifica cada grup d’afectats en un IMV? (Pregunta segura d’examen!)',
           headers: ['Grup de Víctimes / Afectats', 'Cos Responsable de la Filiació', 'Ubicació i Detall Operatiu'],
           rows: [
@@ -135,13 +135,21 @@ export const tema24Imv = {
             ['2. Ferits VERDS, GROCS i VERMELLS', 'Grup Sanitari (SEM)', 'El SEM realitza l’assistència, el registre sanitari i l’assignació d’hospital de destí'],
             ['3. Víctimes MORTALS (NEGRES)', 'Grup d’Ordre (Mossos d’Esquadra / Policia Judicial i Forenses)', 'Recompta, custodia i identifica els cossos sense moure’ls tret que hi hagi perill imminent']
           ]
+        },
+        {
+          type: 'text',
+          heading: '3.7. Evacuació i Nivells Hospitalaris · 4.4. Prevenció del Desgast Físic i Emocional',
+          paragraphs: [
+            "• Evacuació i distribució hospitalària (§3.7): 1r vermells, 2n grocs i 3r verds, segons necessitats especialitzades i capacitat, repartint entre 3 nivells hospitalaris: 1) Hospitals comarcals o bàsics, 2) Hospitals de referència i 3) Hospitals d'alta tecnologia (decisió SEM amb suport logístic de Bombers).",
+            "• Prevenció del desgast físic i emocional (§4.4): fer relleus adequats i garantir descans, oferir suport psicològic, crear espais de descompressió o atenció emocional al final de la intervenció i donar informació clara sobre l'escenari."
+          ]
         }
       ]
     },
     {
       pageNumber: 4,
       shortLabel: 'Pàg. 4 · Mode Nen Petit i Trucs',
-      title: 'Síntesi Visual i Trucs Mnemotècnics: El Mètode START i les Nories d’Evacuació',
+      title: 'Síntesi Visual i Trucs Mnemotècnics: El Mètode START i l’Evacuació',
       subtitle: 'Com resoldre qualsevol cas clínic de triatge START a l’examen en 5 segons.',
       blocks: [
         {
@@ -157,7 +165,7 @@ export const tema24Imv = {
           type: 'mnemonic',
           title: 'Truc Mnemotècnic: "6 Greus o 10 Trasllats (APCAT)" i "Il·lesos i Morts = Policia / Ferits = SEM"',
           trick:
-            '• Llindars APCAT: "6 Greus/Morts o 10 a l’Hospital".\n• Filiació (Taula pàg. 20): Pensa qui passa per mans dels metges del SEM: només els FERITS amb targeta de color viu (Verds, Grocs i Vermells) són filiats pel SEM! Tant els extrems que no reben tractament mèdic d’urgència —els IL·LESOS i els MORTS (Negres)— els filia el Grup d’Ordre (Mossos/Policia)!',
+            '• Llindars APCAT: "6 Greus/Morts o 10 a l’Hospital".\n• Filiació (doc pàg. 19 / PDF pàg. 20): Pensa qui passa per mans dels metges del SEM: només els FERITS amb targeta de color viu (Verds, Grocs i Vermells) són filiats pel SEM! Tant els extrems que no reben tractament mèdic d’urgència —els IL·LESOS i els MORTS (Negres)— els filia el Grup d’Ordre (Mossos/Policia)!',
           example:
             'Cas clínic d’examen: En un accident d’autocar trobes un passatger amb fractura oberta de fèmur que no pot caminar, respira a 24 rpm, té pols radial fort i et respon correctament com es diu i què ha passat. Quin color START li poses? GROC (Prioritat 2), perquè tot i la fractura aparatosa compleix FR ≤ 30 rpm, té pols radial i obeeix ordres simples!'
         }
@@ -201,10 +209,10 @@ export const tema24Imv = {
           rows: [
             ['Cèl·lula d’Avaluació Inicial', '3 representants: 1 Bombers + 1 SEM + 1 Mossos d’Esquadra / Policia', 'Realitza la primera valoració conjunta i ubica les àrees i corredors'],
             ['Comandament de l’Incident', 'Mossos d’Esquadra si hi ha il·lícit penal / atemptat · Bombers en la resta', 'Tots els cossos s’integren al Centre de Comandament Avançat (CCA)'],
-            ['1r Cercle de Seguretat (Mossos)', 'Equival a Zona Calenta + Zona Tèbia de Bombers', 'Accés exclusiu per als equips d’intervenció, rescat i 1a noria'],
-            ['2n Cercle de Seguretat (Mossos)', 'Equival a la Zona Freda de Bombers', 'S’hi ubiquen l’Àrea Sanitària (CMA del SEM), el CCA i les ambulàncies'],
+            ['1r Cercle de Seguretat (Mossos)', 'Equival a Zona Calenta + Zona Tèbia de Bombers', 'Accés fortament restringit (rescat i triatge bàsic START)'],
+            ['2n Cercle de Seguretat (Mossos)', 'Equival a la Zona Freda de Bombers', 'S’hi ubiquen l’Àrea Sanitària (SEM, accés únic controlat), el CCA i els punts logístics'],
             ['Filiació d’Il·lesos i Morts', 'Grup d’Ordre (Mossos d’Esquadra / Policia Judicial)', 'Els cossos negres no es mouen tret de perill imminent'],
-            ['Filiació de Ferits (Verds/Grocs/Vermells)', 'Grup Sanitari (SEM)', 'Control d’assistència i noria d’evacuació cap als hospitals']
+            ['Filiació de Ferits (Verds/Grocs/Vermells)', 'Grup Sanitari (SEM)', 'Evacuació a hospitals comarcals/bàsics, de referència o d’alta tecnologia (§3.7)']
           ]
         },
         {
@@ -231,7 +239,7 @@ export const tema24Imv = {
             [
               'Víctima D · Inconscient en apnea que NO reprèn la respiració després d’obrir-li la via aèria',
               'Camina? NO · Respira? NO (ni després de maniobra front-mentó / Guedel).',
-              'NEGRE (Prioritat 0 / Mort): NO s’inicia RCP en el triatge START d’un IMV. No es mou el cos tret de perill imminent; el filia el Grup d’Ordre.'
+              'NEGRE (Prioritat 4 / Mort): NO s’inicia RCP en el triatge START d’un IMV. No es mou el cos tret de perill imminent; el filia el Grup d’Ordre.'
             ]
           ]
         }
@@ -270,7 +278,7 @@ export const tema24Imv = {
       difficulty: 'Mitjà',
       question: 'Durant el triatge START trobem una víctima inconscient que NO camina i NO respira. Li obrim manualment la via aèria (maniobra front-mentó) i comença a respirar a 18 rpm. Quin color se li ha d’assignar?',
       options: [
-        'Color NEGRE (Prioritat 0 / mort), perquè en la primera comprovació sense tocar-la presentava apnea sostinguda.',
+        'Color NEGRE (Prioritat 4 / mort), perquè en la primera comprovació sense tocar-la presentava apnea sostinguda.',
         'Color GROC (Prioritat 2 demorable), perquè un cop oberta la via aèria la freqüència respiratòria és inferior a 30 rpm.',
         'Color VERMELL (Prioritat 1 immediata), perquè ha necessitat maniobra d’obertura de via aèria per respirar.',
         'Color VERD (Prioritat 3 lleu), perquè ha recuperat la respiració espontània a un ritme normal de 18 rpm.'
@@ -294,7 +302,7 @@ export const tema24Imv = {
     {
       id: 't29-q5',
       difficulty: 'Difícil',
-      question: 'Segons la taula de la pàgina 20 del manual MAN.SANI.001, qui és el responsable de realitzar la FILIACIÓ de les persones IL·LESES, dels FERITS (Verds, Grocs i Vermells) i de les víctimes MORTALS (Negres)?',
+      question: 'Segons la taula de la doc pàg. 19 (PDF pàg. 20) del manual MAN.SANI.001, qui és el responsable de realitzar la FILIACIÓ de les persones IL·LESES, dels FERITS (Verds, Grocs i Vermells) i de les víctimes MORTALS (Negres)?',
       options: [
         'Il·lesos: SEM (Àrea Sanitària) | Ferits (Verds, Grocs i Vermells): SEM | Morts (Negres): Bombers de la Generalitat al punt d’impacte.',
         'Il·lesos: Bombers de la Generalitat | Ferits (Verds, Grocs i Vermells): SEM | Morts (Negres): Grup d’Ordre (Mossos / Policia Judicial).',
@@ -302,7 +310,7 @@ export const tema24Imv = {
         'Il·lesos: Protecció Civil Municipal | Ferits Vermells i Grocs: SEM (els Verds: Policia Local) | Morts (Negres): Grup Sanitari del SEM.'
       ],
       correctIndex: 2,
-      explanation: 'Taula 3.8 (pàg. 20): el Grup d’Ordre (Mossos/Policia) filia tant els il·lesos no atesos pel SEM com els morts (Negres), mentre que el SEM filia tots els ferits (Verds, Grocs i Vermells).'
+      explanation: 'Taula 3.8 (doc pàg. 19 / PDF pàg. 20): el Grup d’Ordre (Mossos/Policia) filia tant els il·lesos no atesos pel SEM com els morts (Negres), mentre que el SEM filia tots els ferits (Verds, Grocs i Vermells).'
     },
     {
       id: 't29-q6',
@@ -338,7 +346,7 @@ export const tema24Imv = {
         'VERDA (Prioritat 3, urgència lleu o ambulatòria).',
         'GROGA (Prioritat 2, urgència demorable).',
         'VERMELLA (Prioritat 1, urgència immediata).',
-        'NEGRA (Prioritat 0, víctima irrecuperable).'
+        'NEGRA (Prioritat 4, víctima irrecuperable).'
       ],
       correctIndex: 1,
       explanation: 'Com que no pot caminar però supera els passos de respiració (≤ 30 rpm), perfusió (té pols radial) i estat mental (obeeix ordres simples), es classifica com a GROC.'
@@ -349,8 +357,8 @@ export const tema24Imv = {
       question: 'En un IMV, en quin cas el Comandament Operatiu global de l’incident recau en els Mossos d’Esquadra en lloc dels Bombers?',
       options: [
         'En tots els accidents de trànsit a les autopistes i autovies de la xarxa principal on calgui tallar la circulació de més de dos carrils.',
-        'Sempre que hi hagi sospita d’il·lícit penal, atemptat terrorista o alteració greu de l’ordre públic (en la resta d’escenaris el comandament operatiu és de Bombers).',
-        'Sempre que el nombre total de víctimes superi les 25 persones o quan el SEM desplegui un Centre Mèdic Avançat amb més de tres unitats SVA.',
+        'Sempre que hi hagi presumpte il·lícit penal i existeixi un risc afegit per als operatius (atemptats, tiroteigs, explosions intencionades...); en la resta d’escenaris el comandament operatiu inicial és de Bombers.',
+        'Sempre que el nombre total de víctimes superi les 25 persones o quan el SEM desplegui l’Àrea Sanitària amb més de tres unitats SVA.',
         'En cap cas: en tots els Incidents de Múltiples Víctimes a Catalunya el Comandament Operatiu global recau sempre en el cap de Bombers.'
       ],
       correctIndex: 1,
@@ -390,7 +398,7 @@ export const tema24Imv = {
         'VERD (Prioritat 3), perquè respon coherentment al seu nom i manté l’estat neurològic preservat.',
         'GROC (Prioritat 2), perquè té pols radial palpable, obeeix ordres simples i no pot caminar.',
         'VERMELL (Prioritat 1), perquè presenta una freqüència respiratòria superior a 30 rpm (> 30 rpm) al pas 2 de l’algorisme.',
-        'NEGRE (Prioritat 0), perquè una freqüència respiratòria per sobre de 30 rpm indica esgotament irreversible.'
+        'NEGRE (Prioritat 4), perquè una freqüència respiratòria per sobre de 30 rpm indica esgotament irreversible.'
       ],
       correctIndex: 2,
       explanation: 'En l’algorisme START, una freqüència respiratòria > 30 rpm classifica la víctima immediatament com a VERMELLA (Prioritat 1), sense esperar a comprovar el pols ni l’estat mental.'
@@ -402,7 +410,7 @@ export const tema24Imv = {
       options: [
         'GROC (Prioritat 2), perquè respira espontàniament a una freqüència normal inferior a 30 rpm.',
         'VERMELL (Prioritat 1), perquè l’absència de pols radial indica hipoperfusió / xoc greu al pas 3.',
-        'NEGRE (Prioritat 0), perquè l’absència de pols radial perifèric equival a aturada cardiorespiratòria.',
+        'NEGRE (Prioritat 4), perquè l’absència de pols radial perifèric equival a aturada cardiorespiratòria.',
         'VERD (Prioritat 3), sempre que conservi la consciència i pugui moure les extremitats superiors.'
       ],
       correctIndex: 1,
@@ -416,7 +424,7 @@ export const tema24Imv = {
         'GROGA (Prioritat 2), perquè totes les constants cardiorespiratòries bàsiques es troben dins la normalitat.',
         'VERDA (Prioritat 3), perquè respira espontàniament per si sola sense necessitat de cànula de Guedel.',
         'VERMELLA (Prioritat 1), perquè presenta alteració neurològica en no obeir ordres simples al pas 4.',
-        'NEGRA (Prioritat 0), perquè la manca de resposta motora indica mort cerebral irreversible.'
+        'NEGRA (Prioritat 4), perquè la manca de resposta motora indica mort cerebral irreversible.'
       ],
       correctIndex: 2,
       explanation: 'Al pas 4 del mètode START (estat mental), si la víctima no obeeix ordres simples tot i respirar a ≤ 30 rpm i tenir pols radial, es classifica com a VERMELLA (Prioritat 1).'
@@ -463,15 +471,15 @@ export const tema24Imv = {
     {
       id: 't29-q18',
       difficulty: 'Mitjà',
-      question: 'Dins l’organització espacial d’un IMV (MAN.SANI.001), on s’executa la 1a noria de rescat i on s’ubiquen el Centre de Comandament Avançat (CCA) i l’Àrea Sanitària (CMA) del SEM?',
+      question: 'Dins l’organització espacial d’un IMV (MAN.SANI.001 §3.4–3.5), on s’ubiquen el Centre de Comandament Avançat (CCA) i l’Àrea Sanitària del SEM, i quines característiques té aquesta Àrea Sanitària?',
       options: [
-        'La 1a noria de rescat treballa entre la Zona Calenta i Tèbia (1r Cercle de Mossos), mentre que el CCA i l’Àrea Sanitària / CMA s’ubiquen en Zona Freda (2n Cercle de Mossos).',
-        'La 1a noria de rescat s’executa des de la Zona Tèbia fins a la Zona Freda, mentre que el CCA i el CMA del SEM s’instal·len dins la Zona Calenta per escurçar els trasllats.',
-        'La 1a noria de rescat la realitzen exclusivament les ambulàncies SVA del SEM dins la Zona Calenta, mentre que el CCA s’ubica al límit entre la Zona Tèbia i la Zona Freda.',
-        'El 1r Cercle de Mossos equival a la Zona Freda (on s’instal·len el CCA i el CMA), mentre que la 1a noria de rescat s’executa dins el 2n Cercle policial.'
+        'Tots dos s’ubiquen en Zona Freda (2n Cercle de Mossos); l’Àrea Sanitària és gestionada pel SEM (amb suport logístic de Bombers), ha d’estar ben senyalitzada i tenir una única entrada i sortida controlada.',
+        'El CCA s’ubica en Zona Tèbia i l’Àrea Sanitària dins la Zona Calenta per escurçar els trasllats i fer-hi el triatge START.',
+        'El 1r Cercle de Mossos equival a la Zona Freda (on s’instal·len el CCA i l’Àrea Sanitària) i el 2n Cercle a la Zona Calenta.',
+        'L’Àrea Sanitària la gestionen íntegrament els Mossos d’Esquadra amb múltiples accessos oberts sense control per accelerar les ambulàncies.'
       ],
       correctIndex: 0,
-      explanation: 'El 1r Cercle de Seguretat de Mossos engloba la Zona Calenta + Zona Tèbia (rescat, triatge START i 1a noria de rescat), mentre que el 2n Cercle equival a la Zona Freda (CMA del SEM, triatge META, CCA i nories d’ambulàncies).'
+      explanation: 'Segons §3.4–3.5 de MAN.SANI.001, el 2n Cercle de Seguretat de Mossos equival a la Zona Freda de Bombers, on s’ubiquen el CCA i l’Àrea Sanitària. Aquesta àrea (triatge avançat META) és gestionada pel SEM amb suport logístic de Bombers i ha de tenir una única entrada i sortida controlada.'
     }
   ]
 };

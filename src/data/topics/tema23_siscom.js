@@ -13,13 +13,13 @@ export const tema23Siscom = {
     hotTopics: [
       'Cap. 1-2: Origen ICS (Califòrnia, EUA, anys 1970). SISCOM instaurat a Bombers de la Generalitat l’any 2010 (i a Bombers de Barcelona l’any 2015).',
       'Cap. 3-4: Comandament Únic (Decret 276/2016, de 19 de juliol; relleu segons INT.COMD.000 i GUI.ORGO.001), Comandament Integrat (diferents cossos al CCA sota l’agència responsable) vs. Comandament Unificat (territoris limítrofs que comparteixen autoritat).',
-      'Cap. 4.3-4.6: Cadena i línia de comandament (regla +1/-1), Pla d’Acció de l’Incident (PAI, MAN.COMD.003) i Tram de Control òptim: entre 3 i 5 línies directes de supervisió.',
-      'Cap. 5-6: Àrees Funcionals (a l’ICS americà són 5; al SISCOM català no s’aplica Finances i s’agrupa en CI → OPERACIONS + SUPORT [Planificació i Logística]; en SISCOM 1 el CI ho assumeix tot) i els 7 nivells de recursos (1. Equip → 2. Maniobra → 3. Grup → 4. Sector → 5. Zona → 6. Àrea Funcional → 7. CI).'
+      'Cap. 4.2-4.6: Cadena i línia de comandament (regla +1/-1), Pla d’Acció de la Intervenció (PAI, MAN.COMD.003) i Tram de Control òptim: entre 3 i 5 línies directes de supervisió.',
+      'Cap. 5-7: Àrees Funcionals (a l’ICS americà són 5; al SISCOM català no s’aplica Finances i s’agrupa en CI → OPERACIONS + SUPORT [Planificació i Logística]; posicions a MAN.COMD.002; en SISCOM 1 el CI ho assumeix tot), els 7 nivells de recursos (1. Equip → 2. Maniobra → 3. Grup → 4. Sector → 5. Zona → 6. Àrea Funcional → 7. CI) i Instal·lacions fixes/mòbils (Cap. 7, MAN.SUPT.001).'
     ],
     traps: [
       'Confondre l’any d’implantació del SISCOM a Bombers de la Generalitat (2010) amb el de Bombers de Barcelona (2015) o amb l’origen de l’ICS americà (anys 1970 a Califòrnia)!',
       'Confondre Comandament INTEGRAT (coordinació de Bombers, SEM i Mossos al CCA sota un sol director operatiu) amb Comandament UNIFICAT (quan l’emergència afecta dos territoris/cossos limítrofs amb competències compartides)!',
-      'Invertir l’ordre entre Grup i Sector a l’escalafó de recursos: un GRUP agrupa diversos equips entorn d’una maniobra, i un SECTOR és superior al grup (Equip → Maniobra → Grup → Sector → Zona)!'
+      'Invertir l’ordre entre Grup i Sector a l’escalafó de recursos: un GRUP s’organitza entorn d’una maniobra (format per diversos equips) i un SECTOR és una subdivisió geogràfica o funcional superior (Equip → Maniobra → Grup → Sector → Zona)!'
     ]
   },
   pages: [
@@ -33,7 +33,7 @@ export const tema23Siscom = {
           type: 'text',
           heading: '1–2. De l’ICS de Califòrnia (1970) al SISCOM de Bombers (2010 i 2015)',
           paragraphs: [
-            "Als anys 1970, arran d'una sèrie d'incendis forestals devastadors a Califòrnia (EUA) on van fallar la coordinació i les comunicacions entre agències, es va crear el programa FIRESCOPE i va néixer l'ICS (Incident Command System), un sistema estandarditzat de gestió d'emergències que avui és referència mundial.",
+            "A la dècada del 1970, arran d'una sèrie d'incendis catastròfics a la interfície urbana de Califòrnia (EUA) deguts a una gestió i coordinació inadequades, es va desenvolupar l'ICS (Incident Command System), un sistema estandarditzat de gestió d'emergències que avui és referència mundial.",
             "A Catalunya, els Bombers de la Generalitat van instaurar oficialment el seu propi sistema basat en l'ICS —anomenat SISCOM (Sistema de Comandament)— l'any 2010. Posteriorment, l'any 2015, el cos de Bombers de Barcelona també va adoptar el sistema SISCOM, facilitant una doctrina comuna de comandament a tot el territori."
           ]
         },
@@ -56,15 +56,15 @@ export const tema23Siscom = {
       pageNumber: 2,
       shortLabel: 'Pàg. 2 · Cap. 4 Comandament i Tram',
       title: '4. Comandament Únic (Decret 276/2016), Integrat vs. Unificat i Tram de Control (3–5)',
-      subtitle: 'Regla +1/-1 de la cadena de comandament, Pla d’Acció de l’Incident (PAI) i supervisió directa.',
+      subtitle: 'Regla +1/-1 de la cadena de comandament, Pla d’Acció de la Intervenció (PAI) i supervisió directa.',
       blocks: [
         {
           type: 'text',
           heading: '4.1–4.6. Comandament Únic, Integrat vs. Unificat, Cadena (+1/-1) i Tram de Control',
           paragraphs: [
             "1) Comandament Únic (Unitat de Comandament): En tota intervenció de Bombers hi ha un únic Cap d'Intervenció (CI) identificat, regulat pel Decret 276/2016, de 19 de juliol (i el relleu per INT.COMD.000 i GUI.ORGO.001).",
-            "2) No confondre! Comandament Integrat vs. Comandament Unificat: En el Comandament INTEGRAT, diferents agències (Bombers, SEM, Mossos, ADF) es coordinen al CCA sota la direcció operativa de l'agència responsable del sinistre. En el Comandament UNIFICAT (emergències entre territoris o jurisdiccions limítrofes, ex. Catalunya–Aragó o Generalitat–BCN), els cossos homòlegs comparteixen l'autoritat i consensuen un únic PAI.",
-            "3) Cadena de Comandament (+1 / -1): Les ordres i informes segueixen estrictament el nivell immediat superior (+1) i inferior (-1), evitant saltar-se esglaons intermedis.",
+            "2) No confondre! Comandament Integrat (4.1.2) vs. Comandament Unificat (4.1.3): En el Comandament INTEGRAT, diferents agències (Bombers, SEM, Mossos, ADF) operen conjuntament al CCA sota la direcció del comandament que té assignada la responsabilitat, compartint un Pla d'Acció. En el Comandament UNIFICAT (grans emergències amb afectació important de territoris limítrofs), les diferents agències comparteixen l'autoritat i consensuen estratègies i objectius comuns.",
+            "3) Cadena i Línia de Comandament (4.2, regla +1 / -1): Les ordres i informes segueixen estrictament el nivell immediat superior (+1) i inferior (-1), evitant confusions. Això NO impedeix la comunicació directa entre personal per demanar o compartir informació.",
             "4) Tram de Control (Span of Control): Nombre de subordinats o línies directes que un comandament pot supervisar amb seguretat. Al SISCOM és d'entre 3 i 5 línies directes; si se superen les 5, cal crear un esglaó intermedi."
           ]
         },
@@ -75,10 +75,10 @@ export const tema23Siscom = {
           headers: ['Concepte de Comandament', 'Normativa / Regla Oficial', 'Definició Clau d’Examen'],
           rows: [
             ['Comandament Únic', 'Decret 276/2016, de 19 de juliol (Relleu: INT.COMD.000 / GUI.ORGO.001)', 'Sempre hi ha 1 sol Cap d’Intervenció (CI) al capdavant de l’operatiu de Bombers'],
-            ['Comandament Integrat', 'Coordinació multiagència al CCA', 'Diferents cossos (Bombers, SEM, Policia) treballen integrats sota la direcció de l’agència principal'],
-            ['Comandament Unificat', 'Jurisdiccions o territoris limítrofs', 'Diversos cossos amb competència territorial pròpia prenen decisions conjuntes amb un PAI comú'],
-            ['Cadena i Línia (+1 / -1)', 'Principi jeràrquic de comunicació', 'Cada membre rep ordres i reporta únicament al seu superior immediat (+1) i dirigeix el seu nivell (-1)'],
-            ['PAI (Pla d’Acció Incident)', 'MAN.COMD.003', 'Defineix els objectius estratègics, la tàctica i les maniobres per a un període operatiu'],
+            ['Comandament Integrat (4.1.2)', 'Coordinació multiagència al CCA', 'Diferents agències treballen conjuntament sota la direcció del comandament responsable'],
+            ['Comandament Unificat (4.1.3)', 'Grans emergències en territoris limítrofs', 'Diverses agències comparteixen l’autoritat i decideixen estratègies i objectius comuns (Centre de Comandament Unificat)'],
+            ['Cadena i Línia (4.2, +1 / -1)', 'Principi jeràrquic de comunicació', 'Cada membre respon davant d’un únic superior (+1) i controla el seu nivell (-1), sense impedir comunicació directa d’informació'],
+            ['PAI (Pla d’Acció de la Intervenció, 4.3)', 'MAN.COMD.003', 'Elaborat pel CI per resoldre l’incident amb el mínim risc possible; orienta tots els recursos actuants'],
             ['Tram de Control', 'Entre 3 i 5 línies directes (òptim: 3 a 5)', 'Nombre màxim de subordinats o unitats que un comandament pot controlar directament']
           ]
         },
@@ -108,19 +108,20 @@ export const tema23Siscom = {
           heading: '5. Àrees Funcionals: SISCOM Català vs. ICS Americà',
           paragraphs: [
             "No confondre! ICS Americà (5 àrees) vs. SISCOM Català: L'ICS nord-americà té 5 àrees funcionals (Comandament, Operacions, Planificació, Logística i Administració/Finances). Al SISCOM de Bombers de la Generalitat NO es desplega Administració/Finances sobre el terreny.",
-            "Sota el Cap d'Intervenció (CI), el SISCOM s'estructura en dues grans branques: 1) Àrea d'OPERACIONS (executa les maniobres tàctiques del PAI) i 2) Àrea de SUPORT, que integra PLANIFICACIÓ (anàlisi, cartografia i redacció del PAI) i LOGÍSTICA (comunicacions, aigua, avituallament, relleus i CRM). En serveis simples (SISCOM 1), el CI assumeix totes les funcions."
+            "Sota el Cap d'Intervenció (CI), el SISCOM s'estructura en dues grans branques: 1) Àrea d'OPERACIONS (executa el PAI) i 2) Àrea de SUPORT, que integra PLANIFICACIÓ (recopila/avalua informació i documenta el PAI i els mapes) i LOGÍSTICA (instal·lacions, avituallament, transport, subministraments, combustible, manteniment i comunicacions). Les posicions i l'estructura del SISCOM estan definides a la MAN.COMD.002. En incidents quotidians simples (SISCOM 1), el CI assumeix totes les funcions."
           ]
         },
         {
           type: 'text',
-          heading: '6. Escalafó dels 7 Nivells Jeràrquics de Recursos (De Menor a Major)',
+          heading: '6–7. Escalafó dels 7 Nivells Jeràrquics de Recursos i Instal·lacions (Cap. 7)',
           paragraphs: [
-            "• 1. EQUIP: unitat bàsica indivisible (un binomi o un vehicle amb la seva dotació); executa tasques concretes.",
-            "• 2. MANIOBRA: conjunt coordinat de tasques amb un objectiu tàctic definit (ex. extinció o excarceració).",
-            "• 3. GRUP: agrupació funcional de diversos equips que executen una mateixa maniobra sota un Cap de Grup.",
-            "• 4. SECTOR: divisió geogràfica (ex. Sector Nord, Planta 3) o funcional superior al Grup, amb un Cap de Sector.",
-            "• 5. ZONA: agrupació de diversos sectors quan se supera el tram de control de 5 sectors.",
-            "• 6. ÀREES FUNCIONALS (Operacions i Suport) → 7. COMANDAMENT DE LA INTERVENCIÓ (CI)."
+            "• 1. EQUIP: entitat més bàsica, un sol recurs (un binomi, un vehicle...); té assignades tasques (accions pràctiques, específiques i concretes).",
+            "• 2. MANIOBRA: conjunt coordinat d'accions tàctiques específiques dissenyades per aconseguir els objectius tàctics establerts.",
+            "• 3. GRUP: s'organitza entorn d'una maniobra, i està format per diversos equips que realitzen funcions o tasques específiques.",
+            "• 4. SECTOR: subdivisió de l'incident que es configura per gestionar àrees geogràfiques o funcions especialitzades. Cada sector té un comandament i pot tenir comunicacions específiques.",
+            "• 5. ZONA: entitat organitzativa que s'utilitza per gestionar les operacions dins d'una àrea funcional més àmplia. Una zona inclou diversos sectors.",
+            "• 6. ÀREES FUNCIONALS (Operacions, Planificació i Logística) → 7. COMANDAMENT DE LA INTERVENCIÓ (CI).",
+            "• Cap. 7 Instal·lacions: el SISCOM requereix instal·lacions fixes (sales de control, parcs de bombers...) i instal·lacions mòbils (unitats de comandament, àrees de treball...) definides al MAN.SUPT.001."
           ]
         },
         {
@@ -136,7 +137,7 @@ export const tema23Siscom = {
           trick:
             'Memoritza la frase "El Meu Gos Salta Zones Amb Comandament" per recordar l’ordre exacte de menor (1) a major (7):\n1. E-quip (1 binomi o 1 dotació → fa Tasques)\n2. M-aniobra (conjunt d’accions tàctiques)\n3. G-rup (diversos equips fent una maniobra)\n4. S-ector (divisió geogràfica o funcional)\n5. Z-ona (agrupa diversos sectors quan n’hi ha > 5)\n6. À-rea Funcional (Operacions / Suport)\n7. C-omandament de la Intervenció (CI).',
           example:
-            'Pregunta clàssica d’examen: Què és més gran al SISCOM, un Grup, un Sector o una Zona? Una ZONA agrupa diversos SECTORS, i un SECTOR agrupa diversos GRUPS (Equip < Maniobra < Grup < Sector < Zona)!'
+            'Pregunta clàssica d’examen: Què inclou una Zona? Diversos Sectors (Equip → Maniobra → Grup → Sector → Zona → Àrees Funcionals → CI)!'
         }
       ]
     },
@@ -195,8 +196,8 @@ export const tema23Siscom = {
           rows: [
             ['Àrees Funcionals ICS vs. SISCOM', 'ICS (5): Comandament, Operacions, Planificació, Logística, Finances', 'Al SISCOM no s’aplica Finances: CI → Operacions + Suport (Planificació i Logística)'],
             ['1. Equip → 2. Maniobra', 'Equip = 1 binomi o 1 vehicle (fa Tasques) · Maniobra = acció tàctica', 'Unitat mínima d’intervenció (mai treballar sol)'],
-            ['3. Grup → 4. Sector', 'Grup = diversos equips en una maniobra · Sector = divisió geogràfica/funcional', 'El Sector és jeràrquicament superior al Grup'],
-            ['5. Zona → 6. Àrea → 7. CI', 'Zona = agrupa diversos sectors · Àrea = Operacions/Suport · CI = Comandament', 'En incidents simples (SISCOM 1) el CI assumeix totes les àrees']
+            ['3. Grup → 4. Sector', 'Grup = s’organitza entorn d’una maniobra (format per diversos equips) · Sector = subdivisió geogràfica o funcional', 'Cada sector té un comandament i pot tenir comunicacions específiques'],
+            ['5. Zona → 6. Àrea → 7. CI', 'Zona = àrea funcional més àmplia (inclou diversos sectors) · Àrees = Operacions, Planificació i Logística · CI = Comandament', 'Posicions: MAN.COMD.002 | Instal·lacions fixes/mòbils (Cap. 7): MAN.SUPT.001']
           ]
         },
         {
@@ -283,7 +284,7 @@ export const tema23Siscom = {
     {
       id: 't22-q6',
       difficulty: 'Difícil',
-      question: 'Quina és la diferència entre Comandament Integrat i Comandament Unificat segons l’apartat 4.2 del manual MAN.COMD.001?',
+      question: 'Quina és la diferència entre Comandament Integrat (4.1.2) i Comandament Unificat (4.1.3) segons el manual MAN.COMD.001?',
       options: [
         'Són termes equivalents al SISCOM que designen la integració d’un sol comandament únic quan intervenen més de tres parcs de bombers dins d’una mateixa Regió d’Emergències.',
         'El Comandament Integrat coordina agències diferents (Bombers, SEM, Policia) al CCA sota l’agència directora; el Comandament Unificat comparteix direcció entre jurisdiccions limítrofes.',
@@ -309,7 +310,7 @@ export const tema23Siscom = {
     {
       id: 't22-q8',
       difficulty: 'Fàcil',
-      question: 'Quina àrea o funció dins de Suport és l’encarregada de recopilar i analitzar la informació sobre l’evolució del sinistre, elaborar la cartografia i preparar el Pla d’Acció de l’Incident (PAI)?',
+      question: 'Quina àrea o funció dins de Suport és l’encarregada de recopilar i analitzar la informació sobre l’evolució del sinistre, elaborar la cartografia i preparar el Pla d’Acció de la Intervenció (PAI)?',
       options: [
         'La funció de Planificació.',
         'La funció de Logística.',
@@ -395,7 +396,7 @@ export const tema23Siscom = {
         'L’ús de terminologia comuna evita malentesos entre parcs, regions i grups especials.'
       ],
       correctIndex: 1,
-      explanation: 'Afirmació incorrecta: és al revés! El Sector (nivell 4) és superior al Grup (nivell 3). Un Grup reuneix diversos equips en una maniobra, mentre que un Sector divideix geogràficament o funcionalment l’incident i agrupa diversos grups o equips.'
+      explanation: 'Afirmació incorrecta: segons el Capítol 6 de MAN.COMD.001, un Grup s’organitza entorn d’una maniobra i està format per diversos equips; un Sector és una subdivisió geogràfica o funcional de l’incident, i és una Zona qui inclou diversos sectors.'
     },
     {
       id: 't22-q15',
@@ -413,15 +414,15 @@ export const tema23Siscom = {
     {
       id: 't22-q16',
       difficulty: 'Fàcil',
-      question: 'Quin document operatiu defineix els objectius estratègics, la tàctica i les maniobres per a un període operatiu dins del SISCOM i quin codi de document el regula?',
+      question: 'Quin document operatiu defineix el cap d’intervenció per resoldre l’incident assumint el mínim risc possible i quin codi de document el regula?',
       options: [
-        'El Pla d’Acció de l’Incident (PAI), regulat per MAN.COMD.003.',
+        'El Pla d’Acció de la Intervenció (PAI), regulat per MAN.COMD.003.',
         'El DUPROCIM operatiu, regulat pel Decret 276/2016.',
         'El PLEGEM de campanya, regulat per MAN.ATXX.000.',
         'El Codi SOC d’operacions, regulat per MAN.GRAL.002.'
       ],
       correctIndex: 0,
-      explanation: 'El Pla d’Acció de l’Incident (PAI) —regulat pel manual MAN.COMD.003— fixa els objectius, l’estratègia i les maniobres per a cada període operatiu.'
+      explanation: 'El Pla d’Acció de la Intervenció (PAI) —regulat pel manual MAN.COMD.003— orienta i integra els esforços de tots els recursos actuants (i les posicions/estructura del SISCOM es defineixen al MAN.COMD.002; les instal·lacions fixes i mòbils al MAN.SUPT.001).'
     },
     {
       id: 't22-q17',

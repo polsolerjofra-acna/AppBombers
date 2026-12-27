@@ -19,7 +19,7 @@ export const tema2Quimica = {
     ],
     traps: [
       'Oblidar passar els graus Celsius (°C) a Kelvin (K = °C + 273) a Gay-Lussac, Charles i PV = nRT.',
-      'Confondre el Volum Molar en Condicions Normals (0 °C = 273 K i 1 atm → 22,4 L/mol) amb Condicions Estàndard (25 °C).',
+      'Confondre el Volum Molar en Condicions Normals (segons §5.3: 0 °C = 273 K i 1 atm → 22,4 L/mol) amb altres condicions de pressió/temperatura.',
       'Confondre endotèrmic (ΔH > 0, absorbeix calor com la piròlisi o evaporació) amb exotèrmic (ΔH < 0, allibera calor com la combustió).'
     ]
   },
@@ -28,7 +28,7 @@ export const tema2Quimica = {
       pageNumber: 1,
       shortLabel: 'Pàg. 1 · Cap. 1-3 Matèria',
       title: '1–3. Estructura de la Matèria (Z, N, A, Isòtops) i Enllaços Químics',
-      subtitle: 'Partícules subatòmiques, polaritat de l’aigua (104,5°), enllaços intramoleculars i forces intermoleculars.',
+      subtitle: 'Partícules subatòmiques, polaritat de l’aigua (104,5°), enllaços interatòmics i forces intermoleculars.',
       blocks: [
         {
           type: 'text',
@@ -65,18 +65,18 @@ export const tema2Quimica = {
         },
         {
           type: 'table',
-          title: '3. Classificació d’Enllaços Químics: Intramoleculars vs. Intermoleculars',
+          title: '3. Classificació d’Enllaços Químics: Enllaços interatòmics vs. Forces intermoleculars',
           subtitle: 'Taula comparativa del manual MAN.GRAL.004 (Capítol 3)',
           headers: ['Tipus d’Enllaç', 'Naturalesa i Àtoms Implicats', 'Propietats Físiques Resultants', 'Exemples Clau'],
           rows: [
-            ['3.1.1. Enllaç Iònic (Intra)', 'Transferència d’electrons entre Metall (catió) + No-metall (anió)', 'Sòlids cristal·lins d’alt punt de fusió; condueixen electricitat només fosos o dissolts en aigua', 'NaCl (sal comuna), CaCl₂, MgO'],
-            ['3.1.2. Enllaç Covalent (Intra)', 'Compartició de parells d’electrons entre No-metalls (simple, doble, triple)', 'Poden ser gasos, líquids o sòlids; polars (si ΔElectronegativitat ≠ 0) o apolars', 'H₂O (polar), CO₂, CH₄, O₂, N₂ (triple)'],
-            ['3.1.3. Enllaç Metàl·lic (Intra)', 'Núvol d’electrons deslocalitzats ("mar d’electrons") entre àtoms metàl·lics', 'Excel·lents conductors tèrmics i elèctrics, dúctils i mal·leables', 'Fe (ferro), Cu (coure), Al (alumini)'],
+            ['3.1.1. Enllaç Iònic (Interatòmic)', 'Transferència d’electrons entre Metall (catió) + No-metall (anió)', 'Sòlids cristal·lins d’alt punt de fusió; condueixen electricitat només fosos o dissolts en aigua', 'NaCl (sal comuna), CaCl₂, MgO'],
+            ['3.1.2. Enllaç Covalent (Interatòmic)', 'Compartició de parells d’electrons entre No-metalls (simple, doble, triple)', 'Poden ser gasos, líquids o sòlids; polars (si ΔElectronegativitat ≠ 0) o apolars', 'H₂O (polar), CO₂, CH₄, O₂, N₂ (triple)'],
+            ['3.1.3. Enllaç Metàl·lic (Interatòmic)', 'Núvol d’electrons deslocalitzats ("mar d’electrons") entre àtoms metàl·lics', 'Excel·lents conductors tèrmics i elèctrics, dúctils i mal·leables', 'Fe (ferro), Cu (coure), Al (alumini)'],
             ['3.2.1. Interacció Iònica / Ió-Dipol (Inter)', 'Atracció electrostàtica entre ions o entre un ió i una molècula polar', 'Permet la solvatació i dissolució de sals en aigua (augmenta la conductivitat elèctrica)', 'Na⁺ i Cl⁻ envoltats per H₂O'],
             ['3.2.2. Pont d’Hidrogen (Inter)', 'Atracció dipol-dipol molt forta quan H s’uneix a F, O o N', 'Responsable de l’alt punt d’ebullició (100 °C), alta tensió superficial i calor latent de l’aigua', 'Aigua (H₂O), amoníac (NH₃), HF'],
             ['3.2.3. Forces de Van der Waals (Inter)', 'Forces febles entre dipols permanents o instantanis (dispersió de London)', 'Augmenten amb la massa molecular (per això metà CH₄ és gas i octà C₈H₁₈ és líquid)', 'Hidrocarburs apolars (CH₄, C₃H₈)']
           ],
-          footnote: 'Ordre de força: Intramoleculars (Covalent/Iònic/Metàl·lic) >> Intermoleculars (Iònica > Pont d’Hidrogen > Van der Waals).'
+          footnote: 'Ordre de força: Enllaços interatòmics (Covalent/Iònic/Metàl·lic) >> Forces intermoleculars (Iònica > Pont d’Hidrogen > Van der Waals).'
         },
         {
           type: 'diagram',
@@ -99,7 +99,7 @@ export const tema2Quimica = {
           type: 'mnemonic',
           title: 'Truc Mnemotècnic per Memoritzar la Taula d’Enllaços i el "FON" dels Ponts d’Hidrogen',
           trick:
-            '• Regla "I-Co-Me" (Intramoleculars): Iònic = Metall + No-Metall (ROBA) | Covalent = No-Metall + No-Metall (COMPARTEIX) | Metàl·lic = Metall + Metall (MAR D’ELECTRONS).\n• Regla del "Telèfon FON" per als Ponts d’Hidrogen: Només hi ha Pont d’Hidrogen quan la H truca per telè-FON als 3 àtoms més electronegatius: Fluor (HF), Oxigen (H₂O) o Nitrogen (NH₃)!',
+            '• Regla "I-Co-Me" (Enllaços interatòmics, §3.1): Iònic = Metall + No-Metall (ROBA) | Covalent = No-Metall + No-Metall (COMPARTEIX) | Metàl·lic = Metall + Metall (MAR D’ELECTRONS).\n• Regla del "Telèfon FON" per als Ponts d’Hidrogen: Només hi ha Pont d’Hidrogen quan la H truca per telè-FON als 3 àtoms més electronegatius: Fluor (HF), Oxigen (H₂O) o Nitrogen (NH₃)!',
           example:
             'Pregunta trampa típica: Per què l’aigua (H₂O, M=18 g/mol) bull a 100 °C mentre que el metà (CH₄, M=16 g/mol, gairebé el mateix pes!) bull a -161 °C? Perquè l’aigua és POLAR i té PONTS D’HIDROGEN (H unit a O del grup FON), mentre que el metà és APOLAR i només té forces febles de Van der Waals!'
         }
@@ -119,7 +119,7 @@ export const tema2Quimica = {
             "El manual MAN.GRAL.004 classifica les reaccions en 7 tipus:",
             "• 1) Síntesi (A + B → AB) i 2) Descomposició (AB → A + B, com la piròlisi per calor o l'electròlisi).",
             "• 3) Desplaçament simple (A + BC → AC + B) i 4) Doble substitució (AB + CD → AD + CB).",
-            "• 5) Àcid-base o neutralització (Àcid + Base → Sal + Aigua), 6) REDOX (tota combustió) i 7) Precipitació (formació de sòlid insoluble)."
+            "• 5) Àcid-base o neutralització (4.1.5: Àcid + Base → Sal + Aigua), 6) Combustió (4.1.6: hidrocarbur + O₂ → CO₂ + H₂O + energia) i 7) Oxidació-reducció / Redox (4.1.7: transferència d'electrons; una substància s'oxida i l'altra es redueix)."
           ]
         },
         {
@@ -226,7 +226,7 @@ export const tema2Quimica = {
             "Els canvis d'estat endotèrmics (absorbeixen calor) són: Fusió (sòlid → líquid), Vaporització (líquid → gas) i Sublimació (sòlid → gas). Els exotèrmics (alliberen calor) són: Solidificació, Condensació/Liquació i Sublimació inversa o regressiva.",
             "No confondre Evaporació vs. Ebullició! L'EVAPORACIÓ és un fenomen lent i exclusivament superficial que es produeix a qualsevol temperatura. L'EBULLICIÓ és un fenomen tumultuós en tota la massa del líquid que es produeix a la Temperatura d'Ebullició (Te), quan la Pressió de Vapor del líquid iguala la pressió exterior (per això Te puja si augmenta la pressió!).",
             "No confondre Temperatura d'Ebullició (Te) vs. Temperatura Crítica (Tc)! La Te depèn de la pressió exterior; en canvi, la Temperatura Crítica (Tc) és un límit absolut de la substància: per sobre de Tc (GAS permanent, com l'aire o el metà a 20 °C) el gas NO es pot liquar mai per molta pressió que s'apliqui!",
-            "Per sota de Tc parlem de VAPOR (sí que es liqua comprimint-lo, com el propà o el butà; la Pressió Crítica Pc és la pressió mínima necessària per liquar el gas just a la seva Tc)."
+            "Per sota de Tc parlem de VAPOR (sí que es liqua comprimint-lo, com el propà o el butà; la Pressió Crítica Pc és la pressió mínima necessària per liquar el gas just a la seva Tc). Classificació física dels gasos segons Tc (§6.2.2): gasos comprimits (Tc < -10 ºC, ex.: H₂, He, O₂, N₂, Metà -82,1 °C) vs. gasos liquats (Tc entre -10 i 70 ºC, ex.: CO₂ 30,1 °C, Acetilè 35,2 °C)."
           ]
         },
         {
@@ -332,7 +332,7 @@ export const tema2Quimica = {
           heading: '7.1–7.3. Termoquímica, Entalpia (ΔH), Calor Específica (Ce) i Calor Latent (L)',
           paragraphs: [
             "El Primer Principi de la Termodinàmica estableix que la variació d'energia interna d'un sistema és ΔU = q + w (on q és la calor i w el treball). La calor bescanviada a pressió constant s'anomena Variació d'Entalpia (ΔH = q_p): si ΔH < 0 la reacció és EXOTÈRMICA (allibera calor a l'entorn, com la combustió); si ΔH > 0 és ENDOTÈRMICA (absorbeix calor, com la piròlisi o la vaporització de l'aigua).",
-            "Quan projectem aigua a un incendi, aquesta roba calor del foc en dues etapes: 1) Calor Sensible (s'escalfa fins a 100 °C amb la seva Calor Específica Ce = 1 cal/(g·°C) = 4,184 J/(g·°C)) i 2) Calor Latent de Vaporització (passa de líquid a 100 °C a vapor a 100 °C sense canviar de temperatura, absorbint Cv = 539 cal/g = 540 kcal/kg!)."
+            "Quan projectem aigua a un incendi, aquesta roba calor del foc en dues etapes: 1) Calor Sensible (s'escalfa fins a 100 °C amb la seva Calor Específica Ce = 1 cal/(g·°C) = 4.180 J/(kg·°C)) i 2) Calor Latent de Vaporització (passa de líquid a 100 °C a vapor a 100 °C sense canviar de temperatura, absorbint Cv = 539 cal/g = 2.253 kJ/kg!)."
           ]
         },
         {
@@ -341,15 +341,15 @@ export const tema2Quimica = {
           title: 'Càlcul 5: Calor Sensible (Ce) + Calor Latent (Cf / Cv) de l’Aigua',
           formula: 'q_sensible = m · Ce · ΔT   |   q_latent = m · C_v   |   q_total = m · (Ce · ΔT + C_v)',
           variables: [
-            { symbol: 'Ce (aigua)', meaning: 'Calor específica de l’aigua líquida = 1 cal/(g·°C) = 1 kcal/(kg·°C) = 4.184 J/(kg·K)' },
-            { symbol: 'Cf (fusió gel)', meaning: 'Calor latent de fusió del gel a 0 °C = 79,7 cal/g (≈ 80 kcal/kg = 334 kJ/kg)' },
-            { symbol: 'Cv (vaporització)', meaning: 'Calor latent de vaporització a 100 °C = 539 cal/g (≈ 540 kcal/kg = 2.260 kJ/kg)' },
-            { symbol: '1 caloria', meaning: 'Equivalència mecànica de la calor: 1 cal = 4,184 J | 1 kcal = 4,184 kJ' }
+            { symbol: 'Ce (aigua)', meaning: 'Calor específica de l’aigua líquida = 1 cal/(g·°C) = 4.180 J/(kg·°C) (gel i vapor: 0,5 cal/g·°C)' },
+            { symbol: 'Cf (fusió gel)', meaning: 'Calor latent de fusió del gel a 0 °C = 79,7 cal/g = 333,1 kJ/kg' },
+            { symbol: 'Cv (vaporització)', meaning: 'Calor latent de vaporització a 100 °C = 539 cal/g = 2.253 kJ/kg' },
+            { symbol: '1 caloria', meaning: 'Equivalència mecànica de la calor (manual §7.3): 1 cal = 4,18 J' }
           ],
           trick:
             "Fixa't en la proporció brutal: Vaporitzar 1 gram d'aigua a 100 °C absorbeix 539 calories, que és gairebé 7 VEGADES més calor que escalfar-la des de 20 °C fins a 100 °C (80 calories)! Per això en atac a gasos polvoritzem l'aigua: si l'aigua cau a terra en toll sense evaporar-se, desaprofitem el 87% del seu poder d'extinció!",
           example:
-            'Problema resolt del manual (pàg. 20 de MAN.GRAL.004): Quanta calor absorbeix 1 litre d’aigua (m = 1.000 g) que surt de la llança a 20 °C i s’evapora completament a 100 °C dins de l’incendi?\n1) Escalfar de 20 °C a 100 °C (ΔT = 80 °C): q₁ = 1.000 g · 1 cal/(g·°C) · 80 °C = 80.000 cal (80 kcal).\n2) Vaporitzar a 100 °C: q₂ = 1.000 g · 539 cal/g = 539.000 cal (539 kcal).\n3) TOTAL: q_total = 80 + 539 = 619.000 cal = 619 kcal (≈ 2,59 MJ per cada litre d’aigua evaporat!).'
+            'Problema resolt del manual (pàg. 24 de MAN.GRAL.004, §7.3.2): Quanta calor absorbeix 1 litre d’aigua (m = 1.000 g) que surt de la llança a 20 °C i s’evapora completament a 100 °C?\n1) Escalfar de 20 °C a 100 °C (ΔT = 80 °C): q₁ = 1.000 g · 1 cal/(g·°C) · 80 °C = 80.000 cal (80 kcal).\n2) Vaporitzar a 100 °C: q₂ = 1.000 g · 539 cal/g = 539.000 cal (539 kcal).\n3) TOTAL: q_total = 80 + 539 = 619.000 cal = 619 kcal (≈ 2,59 MJ per cada litre d’aigua evaporat!).'
         },
         {
           type: 'easy',
@@ -379,10 +379,10 @@ export const tema2Quimica = {
             ['Et- (C₂)', 'Età (C₂H₆)', 'Etè o Etilè (C₂H₄)', 'Gas', 'Gas inflamable usat en síntesi de polietilè i maduració'],
             ['Prop- (C₃)', 'Propà (C₃H₈)', 'Propè o Propilè (C₃H₆)', 'Gas (GLP liquat a pressió)', 'Més pesant que l’aire (d ≈ 1,5); s’acumula a soterranis'],
             ['But- (C₄)', 'Butà (C₄H₁₀)', 'Butè o Butilè (C₄H₈)', 'Gas (GLP liquat a pressió)', 'Més pesant que l’aire (d ≈ 2,0); bombones domèstiques'],
-            ['Pent- a Hexadec- (C₅–C₁₆)', 'Pentà (C₅H₁₂), Octà (C₈H₁₈)...', 'Pentè (C₅H₁₀), Octè...', 'Líquids (C₅ a C₁₆)', 'Gasolines, querosè i gasoils d’automoció'],
-            ['≥ C₁₇', 'Heptadecà (C₁₇H₃₆)...', '—', 'Sòlids / Ceres (≥ C₁₇)', 'Parafines, ceres i betums asfàltics']
+            ['Pent- a Heptadec- (C₅–C₁₇)', 'Pentà (C₅H₁₂), Octà (C₈H₁₈), Heptadecà (C₁₇H₃₆)...', 'Pentè (C₅H₁₀), Octè...', 'Líquids (C₅ a C₁₇)', 'Gasolines, querosè i gasoils d’automoció'],
+            ['≥ C₁₈', 'Octadecà (C₁₈H₃₈)...', '—', 'Sòlids / Ceres (≥ C₁₈)', 'Parafines, ceres i betums asfàltics']
           ],
-          footnote: 'Memoritza el tall d’estats físics dels alcans: C₁ a C₄ = GASOS | C₅ a C₁₆ = LÍQUIDS | ≥ C₁₇ = SÒLIDS (parafines).'
+          footnote: 'Memoritza el tall d’estats físics dels alcans (§8.1): C₁ a C₄ = GASOS | C₅ a C₁₇ = LÍQUIDS | ≥ C₁₈ = SÒLIDS (parafines).'
         },
         {
           type: 'table',
@@ -393,17 +393,17 @@ export const tema2Quimica = {
             ['9.1. Densitat (ρ) i Densitat Relativa', 'ρ = m / V (kg/m³ o g/cm³)', 'Referència per a líquids/sòlids: Aigua = 1 g/cm³ (1.000 kg/m³). Referència per a gasos: Aire = 1 (gas amb d < 1 puja; d > 1 baixa a terra).'],
             ['9.2. Conductivitat Tèrmica (λ)', 'Capacitat de conduir calor (W/(m·K))', 'Metalls = alta | Aire = molt baixa (aïllant). DADA CLAU: L’aigua condueix la calor 20 VEGADES MÉS que l’aire (per això un EPI mullat crema el bomber per conducció!).'],
             ['9.3. Conductivitat Elèctrica', 'Moviment de càrregues (S/m)', 'L’aigua pura destil·lada és aïllant, però l’aigua d’extinció porta sals dissoltes (ions) i és CONDUCTORA (perill d’electrocució).'],
-            ['9.4. Viscositat (μ)', 'Resistència d’un fluid a fluir', 'Unitat habitual: centipoise (cp; aigua a 20 °C = 1 cp) o graus SAE en olis. En LÍQUIDS la viscositat DISMINUEIX si puja la Tª; en GASOS AUGMENTA amb la Tª.'],
+            ['9.4. Viscositat (μ)', 'Resistència que ofereix un líquid per desplaçar-se', 'Unitat: centipoise (cp; aigua a 20 °C = 1 cp; oli d’oliva = 84 cp). En LÍQUIDS, la viscositat DISMINUEIX en augmentar la temperatura. IMPORTANT: el SAE NO és una unitat de mesura de la viscositat, sinó un indicatiu de com de viscós és l’oli en fred i en calent (ex.: 10W-50 a -18 °C i 99 °C).'],
             ['9.5. Tensió Superficial (γ)', 'Força de cohesió superficial (N/m)', 'L’aigua té una tensió superficial molt alta (0,073 N/m a 20 °C) pels ponts d’hidrogen i forma gotes. Els humectants/tensioactius (0,1-1%) la redueixen perquè penetri en focs profunds Classe A.']
           ],
-          footnote: 'Parany clau: Si augmenta la temperatura, els líquids es tornen menys viscosos (més fluids), però els gasos es tornen MÉS viscosos!'
+          footnote: 'Nota de MAN.GRAL.004 §9.4: el manual només tracta la viscositat dels líquids (disminueix si puja T) i remarca que el SAE NO és una unitat de mesura de la viscositat, sinó un indicatiu!'
         },
         {
           type: 'mnemonic',
           title: 'Regla Mnemotècnica · Els 4 Primers Hidrocarburs i el Tall Gas / Líquid / Sòlid',
           acronym: 'ME · E · PRO · BU   (1 · 2 · 3 · 4 carbonis)',
           trick:
-            "Per recordar l'ordre dels 4 primers prefixos sense dubtar: 'MErcè Està PROu BUena' → 1 = Met- (CH₄), 2 = Et- (C₂H₆), 3 = Prop- (C₃H₈), 4 = But- (C₄H₁₀). Del 5 en endavant són prefixos grecs normals (Pent-, Hex-, Hept-, Oct-...). Tall d'estats a 20 °C: C₁–C₄ = GASOS | C₅–C₁₆ = LÍQUIDS | ≥ C₁₇ = SÒLIDS (ceres).",
+            "Per recordar l'ordre dels 4 primers prefixos sense dubtar: 'MErcè Està PROu BUena' → 1 = Met- (CH₄), 2 = Et- (C₂H₆), 3 = Prop- (C₃H₈), 4 = But- (C₄H₁₀). Del 5 en endavant són prefixos grecs normals (Pent-, Hex-, Hept-, Oct-...). Tall d'estats a temperatura ambient (§8.1): C₁–C₄ = GASOS | C₅–C₁₇ = LÍQUIDS | ≥ C₁₈ = SÒLIDS (ceres).",
           example:
             'Alcà (-à, enllaç simple) = C_n H_{2n+2} (Propà = C₃H₈) | Alquè (-è, doble enllaç) = C_n H_{2n} (Propè = C₃H₆).'
         },
@@ -441,10 +441,10 @@ export const tema2Quimica = {
             ['7. Llei de Gay-Lussac', 'P₁ / T₁ = P₂ / T₂', 'Procés Isòcor (V = constant, ampolla rígida)', 'Ampolla a 200 bar i 27 °C (300 K) passa a 400 bar a 327 °C (600 K)'],
             ['8. Llei de Charles', 'V₁ / T₁ = V₂ / T₂', 'Procés Isobàric (P = constant)', 'Els gasos d’incendi a 600 K tripliquen volum o redueixen ρ'],
             ['9. Equació Gasos Ideals', 'P · V = n · R · T', 'R = 0,082 atm·L/(mol·K) = 8,314 J/(mol·K)', 'Llei combinada: (P₁ · V₁) / T₁ = (P₂ · V₂) / T₂'],
-            ['10. 1r Principi i Entalpia', 'ΔU = q + w   |   ΔH = q_p', 'ΔH < 0 Exotèrmica | ΔH > 0 Endotèrmica', '1 cal = 4,184 J | 1 kcal = 4.184 J'],
-            ['11. Calor Sensible (Ce)', 'q₁ = m · Ce · (T_f - T_i)', 'Ce(aigua) = 1 cal/(g·°C) = 1 kcal/(kg·°C)', 'Escalfar 1 L d’aigua de 20 °C a 100 °C absorbeix 80 kcal'],
-            ['12. Calor Latent (Cf / Cv)', 'q₂ = m · L', 'Cf(gel) = 79,7 cal/g | Cv(vapor) = 539 cal/g', 'Vaporitzar 1 L d’aigua a 100 °C absorbeix 539 kcal (Total des de 20°C = 619 kcal)'],
-            ['13. Fórmula Alcans / Alquens', 'Alcans: C_n H_{2n+2} | Alquens: C_n H_{2n}', 'C₁-C₄ gasos | C₅-C₁₆ líquids | ≥C₁₇ sòlids', 'Propà (n=3): C₃H₈ | Propè (n=3): C₃H₆'],
+            ['10. 1r Principi i Entalpia', 'ΔU = q + w   |   ΔH = q_p', 'ΔH < 0 Exotèrmica | ΔH > 0 Endotèrmica', '1 cal = 4,18 J (manual §7.3)'],
+            ['11. Calor Sensible (Ce)', 'q₁ = m · Ce · (T_f - T_i)', 'Ce(aigua) = 1 cal/(g·°C) = 4.180 J/(kg·°C)', 'Escalfar 1 L d’aigua de 20 °C a 100 °C absorbeix 80 kcal'],
+            ['12. Calor Latent (Cf / Cv)', 'q₂ = m · L', 'Cf(gel) = 79,7 cal/g (333,1 kJ/kg) | Cv(vapor) = 539 cal/g (2.253 kJ/kg)', 'Vaporitzar 1 L d’aigua a 100 °C absorbeix 539 kcal (Total des de 20°C = 619 kcal)'],
+            ['13. Fórmula Alcans / Alquens', 'Alcans: C_n H_{2n+2} | Alquens: C_n H_{2n}', 'C₁-C₄ gasos | C₅-C₁₇ líquids | ≥C₁₈ sòlids', 'Propà (n=3): C₃H₈ | Propè (n=3): C₃H₆'],
             ['14. Densitat i Viscositat', 'ρ = m / V', 'ρ_aigua = 1.000 kg/m³ | μ_aigua(20°C) = 1 cp', 'Conductivitat tèrmica aigua = 20 × conductivitat aire']
           ],
           footnote: 'Domina aquestes 14 files del Formulari de Química i tindràs el 100% dels problemes del Tema 10 assegurats.'
@@ -567,41 +567,41 @@ export const tema2Quimica = {
     {
       id: 'q10-11',
       difficulty: 'Mitjà',
-      question: 'Quina és la fórmula general dels alcans i a partir de quants àtoms de carboni els hidrocarburs alifàtics passen a ser líquids o sòlids a 20 °C i 1 atm?',
+      question: 'Segons el manual MAN.GRAL.004 (§8.1), quina és la fórmula general dels alcans i quins són els talls d’estat físic segons el nombre d’àtoms de carboni?',
       options: [
         'CₙH₂ₙ | C₁–C₂ són gasos, C₃–C₁₀ líquids i ≥ C₁₁ sòlids.',
-        'CₙH₂ₙ₊₂ | C₁–C₄ són gasos, C₅–C₁₆ són líquids i ≥ C₁₇ són sòlids.',
+        'CₙH₂ₙ₊₂ | C₁–C₄ són gasos, C₅–C₁₇ són líquids i ≥ C₁₈ són sòlids.',
         'CₙH₂ₙ₊₂ | C₁–C₈ són gasos i ≥ C₉ són sòlids.',
         'CₙH₂ₙ₋₂ | C₁–C₄ són líquids i ≥ C₅ són gasos.'
       ],
       correctIndex: 1,
-      explanation: 'Els alcans responen a la fórmula CₙH₂ₙ₊₂. A 20 °C i 1 atm, de C₁ a C₄ són gasos, de C₅ a C₁₆ són líquids i a partir de C₁₇ són sòlids (parafines i ceres).'
+      explanation: 'Segons §8.1 de MAN.GRAL.004, els alcans responen a la fórmula CₙH₂ₙ₊₂ i a temperatura ambient són gasos (C₁–C₄), líquids (C₅–C₁₇) i sòlids (≥ C₁₈).'
     },
     {
       id: 'q10-12',
       difficulty: 'Difícil',
-      question: 'Com varia la viscositat (μ) quan augmenta la temperatura en els líquids i en els gasos segons el capítol 9 del manual MAN.GRAL.004?',
+      question: 'Segons la secció 9.4 del manual MAN.GRAL.004, com varia la viscositat d’un líquid quan augmenta la temperatura i què representa l’índex SAE?',
       options: [
-        'Augmenta tant en líquids com en gasos perquè creix l’energia cinètica i el fregament intern.',
-        'Disminueix tant en líquids com en gasos en debilitar-se les forces de cohesió intermoleculars.',
-        'En líquids augmenta amb la temperatura per dilatació, mentre que en gasos disminueix en reduir-se la densitat.',
-        'En líquids disminueix si puja la temperatura, mentre que en gasos augmenta amb la temperatura.'
+        'Augmenta amb la temperatura i el SAE és la unitat oficial del SI per mesurar-la.',
+        'Disminueix en augmentar la temperatura, i el SAE NO és una unitat de mesura de la viscositat sinó un indicatiu del comportament de l’oli en fred i en calent.',
+        'Es manté constant amb la temperatura i el SAE equival exactament a 1 centipoise (cp).',
+        'Disminueix en augmentar la temperatura i només s’aplica als gasos ideals.'
       ],
-      correctIndex: 3,
-      explanation: 'Tal com recull la secció 9.4 del manual, en augmentar la temperatura la viscositat dels líquids disminueix (es tornen més fluids), mentre que en els gasos augmenta.'
+      correctIndex: 1,
+      explanation: 'Segons §9.4 de MAN.GRAL.004 (que tracta específicament la viscositat dels líquids), la viscositat disminueix a mesura que augmenta la temperatura i es mesura en centipoises (cp); el SAE NO és una unitat de mesura, sinó un indicatiu (ex.: 10W-50). (Fora d’aquest manual, en gasos la viscositat augmenta amb T).'
     },
     {
       id: 'q10-13',
       difficulty: 'Mitjà',
-      question: "Segons la convenció vigent de la IUPAC (des de 1982), quins són els valors de temperatura i pressió de les condicions estàndard (STP)?",
+      question: "Segons l’apartat 5.3 del manual MAN.GRAL.004, quines són les Condicions Normals de temperatura i pressió i quin volum ocupa 1 mol de gas ideal en aquestes condicions?",
       options: [
-        '298,15 K (25 °C) i 101.325 Pa (1 atm).',
-        '273,15 K (0 °C) i 10⁵ Pa (100 kPa = 1 bar).',
-        '273,15 K (0 °C) i 101.325 Pa (1 atm).',
-        '293,15 K (20 °C) i 10⁵ Pa (1 bar).'
+        '25 °C i 1 atm → 24,5 L/mol.',
+        '0 °C i 1 atm → 22,4 L/mol.',
+        '0 °C i 10 bar → 2,24 L/mol.',
+        '20 °C i 1 bar → 22,4 L/mol.'
       ],
       correctIndex: 1,
-      explanation: "Les condicions estàndard STP definides per la IUPAC són 273,15 K (0 °C) de temperatura i 10⁵ Pa (100 kPa o 1 bar) de pressió, on 1 mol de gas ideal ocupa 22,71 litres."
+      explanation: "Segons MAN.GRAL.004 §5.3, en Condicions Normals (0 °C i 1 atm), 1 mol de gas ideal ocupa un volum aproximat de 22,4 L (volum molar Vₘ)."
     },
     {
       id: 'q10-14',
@@ -624,7 +624,7 @@ export const tema2Quimica = {
         "Un vapor és una substància en fase gasosa que es troba a una temperatura inferior a la seva Temperatura Crítica (T < Tc).",
         "Qualsevol vapor (T < Tc) pot ser liquat únicament augmentant la pressió a temperatura constant.",
         "Un gas per sobre de la seva Temperatura Crítica (T > Tc) es pot liquar fàcilment si només s'augmenta prou la pressió sense refredar-lo.",
-        "El metà (Tc = -82,6 °C) a temperatura ambient és un gas permanent, mentre que el propà (Tc = 96,7 °C) es comporta com un vapor i s'emmagatzema liquat."
+        "El metà (Tc = -82,1 °C) a temperatura ambient és un gas comprimit/permanent, mentre que el diòxid de carboni (Tc = 30,1 °C) es troba en el rang dels gasos liquats (-10 a 70 °C)."
       ],
       correctIndex: 2,
       explanation: "Per sobre de la Temperatura Crítica (T > Tc) és físicament impossible liquar un gas per simple compressió isotèrmica, per elevada que sigui la pressió; cal refredar-lo per sota de Tc."

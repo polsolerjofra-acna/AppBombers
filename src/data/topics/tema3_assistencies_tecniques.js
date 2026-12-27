@@ -11,15 +11,15 @@ export const tema3AssistenciesTecniques = {
     summary:
       "Manual estructurat en 5 capítols operatius: 1. Introducció, 2. Intervenció amb animals, 3. Intervencions amb motoserra, 4. Accés a habitatges i 5. Altres assistències (alarmes, sanejament de façanes i neteja de calçada). Inclou 4 pàgines de desenvolupament per capítols + 2 pàgines finals de Resum Executiu.",
     hotTopics: [
-      'Cap. 2 (Animals): Gats en alçada (esperar mínim 24 h), porcs (lligam al morro), cavalls/vaques (mai pel coll), serps (autòctones sac de roba vs. exòtiques recipient rígid) i himenòpters (de nit).',
-      'Cap. 3 (Motoserra): Parts de la cadena (pas en polzades = distància 3 reblons / 2; galga en mm), AGO (Zona A = 2,5 × alçada arbre; Zona B = 2 m), tall vertical a 1 m i EPI amb mascareta FFP3.',
-      'Cap. 4 (Accés a habitatges): Inviolabilitat del domicili (Art. 18.2 CE), parts del pany (bombí, lleva, resbaló) i eines destructives vs. no destructives.',
-      'Cap. 5 (Altres assistències): Sanejament de façanes amb AEA (cistella sempre per sobre o lateral de l’element inestable, mai a sota) i neteja de calçada (sepiolita, mai aigua a pressió sobre hidrocarburs cap a clavegueram).'
+      'Cap. 2 (Animals): Gats (evitar llaç de captura; plec del clatell + potes posteriors; 24 h a l’arbre), suids/òvids (perill principal = estampida; tanques/passadissos/elements dissuasius), èquids/bòvids (lateral fora angle cec; mai arrossegar per extremitats posteriors), rèptils (escurçons pirinenc i ibèric verinosos; sauris/quelonis) i himenòpters (criteris intervenció vs derivació apícola; ERA en risc elevat).',
+      'Cap. 3 (Motoserra): Parts de la cadena (pas = distància 3 reblons / 2; galga), AGO = Àrea General d’Operacions (Zona A = 2,5 × alçada arbre impedint pas vianants i vehicles; Zona B = 2 m sense ningú), tall vertical deixant 1 m per a jardineria municipal, treballs en alçada ≥ 2 m amb anticaigudes i EPI amb mascareta FFP3.',
+      'Cap. 4 (Accés a habitatges): Marc legal (2 casos: perill potencial per a persones o béns, o ordre/requeriment judicial); el manual exclou tècniques d’obertura (impartides presencialment). Tipus de portes (fullola, fusta massissa, blindada, cuirassada), panys (encastats/sobreposats) i eines.',
+      'Cap. 5 (Altres assistències): Alarmes antirobatori (només a requeriment, sota responsabilitat i en presència policial) vs. d’incendi sense risc real (NO es manipula); sanejament de façanes (objectiu provisional fins a reparació definitiva); neteja de calçada (absorbents, la barreja manté potencial contaminant, 2 riscos: seguretat viària i contaminació ambiental, grans vessaments = NRBQ).'
     ],
     traps: [
-      'Confondre Zona A (2,5 × alçada de l’arbre, on només hi ha el binomi) amb Zona B (radi de 2 m al voltant del motoserrista, on només hi ha l’operador!).',
-      'Passar el pas de cadena a mil·límetres en comptes de polzades (Pas = polzades; Galga = mm).',
-      'Activar la intervenció per un gat dalt d’un arbre o teulada abans que hagin passat 24 hores.'
+      'Confondre Zona A (2,5 × alçada de l’arbre, impedint pas de vianants i vehicles) amb Zona B (radi de 2 m al voltant de l’operador, sense ningú, ni tan sols altres bombers!).',
+      'Creure que la manipulació d’una alarma d’incendi sense risc real la fan els bombers: NO es manipula, es contacta amb central d’alarmes o propietat (i les antirobatori només en presència i a requeriment de la policia!).',
+      'Intervenir per un gat dalt d’un arbre abans de confirmar que porta almenys 24 hores, o fer servir llaç de captura amb un gat (alt risc d’asfíxia!).'
     ]
   },
   pages: [
@@ -44,15 +44,15 @@ export const tema3AssistenciesTecniques = {
           headers: ['Espècie (Secció)', 'Protocol d’Immobilització i Manipulació', 'Regla Crítica / Parany d’Examen'],
           rows: [
             ['2.4.1. Gossos', 'Aproximació lateral sense mirar fixament als ulls. Ús de perxa de captura (llaç al coll), morrió de cinta o lectura de microxip.', 'En gossos potencialment perillosos (GPP) o agressius, treballar en binomi amb perxa rígida.'],
-            ['2.4.2. Gats', 'Ús de manta gruixuda o tovallola per cobrir-lo (la foscor el calma) i introducció en cistell de transport.', 'REGLA 24 HORES: Si un gat és dalt d’un arbre o teulada sense perill imminent, NO s’activa el servei fins que porti MÍNIM 24 HORES (la majoria baixen sols de nit).'],
-            ['2.4.3. Suids (Porcs / Senglars) i Òvids', 'El porc s’immobilitza amb un lligam o llaç al MORRO (maxil·lar superior, darrere els ullals): estira cap enrere i queda clavat.', 'Ovelles i cabres: subjectar pel coll/barbeta i la gropa; MAI estirar-les per la llana ni per les banyes.'],
-            ['2.4.4. Èquids (Cavalls) i Bòvids (Vaques)', 'Tapar els ulls amb una roba per calmar-los. En rescat amb grua (pou/piscina), passar cintes amples per sota del tòrax i l’abdomen.', 'PROHIBIT traccionar o hissar cavalls/vaques pel coll, les potes o la cua! Aproximar-se sempre per davant/lateral (mai per darrere: coça).'],
-            ['2.4.5. Fauna Salvatge (Mamífers Salvatges)', 'Ordre oficial d’actuació (Secció 2.4.5):\n1) Oferir via de fugida i evitar la captura si no hi ha risc immediat.\n2) Si cal actuar: control visual constant i NO donar mai l’esquena (silenci, sense acorralar).\n3) Manipulació MÍNIM 2 persones (precaució banyes, urpes i ullals).\n4) Captura segons mida: Petits (salabres, xarxes, guants) | Mitjans (xarxes + immobilització física) | Grans/perillosos (NOMÉS captura química amb teleanestèsia + veterinari).', 'Després: higiene estricta (rentat de mans, desinfecció i revisió de paparres/puces) + coordinació amb Agents Rurals.'],
-            ['2.4.6. Aus', 'Cobrir amb manta o sac lleuger i subjectar les ales plegades contra el cos (i el bec/urpes en rapinyaires).', 'En aus aquàtiques o cigonyes, protegir els ulls dels bombers del bec llarg.'],
-            ['2.4.7. Rèptils i Exòtics (Serps)', 'Ús de ganxo herpetològic o pinça llarga, sense estrènyer la columna vertebral.', 'DIFERÈNCIA CLAU: Serp AUTÒCTONA → dins d’un SAC DE ROBA lligat. Serp EXÒTICA/VERINOSA → dins d’un RECIPIENT RÍGID tancat!'],
-            ['2.4.8. Himenòpters (Abelles, Vespes, Vespa velutina)', 'EPI complet d’apicultor (granota blanca, careta amb reixeta, guants segellats amb cinta). Actuar preferentment al capvespre o DE NIT.', 'L’abella (Apis mellifera) és espècie protegida: es recull l’eixam en caixa amb la reina (no es mata amb insecticida, a diferència de la vespa asiàtica en risc).']
+            ['2.4.2. Gats', 'Embolicar amb una tovallola per immobilitzar i tapar la cara. Si es deixa manipular: agafar pel plec del clatell sostenint alhora les potes posteriors. Transport en gàbia o caixa.', 'EVITAR SEMPRE el llaç de captura (alt risc d’asfíxia!). Confirmar almenys 24 hores a l’arbre abans d’intervenir en alçada.'],
+            ['2.4.3. Suids i Òvids (Porcs / Ovelles)', 'Manipulació directa només recomanable en animals joves o amb tècniques específiques de granja. A la resta de casos, utilitzar tanques, passadissos de conducció o elements dissuasius (sorolls o planxes).', 'Perill principal en grup = ESTAMPIDA! Precaució amb les banyes dels marrans i la mossegada forta dels porcs.'],
+            ['2.4.4. Èquids i Bòvids (Cavalls / bestiar boví)', 'Aproximar-se pel lateral, sempre fora de l’angle cec. Es pot reduir l’estrès tapant els ulls o aplicant travons (cordes que subjecten una extremitat). Per hissar/immobilitzar: eslingues adaptades ben col·locades.', 'Risc de coces: cavalls principalment cap enrere; bovins també de forma lateral. EN CAP CAS arrossegar o manipular per les extremitats posteriors!'],
+            ['2.4.5. Fauna Salvatge (Mamífers Salvatges)', 'Ordre oficial d’actuació (Secció 2.4.5):\n1) Oferir via de fugida i evitar la captura si no hi ha risc immediat.\n2) Si cal actuar: control visual constant i NO donar mai l’esquena.\n3) Manipulació MÍNIM 2 persones (precaució banyes, urpes i ullals).\n4) Captura segons mida: Petits (salabres, xarxes, guants) | Mitjans (xarxes + immobilització física) | Grans/perillosos (NOMÉS captura química amb teleanestèsia + veterinari).', 'Després: higiene estricta (rentat de mans, desinfecció i revisió de paparres/puces).'],
+            ['2.4.6. Aus', 'Manipular amb guants, tapant ulls i cos amb tovallola. Petites (dins la mà sense estrènyer), mitjanes (potes enrere i ales recollides), grans (contra el cos amb un braç i l’altre controlant el coll). Transport en ambient fosc; no barrejar espècies.', 'Animals fràgils (fractures d’ales i plomes primàries); oques, cignes o gavines poden atacar amb bec o ales.'],
+            ['2.4.7. Rèptils', 'Serps: ganxos o pinces per mantenir distància amb el cap, o recinte fosc on entrar/amagar-se. Sauris (llangardaixos): subjectar per darrere les extremitats anteriors controlant la cua (autotomia). Quelonis (tortugues): agafar pels costats de la closca evitant la boca.', 'A Catalunya hi ha espècies verinoses autòctones: els escurçons (pirinenc i ibèric).'],
+            ['2.4.8. Himenòpters (Abelles, Vespes, Vespa velutina) i §2.6.1', 'Intervenir només amb risc immediat (eixams volàtils a via pública/edificis sensibles/finques privades amb afectació directa; vespers/ruscs amb risc immediat en zones de concurrència pública). La resta (eixams establerts en privats sense afectació greu a tercers) es deriva a serveis apícoles especialitzats.', 'Abelles (Apis mellifera, preservar sempre que sigui possible) · Vespes (Vespula, Polistes; nius de cel·lulosa) · Vespa asiàtica (Vespa velutina, invasora molt defensiva). §2.6.1: en risc elevat, afegir ús de l’ERA!']
           ],
-          footnote: 'Memoritza: Gat = esperar 24 h | Porc = llaç al morro | Cavall = cintes tòrax/abdomen | Serp autòctona = sac de roba vs. exòtica = recipient rígid.'
+          footnote: 'Memoritza: Gat = NO llaç + 24 h | Suids/òvids = estampida + tanques/dissuasius | Èquids/bòvids = lateral fora angle cec + mai extremitats posteriors | Escurçons pirinenc i ibèric = verinosos autòctons.'
         }
       ]
     },
@@ -80,26 +80,26 @@ export const tema3AssistenciesTecniques = {
           type: 'text',
           heading: '3.3–3.4. Zonatge (AGO: Zona A vs. Zona B) i Tècniques de Tall',
           paragraphs: [
-            "No confondre! Zona A vs. Zona B (Àrea de Gestió Operativa): La ZONA A és el perímetre d'abatiment (radi = 2,5 × alçada de l'arbre), on només pot entrar el binomi de treball. La ZONA B és el radi immediat d'acció de la màquina (2 metres al voltant del motoserrista): mentre la cadena gira, NINGÚ més (ni el company del binomi!) pot entrar dins d'aquests 2 metres.",
-            "Tall vertical d'abatiment (a 1 metre del terra en arbres tensats o descalçats): 1r Entall de direcció (falca a 45°, profunditat 1/4 a 1/3 del diàmetre); 2n Tall d'abatiment horitzontal lleugerament per sobre de la base de l'entall deixant sempre la FRONTISSA (10% del diàmetre, que guia la caiguda i MAI s'ha de tallar); 3r Vies d'escapament a 45° cap enrere.",
-            "Tall horitzontal de tronc recolzat (en voladís o en pont): SEMPRE s'inicia amb un 1r tall d'alleujament (1/3 del diàmetre) a la ZONA DE COMPRESSIÓ (on la fusta es tanca i pinçaria l'espasa) i s'acaba amb el 2n tall definitiu (2/3) a la ZONA DE TRACCIÓ (on s'obre)."
+            "No confondre! Zona A vs. Zona B (Àrea General d'Operacions — AGO): La ZONA DE RISC A és el perímetre d'abatiment (radi = 2,5 × alçada de l'arbre), impedint el pas tant de vianants com de vehicles dins d'aquest espai. La ZONA DE RISC B és l'espai immediat al voltant de l'operador (radi mínim de 2 metres al voltant del motoserrista): no hi pot haver NINGÚ —ni tan sols altres bombers!— dins d'aquests 2 metres.",
+            "Tall vertical d'abatiment (§3.4.1): 1r Tall direccional en forma de falca (marca la direcció de caiguda); 2n Tall des de la part oposada deixant uns centímetres sense tallar perquè faci de FRONTISSA; sempre preveure una via d'escapament. Cal deixar una alçada de tronc d'1 metre per sobre del terra per facilitar la posterior retirada per part dels serveis municipals de jardineria (embragatge i extracció de la resta).",
+            "Tall horitzontal (§3.4.2): abans de trossejar, retallar branques secundàries començant per les no recolzades. Amb dos punts de recolzament: 1r tall part superior, 2n tall part inferior. Amb un punt de recolzament (voladís): 1r tall part inferior, 2n tall part superior."
           ]
         },
         {
           type: 'mnemonic',
           variant: 'mnemonic',
           title: 'Regla Mnemotècnica · AGO (2,5×h / 2 m) i Talls de Motoserra',
-          acronym: 'ZONA A = 2,5 × h (Binomi)   |   ZONA B = 2 m (NOMÉS Motoserrista)',
+          acronym: 'ZONA A = 2,5 × h (sense vianants ni vehicles)   |   ZONA B = 2 m (NINGÚ, ni altres bombers)',
           trick:
-            "• En tronc en terra (pont o voladís): primer alleuja 1/3 on s'AIXAFA (Compressió) i després talla 2/3 on s'OBRE (Tracció).\n• En abatiment vertical: deixa sempre un 10% de FRONTISSA i fuig per una de les dues vies d'escapament a 45° cap enrere.",
-          example: 'Tronc recolzat als dos extrems com un pont: la part de dalt es comprimeix i la de baix es tracciona → 1r tall per DALT (1/3) i 2n tall per BAIX (2/3).'
+            "• En tronc recolzat en 2 punts: 1r tall per DALT, 2n tall per BAIX. En 1 punt (voladís): 1r per BAIX, 2n per DALT.\n• En abatiment vertical: deixa uns cm de FRONTISSA, preveu via d'escapament i deixa 1 m d'alçada de tronc (per a retirada/embragatge pels serveis municipals de jardineria).",
+          example: 'Tronc recolzat als dos extrems: 1r tall superior i 2n tall inferior.'
         },
         {
           type: 'text',
-          heading: '3.5. EPI Obligatori de Motoserrista (Inclou FFP3)',
+          heading: '3.5. EPI Obligatori de Motoserrista (Inclou FFP3) i Treballs en Alçada',
           paragraphs: [
-            "L'EPI específic per operar amb motoserra (secció 3.5 de MAN.ATXX.000) inclou casc amb pantalla facial de malla i protectors auditius, ulleres de seguretat i MASCARETA FFP3 (contra pols de serradures, espores fúngiques i fums de motor de 2 temps).",
-            "Es completa amb jaqueta, guants anticall, pantalons o zahones anticall (amb fibres llargues que embussen el pinyó a l'instant en cas de contacte) i botes de seguretat amb puntera i protecció anticall."
+            "L'EPI específic per operar amb motoserra (secció 3.5 de MAN.ATXX.000) inclou pantalons antitall i canyalleres, guants específics (també antivibració), protectors de sabates, casc amb pantalla facial i protecció ocular, protecció auditiva (integrada o taps) i màscara filtrant tipus FFP3 davant la pols de fusta.",
+            "Treballs en alçada (§3.5): sempre s'ha de prioritzar l'ús d'autoescala i, en treballs a partir de 2 metres, utilitzar tècniques i equips de protecció contra caigudes. L'escala colissa només es pot emprar com a mitjà d'accés a l'arbre i mai per treballar-hi (tret d'estabilitat absoluta garantida). Prop de línies elèctriques: no iniciar l'actuació fins a confirmar el tall del subministrament."
           ]
         }
       ]
@@ -108,30 +108,16 @@ export const tema3AssistenciesTecniques = {
       pageNumber: 3,
       shortLabel: 'Pàg. 3 · Cap. 4 Habitatges',
       title: '4. Accés a Habitatges: Marc Legal, Parts del Pany i Tècniques d’Obertura',
-      subtitle: 'Inviolabilitat del domicili (Art. 18.2 CE), valoració d’urgència i eines no destructives vs. destructives.',
+      subtitle: 'Marc legal (2 casos), valoració per urgència, tipologia de portes, panys i selecció d’eines (§4.1–4.4).',
       blocks: [
         {
           type: 'text',
-          heading: '4.1–4.2. Marc Legal d’Entrada en Domicili i Valoració d’Urgència',
+          heading: '4.1–4.2. Marc Legal Bàsic i Valoració Prèvia',
           paragraphs: [
-            "L'article 18.2 de la Constitució Espanyola garanteix la inviolabilitat del domicili: ningú no hi pot entrar sense el consentiment del titular o resolució judicial, EXCEPTE en cas de flagrant delicte o estat de necessitat / força major per evitar danys imminents i greus a les persones o béns (Llei Orgànica 4/2015 de Seguretat Ciutadana i Llei 5/1994).",
-            "Sempre que no sigui una emergència vital immediata (foc/fum a l'interior o persona inconscient visible), cal requerir la presència policial (Mossos d'Esquadra o Policia Local) abans d'obrir i prioritzar la via d'accés que causi el MENOR DANY possible a la propietat."
+            "Nota important del manual (§4): Per motius de seguretat, les tècniques específiques d'obertura de portes (com manipulació de bombins o tècniques de pany) NO es descriuen en aquest manual i s'imparteixen exclusivament en activitats presencials.",
+            "Marc legal bàsic (§4.1): Accedir a un domicili sense consentiment explícit del propietari només és legalment possible en DOS casos: 1) Perill potencial per a persones o béns, o 2) Ordre o requeriment judicial. En cas de dubte, actuar amb presència de cossos i forces de seguretat i documentar sempre l'actuació (especialment si no hi ha presència policial).",
+            "Valoració prèvia (§4.2): confirmar que hi ha risc imminent o necessitat justificada, determinar el tipus de porta i pany, i decidir si l'obertura serà destructiva o no destructiva segons la urgència (Salvament urgent, Rescat o Treball)."
           ]
-        },
-        {
-          type: 'table',
-          title: '4.3–4.4. Elements del Pany i Tècniques d’Obertura d’Habitatges',
-          subtitle: 'Classificació d’accessos i eines del manual MAN.ATXX.000',
-          headers: ['Element / Tècnica', 'Composició i Funcionament', 'Aplicació Operativa'],
-          rows: [
-            ['Parts del Cilindre (Bombí Europeu)', 'Cos, rotor, pitons i contrapitons amb molles, embragatge i LLEVA central (la peça que gira i mou el forrellat).', 'Si hi ha una clau posada per dins i el bombí no és de doble embragatge, no es pot girar amb una altra clau des de fora.'],
-            ['Parts del Pany', '1) Resbaló o picaporta (bisellat, s’obre sense haver girat la clau amb radiografia/targeta) i 2) Forrellat o paletó (accionat amb voltes de clau).', 'Si la porta només s’ha tancat de cop ("de golpet"), només actua el resbaló!'],
-            ['1. Accés per Finestra o Balcó (Prioritari)', 'Accés amb escala extensible o AEA per finestra corredissa, oscil·lobatent o persiana.', 'És l’opció menys destructiva si la porta està tancada amb voltes de clau.'],
-            ['2. Obertura No Destructiva (Resbaló)', 'Targeta plàstica / làmina de mica (radiografia), agulla o espàtula per fer lliscar el resbaló bisellat.', 'Ràpida i amb zero danys quan la porta no té la clau girada.'],
-            ['3. Obertura Destructiva del Bombí', 'Trencament del bombí amb clau grifa/extractor ("partidor de bombins"), fresat/trepat dels pitons amb broca de cobalt o extracció del rotor amb cargol d’extracció.', 'Un cop extret el bombí, es gira la lleva interior amb una clau d’estrella/tornavís per retirar els forrellats.'],
-            ['4. Obertura Forçada Pesada (Emergència Vital)', 'Pota de cabra (Halligan), mall, separador hidràulic o serra de sabre/radial per tallar frontisses o forrellats.', 'Només en emergència vital imminent (incendi interior o aturada cardiorespiratòria).']
-          ],
-          footnote: 'Prioritat SGO en obertura d’habitatge: 1r Finestra/balcó sense danys → 2n Resbaló amb mica → 3r Extracció/fresat només del bombí → 4t Forçament d’estructura en risc vital.'
         },
         {
           type: 'table',
@@ -161,11 +147,11 @@ export const tema3AssistenciesTecniques = {
           subtitle: 'Criteris operatius i de seguretat del Capítol 5 de MAN.ATXX.000',
           headers: ['Tipus d’Assistència', 'Procediment Operatiu SGO', 'Norma de Seguretat Imprescindible'],
           rows: [
-            ['5.1. Desconnexió d’Alarmes', 'Verificació prèvia d’absència d’incendi o intrusió (en coordinació amb Policia). Accés a la sirena exterior amb escala o AEA per desconnectar bateria i alimentació.', 'Protecció auditiva obligatòria (taps o orelletes) abans d’aproximar-se a la sirena acústica i tall de tensió.'],
-            ['5.2. Sanejament de Façanes i Cobertes', 'Balisament immediat de la vorera/via pública a la vertical de caiguda. Retirada de cornises, teules, vidres o rètols inestables cap a l’interior de la cistella o caiguda controlada.', 'POSICIONAMENT DE L’AEA: La cistella de l’autoescala s’ha de situar sempre PER SOBRE o al LATERAL de l’element a sanejar, MAI a sota ni amb els braços de l’escala sota la vertical de caiguda!'],
-            ['5.3. Neteja de Calçada (Vessaments)', 'Senyalització i protecció amb el vehicle autobomba. Absorció d’olis, gasoil o líquids refrigerants amb SEPIOLITA (terra absorbent) i recollida mecànica amb pala i escombra.', 'PROHIBIT projectar aigua a pressió sobre taques d’oli o hidrocarburs per enviar-los al clavegueram (contamina la xarxa i estén la pel·lícula relliscosa!).']
+            ['5.1. Desconnexió i gestió d’alarmes', 'Verificació inicial (responsable, propietat o empresa de seguretat).\n• Alarma ANTIROBATORI accidental: només a requeriment, sota responsabilitat i EN PRESÈNCIA de la policia competent (tallar cable altaveu, anul·lar fusible alimentació o desconnectar bateria central).\n• Alarma D’INCENDI sense risc real: NO es manipula el sistema! Es contacta amb la central d’alarmes o la propietat perquè ho solucionin.', 'Traspàs a la policia local i comunicació a propietat/responsable de seguretat.'],
+            ['5.2. Retirada d’elements perillosos i sanejament de façanes', 'Delimitar zona de treball i autoprotecció (evitar pas de vianants i projeccions), valorar ús d’AEA o altres tècniques en alçada i retirar, fixar o sanejar l’element minimitzant riscos a altres parts.', 'Objectiu PROVISIONAL fins que l’empresa o la propietat responsable realitzi una reparació definitiva! No fer cap treball en alçada sense assegurar-se prèviament.'],
+            ['5.3. Neteja de calçada (Vessaments)', 'Combustibles, lubricants, líquids de frens, refrigerants o petites quantitats de productes transportats (ELS GRANS VESSAMENTS = intervencions NRBQ). Ús d’absorbents i retirada posterior en sacs o contenidors.', '2 riscos principals: 1) Seguretat viària (paviment lliscant) i 2) Contaminació ambiental (arrossegament per pluja/drenatge). La barreja absorbent-contaminant manté el MATEIX potencial contaminant i s’ha de recollir i gestionar correctament!']
           ],
-          footnote: 'En sanejament de façana: abans de fer caure qualsevol fragment a la via pública, un bomber a terra ha de vigilar i confirmar que el perímetre balisat està 100% buit.'
+          footnote: 'Recorda: Alarma d’incendi sense risc real = NO es manipula! Grans vessaments a calçada = NRBQ!'
         }
       ]
     },
@@ -185,12 +171,12 @@ export const tema3AssistenciesTecniques = {
             ['1. Temps d’espera per rescatar un gat en alçada', 'Mínim 24 hores', 'Si no hi ha risc imminent, s’esperen 24 h perquè solen baixar sols de nit'],
             ['2. Pas de cadena de motoserra', 'En POLZADES (distància entre 3 reblons / 2)', 'Exemples: 3/8", 0.325", 0.404"'],
             ['3. Galga de cadena de motoserra', 'En MIL·LÍMETRES (mm)', 'Gruix de la baula motriu que entra al canal de l’espasa (1,3 a 1,6 mm)'],
-            ['4. Zona A de seguretat en tala (AGO)', 'Radi = 2,5 × Alçada de l’arbre', 'Perímetre d’abatiment on només pot estar el binomi de treball'],
-            ['5. Zona B de seguretat en motoserra', 'Radi = 2 metres al voltant de l’operador', 'Dins la Zona B NOMÉS hi pot haver el motoserrista (ni tan sols el binomi!)'],
-            ['6. Alçada del tall vertical en arbre tensat', 'A 1 metre del terra', 'Permet treballar en posició ergonòmica i allunyat de pedres/terra'],
-            ['7. Entall de direcció i Frontissa d’abatiment', 'Angle ~45° (profunditat 1/4–1/3 Ø) | Frontissa = 10% Ø', 'La frontissa guia la caiguda de l’arbre i MAI s’ha de tallar del tot'],
-            ['8. Vies d’escapament en abatiment d’arbre', '2 vies a 45° cap enrere (oposades a la caiguda)', 'Quan l’arbre comença a caure: retirar motoserra, posar fre i sortir a 45°'],
-            ['9. Proporció tall horitzontal (Compressió / Tracció)', '1r tall Compressió (1/3 Ø) → 2n tall Tracció (2/3 Ø)', 'Evita que el tronc es tanqui i pinci l’espasa de la motoserra'],
+            ['4. Zona A de seguretat en tala (AGO)', 'Radi = 2,5 × Alçada de l’arbre', 'Impedint el pas tant de vianants com de vehicles'],
+            ['5. Zona B de seguretat en motoserra', 'Radi = 2 metres al voltant de l’operador', 'Dins la Zona B no hi pot haver NINGÚ (ni tan sols altres bombers!)'],
+            ['6. Alçada del tall vertical (tronc deixat)', '1 metre per sobre del terra', 'Per facilitar la posterior retirada (embragatge i extracció de la resta) pels serveis municipals de jardineria'],
+            ['7. Entall de direcció i Frontissa d’abatiment', 'Tall en forma de falca + deixar uns cm de frontissa', 'La frontissa guia la caiguda i sempre cal preveure via d’escapament'],
+            ['8. Treballs en alçada (motoserra §3.5)', 'A partir de 2 metres: equips anticaigudes', 'Prioritzar autoescala; escala colissa només accés (no per treballar-hi)'],
+            ['9. Tall horitzontal (2 punts vs. 1 punt recolzament)', '2 punts: 1r superior, 2n inferior | 1 punt: 1r inferior, 2n superior', 'Evita que el moviment pressioni i inutilitzi l’eina'],
             ['10. Protecció respiratòria en l’EPI de motoserra', 'Mascareta FFP3', 'Obligatòria juntament amb casc, pantalla, protectors auditius, pantalons i botes anticall']
           ],
           footnote: 'Pàgina 1 de 2 del Resum Executiu del Tema 16 (MAN.ATXX.000).'
@@ -208,10 +194,10 @@ export const tema3AssistenciesTecniques = {
           type: 'mnemonic',
           variant: 'mnemonic',
           title: 'Els 6 Paranys Clàssics del Tribunal al Tema 16',
-          acronym: 'SERPS (Sac vs Rígid) | CAVALL (Mai coll) | REBOT (Quart superior) | COMPRESSIÓ (1r) | AEA (A dalt) | SEPIOLITA',
+          acronym: 'GATS (NO llaç + 24 h) | SUIDS/ÒVIDS (Estampida) | ÈQUIDS/BÒVIDS (Mai potes post.) | ALARMES | CALÇADA',
           trick:
-            "• SERPS: Autòctona → Sac de roba lligat | Exòtica/verinosa → Recipient rígid tancat.\n• ANIMALS: Porc → llaç al morro | Cavall/vaca → cintes tòrax/abdomen (MAI coll/potes) | Captura química → NOMÉS veterinari.\n• MOTOSERRA: Rebot = quart superior de la punta | Tronc = 1r Compressió (1/3), 2n Tracció (2/3).\n• SANEJAMENT AEA i CALÇADA: Cistella AEA per sobre o lateral | Vessaments d'oli = sepiolita en sec (MAI aigua a pressió).",
-          example: 'Si et pregunten qui pot entrar dins dels 2 metres (Zona B) per ajudar el motoserrista mentre talla: NINGÚ (0 persones a menys de 2 m).'
+            "• ANIMALS: Gats = NO llaç + 24 h | Suids/òvids = estampida, preferir tanques/passadissos/dissuasius | Èquids/bòvids = lateral fora angle cec, mai arrossegar per extremitats posteriors | Escurçons (pirinenc i ibèric) = verinosos autòctons | Himenòpters = ERA en risc elevat.\n• MOTOSERRA: AGO = Àrea General d'Operacions (Zona A 2,5×h sense vianants ni vehicles; Zona B 2 m sense ningú) | Tall vertical = deixar 1 m per a retirada municipal | Treballs en alçada ≥ 2 m amb anticaigudes.\n• ALARMES i CALÇADA: Antirobatori = només en presència i a requeriment policial | Incendi sense risc real = NO es manipula | Calçada = barreja absorbent-contaminant manté potencial contaminant; grans vessaments = NRBQ.",
+          example: 'Si et pregunten qui pot entrar dins dels 2 metres (Zona B) mentre la motoserra talla: NINGÚ (ni tan sols altres bombers).'
         }
       ]
     }
@@ -220,15 +206,15 @@ export const tema3AssistenciesTecniques = {
     {
       id: 'q16-1',
       difficulty: 'Mitjà',
-      question: "Segons el manual MAN.ATXX.000, quines són les dimensions de la Zona A i de la Zona B en una intervenció d'abatiment d'arbres amb motoserra?",
+      question: "Segons el manual MAN.ATXX.000, quines són les dimensions de la Zona A i de la Zona B dins l'AGO (Àrea General d'Operacions) en una intervenció amb motoserra?",
       options: [
-        'Zona A = 1,5 vegades l’alçada de l’arbre (només el binomi) | Zona B = 5 metres (només el motoserrista)',
-        'Zona A = 2,5 vegades l’alçada de l’arbre (només el binomi) | Zona B = 2 metres (només el motoserrista)',
+        'Zona A = 1,5 vegades l’alçada de l’arbre | Zona B = 5 metres al voltant de l’operador',
+        'Zona A = 2,5 vegades l’alçada de l’arbre (impedint el pas de vianants i vehicles) | Zona B = 2 metres (no hi pot haver ningú, ni altres bombers)',
         'Zona A = 10 metres fixos al voltant del tronc | Zona B = 1 metre al voltant de l’operador',
-        'Zona A = 2 metres al voltant del motoserrista | Zona B = 2,5 vegades l’alçada de l’arbre (només el binomi)'
+        'Zona A = 2 metres al voltant del motoserrista | Zona B = 2,5 vegades l’alçada de l’arbre'
       ],
       correctIndex: 1,
-      explanation: "La Zona A té un radi de 2,5 vegades l'alçada de l'arbre (on només pot haver-hi el binomi), i la Zona B té un radi de 2 metres al voltant de l'operador (on només pot estar el motoserrista)."
+      explanation: "Segons §3.3, dins l'AGO (Àrea General d'Operacions), la Zona A té un radi de 2,5 vegades l'alçada de l'arbre (impedint pas de vianants i vehicles), i la Zona B un radi mínim de 2 metres al voltant de l'operador (sense ningú, ni tan sols altres bombers)."
     },
     {
       id: 'q16-2',
@@ -246,15 +232,15 @@ export const tema3AssistenciesTecniques = {
     {
       id: 'q16-3',
       difficulty: 'Fàcil',
-      question: "En la captura d'una serp durant una assistència tècnica, on s'ha d'introduir segons si és autòctona o exòtica?",
+      question: "Segons l'apartat 2.4.7 de MAN.ATXX.000 sobre rèptils, com s'han de manipular respectivament les serps, els sauris (llangardaixos) i els quelonis (tortugues)?",
       options: [
-        'Sempre en una galleda amb aigua.',
-        'Si és autòctona en un sac de roba; si és exòtica en un recipient rígid.',
-        'Si és autòctona en un recipient rígid; si és exòtica en un sac de roba.',
-        'En una gàbia metàl·lica de malla ampla en tots dos casos.'
+        'Tots els rèptils s’agafen directament per la cua amb la mà nua per immobilitzar-los ràpidament.',
+        'Serps amb ganxos/pinces o oferint un recinte fosc; sauris per darrere les extremitats anteriors controlant la cua (risc d’autotomia); quelonis pels costats de la closca evitant la boca.',
+        'Serps per la cua; sauris pels costats de la panxa; quelonis subjectant-los directament pel coll.',
+        'A Catalunya no hi ha cap espècie verinosa autòctona de rèptils.'
       ],
       correctIndex: 1,
-      explanation: "El manual MAN.ATXX.000 estableix que les serps autòctones s'introdueixen en un sac de roba lligat, mentre que les exòtiques s'han de confinar en un recipient rígid."
+      explanation: "Apartat 2.4.7: a Catalunya hi ha escurçons verinosos autòctons (pirinenc i ibèric). Les serps es manipulen amb ganxos/pinces o recinte fosc; els sauris per darrere les extremitats anteriors controlant la cua (autotomia); i els quelonis pels costats de la closca evitant la boca."
     },
     {
       id: 'q16-4',
@@ -293,15 +279,15 @@ export const tema3AssistenciesTecniques = {
     {
       id: 'q16-7',
       difficulty: 'Mitjà',
-      question: "Com s'ha d'immobilitzar un porc o senglar i com s'ha de fer l'hissat d'un cavall o vaca en un rescat amb grua segons l'apartat 2.4 del manual?",
+      question: "Segons l'apartat 2.4.3 i 2.4.4 del manual MAN.ATXX.000, quin és el principal perill en grup amb suids/òvids i quina precaució és obligatòria en manipular o aixecar èquids i bòvids?",
       options: [
-        "El porc s'immobilitza subjectant-lo per les orelles i les potes posteriors, i el cavall s'hissa passant eslingues per les extremitats i el coll.",
-        "El porc s'immobilitza amb un lligam al morro (maxil·lar superior) i el cavall/vaca amb cintes amples per sota del tòrax i l'abdomen (mai pel coll, potes ni cua).",
-        "El porc s'immobilitza amb cinta ampla per sota del tòrax i el cavall s'hissa amb una perxa rígida i arnès fixat al voltant del coll i la creu.",
-        "Tots dos s'han de sedar prèviament amb dards anestèsics preparats i disparats directament pel cap de torn o comandament de bombers."
+        'Amb suids/òvids el principal perill és el verí; amb èquids/bòvids cal aproximar-se sempre per darrere i estirar per les potes posteriors.',
+        'Amb suids/òvids el perill principal és l’estampida (preferir tanques, passadissos de conducció o elements dissuasius com sorolls/planxes); amb èquids/bòvids cal aproximar-se pel lateral fora de l’angle cec, usar eslingues adaptades i MAI arrossegar o manipular per les extremitats posteriors.',
+        'Tant suids com èquids s’han d’hissar sempre pel coll amb eslingues fines i sense tapar els ulls.',
+        'Només els cavalls poden donar coces; el bestiar boví mai dona coces laterals.'
       ],
       correctIndex: 1,
-      explanation: 'Els suids (porcs/senglars) s’immobilitzen amb un llaç al morro (darrere els ullals), mentre que en èquids i bòvids es passen cintes amples per tòrax i abdomen i és prohibit hissar-los pel coll, potes o cua.'
+      explanation: 'Apartats 2.4.3–2.4.4: en suids i òvids el perill principal és l’estampida (manipulació directa només en joves o tècniques de granja; preferir tanques/passadissos/elements dissuasius). En èquids i bòvids cal aproximar-se pel lateral fora de l’angle cec (bovins coces també laterals), hissar amb eslingues adaptades i mai arrossegar per extremitats posteriors.'
     },
     {
       id: 'q16-8',
@@ -319,80 +305,80 @@ export const tema3AssistenciesTecniques = {
     {
       id: 'q16-9',
       difficulty: 'Mitjà',
-      question: "A quina alçada del terra es recomana fer el tall vertical d'abatiment quan un arbre està tensat o descalçat, i en quin angle s'han de preveure les vies d'escapament?",
+      question: "En un tall vertical d'abatiment d'un arbre (apartat 3.4.1 de MAN.ATXX.000), quina alçada de tronc s'ha de deixar per sobre del terra i per quin motiu?",
       options: [
-        'Arran de terra (0 m) | Dues vies a 90° laterals.',
-        'A 2 metres del terra | Una única via en la mateixa direcció de la caiguda.',
-        'A 0,5 metres del terra | Dues vies a 180° cap endavant.',
-        'A 1 metre del terra | Dues vies a 45° cap enrere en sentit oposat a la caiguda.'
+        'Arran de terra (0 m), per evitar que tornin a créixer branques.',
+        'De 2 metres, per servir de senyalització viària permanent.',
+        'De 0,5 metres, perquè sigui més fàcil fer el tall direccional en falca.',
+        'D’1 metre per sobre del terra, per facilitar la posterior retirada per part dels serveis municipals de jardineria (embragatge i extracció de la resta).'
       ],
       correctIndex: 3,
-      explanation: "El tall vertical d'abatiment (apartat 3.4.1) es realitza a 1 metre del terra i les vies d'escapament s'obren a 45° cap enrere en sentit oposat a la caiguda."
+      explanation: "Apartat 3.4.1 de MAN.ATXX.000: cal deixar una alçada de tronc d'un metre per sobre del terra per facilitar la posterior retirada per part dels serveis municipals de jardineria, possibilitant l'embragatge i extracció de la resta."
     },
     {
       id: 'q16-10',
       difficulty: 'Mitjà',
-      question: "Quin article de la Constitució Espanyola garanteix la inviolabilitat del domicili i quina peça del pany actua quan una porta només s'ha tancat de cop ('de golpet') sense girar la clau?",
+      question: "Segons l'apartat 4.1 de MAN.ATXX.000, en quins DOS casos és legalment possible accedir a un domicili sense consentiment explícit del propietari?",
       options: [
-        'Article 15 CE | El forrellat o paletó',
-        'Article 18.2 CE | El resbaló o picaporta bisellat',
-        'Article 24.1 CE | La lleva central del bombí',
-        'Article 18.2 CE | Els contrapitons del rotor'
+        'Només quan hi ha petició verbal d’un veí o avís telefònic anònim al 112.',
+        'En cas de perill potencial per a persones o béns, o per ordre o requeriment judicial.',
+        'Exclusivament en incendis forestals declarats dins de la interfície urbana.',
+        'En qualsevol assistència tècnica rutinària sense necessitat de documentar l’actuació.'
       ],
       correctIndex: 1,
-      explanation: "L'article 18.2 de la CE protegeix la inviolabilitat del domicili. Quan una porta es tanca només de cop sense passar voltes de clau, només actua el resbaló (picaporta bisellat)."
+      explanation: "Apartat 4.1 de MAN.ATXX.000: l'accés a un domicili sense consentiment explícit només és legalment possible en dos casos: 1) perill potencial per a persones o béns, i 2) ordre o requeriment judicial. En cas de dubte cal actuar amb presència policial i documentar sempre l'actuació."
     },
     {
       id: 'q16-11',
       difficulty: 'Fàcil',
-      question: "En un sanejament de façanes o cobertes amb autoescala automàtica (AEA), com s'ha de situar sempre la cistella respecte a l'element inestable?",
+      question: "Segons els apartats 5.1 i 5.2 de MAN.ATXX.000, com s'ha d'actuar davant d'una alarma antirobatori accidental i davant d'una alarma d'incendi sense risc real, i quin és l'objectiu del sanejament de façanes?",
       options: [
-        "Just a sota de l'element per recollir-lo directament quan caigui.",
-        "Amb els braços de l'escala creuant per sota la vertical de caiguda.",
-        "Sempre per sobre o al lateral de l'element a sanejar, mai a sota.",
-        'A 10 metres de distància frontal sense cap balisament a la vorera.'
+        'Tant les alarmes antirobatori com les d’incendi es manipulen sempre directament sense policia; el sanejament de façanes és una reparació definitiva.',
+        'Alarma antirobatori: només es desconnecta a requeriment, sota responsabilitat i en presència de la policia competent; alarma d’incendi sense risc real: NO es manipula (es contacta amb central d’alarmes o propietat); sanejament de façanes: objectiu provisional fins a reparació definitiva.',
+        'Les alarmes antirobatori no es poden desconnectar mai ni amb la policia present; en façanes no cal delimitar la zona de treball.',
+        'L’alarma d’incendi sense risc real es desconnecta tallant el cable de l’altaveu exterior immediatament.'
       ],
-      correctIndex: 2,
-      explanation: "La cistella de l'AEA s'ha de posicionar sempre per sobre o al lateral de l'element inestable, mai a sota ni amb els braços sota la vertical de caiguda."
+      correctIndex: 1,
+      explanation: "Segons §5.1–5.2: les alarmes antirobatori només es desconnecten a requeriment, sota responsabilitat i en presència policial; les d'incendi sense risc real NO es manipulen (contactar central o propietat); i el sanejament de façanes elimina el perill de forma provisional fins a reparació definitiva."
     },
     {
       id: 'q16-12',
       difficulty: 'Difícil',
-      question: "Davant d'un vessament d'oli o gasoil a la calçada, quin absorbent s'utilitza en sec i per què està prohibit projectar-hi aigua a pressió cap als embornals?",
+      question: "Segons l'apartat 5.3 de MAN.ATXX.000 sobre neteja de calçada, quins són els dos riscos principals d'un vessament i com s'ha de gestionar la barreja absorbent-contaminant?",
       options: [
-        "S'utilitza sepiolita i es recull mecànicament; l'aigua a pressió contamina la xarxa de clavegueram i estén la pel·lícula relliscosa.",
-        "S'utilitza fosfat monoamònic; l'aigua a pressió només s'evita pel risc d'explosió H₂.",
-        "S'utilitza bicarbonat potàssic; l'aigua a pressió fa reaccionar l'oli formant àcid cianhídric.",
-        "Només s'utilitza aigua polvoritzada a alta pressió per diluir els hidrocarburs fins al LII."
+        "Risc d'incendi i risc radiològic; un cop absorbit, el residu es pot deixar a la calçada perquè ja perd el seu potencial contaminant.",
+        "Seguretat viària (paviment lliscant) i contaminació ambiental (aigua i sòl); la barreja absorbent-contaminant manté el mateix potencial contaminant i s'ha de recollir i gestionar correctament (els grans vessaments = NRBQ).",
+        "Només risc mediambiental; els vessaments grans sempre els gestionen els serveis municipals de jardineria.",
+        "Només seguretat viària; els absorbents neutralitzen químicament els àcids i combustibles deixant-los innocu."
       ],
-      correctIndex: 0,
-      explanation: "Segons l'apartat 5.3, els vessaments d'olis o hidrocarburs s'absorbeixen amb sepiolita i es recullen en sec, prohibint projectar aigua a pressió cap al clavegueram perquè el contamina i estén la superfície relliscosa."
+      correctIndex: 1,
+      explanation: "Segons l'apartat 5.3, els dos riscos principals són la seguretat viària i la contaminació ambiental. La barreja absorbent-contaminant manté el mateix potencial contaminant i s'ha de retirar en sacs o contenidors; els grans vessaments corresponen a NRBQ."
     },
     {
       id: 'q16-13',
       difficulty: 'Mitjà',
-      question: "En una intervenció d'accés a habitatge on no hi ha emergència vital immediata i la porta està tancada amb voltes de clau (forrellat passat), quin ha de ser l'ordre de prioritat operatiu segons el manual?",
+      question: "Segons la classificació per urgència de l'apartat 4.2 de MAN.ATXX.000, quin tipus d'obertura correspon a un 'Rescat' (persona atrapada o amb símptomes mèdics, però conscient)?",
       options: [
-        'Forçar directament el marc i la fulla de la porta principal amb mall i separador hidràulic per garantir la màxima rapidesa d’accés interior.',
-        'Requerir presència policial (si no és emergència vital) i prioritzar l’accés menys destructiu: 1r finestra o balcó accessible, i si no és possible, extracció/fresat únicament del bombí.',
-        'Intentar passar una làmina de mica o radiografia entre el marc i el resbaló, ja que aquesta tècnica permet retirar també els forrellats girats amb clau.',
-        'Accedir-hi immediatament sense presència policial ni testimonis en tots els casos, emparant-se en la condició de servei públic d’emergències.'
+        'Sempre obertura destructiva immediata enderrocant el marc i la porta.',
+        'Tècnica ràpida amb dany mínim (mentre que en Salvament urgent és destructiva si cal, i en Treball no destructiva o accés alternatiu).',
+        'No actuar fins passades 24 hores com en el cas dels gats.',
+        'Només s’hi pot accedir mitjançant les tècniques de manipulació de bombins detallades al capítol 4 del manual.'
       ],
       correctIndex: 1,
-      explanation: "Sense emergència vital immediata cal requerir la policia i triar la via menys destructiva (finestra/balcó); la làmina de mica només obre el resbaló (no el forrellat girat), de manera que si s'ha d'obrir la porta es limita el dany al bombí."
+      explanation: "Segons la taula de §4.2: Salvament urgent (persona inconscient/risc imminent) = obertura immediata destructiva si cal; Rescat (atrapada o símptomes mèdics però conscient) = tècnica ràpida amb dany mínim; Treball (sense risc immediat) = tècniques no destructives o accés alternatiu. (A més, el manual exclou explícitament les tècniques d'obertura, impartides presencialment.)"
     },
     {
       id: 'q16-14',
       difficulty: 'Mitjà',
       question: "En relació amb les intervencions amb animals (Capítol 2 de MAN.ATXX.000), quina de les afirmacions següents és INCORRECTA?",
       options: [
-        'La captura química mitjançant dards anestèsics només la pot preparar i disparar personal veterinari qualificat.',
-        'En fauna salvatge (cabirols, senglars), cal minimitzar sorolls i llums i cobrir el cap per prevenir la miopatia de captura.',
-        'Les abelles (Apis mellifera) es poden eliminar directament amb insecticida per evitar segones sortides.',
-        'Per capturar ovelles o cabres cal subjectar-les pel coll/barbeta i la gropa, sense estirar mai de la llana ni les banyes.'
+        'La captura química mitjançant dards anestèsics està reservada a veterinaris o personal acreditat.',
+        'En un gat, cal evitar sempre l’ús del llaç de captura perquè hi ha un alt risc d’asfíxia.',
+        'Els eixams d’abelles establerts en propietats privades sense afectació greu a tercers sempre els eliminen els bombers amb insecticida.',
+        'En fauna salvatge, cal oferir una via de fugida i evitar la captura si no hi ha risc immediat.'
       ],
       correctIndex: 2,
-      explanation: "Afirmació incorrecta: l'abella (Apis mellifera) és una espècie protegida i NO es mata amb insecticida; s'ha de recollir l'eixam en una caixa amb la reina (preferentment al capvespre o de nit)."
+      explanation: "Afirmació incorrecta: segons §2.4.8, els eixams establerts en propietats privades sense afectació greu a tercers es deriven a serveis apícoles especialitzats, i cal garantir la preservació de les colònies d'abelles sempre que sigui possible."
     },
     {
       id: 'q16-15',
@@ -423,28 +409,28 @@ export const tema3AssistenciesTecniques = {
     {
       id: 'q16-17',
       difficulty: 'Mitjà',
-      question: "Quina peça interna del cilindre (bombí europeu) gira solidàriament amb el rotor un cop alineats els pitons i acciona directament el mecanisme del forrellat del pany?",
+      question: "Segons la tipologia de portes de l'apartat 4.3 de MAN.ATXX.000, quina diferència hi ha entre una porta Blindada i una porta Cuirassada?",
       options: [
-        'El resbaló bisellat.',
-        'La lleva central.',
-        'El contrapitó.',
-        'El captador.'
+        'La blindada és una porta interior de fullola molt feble; la cuirassada és de fusta massissa sense reforços.',
+        'La blindada és de fusta massissa amb reforços metàl·lics puntuals i premarc parcialment metàl·lic; la cuirassada té estructura interior, premarc i marc totalment metàl·lics de gran resistència.',
+        'Totes dues són portes exclusivament metàl·liques i només es diferencien en el tipus de pany (encastat vs. sobreposat).',
+        'La cuirassada sempre s’obre fàcilment amb radiografia o làmina plàstica.'
       ],
       correctIndex: 1,
-      explanation: "La lleva central del bombí és la peça metàl·lica que gira i empeny o retira el forrellat del pany. Quan s'extreu o es trenca el bombí, s'introdueix una eina per girar aquesta lleva."
+      explanation: "Segons §4.3 i §4.4 de MAN.ATXX.000: la porta blindada és de fusta massissa amb reforços metàl·lics puntuals (premarc parcialment metàl·lic), mentre que la cuirassada té estructura interior, marc i premarc totalment metàl·lics (evitar com a via primària si és possible)."
     },
     {
       id: 'q16-18',
       difficulty: 'Mitjà',
-      question: "En una intervenció nocturna amb himenòpters (abelles o vespes), quin detall d'EPI i quin horari d'actuació recomana el manual MAN.ATXX.000?",
+      question: "Segons l'apartat 2.6.1 de MAN.ATXX.000 sobre protecció personal amb animals, quin equip addicional cal afegir en intervencions apícoles amb risc elevat?",
       options: [
-        'Actuar al migdia amb màxima radiació solar perquè les obreres siguin fora del niu i només amb el casc d’incendi forestal.',
-        'Actuar preferentment al capvespre o de nit amb EPI complet d’apicultor (granota blanca, careta de reixeta i guants segellats amb cinta).',
-        'Actuar a plena llum del dia amb l’equip d’intervenció estructural sense guants i ruixant aigua freda a pressió sobre el rusc.',
-        'Actuar de matinada amb mascareta autofiltrant FFP1, ulleres integrals i botes d’aigua sense necessitat de segellar punys ni turmells.'
+        'Únicament guants de jardineria lleugers i calçat esportiu.',
+        'L’ús de l’Equip de Respiració Autònoma (ERA).',
+        'Només una pantalla facial de malla sense guants.',
+        'No es requereix cap mesura addicional més enllà de la gorra de parc.'
       ],
       correctIndex: 1,
-      explanation: "Cal utilitzar l'EPI complet d'apicultor ben segellat i actuar al capvespre o de nit, quan els insectes són dins del rusc o niu i tenen molta menys activitat."
+      explanation: "Apartat 2.6.1 (Protecció personal): en intervencions generals amb animals s'empren guants resistents, ulleres de protecció, jaquetó i pantalons d'intervenció; en intervencions apícoles de risc elevat, cal afegir l'ús de l'ERA."
     }
   ]
 };

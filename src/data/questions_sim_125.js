@@ -188,12 +188,12 @@ export const QUESTIONS_SIM_125 = [
     question: '[Sim 125 · P16] Un turisme accidentat ha generat automàticament una trucada al 112 mitjançant el sistema eCall. A quin tipus de seguretat dels vehicles correspon?',
     options: [
       'Seguretat primària',
-      'Seguretat secundària',
-      'Seguretat terciària',
+      'Seguretat activa',
+      'Seguretat passiva',
       'Seguretat estructural'
     ],
     correctIndex: 2,
-    explanation: 'La seguretat terciària actua després de l\'accident per facilitar la resposta dels serveis d\'emergència (com el sistema eCall).'
+    explanation: 'Segons el manual oficial MAN.EQIP.002 (§6.1), el sistema eCall 112 correspon a la seguretat passiva (actua un cop produït l\'accident facilitant l\'avís automàtic als serveis d\'emergència).'
   },
   {
     topic: 31,

@@ -328,15 +328,15 @@ export const QUESTIONS_SEREBOMBER_DAILY = [
     id: 'sb-t24',
     topic: 24,
     difficulty: 'Difícil',
-    question: "Segons el manual MAN.SVVH.000 (Accidents de mobilitat viària), en quina ordre s'ha d'estabilitzar quan un Vehicle B ha quedat muntat a sobre d'un Vehicle A (que conté les víctimes)?",
+    question: "Segons el manual MAN.SVVH.000 (Accidents de mobilitat viària), en un accident amb diversos vehicles on els Vehicles A tenen víctimes i els Vehicles B no en tenen, quina és la preferència d'estabilització?",
     options: [
-      'Primer el Vehicle A perquè conté les víctimes, i després el Vehicle B.',
-      'Sempre primer el Vehicle B (el de sobre) i després el Vehicle A (el de sota).',
-      'Només el Vehicle A si el Vehicle B té el fre de mà posat.',
+      'Primer els Vehicles B (sense víctimes) i després els Vehicles A.',
+      'Estabilització preferent dels Vehicles A (els que contenen víctimes) respecte dels Vehicles B (sense víctimes).',
+      'Només els Vehicles B si tenen el fre de mà posat.',
       'No s\'estabilitza cap dels dos fins a retirar les portes.'
     ],
     correctIndex: 1,
-    explanation: 'Referència: MAN.SVVH.000. Sempre s\'estabilitza primer el Vehicle B (superior) per evitar que llisqui o caigui sobre el Vehicle A i els equips.'
+    explanation: 'Referència: MAN.SVVH.000 (§3.2.3). Vehicle A = vehicle amb víctimes; Vehicle B = vehicle sense víctimes. S\'aplica estabilització preferent als Vehicles A.'
   },
   {
     id: 'sb-t25',
@@ -991,7 +991,7 @@ export const QUESTIONS_SEREBOMBER_DAILY = [
       'Verda (Prioritat 3).',
       'Groga (Prioritat 2).',
       'Vermella (Prioritat 1).',
-      'Negra / Blava (Prioritat 0).'
+      'Negra (Prioritat 4).'
     ],
     correctIndex: 1,
     explanation: 'Segons el mètode START: no camina (descarta Verda), respira < 30 rpm, perfusió < 2 s i estat mental normal (obeeix ordres) → Targeta Groga (prioritat 2, urgència demorable).'

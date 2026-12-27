@@ -11,10 +11,10 @@ export const tema27Inundacions = {
     summary:
       "Manual d'inundacions i rescat aquàtic: impacte (> 40%) i riuades històriques (Vallès 1962 ~1.000 morts, Francolí 2019), dinàmica fluvial (meandre exterior i aiguabarreig), Període de Retorn (T10=10%, T50=2%, T100=1%, T500=0,2%), llindars SMC (30 min >20/>40 mm; 24 h >100/>200 mm, escala 0–6), maniobres (Indirectes prioritàries, Combinades desembragables), límits Douglas (≤2,5 m / Grau 4) i zonatge aquàtic.",
     hotTopics: [
-      'Cap. 1: Les inundacions representen > 40% dels desastres naturals mundials. Episodis a Catalunya: Vallès Occidental 1962 (≈ 1.000 morts), Bages/Baix Llobregat 1971 (21 morts), Francolí 2019 (amb GREC). Mesures estructurals (dics, basses laminació) vs. no estructurals (INUNCAT).',
-      'Cap. 2: Meandre (erosió i risc d’esfondrament del marge a la PART EXTERIOR de la corba!), Aiguabarreig (confluència) i Període de Retorn (P = 1/T: T10 = 10% [freqüent T10/T25]; T50 = 2% [ocasional T50/T100]; T100 = 1% [urbanisme]; T500 = 0,2% [excepcional]).',
-      'Cap. 3: Llindars SMP del SMC: Intensitat en 30 min (Baix > 20 mm / Alt > 40 mm) i Acumulació en 24 h (Baix > 100 mm / Alt > 200 mm). Matriu de perill de 0 a 6 (1-3 baix; 4-6 alt). Visors: Aforadors ACA (conques internes) i SAIH Ebro.',
-      'Cap. 4-5: Buidatge, contenció i Potabilització (1. Clarificació + 2. Desinfecció). Les 3 maniobres de rescat: 1) Indirectes (sense entrar a l’aigua: PRIORITÀRIES!), 2) Directes i 3) Combinades (assegurat amb corda al sistema DESEMBRAGABLE de l’armilla!). Límits NO especialistes: evitar mar > 2,5 m (Grau 5 Maregassa), rius Grau > 3 o maniobres de desembossament. Zonatge: Zona Calenta = Zona d’Aigua + Zona Humida; guaita aigües amunt i seguretat aigües avall.'
+      'Cap. 1: Les inundacions representen > 40% dels desastres naturals mundials. Episodis (§1.2): Vallès Occidental 1962 (gairebé 1.000 morts), Bages/Baix Llobregat 1971 (21 morts), Tarragona 1994, Terres de l’Ebre (2018, 2021, 2023) — més Espluga de Francolí 2019 (GREC, ap. 4.10). Mesures estructurals vs. no estructurals (1.4.b: cartografia i regulació urbanística = acció més important!).',
+      'Cap. 2: Parts del riu (2.2: meandre exterior i aiguabarreig), 4 tipus d’inundacions (2.3: fluvials, avinguda sobtada/flash floods, costaneres, urbanes) i Període de Retorn (2.4, P = 1/T: T10=10%, T50=2%, T100=1%, T500=0,2%).',
+      'Cap. 3: Llindars SMP del SMC: 30 min (>20 / >40 mm) i 24 h (>100 / >200 mm), escala 0–6. Eines digitals (3.2 — 3 visors!): Mapa interactiu Protecció Civil, Aforadors ACA (conques internes) i SAIH Ebro.',
+      'Cap. 4-5: 4 tipus de bombes (4.1), embarcacions (4.6: mai motor amb víctimes submergides properes!), 3 maniobres de rescat (4.4: Indirectes prioritàries, Directes, Combinades desembragables). Zonatge (5.2: Zona Calenta = Zona d’Aigua + Zona Humida), LACES aquàtic (5.3) i altres riscos (5.4: hidrocució, animals perillosos).'
     ],
     traps: [
       'Confondre la probabilitat anual d’un Període de Retorn T50 (P = 1/50 = 0,02 = 2% anual, NO pas 50%!) o T500 (P = 1/500 = 0,2% anual, NO pas 5%)!',
@@ -33,8 +33,8 @@ export const tema27Inundacions = {
           type: 'text',
           heading: '1. Impacte de les Inundacions (> 40%) i Episodis Històrics a Catalunya',
           paragraphs: [
-            "Les inundacions representen MÉS DEL 40% (> 40%) de tots els desastres naturals mundials. A Catalunya destaquen les riuades del Vallès Occidental de 1962 (≈ 1.000 morts), les de 1971 al Bages i Baix Llobregat (21 morts), Tarragona 1994, el riu Francolí el 2019 (amb actuació del GREC) i les Terres de l'Ebre (Alcanar 2018, 2021, 2023).",
-            "La protecció combina MESURES ESTRUCTURALS (dics, canalitzacions, basses de laminació, clavegueram) i MESURES NO ESTRUCTURALS (urbanisme, mapes de risc, alertes SMC i el pla INUNCAT).",
+            "Les inundacions representen MÉS DEL 40% (> 40%) de tots els desastres naturals mundials. A Catalunya destaquen (§1.2) la riuada del Vallès Occidental de 1962 (gairebé 1.000 morts), les del Bages i Baix Llobregat de 1971 (21 morts), Tarragona 1994 i les Terres de l'Ebre (2018, 2021 i 2023). (Les inundacions de l'Espluga de Francolí de 2019 es citen a l'apartat 4.10 sobre valoració estructural del GREC.)",
+            "La protecció combina MESURES ESTRUCTURALS (1.4.a: dics, murs, basses de laminació, clavegueram) i MESURES NO ESTRUCTURALS (1.4.b: la cartografia de zones inundables i la regulació urbanística — que és l'acció més important a nivell de reducció del risc! —, gestió integral de conques, alertes primerenques, plans d'emergència com INUNCAT i educació preventiva).",
             "El GRAE Subaquàtic (amb seu a Cerdanyola) disposa d'embarcacions pneumàtiques tipus RAFT, propulsors aquàtics, robots submarins ROV i equips de busseig."
           ]
         },
@@ -47,10 +47,10 @@ export const tema27Inundacions = {
         },
         {
           type: 'text',
-          heading: '2.1–2.4. Dinàmica Fluvial (Meandres i Aiguabarreig) i Període de Retorn (T)',
+          heading: '2.1–2.4. Dinàmica Fluvial (2.2), Tipus d’Inundacions (2.3) i Període de Retorn (2.4)',
           paragraphs: [
-            "Un riu es divideix en curs Alt (erosió), Mitjà (transport i meandres) i Baix (sedimentació i delta). A Catalunya, les rieres i rambles de règim efímer generen crescudes sobtades molt perilloses (flash floods).",
-            "• MEANDRE: A la PART EXTERIOR de la corba la velocitat i l'erosió són màximes i el talús es pot esfondrar sota un camió o bomber (a l'interior hi ha sedimentació). • AIGUABARREIG: Confluència de dos rius on es multiplica el cabal i la turbulència."
+            "Un riu es divideix en tram Alt (capçalera), Mitjà (meandres) i Baix (plana/desembocadura). Parts d'un riu (§2.2): llera, marge, terrasses fluvials, MEANDRE (erosió i col·lapse a la part exterior de la corba) i AIGUABARREIG (confluència de dos rius on el cabal es pot multiplicar).",
+            "• 4 tipus d'inundacions (§2.3): 1) Fluvials (desbordament progressiu de rius i rieres), 2) Avinguda sobtada / flash floods (conques petites i pendents acusades; les més perilloses!), 3) Costaneres (temporals marítims/llevantades) i 4) Urbanes (col·lapse de clavegueram o trencament de xarxa)."
           ]
         },
         {
@@ -80,7 +80,7 @@ export const tema27Inundacions = {
           paragraphs: [
             "L'SMC emet avisos de Situació Meteorològica de Perill (SMP) per pluja amb dos paràmetres (1 mm = 1 L/m²): 1) INTENSITAT EN 30 MINUTS (xàfecs torrencials: Baix > 20 mm / Alt > 40 mm) i 2) ACUMULACIÓ EN 24 HORES (temporals persistents: Baix > 100 mm / Alt > 200 mm).",
             "La Matriu de Perill de l'SMC assigna un nivell de 0 a 6: Nivell 0 = Verd (sense perill); Nivells 1–3 = llindar baix superat (Groc/Taronja); Nivells 4–6 = llindar alt superat (Taronja/Vermell).",
-            "Per seguir el cabal dels rius en m³/s en temps real consultem els Aforadors de l'ACA (conques internes de Catalunya) i el visor SAIH Ebro (conca de l'Ebre)."
+            "Per valorar el risc i seguir cabals en temps real, l'apartat 3.2 cita 3 VISORS digitals oficials: 1) Mapa interactiu de Protecció Civil de Catalunya (cons de dejecció, zones inundables per període de retorn, passos inundables), 2) Mapa d'aforadors de l'ACA (conques internes, embassaments i radar) i 3) Mapa SAIH Ebro (conca de l'Ebre, menys aforadors)."
           ]
         },
         {
@@ -100,7 +100,7 @@ export const tema27Inundacions = {
             ['Intensitat de Pluja (en 30 minuts)', '> 20 mm en 30 min (20 L/m²)', '> 40 mm en 30 min (40 L/m²)', 'Crescudes sobtades (flash floods) en rieres, torrents i passos soterrats'],
             ['Acumulació de Pluja (en 24 hores)', '> 100 mm en 24 h (100 L/m²)', '> 200 mm en 24 h (200 L/m²)', 'Desbordament de grans rius, saturació del terreny i esllavissades'],
             ['Matriu de Perill SMC (Escala 0 a 6)', '0 = Verd | 1–2 = Groc | 3 = Taronja', '4 = Taronja | 5–6 = Vermell (Màxim)', 'Combina el llindar físic amb la probabilitat d’ocurrència'],
-            ['Visors Hidrològics en Temps Real', 'ACA (Conques Internes)', 'SAIH Ebro (Conca de l’Ebre)', 'Mostren l’hidrograma de cabal (m³/s) i l’alçada de làmina d’aigua']
+            ['3 Visors Hidrològics Oficials (ap. 3.2)', '1. Mapa interactiu PC · 2. Aforadors ACA', '3. SAIH Ebro (Conca de l’Ebre)', 'Cons de dejecció / passos (PC) i cabals/embassaments en temps real (ACA i SAIH)']
           ]
         }
       ]
@@ -115,7 +115,7 @@ export const tema27Inundacions = {
           type: 'text',
           heading: '4.1–4.4. Buidatge, Potabilització i Les 3 Categories de Rescat Aquàtic',
           paragraphs: [
-            "Les tasques de suport inclouen buidatge (autobombes, motobombes, electrobombes submergibles, turbobombes, hidroerenjadors i bombes de llots per a fang), contenció (sacs terrers, gabions) i potabilització en 2 fases: 1a Clarificació + 2a Desinfecció.",
+            "L'apartat 4.1 enumera 4 tipus de bombes de buidatge: 1) Autobombes, 2) Motobombes, 3) Electrobombes i 4) Bombes especials per a llots i aigües greixoses (més contenció 4.2 i potabilització 4.3 en 2 fases: Clarificació + Desinfecció). En embarcacions (§4.6): sense motor (pantanoses/poc calat/vegetació) vs. amb motor (mai operar amb motor en presència de víctimes submergides properes!).",
             "Les maniobres de rescat aquàtic es divideixen en 3 categories: 1) INDIRECTES (des de fora amb bossa de rescat, perxa, mànega inflada o AEA: són SEMPRE PRIORITÀRIES!), 2) DIRECTES (nedant fins a la víctima, risc molt alt) i 3) COMBINADES (entrar assegurat amb corda).",
             "⚠️ En maniobres COMBINADES la corda MAI es lliga fixa al cos: va al sistema DESEMBRAGABLE (zafada ràpida) de l'armilla o a un cap flotant per evitar morir ofegat per la força del corrent!"
           ]
@@ -130,9 +130,9 @@ export const tema27Inundacions = {
             ['Motobomba (portàtil)', 'Llocs de difícil accés on no pot entrar l’autobomba i no hi ha xarxa elèctrica.', 'Portàtil i autònoma (motor combustió): usar SEMPRE a l’exterior o zones ventilades (mai dins soterranis tancats pel CO!).'],
             ['Electrobomba submergible', 'Interiors, soterranis o espais tancats amb accés elèctric (o grup electrogen a l’exterior).', 'Zero fums de combustió dins l’edifici; tallar abans la instal·lació elèctrica pròpia de l’immoble inundat.'],
             ['Bomba especial de llots / aigües greixoses', 'Buidatge d’aigua amb abundant fang, sorra, greixos o materials en suspensió.', 'Pas ample que evita l’obturació del rodet que sí que bloquejaria una bomba convencional.'],
-            ['Turbobomba i Hidroerenjador', 'Grans cabals d’aigua bruta/desnivells > 7,5 m impulsats per l’aigua de l’autobomba.', 'Sense risc de cavitació ni peces elèctriques submergides; l’hidroerenjador aprofita l’efecte Venturi.']
+            ['Turbobomba i Hidroerenjador (equip complementari)', 'Fora de la llista de 4 tipus de l’ap. 4.1: útils per a grans cabals d’aigua bruta/desnivells > 7,5 m impulsats per l’autobomba.', 'Sense risc de cavitació ni peces elèctriques submergides; l’hidroerenjador aprofita l’efecte Venturi.']
           ],
-          footnote: 'Cal valorar sempre 4 factors (4.1): tipus d’aigua, capacitat de bombeig, distància/desnivell i destí de l’aigua extreta (per no inundar altres zones).'
+          footnote: 'L’apartat 4.1 llista exactament 4 tipus de bombes (Autobombes, Motobombes, Electrobombes i Bombes especials per a llots i aigües greixoses) i 4 factors: tipus d’aigua, capacitat, distància/desnivell i destí de l’aigua.'
         },
         {
           type: 'diagram',
@@ -149,8 +149,9 @@ export const tema27Inundacions = {
           rows: [
             ['Límit al Mar (Escala Douglas)', 'Evitar entrar amb onatge > 2,5 m (Maregassa = Grau 5 Douglas: 2,5 a 4 m)', 'Fins a Forta Maror (Grau 4 Douglas: 1,25 a 2,5 m) és el límit màxim per a no especialistes'],
             ['Límit en Rius i Desembossament', 'Evitar entrar en rius d’aigües braves de Grau > 3 (Escala I–VI)', 'PROHIBIT a no especialistes entrar a l’aigua per a maniobres de DESEMBOSSAMENT (efecte sifó mortal!)'],
-            ['Zonatge en Rescat Aquàtic (5.4)', 'ZONA CALENTA = Zona d’Aigua (crítica) + Zona Humida (marges amb risc de caiguda)', 'A la Zona Humida és obligatori portar armilla de flotació i casc (i MAI l’EPI de foc pesant que s’enfonsa!)'],
-            ['Dispositiu de Seguretat al Riu', 'Regla "Un dins / un fora" · Guaita AIGÜES AMUNT · Seguretat AIGÜES AVALL', 'El guaita aigües amunt avisa amb xiulet si baixa un tronc o onada; l’equip aigües avall té bosses de corda a punt']
+            ['Zonatge en Rescat Aquàtic (ap. 5.2)', 'ZONA CALENTA = Zona d’Aigua (crítica) + Zona Humida (marges/espigons/rampes)', 'A la Zona Humida és obligatori portar armilla de flotació i casc (MAI l’EPI de foc pesant!)'],
+            ['Sistema LACES Aquàtic (ap. 5.3)', 'L Observador · A Punts d’ancoratge · C Comunicacions · E Rutes d’escapament · S Zona segura', 'Línia desembragable/punt segur per retirar-se i zona lliure d’aigua o punts elevats'],
+            ['Altres Riscos Habituals (ap. 5.4)', 'Hipotèrmia i HIDROCUCIÓ · Risc elèctric · Col·lapse · Contaminació · Arrossegament · ANIMALS perillosos', 'Accés progressiu i EPI tèrmic; amb animals grans/perillosos: embarcació o maniobres indirectes!']
           ]
         }
       ]
@@ -185,12 +186,12 @@ export const tema27Inundacions = {
           subtitle: 'Totes les xifres dels Capítols 1, 2 i 3',
           headers: ['Concepte', 'Dada Oficial Exacta', 'Detall d’Examen'],
           rows: [
-            ['Impacte Mundial i Història', '> 40% dels desastres mundials · Vallès 1962 (≈ 1.000 morts) · 1971 (21 morts)', 'Francolí 2019 (amb GREC) · Terres de l’Ebre 2018/2021/2023'],
-            ['Meandre i Aiguabarreig', 'Meandre: erosió i col·lapse del marge a la PART EXTERIOR de la corba', 'Aiguabarreig = confluència de dos rius on es multiplica el cabal'],
-            ['Període de Retorn (P = 1/T)', 'T10 = 10% · T50 = 2% · T100 = 1% · T500 = 0,2% de probabilitat anual', 'Freqüent (T10/T25), Ocasional (T50/T100), Excepcional (T500)'],
+            ['Impacte Mundial i Història (§1.2)', '> 40% dels desastres mundials · Vallès 1962 (gairebé 1.000 morts) · 1971 (21 morts)', 'Tarragona 1994 · Terres de l’Ebre 2018/2021/2023 (Espluga de Francolí 2019: ap. 4.10 GREC)'],
+            ['Parts del Riu (2.2) i 4 Tipus (2.3)', 'Meandre: erosió exterior · Aiguabarreig: confluència', '4 tipus: fluvials, avinguda sobtada (flash floods), costaneres i urbanes'],
+            ['Període de Retorn (2.4, P = 1/T)', 'T10 = 10% · T50 = 2% · T100 = 1% · T500 = 0,2% de probabilitat anual', 'Freqüent (T10/T25), Ocasional (T50/T100), Excepcional (T500)'],
             ['Intensitat Pluja SMC (30 min)', 'Llindar Baix: > 20 mm / 30 min · Llindar Alt: > 40 mm / 30 min', '1 mm = 1 L/m² (xàfecs torrencials sobtats)'],
             ['Acumulació Pluja SMC (24 h)', 'Llindar Baix: > 100 mm / 24 h · Llindar Alt: > 200 mm / 24 h', 'Matriu SMC escala 0 a 6 (1–3 llindar baix; 4–6 llindar alt)'],
-            ['Visors Hidrològics Oficials', 'ACA (conques internes de Catalunya) i SAIH Ebro (conca de l’Ebre)', 'Mesuren cabal en m³/s i nivell dels rius en temps real']
+            ['3 Visors Oficials (ap. 3.2)', '1. Mapa interactiu Protecció Civil · 2. Aforadors ACA · 3. SAIH Ebro', 'Cartografia/riscos (PC), conques internes (ACA) i conca Ebre (SAIH)']
           ]
         }
       ]
@@ -208,11 +209,11 @@ export const tema27Inundacions = {
           subtitle: 'Totes les regles dels Capítols 4 i 5',
           headers: ['Àmbit Operatiu', 'Regla i Límits Oficials del Manual MAN.SVMN.001', 'Punt Crític de Seguretat'],
           rows: [
-            ['Potabilització d’Aigua', '2 fases: 1. Clarificació (filtració/decantació) + 2. Desinfecció', 'Buidatge de fang i sòlids amb bombes de llots'],
-            ['3 Categories de Maniobres', '1. Indirectes (sense entrar a l’aigua: PRIORITÀRIES!) · 2. Directes · 3. Combinades', 'En les Combinades la corda va al sistema DESEMBRAGABLE de l’armilla!'],
-            ['Límits NO Especialistes', 'Evitar Mar > 2,5 m (Grau 5 Maregassa) · Riu Grau > 3 · Desembossament', 'Forta Maror (Grau 4 Douglas = 1,25 a 2,5 m) és el topall màxim'],
-            ['Zonatge Aquàtic (5.4)', 'Zona Calenta = Zona d’Aigua (crítica) + Zona Humida (marges/riberes)', 'A la Zona Humida és obligatori armilla i casc (mai EPI de foc!)'],
-            ['Seguretat al Riu (LACES)', 'Regla "Un dins / un fora" · Guaita AIGÜES AMUNT · Seguretat AIGÜES AVALL', 'Evitar l’efecte sifó en reixes, embornals i arbres atravessats']
+            ['4 Tipus Bombes (4.1) i Potabilització (4.3)', 'Autobombes, Motobombes, Electrobombes, Bombes de llots · 2 fases: Clarificació + Desinfecció', 'Embarcacions (4.6): mai motor amb víctimes submergides properes!'],
+            ['3 Categories de Maniobres (4.4)', '1. Indirectes (sense entrar a l’aigua: PRIORITÀRIES!) · 2. Directes · 3. Combinades', 'En les Combinades la corda va al sistema DESEMBRAGABLE de l’armilla!'],
+            ['Límits NO Especialistes (5.1)', 'Evitar Mar > 2,5 m (Grau 5 Maregassa) · Riu Grau > 3 · Desembossament', 'Forta Maror (Grau 4 Douglas = 1,25 a 2,5 m) és el topall màxim'],
+            ['Zonatge Aquàtic (ap. 5.2)', 'Zona Calenta = Zona d’Aigua (crítica) + Zona Humida (marges/riberes)', 'A la Zona Humida és obligatori armilla i casc (mai EPI de foc!)'],
+            ['LACES (5.3) i Altres Riscos (5.4)', 'L Observador · A Ancoratge · C Comunicacions · E Escapament · S Zona segura', 'Hidrocució (accés progressiu + EPI tèrmic) i animals perillosos (embarcació/indirectes)']
           ]
         },
         {
@@ -292,7 +293,7 @@ export const tema27Inundacions = {
     {
       id: 't34-q5',
       difficulty: 'Mitjà',
-      question: 'Com es subdivideix la Zona Calenta en una intervenció de rescat aquàtic segons l’apartat 5.4 del manual MAN.SVMN.001?',
+      question: 'Com es subdivideix la Zona Calenta en una intervenció de rescat aquàtic segons l’apartat 5.2 del manual MAN.SVMN.001?',
       options: [
         'En Zona de Corrent Principal (el tram central navegable amb embarcació) i Zona d’Esgotament (on s’instal·len les bombes de llots per drenar les rieres).',
         'En Zona d’Aigua (o crítica, la llera inundada) i Zona Humida (els marges i riberes amb risc de caiguda a l’aigua, on ja és obligatori l’EPI aquàtic i prohibit l’EPI de foc).',
@@ -300,7 +301,7 @@ export const tema27Inundacions = {
         'En Zona de Guaita (aigües amunt del punt d’impacte, sense necessitat d’EPI aquàtic) i Zona de Recuperació (aigües avall, on s’espera el SEM).'
       ],
       correctIndex: 1,
-      explanation: 'Apartat 5.4: la Zona Calenta aquàtica comprèn tant la Zona d’Aigua (crítica) com la Zona Humida (franja de ribera propera amb risc de relliscada o esfondrament).'
+      explanation: 'Apartat 5.2: la Zona Calenta aquàtica comprèn tant la Zona d’Aigua (crítica) com la Zona Humida (franja de ribera propera amb risc de relliscada o esfondrament).'
     },
     {
       id: 't34-q6',
@@ -313,7 +314,7 @@ export const tema27Inundacions = {
         'Tots dos marges per igual sense diferència.'
       ],
       correctIndex: 1,
-      explanation: 'Apartat 2.3 del manual: per força centrífuga el corrent colpeja i soscava la part exterior de la corba del meandre, podent fer cedir el talús.'
+      explanation: 'Apartat 2.2 del manual: en un meandre, a la part exterior s’hi erosiona el marge i pot col·lapsar.'
     },
     {
       id: 't34-q7',
@@ -357,15 +358,15 @@ export const tema27Inundacions = {
     {
       id: 't34-q10',
       difficulty: 'Fàcil',
-      question: 'Quins dos visors hidrològics oficials s’utilitzen a Catalunya per consultar en temps real el cabal dels rius de les conques internes i de la conca de l’Ebre?',
+      question: 'Quins 3 visors digitals oficials cita l’apartat 3.2 del manual MAN.SVMN.001 per valorar riscos i consultar cabals en temps real a Catalunya?',
       options: [
-        'El visor cartogràfic de l’ICGC (Institut Cartogràfic i Geològic de Catalunya) i el visor de trànsit del Servei Català de Trànsit.',
-        'El visor d’aforadors de l’ACA (Agència Catalana de l’Aigua, conques internes) i el visor SAIH Ebro (conca hidrogràfica de l’Ebre).',
-        'El visor d’infraestructures d’ADIF (xarxa ferroviària) i el visor meteorològic d’AENA per a conques mediterrànies.',
-        'El visor de Protecció Civil (CECAT) per a xarxes municipals i el visor exclusiu de l’SMC per a cabals subterranis.'
+        'El visor cartogràfic de l’ICGC, el visor de trànsit del Servei Català de Trànsit i el portal d’ADIF.',
+        '1) Mapa interactiu de Protecció Civil de Catalunya, 2) Mapa d’aforadors de l’ACA (conques internes) i 3) Mapa SAIH Ebro (conca de l’Ebre).',
+        'El visor d’infraestructures d’ADIF, el visor d’AENA i el registre municipal de clavegueram.',
+        'Únicament el visor de Protecció Civil (CECAT) i la xarxa d’aforadors de l’Agència Estatal de Meteorologia.'
       ],
       correctIndex: 1,
-      explanation: 'Apartat 3.3 del manual: l’ACA gestiona els aforadors de les conques internes i la CHE gestiona el sistema SAIH Ebro.'
+      explanation: 'Apartat 3.2 del manual: 1) Mapa interactiu de Protecció Civil de Catalunya (cons de dejecció, zones inundables per període de retorn, passos inundables), 2) Mapa d’aforadors de l’ACA (conques internes, embassaments i radar) i 3) Mapa SAIH Ebro (conca de l’Ebre).'
     },
     {
       id: 't34-q11',

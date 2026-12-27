@@ -144,7 +144,7 @@ export const tema18Electricitat = {
           heading: '5.2. Connexió en Sèrie vs. en Paral·lel i Aplicació als EPI Dielèctrics',
           paragraphs: [
             "En un circuit en SÈRIE els receptors es connecten un darrere l'altre formant un únic camí: per tots hi passa exactament la MATEIXA intensitat (I), la tensió total es reparteix (V_tot = V₁ + V₂) i les resistències se SUMEN (R_total = R₁ + R₂ + R₃). Si un element s'obre o es fon, s'interromp tot el circuit.",
-            "Aplicació vital per al bomber (Cap. 5.2): quan un bomber utilitza EPIs i eines dielèctriques (guants aïllants + botes dielèctriques + banqueta o estora aïllant + perxa), col·loca totes aquestes enormes resistències en SÈRIE amb la resistència del seu propi cos!",
+            "Aplicació vital per al bomber (§5.2.1): quan un bomber utilitza guants i botes dielèctriques (EPI) juntament amb la perxa i la banqueta dielèctrica (EPC), col·loca totes aquestes enormes resistències en SÈRIE amb la resistència del seu propi cos!",
             "Com que en sèrie les resistències se sumen (R_total = R_guants + R_cos + R_botes + R_banqueta), la resistència total es dispara a milions d'Ohms i, per la Llei d'Ohm (I = V / R_total), la intensitat que travessaria el cos cau a gairebé zero.",
             "En un circuit en PARAL·LEL tots els receptors es connecten als mateixos dos conductors (com tots els endolls i llums d'un habitatge a 230 V): tots reben la MATEIXA tensió (V), la intensitat es divideix per cada branca (I_tot = I₁ + I₂) i la resistència total equivalent és MÉS PETITA que la menor de les resistències!"
           ]
@@ -205,7 +205,7 @@ export const tema18Electricitat = {
           type: 'text',
           heading: '7.1–7.4. DC vs. AC (50 Hz), Monofàsic (230 V) vs. Trifàsic (400 V) i Càrregues R-L-C',
           paragraphs: [
-            "• Corrent Continu (DC): els electrons circulen sempre en el mateix sentit i amb tensió constant (bateries, plaques solars, TRAM/Metro/FGC/ADIF convencional).\n• Corrent Altern (AC): la tensió oscil·la seguint una ona sinusoïdal (xarxa elèctrica i AVE 25 kV). A Europa la freqüència és de 50 Hz: fa 50 cicles complets cada segon (cada cicle dura 1/50 = 20 ms) i el corrent canvia de sentit 100 vegades per segon (2 cops per cicle)!",
+            "• Corrent Continu (DC): el flux d’electrons circula sempre en el mateix sentit; el que defineix el DC és que la seva polaritat (direcció del flux) no canvia mai. La tensió o la intensitat SÍ que poden variar (per exemple, la tensió d’una bateria disminueix amb la descàrrega, però continua essent corrent continu). Exemples: bateries, plaques solars, TRAM/Metro/FGC/ADIF convencional.\n• Corrent Altern (AC): la tensió oscil·la seguint una ona sinusoïdal (xarxa elèctrica i AVE 25 kV). A Europa la freqüència és de 50 Hz: fa 50 cicles complets cada segon (cada cicle dura 1/50 = 20 ms) i el corrent canvia de sentit 100 vegades per segon (2 cops per cicle)!",
             "La xarxa de Baixa Tensió porta 4 conductors (3 Fases L₁, L₂, L₃ o R, S, T desfasades 120° + 1 Neutre N):\n• Subministrament MONOFÀSIC (1 Fase + Neutre): 230 V eficaços RMS (valor de pic = 230 × √2 ≈ 325 V).\n• Subministrament TRIFÀSIC (3 Fases + Neutre): tensió de línia entre dues fases = 400 V eficaços (230 × √3 ≈ 400 V; valor de pic ≈ 566 V).",
             "En AC existeixen 3 tipus de receptors:\n• Càrregues RESISTIVES pures (estufes, incandescents): V i I van en fase (sense desfasament; símil = barra rígida).\n• Càrregues INDUCTIVES (motors, bobines, transformadors): creen camps magnètics i la intensitat I va ENDARRERIDA respecte a V (símil = molla).\n• Càrregues CAPACITIVES (condensadors): la intensitat I va AVANÇADA respecte a V (s'usen per compensar l'efecte dels motors)."
           ]
@@ -249,13 +249,13 @@ export const tema18Electricitat = {
     },
     {
       pageNumber: 5,
-      shortLabel: 'Pàg. 5 · Cap. 7.5-8 Electromagnetisme',
-      title: '7.5–8. Conversions Elèctriques i Electromagnetisme (Motors i Transformadors)',
+      shortLabel: 'Pàg. 5 · Cap. 7.3-8 Electromagnetisme',
+      title: '7.3–8. Conversions Elèctriques i Electromagnetisme (Motors i Transformadors)',
       subtitle: 'Rectificadors, inversors, inducció electromagnètica de Faraday i per què un transformador només funciona en AC.',
       blocks: [
         {
           type: 'text',
-          heading: '7.5. Els 4 Convertidors d’Energia i 8. Principis d’Electromagnetisme',
+          heading: '7.3. Els 4 Convertidors d’Energia i 8. Principis d’Electromagnetisme',
           paragraphs: [
             "Per adaptar el corrent entre xarxa, bateries i motors s'utilitzen 4 convertidors:",
             "• 1) RECTIFICADOR (AC → DC): mitjançant díodes (carregador de mòbil o portàtils d'emissora). • 2) INVERSOR o ONDULADOR (DC → AC): plaques solars fotovoltaiques o vehicle elèctric.",
@@ -272,7 +272,7 @@ export const tema18Electricitat = {
         },
         {
           type: 'table',
-          title: 'Resum de Màquines i Convertidors Electromagnètics (MAN.GRAL.005 Cap. 7.5 i 8)',
+          title: 'Resum de Màquines i Convertidors Electromagnètics (MAN.GRAL.005 Cap. 7.3 i 8)',
           subtitle: 'Transformació d’energia i principi físic',
           headers: ['Dispositiu', 'Transformació que Realitza', 'Principi / Component Clau'],
           rows: [
@@ -315,8 +315,9 @@ export const tema18Electricitat = {
           heading: '9.1–9.2. Efectes Fisiològics del Corrent, Tensions Segures i Tensió de Pas',
           paragraphs: [
             "La gravetat d'una electrocució depèn principalment de la INTENSITAT (I, en mA) que travessa el cos i del temps d'exposició. En Corrent Altern (AC a 50 Hz): a ~0,5 mA percepció, a ~10 mA tetanització muscular (la mà queda enganxada) i a 30 mA (0,03 A) el llindar mortal de FIBRIL·LACIÓ VENTRICULAR (valor dels diferencials domèstics!).",
-            "En Corrent Continu (DC) és més fàcil deixar anar el conductor i no es produeix fibril·lació ventricular a baixos mA, però sí electròlisi de la sang i cremades internes profundes.",
-            "La resistència del cos humà baixa dràsticament si la pell està mullada o suada. Per això el Reglament Electrotècnic estableix les TENSIONS DE SEGURETAT màximes: en ambient SEC són de 50 V en AC i 120 V en DC; en ambient HUMIT o mullat es redueixen a la meitat exacta: 25 V en AC i 60 V en DC.",
+            "Amb corrent continu (DC), no es produeix fibril·lació ventricular. No obstant això, amb intensitats superiors, sí que pot haver-hi una contracció involuntària del cor que resulti en una aturada cardíaca (a més de cremades greus per efecte Joule i contraccions musculars violentes).",
+            "La resistència del cos humà baixa dràsticament si la pell està mullada o suada. Per això el manual (§9.1.1) recull les TENSIONS DE SEGURETAT màximes: en ambient SEC són de 50 V en AC i 120 V en DC; en ambient HUMIT o mullat es redueixen a la meitat exacta: 25 V en AC i 60 V en DC.",
+            "Els 3 escenaris del cos humà dins un circuit elèctric (§9.1.2):\n• 1) No formem part del circuit: toquem un sol element energitzat sense tancar camí cap a un altre potencial (estem aïllats, ex.: l’ocell al cable o el bomber sobre l’estora aïllant).\n• 2) Som el circuit (circuit en sèrie): el nostre cos tanca el circuit i és l’únic camí disponible (màxim risc; ex.: tocar fase i neutre, dues fases, fase i terra, o positiu i negatiu en DC).\n• 3) Som part del circuit (circuit en paral·lel): el nostre cos ofereix un camí addicional en paral·lel amb altres camins existents (ex.: un camió grua toca una línia i una persona toca el camió oferint menys resistència que els pneumàtics).",
             "Tensió de Pas (cable a terra): quan un cable d'alta o mitja tensió cau a terra, es crea un embut de potencials concèntrics al voltant del punt de contacte. Si camines amb gambades normals, la diferència de voltatge entre tots dos peus fa circular corrent per les cames.",
             "Maniobra obligatòria d'autoprotecció: allunyar-se fent PASSOS MOLT PETITS arrossegant els peus ben junts i tocant-se entre si (o saltant amb tots dos peus junts sense caure mai a terra!)."
           ]
@@ -327,7 +328,7 @@ export const tema18Electricitat = {
           subtitle: 'Xifres d’examen sobre fibril·lació, tensions límit i riscos d’incendi',
           headers: ['Paràmetre / Fenomen', 'Valor Oficial en AC (50 Hz)', 'Valor Oficial en DC', 'Mesura Operativa / Conseqüència'],
           rows: [
-            ['Llindar de Fibril·lació Ventricular', '30 mA (0,03 A)', 'Molt superior (predomina cremada i electròlisi)', 'Protecció amb Diferencial (ID) de 30 mA (10 mA en zones humites)'],
+            ['Llindar de Fibril·lació Ventricular', '30 mA (0,03 A)', 'No es produeix fibril·lació ventricular (amb intensitats superiors: contracció involuntària i aturada cardíaca)', 'Protecció amb Diferencial (ID) de 30 mA (10 mA en zones humites)'],
             ['Tensió de Seguretat en Ambient SEC', '50 V AC', '120 V DC', 'Per sota d’aquesta tensió el risc d’electrocució és mínim'],
             ['Tensió de Seguretat en Ambient HUMIT', '25 V AC (la meitat)', '60 V DC (la meitat)', 'Importantíssim en intervencions de bombers amb aigua!'],
             ['Tensió de Pas (Cable a terra)', 'Gradient de tensió al terreny entre els 2 peus', 'Gradient al terreny', 'Allunyar-se amb passos molt petits i els peus junts tocant-se'],
@@ -434,7 +435,7 @@ export const tema18Electricitat = {
     {
       id: 't11-q3',
       difficulty: 'Mitjà',
-      question: 'Com es col·loquen elèctricament els EPIs dielèctrics (guants, botes, banqueta aïllant) respecte al cos del bomber i quin efecte tenen sobre la resistència total?',
+      question: 'Com es col·loquen elèctricament els equips de protecció dielèctrics —guants i botes dielèctriques (EPI), perxa i banqueta dielèctrica (EPC)— respecte al cos del bomber i quin efecte tenen sobre la resistència total?',
       options: [
         'Es col·loquen en PARAL·LEL amb el cos del bomber perquè les seves resistències es divideixin i el corrent es derivi directament cap a terra.',
         'Es col·loquen en SÈRIE amb el cos del bomber perquè les seves resistències se sumin (R_total = R₁ + R₂ + R₃) i la intensitat caigui a gairebé zero.',
@@ -486,7 +487,7 @@ export const tema18Electricitat = {
     {
       id: 't11-q7',
       difficulty: 'Difícil',
-      question: 'Per què una SUBTENSIÓ (baixada anormal del voltatge de la xarxa) pot provocar l’incendi d’un motor elèctric segons l’apartat 9.3 del manual?',
+      question: 'Per què una SUBTENSIÓ (baixada anormal del voltatge de la xarxa) pot provocar l’incendi d’un motor elèctric segons l’apartat 9.2 del manual?',
       options: [
         'Perquè en baixar la tensió la freqüència de la xarxa puja automàticament a 100 Hz i duplica les pèrdues magnètiques per histèresi al nucli del rotor.',
         'Perquè per mantenir la mateixa potència mecànica (P = V · I), si baixa la tensió V el motor absorbeix molta més intensitat I, sobreescalfant els bobinats per efecte Joule (I² · R).',

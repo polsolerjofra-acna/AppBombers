@@ -27,11 +27,11 @@ export const QUESTIONS_PUNYETERES_4 = [
     options: [
       'Cisterna superior a 3.000 L (3.000–4.000 L), xassís 4×4 amb reductora i bomba combinada (BP 10–15 bar / AP 35–40 bar)',
       'Cisterna superior a 3.000 L (3.000–4.000 L), xassís 4×2 urbà/carretera i bomba combinada (BP 10–15 bar / AP 35–40 bar)',
-      'Cisterna de 1.000–2.000 L, xassís 4×2 urbà/carretera i bomba combinada (BP 10–15 bar / AP 35–40 bar)',
+      'Cisterna de 1.000–1.650 L, xassís 4×2 urbà/carretera i bomba combinada (BP 10–15 bar / AP 35–40 bar)',
       'Cisterna superior a 3.000 L (3.000–4.000 L), xassís 4×2 urbà/carretera i bomba únicament d\'alta pressió (35–40 bar)'
     ],
     correctIndex: 1,
-    explanation: 'El detall decisiu és la tracció: la BUP munta xassís 4×2 (urbà/carretera) amb cisterna > 3.000 L (3.000–4.000 L) i bomba combinada BP/AP, mentre que el xassís 4×4 amb reductora i bloqueig de diferencials correspon a la BRP (i 1.000–2.000 L a la BUL).'
+    explanation: 'El detall decisiu és la tracció: la BUP munta xassís 4×2 (urbà/carretera) amb cisterna > 3.000 L (3.000–4.000 L) i bomba combinada BP/AP, mentre que el xassís 4×4 amb reductora i bloqueig de diferencials correspon a la BRP (i 1.000–1.650 L a la BUL).'
   },
   {
     topic: 18,
@@ -397,15 +397,15 @@ export const QUESTIONS_PUNYETERES_4 = [
   {
     topic: 27,
     difficulty: 'Difícil',
-    question: '[PUNYETERA II · T27] Dins de les maniobres ofensives sobre la font en un incident químic (MAN.RRTT.000 Cap. 4), fins a quina pressió màxima és segur aplicar taponament/obturació i en quina fase s\'ha de fer sempre la despressurització d\'un recipient?',
+    question: '[PUNYETERA II · T27] Dins de les maniobres de contenció de MAN.RRTT.000 (§4.2.2), a quina pressió està contingut el líquid en un taponament i a què fa referència exactament la xifra d\'1,5 bar?',
     options: [
-      'Taponament segur només a pressió < 1,5 bar, i despressurització sempre en fase GAS (mai en fase líquida, excepte transvasament a cisterna buida)',
-      'Taponament segur fins a 5 bar, i despressurització sempre en fase LÍQUIDA per reduir més ràpidament el volum intern',
-      'Taponament segur només a pressió < 1,5 bar, i despressurització sempre en fase LÍQUIDA per evitar congelació de la vàlvula',
-      'Taponament segur només a pressió < 3,0 bar, i despressurització sempre en fase GAS'
+      'El líquid és a pressió atmosfèrica, i el < 1,5 bar és la pressió d\'aire d\'inflat dels coixins de taponament',
+      'El líquid està a 5 bar, i 1,5 bar és la pressió del núvol tòxic exterior',
+      'El líquid està a 10 bar, i 1,5 bar és la distància mínima de seguretat',
+      'El taponament només s\'aplica a gasos criogènics a -162 °C'
     ],
     correctIndex: 0,
-    explanation: 'El detall decisiu són els dos límits crítics de seguretat: el taponament/obturació (falques, pegats, coixins de cinturó) només és segur en fuites a baixa pressió (< 1,5 bar), i la despressurització s\'ha de fer sempre en fase GAS (evitant l\'expansió massiva de líquid a gas).'
+    explanation: 'Segons MAN.RRTT.000 §4.2.2 (doc p. 21 / PDF p. 22): l\'objectiu del taponament és reduir o tallar la fuita d\'un líquid contingut a PRESSIÓ ATMOSFÈRICA; el valor «sovint per sota d\'1,5 bar» correspon a la pressió d\'aire amb què funcionen els coixins de taponament.'
   },
   {
     topic: 27,
@@ -528,26 +528,26 @@ export const QUESTIONS_PUNYETERES_4 = [
     difficulty: 'Mitjà',
     question: '[PUNYETERA II · T30] En l\'emplaçament de vehicles davant d\'una estructura amb risc de col·lapse i en les tres fases de recerca sota runa (MAN.SVES.000), quina distància mínima s\'ha de respectar i quina condició exigeix la recerca canina per venteig?',
     options: [
-      'Vehicles a ≥ 1,5 × h; la recerca canina per venteig exigeix aturar motors però permet personal de suport dins la zona calenta',
-      'Vehicles a ≥ 2 × h (o ≥ 2 edificacions no afectades); la recerca canina per venteig exigeix zona calenta lliure de personal i fum',
-      'Vehicles a ≥ 2 × h; la recerca canina per venteig es fa sempre abans que la recerca física de crida i escolta',
-      'Vehicles a ≥ 15 m fixes; la recerca canina per venteig exigeix zona calenta lliure de personal i fum'
+      'Vehicles a una sola edificació no afectada; la recerca canina per venteig exigeix aturar motors però permet personal de suport dins la zona calenta',
+      'Vehicles a ≥ 2 edificacions no afectades (part alta del pendent); la recerca amb gossos ensinistrats/guia caní exigeix zona calenta lliure de personal i fum',
+      'Vehicles a ≥ 2 edificacions no afectades; la recerca amb gossos ensinistrats es fa sempre abans que la recerca física de crida i escolta',
+      'Vehicles a ≥ 15 m fixes; la recerca canina exigeix zona calenta lliure de personal i fum'
     ],
     correctIndex: 1,
-    explanation: 'El detall decisiu és la regla de seguretat 2 × h (dues vegades l\'alçada de l\'edifici) i l\'exigència del GRCR en venteig (3a fase): la zona calenta ha d\'estar LLIURE de personal i fum per no saturar l\'olfacte del gos (a diferència dels ≥ 15 m ordinaris en incendi de façana).'
+    explanation: 'El detall decisiu és l\'emplaçament de vehicles a ≥ 2 edificacions no afectades (sempre a la part alta del pendent) i l\'exigència dels gossos ensinistrats / guia caní en venteig (3a fase): la zona calenta ha d\'estar LLIURE de personal i fum per no saturar l\'olfacte del gos.'
   },
   {
     topic: 30,
     difficulty: 'Difícil',
-    question: '[PUNYETERA II · T30] Segons el marcatge INSARAG de víctimes i el codi universal de senyals acústics d\'emergència (MAN.SVES.000 Cap. 5 i Taula 6.5), què indica un rombe «C» i quin senyal acústic ordena «ATURAR OPERACIONS / SILENCI»?',
+    question: '[PUNYETERA II · T30] Segons el marcatge INSARAG de víctimes i el codi universal de senyals acústics d\'emergència (MAN.SVES.000 Cap. 5 i Taula 6.5), quan es considera revisada («Clear») una estructura i quin senyal acústic ordena «ATURAR OPERACIONS / SILENCI»?',
     options: [
-      'Rombe «C» (Clear): totes les víctimes vives i mortes han estat extretes; «Aturar operacions / Silenci»: 1 toc llarg de 3 segons',
-      'Rombe «C» (Clear): només s\'han extret les víctimes vives; «Aturar operacions / Silenci»: 3 tocs curts d\'1 segon',
-      'Rombe «C» (Clear): totes les víctimes vives i mortes han estat extretes; «Aturar operacions / Silenci»: 1 toc llarg (3 s) + 1 toc curt (1 s)',
-      'Rombe «C» (Confirmed): s\'ha confirmat una víctima viva (L-n); «Aturar operacions / Silenci»: 1 toc llarg de 3 segons'
+      'Totes les línies L/D ratllades («Clear»): totes les víctimes vives i mortes han estat extretes; «Aturar operacions / Silenci»: 1 toc llarg de 3 segons',
+      'Totes les línies L/D ratllades («Clear»): només s\'han extret les víctimes vives; «Aturar operacions / Silenci»: 3 tocs curts d\'1 segon',
+      'Totes les línies L/D ratllades («Clear»): totes les víctimes vives i mortes han estat extretes; «Aturar operacions / Silenci»: 1 toc llarg (3 s) + 1 toc curt (1 s)',
+      'Símbol «V» sense números: s\'ha confirmat una víctima viva (L-n); «Aturar operacions / Silenci»: 1 toc llarg de 3 segons'
     ],
     correctIndex: 0,
-    explanation: 'El detall decisiu és doble: el rombe «C» (Clear) només es dibuixa quan s\'han extret TOTES les víctimes (vives i mortes), i el senyal d\'«Aturar operacions / Silenci» és 1 toc llarg de 3 s (3 tocs curts d\'1 s = Evacuar; 1 llarg + 1 curt = Continuar).'
+    explanation: 'El detall decisiu és doble: al marcatge INSARAG de víctimes es van ratllant les línies L (vives) i D (mortes) fins que totes estan ratllades (revisada / «Clear»), i el senyal d\'«Aturar operacions / Silenci» és 1 toc llarg de 3 s (3 tocs curts d\'1 s = Evacuar; 1 llarg + 1 curt = Continuar).'
   },
 
   // =========================================================================
@@ -612,15 +612,15 @@ export const QUESTIONS_PUNYETERES_4 = [
   {
     topic: 32,
     difficulty: 'Difícil',
-    question: '[PUNYETERA II · T32] En l\'estabilització primària d\'un turisme sobre les quatre rodes i en les maniobres complementàries, quina funció compleix la «cinquena falca» (5 punts) i en què consisteix la maniobra «La Catalana»?',
+    question: '[PUNYETERA II · T32] En l\'estabilització primària d\'un turisme sobre les quatre rodes i en les maniobres d\'abordatge, on es col·loca la «cinquena falca» i en què consisteix la maniobra «La Catalana»?',
     options: [
-      'La cinquena falca sota la part posterior/Muntant C evita l\'enfonsament en tallar el sostre; «La Catalana» eleva el sostre d\'un turisme amb separador',
-      'La cinquena falca sota la part posterior/Muntant C evita l\'enfonsament en tallar el sostre; «La Catalana» és l\'abatiment del respatller del seient (cisalla/separador) per extreure la víctima en sentit de la marxa pel maleter',
+      'La cinquena falca als baixos de la part de darrere (evitant para-xocs); «La Catalana» eleva el sostre d\'un turisme amb separador',
+      'La cinquena falca als baixos de la part de darrere (evitant para-xocs, recomanable en vehicles A amb extracció posterior); «La Catalana» és l\'abatiment del respatller del seient (cisalla/separador) per extreure la víctima en sentit de la marxa pel maleter',
       'La cinquena falca sota el motor evita el capcineig; «La Catalana» talla els muntants A, B i C en bolcada lateral',
-      'La cinquena falca sota el Muntant C evita l\'enfonsament en tallar el sostre; «La Catalana» fa dos talls paral·lels amb serra de sabre al sostre'
+      'La cinquena falca als baixos posteriors; «La Catalana» fa dos talls paral·lels amb serra de sabre al sostre'
     ],
     correctIndex: 1,
-    explanation: 'El detall decisiu (MAN.SVVH.000 Cap. 4.3–4.4): «La Catalana» és l\'abatiment de seient amb cisalla o separador per extreure la víctima en sentit de la marxa/maleter; «La Tenda» és l\'elevació de sostre amb separador; «Llauna de sardines» és el desmunt parcial de sostre amb serra de sabre en ordre de marxa; i la cinquena falca evita que el xassís cedeixi en tallar el sostre.'
+    explanation: 'El detall decisiu (MAN.SVVH.000): la cinquena falca es col·loca als baixos de la part de darrere (evitant para-xocs, recomanable en cotxes A amb extracció posterior); «Llauna de sardines» pertany a 4.2 Maniobres d\'abordatge (4.2.4.b, desmunt parcial de sostre amb serra de sabre en ordre de marxa); «La Catalana» és l\'abatiment de seient amb cisalla o separador; i «La Tenda» és l\'elevació de sostre amb separador.'
   },
   {
     topic: 32,
@@ -711,7 +711,7 @@ export const QUESTIONS_PUNYETERES_4 = [
   {
     topic: 34,
     difficulty: 'Mitjà',
-    question: '[PUNYETERA II · T34] En el zonatge d\'un escenari aquàtic i el dispositiu de seguretat en riu (MAN.SVMN.001 Cap. 5.4), quin EPI és obligatori a la «Zona Humida» i on s\'han de situar el guaita i l\'equip de seguretat amb bosses de llançament?',
+    question: '[PUNYETERA II · T34] En el zonatge d\'un escenari aquàtic i el dispositiu de seguretat en riu (MAN.SVMN.001 Cap. 5.2), quin EPI és obligatori a la «Zona Humida» i on s\'han de situar el guaita i l\'equip de seguretat amb bosses de llançament?',
     options: [
       'EPI estructural de foc a la Zona Humida; guaita aigües avall i equip de seguretat aigües amunt',
       'Armilla de flotació i casc a la Zona Humida (mai EPI estructural); guaita aigües amunt (avisa amb xiulet) i equip de seguretat aigües avall',

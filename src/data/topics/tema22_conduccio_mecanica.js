@@ -12,7 +12,7 @@ export const tema22ConduccioMecanica = {
       "Aquest manual és essencial per a la conducció d'autobombes: prioritat de pas i l'excepció en temptatives de suïcidi (autòlisi), conducció amb boira, neu (< 7 °C) i cadenes (40–50 km/h), la cadena cinemàtica, suspensió (ballestes vs. helicoïdals vs. pneumàtica), connexió de la reductora (4H ↔ 4L sempre ATURAT!), la seqüència obligatòria de bloqueig dels 3 diferencials (1r Central ≤40 km/h → 2n Posterior ≤5 km/h → 3r Anterior ≤5 km/h), angles tot terreny (13°/12°), presa de força (PTO) i els anys d'obligatorietat a la UE (ABS 2004, Airbag 2006, ESP 2014, eCall 2018). Inclou 4 pàgines d'estudi i 2 pàgines finals de Resum.",
     hotTopics: [
       'Cap. 1-3: Prioritat de pas (llums blaus + sirena simultanis) i Excepció d’autòlisi (apagar sirena i llums en el tram final d’aproximació).',
-      'Cap. 4: Situacions adverses: boira/pluja intensa (evitar llums llargs), neu/gel (pèrdua d’adherència a < 7 °C; cadenes a l’eix motriu i velocitat màxima 40 a 50 km/h).',
+      'Cap. 4: Situacions adverses: boira/pluja intensa (evitar llums llargs), neu/gel (pèrdua d’adherència a < 7 °C; cadenes al darrere en vehicles pesants i velocitat màxima 40 a 50 km/h).',
       'Cap. 5.1-5.4: Cadena cinemàtica, suspensió (molls de fulla/ballestes per a camions pesants) i Caixa de transferència: passar de 2H → 4H en marxa a < 40 km/h en línia recta; passar a Reductora (4H ↔ 4L) SEMPRE amb el vehicle totalment ATURAT i en punt mort!',
       'Cap. 5.5-5.8: Ordre obligatori de bloqueig de diferencials: 1r Central/longitudinal (≤ 40 km/h) → 2n Posterior (≤ 5 km/h) → 3r Anterior (≤ 5 km/h, impedeix girar!). Angles TT d’un BUP (atac ≈ 13°, sortida ≈ 12°, ventral).',
       'Cap. 6: Anys d’obligatorietat a la UE: ABS (2004), Airbags (2006), ESP (2014) i eCall 112 (2018). Mans al volant a "les 9 i les 3" i prohibit portar taps auditius conduint.'
@@ -47,7 +47,7 @@ export const tema22ConduccioMecanica = {
             ['4.1. Camins Forestals (4×4)', 'Connectar la tracció total, reductora (4L) i bloqueig de diferencials ABANS d’entrar al tram complicat', 'Reductora 4L sempre amb el camió ATURAT · Prohibit bloquejar diferencials sobre asfalt!'],
             ['4.2. Pluja Intensa', 'Augmentar distància de seguretat i evitar frenades brusques (risc d’aquaplaning)', 'En travessar bassals profunds, provar els frens suament en sortir per assecar els discos/tambors'],
             ['4.3. Boira Densa (Art. 106)', 'Encendre llums d’encreuament (curts) i antiboira davanters i posteriors', 'EVITAR els llums de carretera (llargs) perquè les gotes en suspensió reflecteixen la llum i enlluernen!'],
-            ['4.4. Neu i Gel (< 7 °C)', 'Marxes llargues (2a o 3a) per reduir parell a roda i evitar que patinin · Muntar cadenes a l’eix motriu', 'A < 7 °C el pneumàtic convencional perd adherència · Velocitat màxima amb cadenes = 40 a 50 km/h!'],
+            ['4.4. Neu i Gel (< 7 °C)', 'Marxes llargues (2a o 3a) per reduir parell a roda i evitar que patinin · Muntar cadenes correctament (al darrere en vehicles pesants)', 'A < 7 °C el pneumàtic convencional perd adherència · Velocitat màxima amb cadenes = 40 a 50 km/h!'],
             ['4.5. Vent Lateral Fort', 'Subjectar fermament el volant i corregir l’efecte pantalla en avançar camions o sortir de túnels', 'Especial atenció a l’altura i centre de gravetat elevat de les autobombes i AEA']
           ]
         }
@@ -77,7 +77,8 @@ export const tema22ConduccioMecanica = {
             ['De 2H a 4H (4×2 → 4×4 llargues)', 'Es pot fer EN MARXA a velocitat < 40 km/h, en línia recta i sense accelerar bruscament', 'Connecta la tracció a l’eix davanter mantenint la relació de marxes normal'],
             ['De 4H a 2H (4×4 → 4×2)', 'Es pot desconnectar en marxa a qualsevol velocitat moderada en línia recta', 'Torna a tracció només a l’eix posterior per circular per carretera asfaltada'],
             ['De 4H a 4L (Connexió REDUCTORA)', 'OBLIGATORI amb el vehicle TOTALMENT ATURAT (0 km/h), trepitjant embragatge o en PUNT MORT (N)!', 'Desmultiplica el gir: redueix la velocitat a la meitat i MULTIPLICA la força (parell) a les rodes i la retenció del fre motor!'],
-            ['De 4L a 4H (Treure REDUCTORA)', 'OBLIGATORI amb el vehicle TOTALMENT ATURAT (0 km/h) i en punt mort (N)', 'Desacobla l’engranatge reductor per tornar a marxes llargues']
+            ['De 4L a 4H (Treure REDUCTORA)', 'OBLIGATORI amb el vehicle TOTALMENT ATURAT (0 km/h) i en punt mort (N)', 'Desacobla l’engranatge reductor per tornar a marxes llargues'],
+            ['4×4 Permanent vs. Opcional (§5.4)', 'Permanent: reductora independent dels bloquejos (no augmenta risc trencament en terreny adherent; aturat i punt mort) | Opcional: reductora vinculada al 4×4', 'En 4×4 opcional NO s’ha d’usar la reductora sobre asfalt o superfícies adherents']
           ]
         }
       ]
@@ -122,8 +123,9 @@ export const tema22ConduccioMecanica = {
             ['ABS (Antilock Braking System)', 'Obligatori a la UE des de l’any 2004 (Seguretat Activa)', 'Evita el bloqueig de les rodes en frenar a fons per poder mantenir el control de la direcció'],
             ['Airbags (Coixins de seguretat)', 'Obligatoris a la UE des de l’any 2006 (Seguretat Passiva)', 'Actuen conjuntament amb el cinturó i els pretensors pirotècnics'],
             ['ESP (Control d’Estabilitat)', 'Obligatori a la UE des de l’any 2014 (Seguretat Activa)', 'Frena selectivament cada roda per corregir el subviratge (marxa de morro) o sobreviratge (culada)'],
-            ['Sistema eCall (Trucada 112)', 'Obligatori a la UE des de l’any 2018 (Seguretat Terciària)', 'Truca automàticament al 112 i envia coordenades GPS en cas d’accident greu'],
-            ['Mans al volant i Oïda', 'Posició de mans a "les 9 i les 3" · Prohibit portar taps auditius!', 'Cinturó cordat sempre (prohibit descordar-se’l en marxa per vestir-se la jaqueta o l’ERA!)']
+            ['Sistema eCall (Trucada 112)', 'Obligatori a la UE des de l’any 2018 (Seguretat Passiva)', 'Truca automàticament al 112 i envia coordenades GPS en cas d’accident greu'],
+            ['Reposacaps (§6.1)', 'El centre del reposacaps ha de quedar a l’alçada de les orelles i en posició vertical (Seguretat Passiva)', 'Protegeix de la fuetada cervical en impactes frontals i posteriors'],
+            ['Mans al volant, Oïda i Cotxera (§6.2)', 'Mans a "les 9 i les 3" · Prohibit taps auditius · Vehicles de nova generació endollats a la cotxera!', 'Cinturó cordat sempre (molts accidents a Bombers passen en trajectes NO urgents!)']
           ]
         }
       ]
@@ -169,7 +171,7 @@ export const tema22ConduccioMecanica = {
             ['Prioritat de Pas', 'Ús SIMULTANI de senyals lluminosos (blaus) i acústics (sirena)', 'Responsabilitat sempre del conductor; no eximeix de respectar la seguretat'],
             ['Excepció en Autòlisi (3.2)', 'Desactivar sirena i llums en el tram final d’aproximació', 'Evita alterar emocionalment la persona en temptativa de suïcidi'],
             ['Boira i Pluja Intensa', 'Usar llums curts (encreuament) i antiboira · EVITAR llums llargs!', 'Els llums llargs es reflecteixen a les gotes d’aigua i creen una paret blanca'],
-            ['Neu i Gel (< 7 °C)', 'Pèrdua d’adherència a < 7 °C · Marxes llargues · Cadenes a l’eix motriu', 'Velocitat màxima amb cadenes de neu = 40 a 50 km/h'],
+            ['Neu i Gel (< 7 °C)', 'Pèrdua d’adherència a < 7 °C · Marxes llargues · Cadenes (al darrere en vehicles pesants)', 'Velocitat màxima amb cadenes de neu = 40 a 50 km/h'],
             ['Pistes Forestals', 'Connectar 4×4, reductora i bloquejos ABANS d’entrar al fang/pendent', 'Prohibit circular amb diferencials bloquejats sobre asfalt o ferm adherent']
           ]
         }
@@ -192,7 +194,7 @@ export const tema22ConduccioMecanica = {
             ['Caixa Transfer i Reductora', '2H → 4H en marxa a < 40 km/h | Reductora (4H ↔ 4L) SEMPRE ATURAT i punt mort!', 'La reductora multiplica el parell de força i la retenció del fre motor'],
             ['Ordre Bloqueig Diferencials', '1r Central (≤ 40 km/h) → 2n Posterior (≤ 5 km/h) → 3r Anterior (≤ 5 km/h)', 'El bloqueig anterior impedeix girar la direcció! Desbloqueig en ordre invers'],
             ['Angles Tot Terreny (BUP)', 'Angle d’Atac (frontal) ≈ 13° · Angle de Sortida (posterior) ≈ 12° · Angle Ventral', 'Testigos quadre: Taronja = precaució/revisió; Vermell = aturar immediatament'],
-            ['Obligatorietat UE Seguretat', 'ABS = 2004 · Airbags = 2006 · ESP = 2014 · eCall (112) = 2018', 'Mans a "les 9 i les 3" · Prohibit portar taps auditius o descordar cinturó en marxa']
+            ['Obligatorietat UE Seguretat', 'ABS = 2004 (Activa) · Airbags = 2006 (Passiva) · ESP = 2014 (Activa) · eCall 112 = 2018 (Passiva)', 'Reposacaps a l’alçada orelles · Mans "9 i 3" · Endollats a cotxera · Molts accidents en trajectes NO urgents']
           ]
         },
         {
@@ -243,12 +245,12 @@ export const tema22ConduccioMecanica = {
       question: 'A partir de quina temperatura ambient perden adherència els pneumàtics convencionals i quina és la velocitat màxima permesa quan es circula amb cadenes de neu?',
       options: [
         'A partir de < 0 °C; velocitat màxima amb cadenes = entre 70 i 80 km/h (muntades a l’eix davanter).',
-        'A partir de < 7 °C; velocitat màxima amb cadenes = entre 40 i 50 km/h (muntades sempre a l’eix motriu).',
+        'A partir de < 7 °C; velocitat màxima amb cadenes = entre 40 i 50 km/h (al darrere en vehicles pesants).',
         'A partir de < -5 °C; velocitat màxima amb cadenes = entre 20 i 25 km/h (muntades a l’eix posterior).',
         'A partir de < 12 °C; velocitat màxima amb cadenes = fins a 90 km/h en vies interurbanes asfaltades.'
       ],
       correctIndex: 1,
-      explanation: 'Apartat 4.4 del manual: per sota de 7 °C el cautxú convencional s’endureix i perd adherència; les cadenes es munten a l’eix motriu i limiten la velocitat màxima a 40–50 km/h.'
+      explanation: 'Apartat 4.4 del manual: per sota de 7 °C el cautxú convencional s’endureix i perd adherència; les cadenes es col·loquen al darrere en vehicles pesants i limiten la velocitat màxima a 40–50 km/h.'
     },
     {
       id: 't19-q4',
@@ -388,7 +390,7 @@ export const tema22ConduccioMecanica = {
         'ABS (2004): Seguretat activa.',
         'Airbags (2006): Seguretat passiva.',
         'ESP (2014): Seguretat passiva.',
-        'eCall 112 (2018): Seguretat terciària.'
+        'eCall 112 (2018): Seguretat passiva.'
       ],
       correctIndex: 2,
       explanation: 'Afirmació incorrecta: l’ESP (Control d’Estabilitat, obligatori des del 2014) pertany a la Seguretat ACTIVA perquè actua abans que es produeixi l’accident frenant selectivament les rodes per corregir subviratge o sobreviratge.'
@@ -438,12 +440,12 @@ export const tema22ConduccioMecanica = {
       question: 'En conducció amb neu o gel per sota de 7 °C, en quin eix s’han de muntar les cadenes de neu i quines marxes convé utilitzar per evitar que les rodes patinin?',
       options: [
         'Sempre a l’eix davanter encara que la tracció sigui posterior, utilitzant la 1a marxa curta amb el motor a altes revolucions i sense superar els 30 km/h.',
-        'A l’eix motriu (i si és 4×4 on indiqui el fabricant/manual), utilitzant marxes llargues (2a o 3a) per reduir el parell a roda i circulació màxima a 40–50 km/h.',
+        'Al darrere en vehicles pesants, utilitzant marxes llargues (2a o 3a) per reduir el parell a roda i circulació màxima a 40–50 km/h.',
         'A les quatre rodes simultàniament amb el bloqueig central activat, utilitzant únicament la marxa reductora (4L) i sense superar en cap cas els 80 km/h.',
         'Exclusivament a l’eix posterior sense direcció, circulant en 4a o 5a marxa amb el retardador hidràulic al màxim per evitar que les rodes motrius patinin.'
       ],
       correctIndex: 1,
-      explanation: 'Les cadenes es munten a l’eix motriu (velocitat màxima 40–50 km/h) i s’utilitzen marxes llargues (2a o 3a) per dosificar el parell motor i evitar pèrdues d’adherència.'
+      explanation: 'Segons l’apartat 4.4 del manual, les cadenes es col·loquen al darrere en vehicles pesants (velocitat màxima 40–50 km/h) i s’utilitzen marxes llargues (2a o 3a) per evitar pèrdues d’adherència.'
     }
   ]
 };

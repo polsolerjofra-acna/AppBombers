@@ -43,6 +43,7 @@ export const tema17Fisica = {
           type: 'text',
           heading: '2.6. No confondre! Parell/Moment de Forces (N·m) vs. Treball Mecànic (J)',
           paragraphs: [
+            "Un PARELL DE FORCES (§2.6.4) és un sistema de dues forces iguals en mòdul i direcció, però de sentit contrari, que actuen sobre un mateix objecte en punts d'aplicació diferents (produeixen rotació, però no translació). El moment es calcula multiplicant una de les forces per la distància que separa els seus punts d'aplicació.",
             "Tant el Moment de gir (M = F · d · sin α) com el Treball (W = F · d · cos α) multipliquen una força (N) per una distància (m), però signifiquen coses totalment diferents:",
             "• Moment o Parell (M): és una magnitud VECTORIAL que fa GIRAR; la força actua perpendicular al braç de palanca (sin 90° = 1) i la seva unitat es deixa sempre com Newton-metre (N·m), MAI Joule.",
             "• Treball (W): és una magnitud ESCALAR que mesura transferència d'energia en DESPLAÇAR un cos al llarg de la força (cos 0° = 1) i la seva unitat és el Joule (J = N·m)."
@@ -61,7 +62,7 @@ export const tema17Fisica = {
           trick:
             'Equivalències d’examen que cal saber al segon:\n• Velocitat: de m/s a km/h → multiplicar per 3,6 (20 m/s = 72 km/h; 10 m/s = 36 km/h; 25 m/s = 90 km/h).\n• Potència: 1 CV (cavall de vapor) = 735,5 W | 1 HP = 745,7 W.\n• Angles i girs: 1 rad = 57,3° (2π rad = 360°) | 1 rad/s = 9,55 rpm | 1 Ha (hectàrea) = 10.000 m².',
           example:
-            'Problema resolt del manual (Clau anglesa): Apliquem una força perpendicular de F = 200 N a l’extrem d’una clau anglesa de longitud d = 20 cm (0,2 m). Quin moment de gir exercim sobre el cargol?\n• M = F · d = 200 N × 0,2 m = 40 N·m.'
+            'Exemple il·lustratiu (Clau anglesa): Apliquem una força perpendicular de F = 200 N a l’extrem d’una clau anglesa de longitud d = 20 cm (0,2 m). Quin moment de gir exercim sobre el cargol?\n• M = F · d = 200 N × 0,2 m = 40 N·m.'
         },
         {
           type: 'easy',
@@ -85,7 +86,7 @@ export const tema17Fisica = {
         {
           type: 'table',
           title: 'Prefixos del Sistema Internacional (Múltiples i Submúltiples)',
-          subtitle: 'Taula de potències de 10 del manual MAN.GRAL.003 (Capítol 2.3)',
+          subtitle: 'Taula de potències de 10 del manual MAN.GRAL.003 (Capítol 2.4)',
           headers: ['Múltiple', 'Símbol i Factor', 'Submúltiple', 'Símbol i Factor', 'Exemple Operatiu a Bombers'],
           rows: [
             ['Giga', 'G = 10⁹ (1.000.000.000)', 'Nano', 'n = 10⁻⁹ (0,000000001)', 'Freqüències ràdio UHF/TETRA (MHz / GHz)'],
@@ -156,7 +157,7 @@ export const tema17Fisica = {
           paragraphs: [
             "• MRU (Moviment Rectilini Uniforme): la velocitat és constant i l'acceleració és zero (d = v · t). Serveix per calcular temps de desplaçament a velocitat de creuer.",
             "• MUA (Moviment Uniformement Accelerat): hi ha una acceleració constant a (positiva si accelera, com en caiguda lliure g = 9,8 m/s²; negativa si frena). Les seves equacions permeten calcular la distància de frenada d'un camió o la velocitat d'impacte en caure una eina.",
-            "• Moviment Circular: encara que la rapidesa sigui constant (com el rodet d'una bomba o un camió en una corba de radi r), el vector velocitat canvia contínuament de direcció gràcies a l'ACCELERACIÓ CENTRÍPETA (a_c = v² / r = ω² · r), dirigida sempre cap al centre de la corba."
+            "• Moviment Circular: encara que la rapidesa sigui constant (com el rodet d'una bomba o un camió en una corba de radi r), el vector velocitat canvia contínuament de direcció gràcies a l'ACCELERACIÓ CENTRÍPETA (a_c = v² / r = ω² · r), dirigida sempre cap al centre de la corba. La força real que permet girar és la força centrípeta (cap al centre); el que percebem cap a l'exterior és la reacció, és a dir, «la mal anomenada força centrífuga» (§4.1.5)."
           ]
         },
         {
@@ -170,7 +171,7 @@ export const tema17Fisica = {
             { symbol: 'a_c = v² / r', meaning: 'Acceleració centrípeta (m/s²). Creix amb el QUADRAT de la velocitat!' }
           ],
           trick:
-            "Per què bolquen els camions en una corba? Perquè l'acceleració i la força centrífuga depenen de v² / r: si entres en una corba al DOBLE de velocitat (2·v), la força lateral que t'empeny a bolcar o derrapar es multiplica per QUATRE (4×)!",
+            "Per què bolquen els camions en una corba? Perquè l'acceleració centrípeta (i la percepció de «la mal anomenada força centrífuga», quan en realitat la força real és la centrípeta cap al centre) depenen de v² / r: si entres en una corba al DOBLE de velocitat (2·v), la força lateral necessària per girar (el fregament dels pneumàtics) es multiplica per QUATRE (4×)!",
           example:
             '2 Problemes resolts del manual MAN.GRAL.003:\n1) Frenada d’autobomba: Un camió circula a 72 km/h (v_i = 20 m/s) i frena a fons amb desacceleració a = -5 m/s² fins a aturar-se (v_f = 0). Quant triga i quants metres recorre?\n• Temps: t = (0 - 20) / (-5) = 4 segons.\n• Distància: d = (0² - 20²) / (2 × -5) = -400 / -10 = 40 metres (o amb v_mitjana = 10 m/s × 4 s = 40 m!).\n2) Caiguda d’un martell: Cau una eina des de h = 20 m d’alçada (g = 9,8 m/s²). Amb quina velocitat impacta a terra?\n• v = √(2 · 9,8 · 20) = √392 ≈ 19,8 m/s (× 3,6 ≈ 71,3 km/h!).'
         },
@@ -180,7 +181,7 @@ export const tema17Fisica = {
           metaphor:
             'Imagina frenar una bicicleta costa avall o entrar massa ràpid en una rotonda mullada:',
           explanation:
-            "1) Truc de la Frenada (sense memoritzar fórmules llargues): si el camió va a 20 m/s (72 km/h) i perd 5 m/s cada segon fins a parar-se (0 m/s), triga 20 ÷ 5 = 4 segons. Quina ha estat la seva velocitat mitjana mentre frenava? La meitat de 20, és a dir 10 m/s! Doncs 10 m/s × 4 s = 40 metres recorreguts!\n\n2) Caiguda lliure: la gravetat et fa guanyar uns 10 m/s (9,8 m/s²) cada segon que caus.\n\n3) El parany del QUADRAT (v²): tant la distància de frenada com la força centrífuga que et fa bolcar en una corba (a_c = v²/r) porten v al quadrat. Si entres a una corba al DOBLE de velocitat, necessites 4 VEGADES més adherència (2² = 4) i 4 VEGADES més metres per frenar!",
+            "1) Truc de la Frenada (sense memoritzar fórmules llargues): si el camió va a 20 m/s (72 km/h) i perd 5 m/s cada segon fins a parar-se (0 m/s), triga 20 ÷ 5 = 4 segons. Quina ha estat la seva velocitat mitjana mentre frenava? La meitat de 20, és a dir 10 m/s! Doncs 10 m/s × 4 s = 40 metres recorreguts!\n\n2) Caiguda lliure: la gravetat et fa guanyar uns 10 m/s (9,8 m/s²) cada segon que caus.\n\n3) El parany del QUADRAT (v²): tant la distància de frenada com l'acceleració centrípeta que necessites en una corba (a_c = v²/r — la real és cap al centre; cap a fora només notes la reacció, «la mal anomenada força centrífuga»!) porten v al quadrat. Si entres a una corba al DOBLE de velocitat, necessites 4 VEGADES més adherència (2² = 4) i 4 VEGADES més metres per frenar!",
           takeaway:
             'Velocitat × 2 ⇒ Distància de frenada × 4 i Força de bolcada × 4. Per calcular una frenada ràpida: (v_inicial ÷ 2) × temps.'
         },
@@ -553,7 +554,7 @@ export const tema17Fisica = {
         '1 CV = 981 W | 1 rad/s = 3,6 rpm.'
       ],
       correctIndex: 1,
-      explanation: 'Taula d’equivalències del Capítol 2.2: 1 CV = 735,5 W i 1 rad/s = 9,55 rpm.'
+      explanation: 'Taula d’equivalències del Capítol 2.3: 1 CV = 735,5 W i 1 rad/s = 9,55 rpm.'
     },
     {
       id: 't9-q10',
@@ -626,12 +627,12 @@ export const tema17Fisica = {
       question: 'Quin valor té l’Avantatge Mecànic (AM) d’una palanca de 3r gènere (on la potència s’aplica entre el punt de suport i la resistència)?',
       options: [
         'Sempre superior a 1 (AM > 1), ja que el braç de potència supera el braç de resistència.',
-        'Sempre menor o igual que 1 (AM ≤ 1), ja que el braç de potència és inferior al braç de resistència.',
+        'Sempre inferior a 1 (AM < 1), ja que el braç de potència és inferior al braç de resistència.',
         'Exactament igual a 2 (AM = 2) quan la càrrega se situa al punt mitjà de la barra.',
         'Igual a 1 (AM = 1) o superior quan la càrrega es col·loca a l’extrem oposat al fulcre.'
       ],
       correctIndex: 1,
-      explanation: 'En una palanca de 3r gènere (com unes pinces o l’avantbraç humà), la potència queda entre el fulcre i la resistència (bp ≤ br), de manera que AM = bp / br ≤ 1. No multiplica la força, sinó que permet guanyar velocitat i recorregut.'
+      explanation: 'En una palanca de 3r gènere (com una autoescala, un braç de retroexcavadora o unes pinces), la potència s’aplica entre el fulcre i la resistència (d_in < d_out), de manera que l’avantatge mecànic és sempre estrictament inferior a 1 (AM < 1). No multiplica la força, sinó que permet guanyar distància o velocitat a costa de la força.'
     },
     {
       id: 't9-q16',

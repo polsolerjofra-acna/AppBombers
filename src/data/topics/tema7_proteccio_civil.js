@@ -7,19 +7,19 @@ export const tema7ProteccioCivil = {
   estimatedMinutes: 45,
   importance: {
     title: "Radar d'Examen — Tema 21 (MAN.GRAL.001 V.1): Gestió d'Emergències i Protecció Civil",
-    frequency: 'Molt Alta (4-6 preguntes fixes sobre Llei 4/1997, Plans PROCICAT/PAU, 5 Grups i CCA)',
+    frequency: 'Molt Alta (4-6 preguntes fixes sobre Llei 4/1997, Plans PROCICAT/PAU, Grups Actuants i CCA)',
     summary:
-      "Manual de 6 capítols que defineix el marc jurídic i operatiu de la Protecció Civil a Catalunya, l'Estat i la UE. Inclou 4 pàgines de desenvolupament per capítols + 2 pàgines finals de Resum Executiu amb totes les dates, lleis, fases i òrgans operatius.",
+      "Manual de 6 capítols que defineix el marc jurídic i operatiu de la Protecció Civil a Catalunya, l'Estat i la UE. Inclou 4 pàgines de desenvolupament per capítols + 2 pàgines finals de Resum Executiu amb totes les dates, lleis, fases, grups i òrgans operatius.",
     hotTopics: [
-      'Cap. 1-2: Cicle de l’emergència (Reducció, Preparació, Resposta, Recuperació), Resiliència i Fórmula del Risc (Perill × Vulnerabilitat × Exposició).',
-      'Cap. 3: Evolució a Catalunya (1986 càmping, 1994 Llei 5/1994, 1995 DGEiSC, 1997 Llei 4/1997), obligació municipal (>20.000 hab.), Llei estatal 17/2015 i Mecanisme Europeu UCPM (ERCC / ECPP en 3 passos).',
-      'Cap. 4: Plans Territorials (PROCICAT, PBEM), Especials (INFOCAT, INUNCAT, PLASEQCAT, TRANSCAT, NEUCAT, SISMICAT, RADCAT, AEROCAT, CAMCAT, ALLAUCAT, VENCAT), PAU (Decret 30/2015), cicle de vida (5 fases / revisió 4 anys), fases d’activació (Prealerta, Alerta, Emergència 1 i 2) i PLEGEM.',
-      'Cap. 5-6: Estructura operativa (Direcció, Comitè Assessor, CCA [Bombers vs. Mossos si és intencionat], els 5 Grups d’Actuació, PAG, CECAT, CECOPAL, 6 SCT + 1 SCB i 112).'
+      'Cap. 1-2: Cicle de l’emergència (Reducció, Preparació, Resposta, Recuperació), Resiliència i Fórmula del Risc (Perill × Vulnerabilitat × Exposició), i classificació de riscos (naturals [meteorològics, geològics, biològics], tecnològics i socials/antròpics).',
+      'Cap. 3: Evolució a Catalunya (1986 Cos de Bombers, Llei 5/1994, 1995 PROCICAT, Llei 4/1997), obligació municipal (>20.000 hab.), Llei estatal 17/2015 (art. 28 interès nacional i UME) i Mecanisme Europeu UCPM (2001, ERCC Brussel·les 24 h i certificació ECPP en 3 passos).',
+      'Cap. 4: Plans Especials (INFOCAT, INUNCAT, NEUCAT, VENTCAT, SISMICAT, PLASEQCAT, PLASEQTA, TRANSCAT, CAMCAT, RADCAT, AEROCAT, ALLAUCAT, Pla de Pandèmies), Territorials (PROCICAT, PROCICAT-ferrocarril, PBEM), DUPROCIM, PAU, 4 blocs de contingut, cicle de vida (5 fases / revisió mínim cada 4 anys) i PLEGEM (estatal).',
+      'Cap. 5-6: Estructura operativa (Direcció, Comitè d’Emergències, CCA, Grups actuants [Intervenció, Sanitari, Ordre, Logístic, Experts i Judicial], PAG [Pla d’Actuació de Grup], Voluntariat, Confinament/Evacuació, ES-Alert, CECAT Barcelona/Tarragona, CECOPAL, 6 SCT + Sala Central) i Divulgació/sensibilització.'
     ],
     traps: [
-      'Confondre qui dirigeix el CCA: per norma general el dirigeix el Cap de la Intervenció de Bombers, EXCEPTE si l’origen és un acte intencionat o criminal (on el dirigeix Mossos d’Esquadra).',
-      'Confondre el llindar poblacional que obliga un municipi a tenir servei propi de Protecció Civil i PAM territorial: > 20.000 habitants (o risc especial).',
-      'Confondre DUPROCIM (Document Únic de Protecció Civil Municipal) amb PAU (Pla d’Autoprotecció d’una empresa o activitat, Decret 30/2015, revisió cada 4 anys).'
+      'Confondre qui coordina el CCA: per defecte el màxim responsable del Grup d’Intervenció (Bombers), tret que la Direcció del Pla designi una altra persona; en emergències de caràcter intencionat recau automàticament en el màxim responsable del Grup d’Ordre.',
+      'Confondre el PLEGEM (Pla Estatal General d’Emergències de Protecció Civil, d’àmbit estatal) o el PAG (Pla d’Actuació de Grup, que detalla com actua cada grup actuant) amb altres sigles inventades.',
+      'Confondre el llindar poblacional que obliga un municipi a tenir servei municipal de Protecció Civil: > 20.000 habitants (amb caràcter general).'
     ]
   },
   pages: [
@@ -33,28 +33,28 @@ export const tema7ProteccioCivil = {
           type: 'text',
           heading: '1.1–1.2. Les 4 Fases del Cicle de l’Emergència i el Concepte de Resiliència',
           paragraphs: [
-            "La gestió moderna de les emergències s'estructura com un cicle continu de 4 fases:",
-            "• 1) Reducció (Prevenció i Mitigació): mesures prèvies al sinistre per evitar-lo o disminuir-ne la gravetat.",
-            "• 2) Preparació: elaboració de plans d'emergència, formació, simulacres i sistemes d'alerta primerenca.",
-            "• 3) Resposta: intervenció operativa immediata quan esclata la crisi per salvar vides, béns i medi ambient.",
-            "• 4) Recuperació: rehabilitació de serveis essencials i reconstrucció per tornar a la normalitat.",
-            "La RESILIÈNCIA (secció 1.2) és la capacitat d'un sistema o comunitat exposada a un perill per resistir, absorbir, adaptar-se i recuperar-se dels seus efectes de manera oportuna i eficaç."
+            "La gestió moderna de les emergències s'estructura com un cicle continu i dinàmic de 4 fases (no seqüencial lineal, sinó de millora contínua):",
+            "• 1) Reducció del risc (Mitigation): mesures proactives i preventives per evitar que el risc esdevingui emergència o minimitzar-ne els efectes (reforç d'estructures, barreres, regulació urbanística).",
+            "• 2) Preparació (Preparedness): elaboració i implantació de plans, formació, simulacres, sistemes d'alerta primerenca i capacitació ciutadana en autoprotecció.",
+            "• 3) Resposta (Response): actuació operativa immediata quan es produeix l'emergència per protegir vides, béns i medi ambient.",
+            "• 4) Recuperació (Recovery): restabliment de serveis essencials, assistència a afectats, suport psicosocial, rehabilitació del medi i avaluació per millorar plans.",
+            "La RESILIÈNCIA (secció 1.2) és la capacitat d'una persona, comunitat, organització o sistema per resistir, absorbir, adaptar-se i recuperar-se davant d'una situació adversa o emergència, sortint-ne enfortits."
           ]
         },
         {
           type: 'mnemonic',
           variant: 'formula',
           title: '2.1. Equació Fonamental del Risc i els seus 3 Factors',
-          formula: 'Risc = Perill (Perillositat) × Vulnerabilitat × Exposició (Valor)',
+          formula: 'Risc = Perill × Vulnerabilitat × Exposició',
           variables: [
-            { symbol: 'Perill', meaning: 'Probabilitat que es produeixi un fenomen destructiu d’una determinada intensitat en un lloc i temps (ex: riuada, sisme)' },
-            { symbol: 'Vulnerabilitat', meaning: 'Grau de fragilitat o susceptibilitat dels elements exposats a patir danys (ex: qualitat constructiva d’un edifici)' },
-            { symbol: 'Exposició', meaning: 'Quantitat de persones, béns econòmics, infraestructures o patrimoni natural presents a la zona afectada' }
+            { symbol: 'Perill', meaning: 'Probabilitat que es produeixi un fenomen d’una determinada intensitat (ex: desbordament d’un riu, tempesta, terratrèmol)' },
+            { symbol: 'Vulnerabilitat', meaning: 'Capacitat o incapacitat d’un element per resistir l’impacte del fenomen (ex: edifici sense mesures antisísmiques)' },
+            { symbol: 'Exposició', meaning: 'Nombre i temps que els elements vulnerables estan en contacte amb el perill (ex: escola en zona inundable)' }
           ],
           trick:
-            'Si qualsevol dels 3 factors és ZERO, el Risc és ZERO! Un terratrèmol de magnitud 8 al mig d’un desert deshabitat sense cap persona ni infraestructura (Exposició = 0) té un Perill altíssim, però un Risc nul.',
+            'El risc desapareix si qualsevol dels 3 factors es redueix a ZERO! Tot i que sovint no podem eliminar el perill natural, sí podem reduir la vulnerabilitat o limitar l’exposició.',
           example:
-            'Tipologies de riscos al manual (2.2): 1) Naturals (meteorològics [INUNCAT, NEUCAT, VENCAT], geofísics [SISMICAT, VOLCAT], biològics), 2) Tecnològics (químic Seveso [PLASEQCAT], transport MMPP [TRANSCAT], radiològic [RADCAT], aeronàutic [AEROCAT]) i 3) Antròpics (incendis forestals [INFOCAT], concentracions humanes, atemptats).'
+            'Classificació dels riscos (2.2): 1) Naturals (meteorològics, geològics [terratrèmols, allaus, esllavissades, volcans] i biològics [pandèmies, plagues]; al mapa de riscos 2.4 s’hi inclouen els incendis forestals), 2) Tecnològics (químics/nuclears, explosions industrials, transport MMPP, falles en infraestructures crítiques) i 3) Socials o antròpics (accidents de trànsit col·lectius, grans aglomeracions, actes violents, vulnerabilitat social).'
         }
       ]
     },
@@ -62,32 +62,32 @@ export const tema7ProteccioCivil = {
       pageNumber: 2,
       shortLabel: 'Pàg. 2 · Cap. 3 Sistema PC',
       title: '3. El Sistema de Protecció Civil: Catalunya, Estat (Llei 17/2015) i Europa (UCPM)',
-      subtitle: 'Cronologia històrica a Catalunya (1986–1997), llindar de >20.000 hab. i Mecanisme Europeu.',
+      subtitle: 'Evolució a Catalunya (1986–1997), llindar de >20.000 hab., art. 28 Llei 17/2015 i Mecanisme Europeu.',
       blocks: [
         {
           type: 'table',
-          title: '3.2–3.4. Cronologia i Nivells Competencials del Sistema de Protecció Civil',
+          title: '3.2–3.4. Evolució i Nivells Competencials del Sistema de Protecció Civil',
           subtitle: 'Fites legislatives i distribució d’autoritats segons el Capítol 3 de MAN.GRAL.001',
           headers: ['Fita / Nivell Territorial', 'Norma o Data Oficial', 'Contingut i Competències Clau d’Examen'],
           rows: [
-            ['1986 (Origen a Catalunya)', 'Incendi del Càmping Els Alfacs / Desastres anys 80', 'Impuls dels primers plans d’emergència i coordinació civil a Catalunya.'],
-            ['1994 (Llei de Bombers)', 'Llei 5/1994, de 4 de maig', 'Regulació dels serveis de prevenció i extinció d’incendis i de salvaments de Catalunya.'],
-            ['1995 (Creació Direcció General)', 'Creació de la DGEiSC (1995)', 'Direcció General d’Emergències i Seguretat Civil (actualment DGPEIS per a Bombers i DGPC per a Protecció Civil).'],
-            ['1997 (Llei de Protecció Civil de Catalunya)', 'Llei 4/1997, de 20 de maig', 'Llei vigent de Protecció Civil de Catalunya: estructura els plans territorials, especials i d’autoprotecció, la Comissió de PC i el CECAT.'],
-            ['3.3.1. Nivell Local (Municipis)', 'Alcalde/essa | Obligatori > 20.000 habitants', 'L’Alcalde és la màxima autoritat local de PC. Els municipis de MÉS DE 20.000 HABITANTS (i els de risc especial) estan obligats a disposar de servei propi de PC i pla municipal (PAM/DUPROCIM).'],
-            ['3.3.2. Nivell Autonòmic (Generalitat)', 'Conseller/a d’Interior (i President/a si s’esdevé)', 'Direcció dels plans PROCICAT i Plans Especials; homologació a través de la Comissió de Protecció Civil de Catalunya.'],
-            ['3.3.3. Nivell Estatal', 'Llei 17/2015 del Sistema Nacional de PC', 'Regula les emergències d’Interès Nacional (Nivell 3 estatal), dirigides pel Ministre de l’Interior (amb suport de la UME i el CENEM).'],
-            ['3.5. Mecanisme Europeu (UCPM)', 'ERCC (Brussel·les) + ECPP (Pool Europeu)', 'Actua en 3 passos quan una catàstrofe supera la capacitat d’un Estat: 1) L’Estat afectat sol·licita ajuda a l’ERCC → 2) L’ERCC activa el pool ECPP i coordina les ofertes dels estats → 3) L’Estat afectat accepta i dirigeix els equips sobre el seu territori.']
+            ['1986 (Bombers de la Generalitat)', 'Creació del Cos (1986)', 'Creació del Cos de Bombers de la Generalitat de Catalunya com a servei de resposta a les emergències a Catalunya.'],
+            ['Llei de Bombers (1994)', 'Llei 5/1994', 'Llei dels serveis de prevenció i extinció d’incendis de Catalunya.'],
+            ['PROCICAT (1995)', 'Aprovació progressiva de plans (1995)', 'Aprovació progressiva dels plans de protecció civil, inclòs el PROCICAT l’any 1995, i posteriorment els plans especials (INFOCAT, INUNCAT, PLASEQCAT, etc.).'],
+            ['Llei de PC de Catalunya (1997)', 'Llei 4/1997', 'Llei de protecció civil de Catalunya; juntament amb la creació de la Direcció General de Protecció Civil com a òrgan tècnic de planificació i coordinació.'],
+            ['3.3.1 / 3.4.1. Àmbit Local (Municipis)', 'Alcalde/essa | > 20.000 habitants', 'Els municipis de més de 20.000 habitants estan obligats a disposar de servei municipal de PC amb caràcter general. L’alcalde elabora/activa els plans municipals, dirigeix el CECOPAL i presideix la Comissió Municipal de PC.'],
+            ['3.3.2 / 3.4.2. Àmbit Autonòmic (Generalitat)', 'Conseller/a d’Interior', 'La DGPC elabora/actualitza plans i gestiona el CECAT. El conseller/a d’Interior activa plans autonòmics, dirigeix estratègicament l’emergència i el CECAT, i presideix la Comissió de PC de Catalunya (òrgan homologador).'],
+            ['3.3.3 / 3.4.3. Àmbit Estatal', 'Llei 17/2015 (Sistema Nacional de PC)', 'El Ministeri de l’Interior aprova plans estatals (com el PLEGEM), pot declarar emergències d’interès nacional (art. 28 Llei 17/2015) i activar la UME (que assumeix la direcció operativa si hi ha interès nacional, o actua com a suport si no n’hi ha).'],
+            ['3.5. Mecanisme Europeu (UCPM, 2001)', '4 eixos: Activació · ERCC · Mòduls ECPP · Formació/Prevenció', 'L’ERCC (Brussel·les) opera 24 h. Els mòduls d’intervenció (USAR, bombeig, forestals, mèdic, NRBQ) s’inscriuen al pool ECPP i superen una certificació en 3 passos: 1) visita consultiva, 2) exercici de taula/despatx (table-top) i 3) exercici real de camp.']
           ],
-          footnote: 'Memoritza: Llei 5/1994 = Bombers | Llei 4/1997 = Protecció Civil Catalunya | Llei 17/2015 = Sistema Nacional PC | >20.000 hab. = obligació municipal.'
+          footnote: 'Memoritza: 1986 = Bombers Generalitat | Llei 5/1994 = Bombers | 1995 = PROCICAT | Llei 4/1997 = PC Catalunya | Llei 17/2015 = Sistema Nacional PC | >20.000 hab. = obligació municipal.'
         },
         {
           type: 'text',
-          heading: 'No confondre! Nivell 1 vs. Nivell 2 vs. Nivell 3 en Protecció Civil',
+          heading: '3.3–3.4. Els 3 Àmbits de Protecció Civil i el Paper de la UME (art. 28 Llei 17/2015)',
           paragraphs: [
-            "• Nivell 1 (Local / Municipal): emergència assumible amb els mitjans propis del municipi (activació del PAM/PBEM municipal i CECOPAL, sota direcció de l'Alcalde/essa).",
-            "• Nivell 2 (Supramunicipal / Autonòmic): supera la capacitat municipal o afecta més d'un municipi; s'activen els plans de la Generalitat (PROCICAT o Plans Especials com INFOCAT/PLASEQCAT) des del CECAT, sota direcció del Conseller/a d'Interior.",
-            "• Nivell 3 (Interès Nacional — Llei 17/2015): emergència que supera la capacitat autonòmica o afecta diverses comunitats autònomes (o requereix coordinació estatal d'emergència); la declara i dirigeix el Ministre de l'Interior (amb suport de la UME i el CENEM)."
+            "• Àmbit local (municipal): primera baula del sistema. L'alcalde activa els plans municipals, dirigeix el CECOPAL i presideix la Comissió Municipal de Protecció Civil. Obligació general de servei municipal en municipis > 20.000 habitants.",
+            "• Àmbit autonòmic (Generalitat de Catalunya): la DGPC planifica i gestiona el CECAT; el/la conseller/a d'Interior declara emergències autonòmiques, exerceix la direcció estratègica i presideix la Comissió de Protecció Civil de Catalunya.",
+            "• Àmbit estatal (Ministeri de l'Interior — Llei 17/2015): pot declarar emergències d'interès nacional (art. 28: estat d'alarma/excepció, afectació de diverses autonomies o magnitud que exigeix coordinació estatal superior). Si es declara l'interès nacional, la UME n'assumeix la direcció operativa sota la direcció del Ministre de l'Interior; si no s'ha declarat, es pot sol·licitar com a recurs de suport."
           ]
         }
       ]
@@ -95,77 +95,79 @@ export const tema7ProteccioCivil = {
     {
       pageNumber: 3,
       shortLabel: 'Pàg. 3 · Cap. 4 Plans i PLEGEM',
-      title: '4. Tipologia de Plans (PROCICAT, Especials, DUPROCIM, PAU), Cicle de Vida i PLEGEM',
-      subtitle: 'Els 4 blocs d’un pla, les 5 fases del cicle de vida (revisió cada 4 anys) i fases d’activació.',
+      title: '4. Tipologia de Plans (Especials, Territorials, PAU), Cicle de Vida i PLEGEM',
+      subtitle: 'Els 4 blocs de contingut, les 5 fases del cicle de vida (revisió mínim cada 4 anys) i plans estatals.',
       blocks: [
         {
           type: 'table',
-          title: '4.1. Classificació Oficial dels Plans de Protecció Civil a Catalunya (Llei 4/1997)',
-          subtitle: 'Diferència entre Plans Territorials, Plans Especials, PAM/DUPROCIM i PAU',
-          headers: ['Tipus de Pla', 'Àmbit i Riscos Coberts', 'Exemples Oficials i Homologació'],
+          title: '4.1. Classificació Oficial dels Plans de Protecció Civil a Catalunya',
+          subtitle: 'Plans Especials, Plans Territorials, PAM/DUPROCIM i Plans d’Autoprotecció (PAU)',
+          headers: ['Tipus de Pla', 'Àmbit i Riscos Coberts', 'Plans Oficials citats al Manual MAN.GRAL.001'],
           rows: [
-            ['1. Plans Territorials', 'Afronten qualsevol emergència general dins d’un territori que no tingui pla especial propi.', '• PROCICAT (Pla Territorial de PC de Catalunya).\n• PBEM (Pla Bàsic d’Emergència Municipal) / PAM.\n• DUPROCIM (Document Únic de PC Municipal: unifica en un sol document el PBEM i tots els PAM dels riscos especials del municipi!).'],
-            ['2. Plans Especials', 'Afronten riscos concrets la naturalesa dels quals exigeix una metodologia tècnica i científica específica.', 'INFOCAT (forestal), INUNCAT (inundacions), PLASEQCAT / PLASEQTA (químic), TRANSCAT (transport MMPP), NEUCAT (nevades), SISMICAT (sismes), RADCAT (radiològic), AEROCAT (aeronàutic), CAMCAT (contaminació marina), ALLAUCAT (allaus), VENCAT (ventades), VOLCAT (volcànic).'],
-            ['3. Plans d’Autoprotecció (PAU)', 'Empreses, indústries, hospitals, túnels o espectacles amb activitats generadores de risc (Decret 30/2015).', 'Responsabilitat del titular de l’activitat. S’integren dins dels plans municipals/especials i es revisen com a màxim cada 4 ANYS (plataforma Hermes).']
+            ['4.1.1. Plans Especials', 'Riscos concrets de naturalesa particular que poden provocar danys greus. Aprovats per la Generalitat per a tot Catalunya.', 'INFOCAT (incendis forestals), INUNCAT (inundacions), NEUCAT (nevades intenses), VENTCAT (vent fort), SISMICAT (risc sísmic), PLASEQCAT (química industrial), PLASEQTA (química sector Tarragona), TRANSCAT (transport MMPP), CAMCAT (contaminació medi marí), RADCAT (radiològic), AEROCAT (aeronàutiques), ALLAUCAT (allaus) i Pla de Pandèmies.'],
+            ['4.1.2. Plans Territorials', 'Resposta general davant qualsevol emergència, especialment si no hi ha pla especial aplicable.', '• PROCICAT (Pla territorial de PC de Catalunya; inclou PROCICAT-ferrocarril per a transport de passatgers per ferrocarril).\n• PBEM (Pla Bàsic d’Emergència Municipal): pla municipal multirisc per a riscos no especials.\n• PAM (Plans d’Actuació Municipal) i DUPROCIM (Document Únic de Protecció Civil Municipal que integra el PBEM i els PAM).'],
+            ['4.1.3. Plans d’Autoprotecció (PAU)', 'Activitats privades o públiques que poden generar un risc o veure’s afectades (indústries, escoles, esdeveniments, hospitals...).', 'Estableixen l’organització interna d’autoprotecció, prevenció i evacuació. Són validats i homologats per la Generalitat o l’ajuntament segons el catàleg d’activitats, centres i instal·lacions afectades per la normativa de PAU.']
           ],
-          footnote: 'Pregunta freqüent: Què és el DUPROCIM? El Document Únic de Protecció Civil Municipal que integra en un sol text el pla territorial municipal i tots els plans d’actuació municipal (PAM) per riscos especials.'
+          footnote: 'Pregunta freqüent: el DUPROCIM integra en un sol document el Pla Bàsic d’Emergència Municipal (PBEM) i els diferents PAM municipals per riscos especials.'
         },
         {
           type: 'text',
-          heading: '4.2–4.4. Estructura, Cicle de Vida (4 anys), Fases d’Activació i PLEGEM',
+          heading: '4.2–4.4. Els 4 Blocs, les 5 Fases del Cicle de Vida (4 anys) i el PLEGEM',
           paragraphs: [
-            "Tot pla s'estructura en 4 blocs (1. Objecte i marc, 2. Anàlisi de risc, 3. Organització operativa, 4. Operativitat + cartografia) i passa per 5 fases en el seu cicle de vida: Elaboració → Aprovació → Homologació (Comissió de PC de Catalunya) → Implantació → Manteniment (revisió com a màxim cada 4 anys).",
-            "Fases d'activació a Catalunya: Prealerta (seguiment preventiu des del CECAT sense activar tota l'estructura), Alerta (risc imminent o emergència localitzada), Emergència Situació 1 (danys importants assumibles amb mitjans ordinaris del pla) i Emergència Situació 2 (catàstrofe greu que exigeix mitjans extraordinaris o estatals).",
-            "No confondre! El PLEGEM és el Pla intern del Cos de Bombers de la Generalitat per a Grans Emergències (nivells G0 ordinari fins a G4 amb mobilització forçosa), mentre que el PAU (Decret 30/2015, registre Hermes) és el Pla d'Autoprotecció d'una empresa o activitat privada/pública."
+            "Tot pla de protecció civil inclou 4 blocs essencials (4.2): 1. Identificació del risc (escenaris, intensitat/freqüència, afectació), 2. Organització operativa (grups actuants, coordinació/comandament, nivells d'activació i autoritats), 3. Operativitat del pla (procediments, avisos a la població, connexió amb altres plans) i 4. Inventari de recursos i infraestructures (materials/humans, infraestructures crítiques, logística).",
+            "El cicle de vida d'un pla té 5 fases (4.3): 1. Redacció → 2. Aprovació → 3. Implantació → 4. Manteniment (revisió periòdica mínim cada 4 anys) → 5. Simulacres i avaluació.",
+            "A nivell estatal (4.4), destaca el Pla Estatal General d'Emergències de Protecció Civil (PLEGEM): és el pla operatiu estatal que engloba i integra tots els plans estatals i autonòmics, amb especial atenció a les emergències multirisc (baixa probabilitat, però gran impacte), a més dels plans estatals especials."
           ]
         },
         {
           type: 'mnemonic',
           variant: 'mnemonic',
-          title: 'Regla Mnemotècnica · Cicle de Vida (5 Fases) i Activació d’un Pla',
-          acronym: 'E-A-H-I-M (4 anys)   |   Prealerta → Alerta → Emergència Sit. 1 → Sit. 2',
+          title: 'Regla Mnemotècnica · 4 Blocs i 5 Fases del Cicle de Vida d’un Pla',
+          acronym: 'R-A-I-M-S (4 anys)   |   PLEGEM = Pla Estatal General d’Emergències',
           trick:
-            "• Cicle de vida (E-A-H-I-M): Elaboració → Aprovació → Homologació (Comissió PC) → Implantació → Manteniment (màx. 4 anys).\n• PLEGEM: Pla intern de Bombers (G0 → G1 → G2 → G3 → G4).\n• Prealerta = només seguiment preventiu (no desplega tot el pla).",
-          example: 'La Prealerta no activa formalment tota l’estructura del pla (és una fase de seguiment i avís preventiu des del CECAT).'
+            "• 5 fases del cicle de vida (R-A-I-M-S): 1. Redacció → 2. Aprovació → 3. Implantació → 4. Manteniment (mínim cada 4 anys) → 5. Simulacres i avaluació.\n• 4 blocs: 1. Identificació del risc, 2. Organització operativa, 3. Operativitat del pla, 4. Inventari de recursos i infraestructures.\n• PLEGEM: pla estatal que integra plans estatals i autonòmics (emergències multirisc).",
+          example: 'La 5a fase del cicle de vida és Simulacres i avaluació (proves de funcionament i millores posteriors).'
         }
       ]
     },
     {
       pageNumber: 4,
-      shortLabel: 'Pàg. 4 · Cap. 5-6 Operativa i 5 Grups',
-      title: '5–6. Estructura Operativa (CCA i els 5 Grups Actuants), Mesures i Centres (CECAT / 112)',
-      subtitle: 'Direcció del CCA, els 5 Grups d’Actuació, PAG, Confinament vs. Evacuació (ES-Alert) i 6 SCT + 1 SCB.',
+      shortLabel: 'Pàg. 4 · Cap. 5-6 Operativa i Divulgació',
+      title: '5–6. Estructura Operativa, Grups Actuants, PAG, Voluntariat, Centres i Divulgació',
+      subtitle: 'Comitè d’Emergències, CCA, Grups actuants, PAG, Voluntariat, CECAT/CECOPAL, sales i Cap. 6.',
       blocks: [
         {
           type: 'table',
-          title: '5.1–5.6. Òrgans de Comandament i els 5 Grups d’Actuació Operativa sobre el Terreny',
-          subtitle: 'Composició oficial dels plans de Protecció Civil a Catalunya (Capítol 5 MAN.GRAL.001)',
-          headers: ['Òrgan / Grup Actuant', 'Qui l’Integra / Qui el Dirigeix?', 'Funció Específica a l’Emergència'],
+          title: '5.1–5.6. Òrgans de Comandament, Grups Actuants i PAG (MAN.GRAL.001)',
+          subtitle: 'Composició oficial dels plans de protecció civil a Catalunya',
+          headers: ['Òrgan / Grup Actuant', 'Qui l’Integra / Qui el Coordina?', 'Funció Específica a l’Emergència'],
           rows: [
-            ['5.2. Direcció del Pla + 5.3. Comitè Assessor i Gabinet d’Informació', 'Conseller/a d’Interior (o Alcalde en PAM) + Tècnics experts + Portaveus oficials.', 'Presa de decisions estratègiques al CECAT/CECOPAL i comunicació única i veraç a la població i mitjans.'],
-            ['5.4. CCA (Centre de Comandament Avançat)', 'Dirigit pel Cap del Grup d’Intervenció (BOMBERS), EXCEPTE si el sinistre és d’origen intencionat/criminal (MOSSOS).', 'Punt físic sobre el terreny (vehicles UCL/UCM/UCP) on es reuneixen els caps dels 5 Grups d’Actuació per coordinar les operacions in situ.'],
-            ['Grup 1: Grup d’Intervenció', 'Cos de Bombers de la Generalitat (i Bombers BCN / ADF / Salvament).', 'Atac directe al sinistre: rescat i salvament de víctimes, extinció d’incendis, mitigació de fuites químiques i assegurament físic.'],
-            ['Grup 2: Grup d’Ordre', 'Mossos d’Esquadra, Policies Locals, Guàrdia Urbana (i CNP/GC).', 'Seguretat ciutadana, control d’accessos i perímetres (tall de carreteres), avisos d’evacuació i policia científica/judicial.'],
-            ['Grup 3: Grup Sanitari', 'SEM (Sistema d’Emergències Mèdiques), Creu Roja, hospitals.', 'Triatge in situ (PMA), assistència sanitària d’urgència (SVB/SVA) i evacuació medicalitzada de ferits als centres hospitalaris.'],
-            ['Grup 4: Grup Logístic', 'Tècnics de Protecció Civil, Ajuntaments, Creu Roja, voluntariat.', 'Abastament dels equips, alberg i avituallament de població evacuada, transport col·lectiu i maquinària pesant.'],
-            ['Grup 5: Grup d’Assistència Social / Psicològica (o Rehabilitació)', 'Treballadors socials, psicòlegs d’emergències (SEM/Col·legi), companyies de subministraments.', 'Atenció psicosocial a víctimes i familiars, filiació d’afectats i restabliment de serveis essencials (aigua, llum, gas).'],
-            ['5.6. PAG (Punt d’Acollida General) / Punt de Trànsit', 'Zona segura fora del radi d’afectació.', 'Punt on es concentren i s’organitzen els recursos pesants abans d’assignar-los sector, o on es reagrupa la població evacuada.']
+            ['5.2. Direcció del Pla', 'Conseller/a d’Interior (o persona en qui delegui), en coordinació amb els alcaldes.', 'Activar/desactivar el pla, decidir actuacions estratègiques, gestionar recursos i definir la informació oficial.'],
+            ['5.3. Comitè d’Emergències', 'Encapçalat pel Director del pla: Consell assessor + Gabinet d’informació + CECAT o CECOPAL.', 'Òrgan responsable de prendre les decisions estratègiques i dirigir la resposta (autonòmica al CECAT o municipal al CECOPAL).'],
+            ['5.4. CCA (Centre de Comandament Avançat)', 'Per defecte, màxim responsable del Grup d’Intervenció (salvo designació diferent). Si és intencionat: Grup d’Ordre.', 'Espai segur però proper al sinistre des d’on es dirigeixen totes les actuacions in situ en comunicació permanent amb el CECAT.'],
+            ['5.5.1. Grup d’Intervenció', 'Coordinador: Bombers de la Generalitat (o municipals). També serveis tècnics d’empresa/manteniment.', 'Extinció d’incendis, salvament i rescat, contenció/neutralització del risc, inspecció tècnica i control de danys estructurals.'],
+            ['5.5.2. Grup Sanitari', 'Coordinador: SEM. També xarxa del sistema de Salut, Creu Roja i entitats sanitàries de suport.', 'Assistència sanitària als afectats, transport sanitari i atenció psicològica.'],
+            ['5.5.3. Grup d’Ordre', 'Coordinador: Mossos d’Esquadra. També Agents rurals, Policies locals, Guàrdia Civil i Policia Nacional.', 'Control de perímetres i mobilitat, accessos i trànsit, evacuacions, protecció de béns, seguretat ciutadana i col·laboració judicial.'],
+            ['5.5.4. Grup Logístic', 'Coordinador: DGPC. També PC local (tècnics/voluntariat), serveis municipals, empreses, Creu Roja/ONG.', 'Atenció a la població afectada, recuperació de serveis bàsics, subministraments, refugis/punts d’acollida i transport de mitjans.'],
+            ['5.5.5. Grup d’Experts i Grup Judicial', 'Experts: científics, meteoròlegs, enginyers, químics (coordina segons el risc). Judicial: poder judicial, forenses.', 'Experts: avaluar escenaris i evolució del risc. Judicial: en víctimes múltiples o indicis criminals.'],
+            ['5.6. PAG (Pla d’Actuació de Grup)', 'Cada grup actuant disposa del seu propi PAG.', 'Estableix com actua cada grup en les fases de l’emergència, integració al Pla general, protocols amb el CECAT i estructura interna.']
           ],
-          footnote: 'Memoritza els 5 Grups Actuants i qui dirigeix el CCA: sempre Bombers, tret que hi hagi intencionalitat delictiva/terrorista (Mossos).'
+          footnote: 'No confondre: l’atenció psicològica forma part del Grup Sanitari (SEM), i l’atenció a la població/recuperació de serveis bàsics del Grup Logístic (DGPC). El PAG és el Pla d’Actuació de Grup.'
         },
         {
           type: 'table',
-          title: '5.8–5.9. Protecció a la Població (Confinament vs. Evacuació) i Centres de Coordinació',
-          subtitle: 'Criteris de decisió operativa i xarxa de sales de control a Catalunya',
+          title: '5.7–5.9 i Cap. 6. Voluntariat, Població, Centres de Coordinació i Divulgació',
+          subtitle: 'Articulació del voluntariat, mesures a la població, sales operatives i educació en autoprotecció',
           headers: ['Concepte / Centre', 'Definició i Dades Oficials (MAN.GRAL.001)', 'Detall Clau d’Examen'],
           rows: [
-            ['5.8. Confinament vs. Evacuació', 'Confinament = Tancar-se dins un edifici segur (portes, finestres, clima).\nEvacuació = Desplaçar la població fora de la zona.', 'Confinament = prioritari en núvols tòxics químics (PLASEQCAT) o fum dens breu. Evacuació = prioritària si hi ha risc d’esfondrament, foc interior o explosió.'],
-            ['Sirenes Químiques i ES-Alert', 'Xarxa de sirenes d’avís químic + Sistema ES-Alert (Cell Broadcast al mòbil).', 'Permet enviar una alerta sonora i visual immediata a tots els telèfons mòbils conectats a les antenes de la zona d’emergència.'],
-            ['5.9. CECAT i CECOPAL', 'CECAT = Centre de Coordinació Operativa de Catalunya.\nCECOPAL = Centre de Coordinació Operativa Local (Municipal).', 'El CECAT és l’òrgan superior permanent de coordinació d’emergències de la Generalitat (gestiona els plans PROCICAT i Especials).'],
-            ['5.9. Sales de Bombers (6 SCT + 1 SCB)', '1 SCB (Sala Central de Bombers, a Cerdanyola/Bellaterra) + 6 SCT (Sales de Control Territorial).', '7 Regidories/Regions d’Emergències gestionades a través d’1 Sala Central (SCB, que integra la Regió Metropolitana) i 6 Sales de Control Territorial (SCT).'],
-            ['5.9. Telèfon Únic 112 (CAT112)', 'Creat per la Decisió europea 91/396/CEE (gratuït 24/7).', 'Dues seus operatives redundants a Catalunya: Reus i Zona Franca (Barcelona).']
+            ['5.7. Voluntariat de PC', 'Associacions inscrites al registre oficial de Catalunya. Depèn funcionalment del municipi.', 'Nomenats per l’alcalde un cop superada una formació bàsica obligatòria. No substitueix els serveis d’intervenció: els complementa (informació, suport logístic, evacuació/acollida).'],
+            ['5.8. Zones segures, Confinament i Evacuació', 'Confinament = espai tancat i segur (núvol tòxic, radiològic, fum dens).\nEvacuació = preventiva o urgent fora de la zona de perill.', 'La població és especialment vulnerable durant l’evacuació; amb poc temps material sovint és més segur el confinament. Punts d’acollida (5.8.2): aigua/aliments/mantes, assistència sanitària bàsica, descans, suport psicosocial, registre i seguretat.'],
+            ['5.8.3. Alertes i ES-Alert', 'Alertes via SMS (sistema ES-Alert), ràdio/TV, xarxes socials oficials, altaveus i megafonia mòbil.', 'Missatges breus, directes, en llenguatge accessible i amb instruccions concretes, coordinats amb el pla activat.'],
+            ['5.9.1–5.9.2. CECAT i CECOPAL', 'CECAT: situat a Barcelona amb una sala secundària a Tarragona (gestionat per DGPC).\nCECOPAL: àmbit municipal.', 'El CECAT monitoritza riscos, activa plans, coordina serveis i emet alertes. El CECOPAL es constitueix en activar-se el pla municipal.'],
+            ['5.9.3–5.9.5. Sales de Bombers i 112', '6 sales de coordinació territorial + 1 Sala Central de Bombers (jeràrquicament superior; activa GRAE, GRAF, mitjans aeris).', 'Bombers de Barcelona té sala pròpia. Sistemes: xarxa RESCAT, GIS, connexió Copernicus/GDACS/CENEM. Protocol 112: recepció → validació (carta d’actuació) → difusió → activació.'],
+            ['Cap. 6. Divulgació i sensibilització', 'Objectiu: coneixement de riscos, actituds preventives, instruccions d’autoprotecció i cultura de seguretat compartida.', 'Formats: tallers escolars, campanyes, jornades/simulacres i voluntariat. Destinataris (6.4): infants/joves, gent gran, persones amb discapacitat, professionals i ciutadania general.']
           ],
-          footnote: 'Xifra exacta de sales de control de Bombers al manual: 1 Sala Central de Bombers (SCB) + 6 Sales de Control Territorial (SCT).'
+          footnote: 'Xifra exacta de sales de Bombers de la Generalitat al manual: 6 sales de coordinació territorial + 1 Sala Central de Bombers. CECAT: Barcelona (principal) i Tarragona (secundària).'
         }
       ]
     },
@@ -182,20 +184,20 @@ export const tema7ProteccioCivil = {
           subtitle: 'Les 14 dades exactes que cauen als exàmens de Bombers sobre MAN.GRAL.001',
           headers: ['Concepte / Normativa', 'Valor Oficial Exacte (MAN.GRAL.001)', 'Clau per a l’Examen'],
           rows: [
-            ['1. Les 4 Fases del Cicle de l’Emergència', '1. Reducció → 2. Preparació → 3. Resposta → 4. Recuperació', 'La Resiliència és la capacitat de resistir, adaptar-se i recuperar-se'],
-            ['2. Fórmula Matemàtica del Risc', 'Risc = Perill × Vulnerabilitat × Exposició', 'Si qualsevol dels 3 factors és 0, el Risc és 0'],
-            ['3. Llei dels Serveis de Bombers de Catalunya', 'Llei 5/1994, de 4 de maig', 'Regula els serveis de prevenció, extinció d’incendis i salvaments'],
-            ['4. Llei de Protecció Civil de Catalunya', 'Llei 4/1997, de 20 de maig', 'Regula el sistema català de PC, plans territorials, especials i PAU'],
-            ['5. Llei del Sistema Nacional de PC (Estat)', 'Llei 17/2015, de 9 de juliol', 'Regula les emergències d’Interès Nacional (Nivell 3 estatal)'],
-            ['6. Llindar d’obligació municipal de PC', '> 20.000 habitants (o municipis de risc especial)', 'Obligats a tenir servei propi de PC i pla municipal (PAM/DUPROCIM)'],
-            ['7. Els 3 passos del Mecanisme Europeu (UCPM)', '1. Sol·licitud a l’ERCC → 2. Oferta del pool ECPP → 3. Acceptació i direcció per l’Estat afectat', 'Coordinat des de l’ERCC (Emergency Response Coordination Centre)'],
-            ['8. Les 5 Fases del Cicle de Vida d’un Pla', '1. Elaboració → 2. Aprovació → 3. Homologació → 4. Implantació → 5. Manteniment', 'Homologació a càrrec de la Comissió de Protecció Civil de Catalunya'],
-            ['9. Termini màxim de revisió dels Plans i PAU', 'Cada 4 anys com a màxim', 'Decret 30/2015 per al catàleg d’activitats amb PAU (registre Hermes)'],
-            ['10. Les 4 Fases d’Activació d’un Pla', 'Prealerta → Alerta → Emergència Situació 1 → Emergència Situació 2', 'La Prealerta és seguiment preventiu sense activació operativa total'],
-            ['11. Els 5 Grups d’Actuació al Terreny', '1. Intervenció (Bombers) | 2. Ordre (Mossos) | 3. Sanitari (SEM) | 4. Logístic | 5. Assistència Social', 'Coordinats sobre el terreny des del CCA (Centre de Comandament Avançat)'],
-            ['12. Direcció del CCA', 'Cap de Bombers (o Mossos si l’acte és criminal/intencionat)', 'Excepció crítica d’examen: delicte/atemptat → dirigeix Mossos'],
-            ['13. Sales de Control de Bombers', '1 SCB (Sala Central) + 6 SCT (Sales de Control Territorial)', 'El centre superior de Protecció Civil de la Generalitat és el CECAT'],
-            ['14. Telèfon 112 (CAT112)', 'Decisió 91/396/CEE (seus a Reus i Zona Franca BCN)', 'Telèfon únic europeu d’emergències, gratuït 24/7']
+            ['1. Les 4 Fases del Cicle de l’Emergència', '1. Reducció → 2. Preparació → 3. Resposta → 4. Recuperació', 'La Resiliència és la capacitat de resistir, absorbir, adaptar-se i recuperar-se'],
+            ['2. Fórmula del Risc', 'Risc = Perill × Vulnerabilitat × Exposició', 'Si qualsevol dels 3 factors es redueix a 0, el risc desapareix'],
+            ['3. Cronologia a Catalunya', '1986: Cos de Bombers · Llei 5/1994 · 1995: PROCICAT · Llei 4/1997', 'Creació també de la DGPC com a òrgan tècnic de planificació i coordinació'],
+            ['4. Llei del Sistema Nacional de PC (Estat)', 'Llei 17/2015 (art. 28: interès nacional)', 'La UME assumeix direcció operativa en interès nacional; si no, recurs de suport'],
+            ['5. Llindar d’obligació municipal de PC', '> 20.000 habitants (amb caràcter general)', 'L’alcalde dirigeix el CECOPAL i nomena el voluntariat després de formació bàsica'],
+            ['6. Mecanisme Europeu UCPM (2001)', '4 eixos: Activació, ERCC (Brussel·les 24 h), Mòduls ECPP, Formació/Copernicus', 'Certificació ECPP en 3 passos: visita consultiva, table-top i exercici real de camp'],
+            ['7. Els 4 Blocs d’un Pla de PC', '1. Identificació risc, 2. Organització operativa, 3. Operativitat, 4. Recursos i infraestructures', 'Recull escenaris, rols, procediments, avisos i recursos disponibles'],
+            ['8. Les 5 Fases del Cicle de Vida d’un Pla', '1. Redacció → 2. Aprovació → 3. Implantació → 4. Manteniment → 5. Simulacres i avaluació', 'Revisió periòdica dins de Manteniment: mínim cada 4 anys'],
+            ['9. PLEGEM (Estatal)', 'Pla Estatal General d’Emergències de Protecció Civil', 'Integra plans estatals i autonòmics; atenció a emergències multirisc (baixa prob., gran impacte)'],
+            ['10. Comitè d’Emergències (5.3)', 'Consell assessor + Gabinet d’informació + CECAT / CECOPAL', 'Encapçalat pel Director del pla per prendre decisions estratègiques'],
+            ['11. Els Grups Actuants (5.5)', 'Intervenció (Bombers) · Sanitari (SEM) · Ordre (Mossos) · Logístic (DGPC) · Experts · Judicial', 'Atenció psicològica = Sanitari | Atenció població i serveis bàsics = Logístic'],
+            ['12. Coordinació del CCA (5.4)', 'Grup d’Intervenció (salvo designació diferent); intencionat → Grup d’Ordre', 'Espai segur però proper al sinistre, comunicat permanentment amb el CECAT'],
+            ['13. PAG (5.6)', 'Pla d’Actuació de Grup', 'Detalla com actua, s’integra i es coordina cada grup actuant'],
+            ['14. CECAT i Sales de Bombers (5.9)', 'CECAT: Barcelona + sala secundària Tarragona | 6 sales territorials + Sala Central', 'Bombers BCN té sala pròpia. Xarxa RESCAT i telèfon 112 (carta d’actuació)']
           ],
           footnote: 'Pàgina 1 de 2 del Resum Executiu del Tema 21 (MAN.GRAL.001).'
         }
@@ -212,10 +214,10 @@ export const tema7ProteccioCivil = {
           type: 'mnemonic',
           variant: 'mnemonic',
           title: 'Diccionari Ràpid de Sigles de Plans de Catalunya (No en fallis cap!)',
-          acronym: 'PROCICAT | DUPROCIM | PLEGEM | PAU | INFOCAT | PLASEQCAT | TRANSCAT | RADCAT',
+          acronym: 'PROCICAT | DUPROCIM | PLEGEM | PAG | PAU | INFOCAT | PLASEQCAT | VENTCAT',
           trick:
-            "• PROCICAT: Pla Territorial de Catalunya | DUPROCIM: Unifica el PBEM i els PAM municipals.\n• PAU: Pla d'Autoprotecció d'empresa/activitat (Decret 30/2015, revisió 4 anys) | PLEGEM: Pla intern de Bombers (G0–G4).\n• PLANS ESPECIALS: INFOCAT (forestal), INUNCAT (inundacions), NEUCAT/ALLAUCAT/VENCAT (meteo), SISMICAT/VOLCAT (geofísics), PLASEQCAT (indústries Seveso), TRANSCAT (transport MMPP), RADCAT, AEROCAT, CAMCAT (mar).\n• CONFINAMENT vs. EVACUACIÓ: Núvol tòxic químic → Confinament | Risc estructural o explosió interior → Evacuació.",
-          example: 'Si bolca una cisterna d’amoníac a l’autopista AP-7: s’activa el TRANSCAT (transport MMPP), no el PLASEQCAT (que és per a indústries fixes).'
+            "• PROCICAT: Pla Territorial de Catalunya (inclou PROCICAT-ferrocarril) | DUPROCIM: Unifica PBEM i els PAM municipals.\n• PLEGEM: Pla Estatal General d'Emergències (integra plans estatals i autonòmics) | PAG: Pla d'Actuació de Grup (§5.6).\n• PAU: Pla d'Autoprotecció d'activitats privades o públiques (validat/homologat per Generalitat o ajuntament).\n• PLANS ESPECIALS: INFOCAT (forestal), INUNCAT (inundacions), NEUCAT (nevades), VENTCAT (vent fort), SISMICAT (sismes), PLASEQCAT / PLASEQTA (indústria química), TRANSCAT (transport MMPP), CAMCAT (medi marí), RADCAT (radiològic), AEROCAT (aeronàutiques), ALLAUCAT (allaus) i Pla de Pandèmies.\n• CONFINAMENT vs. EVACUACIÓ: Núvol tòxic/radiològic/fum dens o poc temps material → Confinament | Evacuació: preventiva o urgent.",
+          example: 'Un accident amb transport de mercaderies perilloses activa el TRANSCAT, no el PLASEQCAT (que és per a accidents químics a la indústria).'
         }
       ]
     }
@@ -224,231 +226,231 @@ export const tema7ProteccioCivil = {
     {
       id: 'q21-1',
       difficulty: 'Mitjà',
-      question: "Segons la Llei 4/1997 de Protecció Civil de Catalunya i el manual MAN.GRAL.001, a partir de quina xifra de població estan obligats els municipis a disposar d'un servei propi de protecció civil i elaborar el seu pla bàsic municipal?",
+      question: "Segons el manual MAN.GRAL.001 (§3.3.1), a partir de quina xifra de població estan obligats els municipis, amb caràcter general, a disposar d'un servei municipal de protecció civil?",
       options: [
         'Més de 5.000 habitants (o municipis inclosos en àrees metropolitanes)',
         'Més de 10.000 habitants (o municipis que formin part d\'una mancomunitat)',
-        'Més de 20.000 habitants (o municipis amb risc especial)',
+        'Més de 20.000 habitants',
         'Més de 50.000 habitants (o capitals de comarca amb cos de policia local)'
       ],
       correctIndex: 2,
-      explanation: 'Els municipis de més de 20.000 habitants (així com els que tinguin riscos especials o alta afluència turística) tenen obligació legal de prestar servei propi de protecció civil.'
+      explanation: 'Els municipis de més de 20.000 habitants estan obligats a disposar d’un servei municipal de protecció civil amb caràcter general (tècnic i/o voluntariat).'
     },
     {
       id: 'q21-2',
       difficulty: 'Mitjà',
-      question: "Qui assumeix per norma general la direcció del Centre de Comandament Avançat (CCA) sobre el terreny, i quina és l'excepció prevista al manual MAN.GRAL.001?",
+      question: "Qui assumeix per defecte la coordinació del Centre de Comandament Avançat (CCA) sobre el terreny, i en quin cas passa automàticament al Grup d'Ordre segons l'apartat 5.4 de MAN.GRAL.001?",
       options: [
-        'Sempre l’Alcalde del municipi afectat (o el regidor delegat), excepte quan s’activi el PROCICAT i passi directament al director del CECAT.',
-        'El comandament de Bombers (cap del Grup d’Intervenció), excepte quan l’emergència és fruit d’un acte intencionat o delictiu, cas en què la direcció del CCA correspon a Mossos d’Esquadra.',
-        'Sempre el cap del SEM (Grup Sanitari) quan hi ha múltiples víctimes, excepte en incendis forestals declarats en fase d’emergència del pla INFOCAT.',
-        'El delegat territorial del Govern de la Generalitat (o subdelegat de l’Estat), excepte en emergències de Nivell 1 que dirigeix la Policia Local.'
+        'Sempre l’alcalde del municipi afectat, excepte quan s’activi el PROCICAT i passi directament al director del CECAT.',
+        'El màxim responsable del Grup d’Intervenció (salvo que la Direcció del Pla designi una altra persona); si l’emergència té caràcter intencionat, recau automàticament en el màxim responsable del Grup d’Ordre.',
+        'Sempre el cap del SEM (Grup Sanitari) quan hi ha múltiples víctimes, excepte en incendis forestals declarats en l’INFOCAT.',
+        'El delegat territorial del Govern de la Generalitat, excepte en emergències municipals que coordina la Policia Local.'
       ],
       correctIndex: 1,
-      explanation: "L'apartat 5.4 del manual estableix que el CCA és dirigit pel comandament de Bombers, tret que la naturalesa de l'incident sigui intencionada/criminal, on assumeix la direcció Mossos d'Esquadra."
+      explanation: "L'apartat 5.4 estableix que per defecte coordina el CCA el responsable del Grup d'Intervenció present sobre el terreny, tret que el director del Pla designi un altre responsable. En emergències on es determini caràcter intencionat, recau automàticament en el màxim responsable del Grup d'Ordre."
     },
     {
       id: 'q21-3',
       difficulty: 'Mitjà',
-      question: "Quin és el termini màxim de revisió periòdica dels plans de protecció civil i dels Plans d'Autoprotecció (PAU) dins de la fase de manteniment del seu cicle de vida?",
-      options: ['Cada any', 'Cada 2 anys', 'Cada 4 anys', 'Cada 10 anys'],
+      question: "Segons l'apartat 4.3 del manual MAN.GRAL.001, cada quant de temps s'ha de fer com a mínim la revisió periòdica d'un pla de protecció civil dins la fase de manteniment?",
+      options: ['Cada any', 'Cada 2 anys', 'Mínim cada 4 anys', 'Cada 10 anys'],
       correctIndex: 2,
-      explanation: "Els plans s'han de revisar de manera ordinària com a màxim cada 4 anys."
+      explanation: "Dins la fase 4 (Manteniment) del cicle de vida d'un pla, s'estableix una revisió periòdica com a mínim cada 4 anys."
     },
     {
       id: 'q21-4',
       difficulty: 'Mitjà',
-      question: "Què és el DUPROCIM dins de l'arquitectura de plans de protecció civil de Catalunya?",
+      question: "Què és el DUPROCIM dins de l'arquitectura de plans de protecció civil de Catalunya, i què és el PLEGEM?",
       options: [
-        'El pla especial autonòmic per a accidents greus en establiments químics de les zones de Tarragona i el Barcelonès.',
-        'El Document Únic de Protecció Civil Municipal, que agrupa en un sol document el pla bàsic territorial municipal i tots els plans d’actuació municipal (PAM) per riscos especials.',
-        'El protocol operatiu intern de mobilització de recursos del Cos de Bombers de la Generalitat per a grans emergències (PLEGEM).',
-        'El sistema europeu d’alerta primerenca per telefonia mòbil (Cell Broadcast) gestionat des del CECAT per avisar la població.'
+        'DUPROCIM és el pla especial químic de Tarragona; PLEGEM és el pla d’autoprotecció municipal.',
+        'DUPROCIM és el Document Únic de Protecció Civil Municipal (integra el PBEM i els PAM municipals); PLEGEM és el Pla Estatal General d’Emergències de Protecció Civil.',
+        'DUPROCIM és el protocol d’emergències en ferrocarrils; PLEGEM és el pla intern del Cos de Bombers.',
+        'DUPROCIM és el sistema d’alerta ES-Alert; PLEGEM és el centre europeu de Brussel·les (ERCC).'
       ],
       correctIndex: 1,
-      explanation: 'El DUPROCIM és el Document Únic de Protecció Civil Municipal que unifica el PBEM i els diferents PAM especials d’un ajuntament.'
+      explanation: 'El DUPROCIM unifica en un sol document el PBEM i els PAM municipals per riscos especials. El PLEGEM és el Pla Estatal General d’Emergències de Protecció Civil, que integra tots els plans estatals i autonòmics amb especial atenció a les emergències multirisc.'
     },
     {
       id: 'q21-5',
       difficulty: 'Difícil',
-      question: "Com s'estructura la xarxa de sales de control operatiu del Cos de Bombers de la Generalitat segons l'apartat 5.9 del manual MAN.GRAL.001?",
+      question: "Com s'estructura la xarxa de sales operatives del Cos de Bombers de la Generalitat i on s'ubica el CECAT segons l'apartat 5.9 del manual MAN.GRAL.001?",
       options: [
-        '4 Sales Provincials de Despatx i 1 Sala Central del telèfon d\'emergències 112.',
-        '1 Sala Central de Bombers (SCB) i 6 Sales de Control Territorial (SCT).',
-        '10 Sales Comarcals de Coordinació i 2 Centres de Comandament Avançat fixos.',
-        '1 Sala Única de Coordinació al CECAT i 8 Sales Regionals dependents del 112.'
+        '4 sales provincials de Bombers i CECAT situat únicament a Tarragona.',
+        '6 sales de coordinació territorial i 1 Sala Central de Bombers (jeràrquicament superior); el CECAT està situat a Barcelona i disposa d’una sala secundària a Tarragona.',
+        '10 sales comarcals i 2 CECAT idèntics a Lleida i Girona.',
+        '1 sala única al CECAT i 8 sales regionals dependents del 112.'
       ],
       correctIndex: 1,
-      explanation: 'El Cos de Bombers disposa d’1 Sala Central de Bombers (SCB) i 6 Sales de Control Territorial (SCT).'
+      explanation: 'Bombers de la Generalitat disposa de 6 sales de coordinació territorial i 1 Sala Central de Bombers (que coordina generalment i activa GRAE, GRAF, mitjans aeris). El CECAT és a Barcelona amb una sala secundària a Tarragona.'
     },
     {
       id: 'q21-6',
       difficulty: 'Mitjà',
       question: "Quines són les 4 fases del cicle de gestió de les emergències segons el capítol 1 del manual MAN.GRAL.001 i què s'entén per resiliència?",
       options: [
-        "Reducció, Preparació, Resposta i Recuperació; la resiliència és la capacitat d'un sistema o comunitat per resistir, absorbir, adaptar-se i recuperar-se d'un perill de manera oportuna i eficaç.",
-        "Prealerta, Alerta, Emergència 1 i Emergència 2; la resiliència és la capacitat operativa d'un cos d'emergències per extingir i controlar el focus principal d'un sinistre en un temps mínim.",
-        "Elaboració, Aprovació, Homologació i Implantació; la resiliència és la disponibilitat permanent de recursos materials i vehicles d'intervenció pesant per respondre davant d'una catàstrofe.",
-        "Prevenció, Confiscació, Sanció i Reconstrucció; la resiliència és el grau d'estabilitat i resistència estructural al foc que presenten els elements portants d'un edifici davant d'un incendi."
+        "Reducció, Preparació, Resposta i Recuperació; la resiliència és la capacitat d'una persona, comunitat, organització o sistema per resistir, absorbir, adaptar-se i recuperar-se davant una situació adversa.",
+        "Redacció, Aprovació, Implantació i Simulacres; la resiliència és la capacitat operativa d'extingir un incendi en menys d'una hora.",
+        "Alerta, Confinament, Evacuació i Acollida; la resiliència és la disponibilitat de vehicles pesants en un parc de bombers.",
+        "Prevenció, Sanció, Rehabilitació i Control; la resiliència és l'estabilitat estructural al foc d'un edifici."
       ],
       correctIndex: 0,
-      explanation: "El cicle de l'emergència consta de 4 fases (Reducció, Preparació, Resposta i Recuperació) i la resiliència defineix la capacitat de resistir, absorbir, adaptar-se i recuperar-se dels efectes d'un perill."
+      explanation: "El cicle de gestió d'emergències consta de 4 fases (Reducció, Preparació, Resposta i Recuperació) i la resiliència és la capacitat de resistir, absorbir, adaptar-se i recuperar-se d'una emergència sortint-ne enfortits."
     },
     {
       id: 'q21-7',
       difficulty: 'Fàcil',
-      question: "Quins tres factors componen l'equació fonamental del risc en protecció civil i quin resultat té si un d'aquests factors val zero?",
+      question: "Quins tres factors componen la fórmula del risc en protecció civil i què passa si un d'aquests factors es redueix a zero?",
       options: [
         "Risc = Probabilitat + Cost + Temps; si un és zero, el risc augmenta.",
         "Risc = Intensitat × Durada × Superfície; si l'exposició és zero, el risc és màxim.",
         "Risc = Gravetat × Mitjans × Pressió; el risc mai pot ser zero.",
-        "Risc = Perill × Vulnerabilitat × Exposició; si qualsevol dels tres factors és zero, el risc és nul."
+        "Risc = Perill × Vulnerabilitat × Exposició; si qualsevol dels tres components es redueix a zero, el risc desapareix."
       ],
       correctIndex: 3,
-      explanation: "La fórmula del risc és Perill × Vulnerabilitat × Exposició. Com que és un producte, si qualsevol dels tres factors és zero (per exemple, un fenomen greu en un lloc sense exposició), el risc és zero."
+      explanation: "La fórmula del risc és Risc = Perill × Vulnerabilitat × Exposició. Com que és un producte, si qualsevol dels tres factors és zero, el risc desapareix."
     },
     {
       id: 'q21-8',
       difficulty: 'Mitjà',
-      question: "Quina relació correcta correspon a les tres lleis fonamentals recollides al capítol 3 de MAN.GRAL.001?",
+      question: "Quina relació cronològica i normativa és correcta segons el capítol 3 de MAN.GRAL.001?",
       options: [
-        "Llei 4/1997: Serveis de prevenció i extinció d'incendis de Catalunya | Llei 5/1994: Sistema Nacional de Protecció Civil | Llei 17/2015: Plans d'Autoprotecció.",
-        "Llei 17/2015: Cos de Bombers de la Generalitat | Llei 5/1994: Protecció Civil de Catalunya | Llei 4/1997: Mecanisme Europeu de Protecció Civil.",
-        "Llei 5/1994: Serveis de prevenció i extinció d'incendis i salvaments de Catalunya | Llei 4/1997: Protecció Civil de Catalunya | Llei 17/2015: Sistema Nacional de Protecció Civil (Estat).",
-        "Llei 5/1994: Telèfon únic europeu 112 | Llei 4/1997: Sistema Nacional de Protecció Civil | Llei 17/2015: Organització de guàrdies de Bombers."
+        "1986: aprovació del PROCICAT | 1995: Llei 5/1994 | 1997: creació del Cos de Bombers de la Generalitat.",
+        "1986: creació del Cos de Bombers de la Generalitat | 1995: aprovació progressiva de plans inclòs PROCICAT | Llei 5/1994 (Bombers), Llei 4/1997 (PC Catalunya) i Llei 17/2015 (Sistema Nacional de PC).",
+        "1994: Llei 4/1997 de Protecció Civil | 1995: Llei 17/2015 estatal | 1997: creació del Mecanisme Europeu UCPM.",
+        "1986: creació de la UME | 1995: Llei 17/2015 | 2001: aprovació del PROCICAT."
       ],
-      correctIndex: 2,
-      explanation: "La Llei 5/1994 regula els serveis de bombers de Catalunya, la Llei 4/1997 és la Llei de Protecció Civil de Catalunya i la Llei 17/2015 regula el Sistema Nacional de Protecció Civil a nivell estatal."
+      correctIndex: 1,
+      explanation: "El manual situa la creació del Cos de Bombers de la Generalitat el 1986, el PROCICAT el 1995, la Llei 5/1994 (Bombers), la Llei 4/1997 (PC Catalunya) i la Llei 17/2015 (Sistema Nacional de PC)."
     },
     {
       id: 'q21-9',
       difficulty: 'Mitjà',
-      question: "Quin és l'ordre exacte de les 5 fases del cicle de vida d'un pla de protecció civil i quin òrgan n'efectua l'homologació a Catalunya?",
+      question: "Quin és l'ordre exacte de les 5 fases del cicle de vida d'un pla de protecció civil segons l'apartat 4.3 del manual MAN.GRAL.001?",
       options: [
-        "Aprovació → Elaboració → Implantació → Homologació (per l'Ajuntament corresponent) → Manteniment i revisió.",
-        "Elaboració → Aprovació → Homologació (per la Comissió de Protecció Civil de Catalunya) → Implantació → Manteniment.",
-        "Prealerta → Alerta → Homologació (pel Centre de Coordinació Operativa CECAT) → Resposta → Recuperació.",
-        "Elaboració → Implantació → Aprovació (pel servei d'emergències CAT112) → Homologació → Extinció del pla."
+        "Elaboració → Aprovació → Homologació → Implantació → Manteniment.",
+        "Redacció → Aprovació → Implantació → Manteniment (revisió mínim cada 4 anys) → Simulacres i avaluació.",
+        "Identificació → Organització → Operativitat → Recursos → Desactivació.",
+        "Redacció → Simulacres → Aprovació → Manteniment → Implantació."
       ],
       correctIndex: 1,
-      explanation: "Segons l'apartat 4.3, les 5 fases del cicle de vida d'un pla són: Elaboració, Aprovació, Homologació (a càrrec de la Comissió de Protecció Civil de Catalunya), Implantació i Manteniment."
+      explanation: "Segons l'apartat 4.3, les 5 fases del cicle de vida d'un pla són: 1. Redacció, 2. Aprovació, 3. Implantació, 4. Manteniment (revisió periòdica mínim cada 4 anys) i 5. Simulacres i avaluació."
     },
     {
       id: 'q21-10',
       difficulty: 'Mitjà',
-      question: "Davant el bolcament d'una cisterna d'amoníac a l'autopista AP-7 que genera un núvol tòxic exterior de curta durada sobre una zona habitada, quin pla especial s'activa i quina és la mesura prioritària de protecció a la població?",
+      question: "Què és un PAG (apartat 5.6 de MAN.GRAL.001) i quina mesura de protecció a la població és sovint més segura quan hi ha poc temps material davant un núvol tòxic exterior?",
       options: [
-        "S'activa el pla TRANSCAT (transport de mercaderies perilloses) i la mesura prioritària és el Confinament a l'interior d'edificis segurs.",
-        "S'activa el pla PLASEQCAT (risc químic industrial) i la mesura prioritària és l'Evacuació immediata de tots els veïns cap a l'exterior.",
-        "S'activa el pla PROCICAT (emergències generals) i la mesura prioritària és l'Evacuació ordenada amb vehicles particulars cap a un PAG.",
-        "S'activa el pla CAMCAT (contaminació accidental) i la mesura prioritària és mantenir obertes totes les finestres per facilitar la ventilació."
+        "PAG = Pla d'Actuació de Grup (com actua i s'integra cada grup actuant) | Mesura = Confinament en un espai tancat i segur.",
+        "PAG = Punt d'Acollida General de població evacuada | Mesura = Evacuació urgent en vehicles particulars.",
+        "PAG = Pla d'Autoprotecció General | Mesura = Mantenir portes i finestres obertes per ventilar.",
+        "PAG = Protocol d'Alerta Global | Mesura = Desplaçar la població a la via pública."
       ],
       correctIndex: 0,
-      explanation: "Els accidents de transport de mercaderies perilloses per carretera o ferrocarril activen el TRANSCAT (no el PLASEQCAT, reservat a indústries fixes). Davant un núvol tòxic químic exterior, el confinament és la mesura prioritària i més segura."
+      explanation: "El PAG és el Pla d'Actuació de Grup (§5.6), que detalla com actua cada grup actuant i com s'integra dins del pla general. Davant un risc exterior (núvol tòxic, radiològic, fum dens) o poc temps material, el confinament sovint és molt més segur que l'evacuació."
     },
     {
       id: 'q21-11',
       difficulty: 'Difícil',
-      question: "Com funciona en tres passos el Mecanisme de Protecció Civil de la Unió Europea (UCPM) descrit a l'apartat 3.5 del manual?",
+      question: "Quins són els 3 passos del procés rigorós de certificació dels mòduls d'intervenció registrats a l'ECPP (European Civil Protection Pool) dins el Mecanisme Europeu (UCPM, apartat 3.5.1)?",
       options: [
-        "1) L'ERCC detecta el desastre per satèl·lit → 2) Envia automàticament els mòduls de l'ECPP sense sol·licitud prèvia → 3) Assumeix el comandament únic del país afectat.",
-        "1) El CECAT activa el pool europeu ECPP unilateralment → 2) L'ERCC finança el desplegament → 3) La Comissió Europea dirigeix els equips d'intervenció des de Brussel·les.",
-        "1) L'Estat afectat avisa el telèfon 112 europeu → 2) La Comissió Europea suspèn els plans nacionals → 3) L'UME assumeix la direcció operativa de tots els equips estrangers.",
-        "1) L'Estat afectat sol·licita ajuda a l'ERCC → 2) L'ERCC activa el pool ECPP i coordina les ofertes dels estats → 3) L'Estat afectat accepta i dirigeix els equips sobre el seu territori."
+        "1) Sol·licitud a l'ERCC → 2) Enviament d'ofertes → 3) Acceptació per l'Estat afectat.",
+        "1) Visita consultiva → 2) Exercici de taula/despatx (table-top) → 3) Exercici real de camp.",
+        "1) Redacció → 2) Homologació → 3) Simulacre nacional.",
+        "1) Inscripció al 112 → 2) Validació per la UME → 3) Desplegament automàtic per l'ERCC."
       ],
-      correctIndex: 3,
-      explanation: "En el mecanisme UCPM, l'Estat afectat sol·licita ajuda a l'ERCC de Brussel·les, aquest activa el pool europeu (ECPP) i coordina ofertes, i és sempre l'Estat afectat qui accepta i dirigeix els equips dins el seu territori."
+      correctIndex: 1,
+      explanation: "Segons §3.5.1, els mòduls oferts a l'ECPP han de superar una certificació en 3 passos: visita consultiva, exercici de taula/despatx (table-top) i exercici real de camp. El funcionament global de l'UCPM s'articula en 4 eixos: Activació, ERCC (Brussel·les 24 h), Mòduls ECPP i Formació/prevenció (Copernicus)."
     },
     {
       id: 'q21-12',
       difficulty: 'Difícil',
-      question: "Quins són els 5 Grups d'Actuació operativa sobre el terreny en els plans de protecció civil de Catalunya i què regula el PLEGEM?",
+      question: "Quins grups actuants defineix l'apartat 5.5 del manual MAN.GRAL.001, i quin objectiu principal té el PLEGEM (§4.4)?",
       options: [
-        "Grup d'Extinció, Grup Aeri, Grup Marítim, Grup de Comunicacions i Grup Jurídic; PLEGEM és el pla d'autoprotecció d'un gran hospital de referència.",
-        "Grup Municipal, Grup Comarcal, Grup Autonòmic, Grup Estatal i Grup Europeu; PLEGEM regula l'activació de la xarxa de sirenes de risc químic.",
-        "Intervenció (Bombers), Ordre (Mossos/Policies), Sanitari (SEM), Logístic i Assistència Social/Psicològica; PLEGEM és el pla intern del Cos de Bombers per a Grans Emergències (nivells G0 a G4).",
-        "Grup Tècnic, Grup Policial, Grup Mèdic, Voluntariat i Gabinet de Premsa; PLEGEM és l'òrgan col·legiat encarregat de l'homologació dels plans locals."
+        "Intervenció, Sanitari, Ordre, Logístic, Grup d'experts i Grup judicial; PLEGEM és el Pla Estatal General d'Emergències que integra tots els plans estatals i autonòmics (emergències multirisc).",
+        "Intervenció, Ordre, Sanitari, Logístic i Assistència Social/Psicològica; PLEGEM és el pla intern del Cos de Bombers.",
+        "Extinció, Aeri, Marítim, Comunicacions i Jurídic; PLEGEM regula els plans d'autoprotecció d'hospitals.",
+        "Municipal, Comarcal, Autonòmic, Estatal i Europeu; PLEGEM regula les sirenes de risc químic."
       ],
-      correctIndex: 2,
-      explanation: "Els 5 grups actuants al CCA són: Intervenció, Ordre, Sanitari, Logístic i Assistència Social/Psicològica. El PLEGEM és el Pla d'Emergències del Cos de Bombers de la Generalitat davant Grans Emergències (des de G0 fins a G4)."
+      correctIndex: 0,
+      explanation: "L'apartat 5.5 defineix els grups actuants: Intervenció (Bombers), Sanitari (SEM, inclou atenció psicològica), Ordre (Mossos), Logístic (DGPC, inclou atenció a població i recuperació de serveis bàsics), Grup d'experts i Grup judicial. El PLEGEM (§4.4) és el pla operatiu estatal que integra plans estatals i autonòmics, amb especial atenció a emergències multirisc de baixa probabilitat però gran impacte."
     },
     {
       id: 'q21-13',
       difficulty: 'Mitjà',
-      question: "Quina diferència hi ha entre una emergència de Nivell 1, Nivell 2 i Nivell 3 (Interès Nacional, Llei 17/2015) dins del sistema de Protecció Civil?",
+      question: "Segons l'article 28 de la Llei 17/2015 recollit a l'apartat 3.4.3 de MAN.GRAL.001, quin paper assumeix la Unitat Militar d'Emergències (UME) quan es declara una emergència d'interès nacional respecte de quan NO es declara?",
       options: [
-        "Nivell 1 correspon a l'àmbit autonòmic (CECAT), Nivell 2 correspon al desplegament europeu (UCPM) i Nivell 3 correspon exclusivament a l'àmbit municipal (Alcalde).",
-        "Nivell 1 és d'àmbit local assumible amb mitjans municipals (Alcalde); Nivell 2 supera el municipi i activa plans autonòmics (PROCICAT/Especials al CECAT); Nivell 3 és d'Interès Nacional i la dirigeix el Ministre de l'Interior.",
-        "Tots tres nivells d'emergència són dirigits operativament i institucionalment pel Cap de Bombers al CCA sense cap intervenció ni traspàs d'autoritats civils.",
-        "Nivell 1 correspon a la fase de Prealerta preventiva, Nivell 2 a l'Alerta d'un pla especial i Nivell 3 a la fase de recuperació i retorn a la normalitat."
+        "No pot intervenir mai fora de l'interès nacional; en interès nacional actua sota les ordres directes de l'alcalde del municipi afectat.",
+        "En interès nacional assumeix la direcció operativa sota la direcció del Ministre de l'Interior; si no s'ha declarat l'interès nacional, es pot sol·licitar com a recurs de suport.",
+        "Sempre assumeix la direcció política i estratègica de tots els plans autonòmics PROCICAT i INFOCAT.",
+        "Només intervé en emergències europees activades des de l'ERCC de Brussel·les."
       ],
       correctIndex: 1,
-      explanation: "Nivell 1 correspon a l'àmbit municipal/local (PAM/CECOPAL), Nivell 2 a l'àmbit autonòmic (Generalitat/CECAT), i Nivell 3 a les emergències d'Interès Nacional (Llei 17/2015) dirigides pel Ministre de l'Interior."
+      explanation: "Segons §3.4.3, en una emergència d'interès nacional (art. 28 Llei 17/2015), la UME n'assumeix la direcció operativa sota la direcció del Ministre de l'Interior. Si no s'ha declarat, es pot sol·licitar com a recurs de suport."
     },
     {
       id: 'q21-14',
       difficulty: 'Mitjà',
-      question: "Dins les fases d'activació d'un pla de protecció civil a Catalunya, què distingeix la fase de Prealerta de la fase d'Emergència Situació 1?",
+      question: "D'acord amb l'apartat 5.7 del manual MAN.GRAL.001, de qui depèn funcionalment el voluntariat de protecció civil, qui el nomena i quina és la seva relació amb els serveis d'intervenció?",
       options: [
-        "La Prealerta implica la mobilització forçosa de tot el personal lliure (PLEGEM G4) i la Situació 1 comporta únicament seguiment meteorològic preventiu des del CECAT.",
-        "La Prealerta és una fase de seguiment i avís preventiu sense activar formalment tota l'estructura del pla, mentre que l'Emergència Situació 1 comporta danys importants assumibles amb els mitjans ordinaris del pla.",
-        "La Prealerta activa el Mecanisme Europeu de Protecció Civil (ERCC) i l'Emergència Situació 1 activa únicament la sala de trucades del telèfon 112.",
-        "No hi ha cap diferència operativa entre la Prealerta i l'Emergència Situació 1, ja que totes dues exigeixen l'aportació de mitjans extraordinaris de l'Estat."
+        "Depèn del Ministeri de l'Interior, el nomena el director de l'ERCC i substitueix el Grup d'Intervenció en incendis urbans.",
+        "Depèn funcionalment del municipi, el nomena el seu alcalde un cop superada una formació bàsica obligatòria, i no substitueix els serveis d'intervenció sinó que els complementa.",
+        "Depèn exclusivament de la Direcció General de Protecció Civil sense vinculació municipal i no necessita cap formació prèvia.",
+        "Només pot actuar fora del seu municipi d'origen i realitza funcions de Grup Judicial."
       ],
       correctIndex: 1,
-      explanation: "En Prealerta es fa seguiment preventiu des del CECAT abans que hi hagi afectació; l'Emergència Situació 1 s'activa quan ja hi ha danys importants però es poden gestionar amb els mitjans ordinaris del pla (la Situació 2 exigeix mitjans extraordinaris/estatals)."
+      explanation: "Segons §5.7, el voluntariat depèn funcionalment del municipi (àmbit propi, i excepcionalment fora per acord o petició autonòmica), és nomenat per l'alcalde un cop superada una formació bàsica obligatòria, i NO substitueix els serveis d'intervenció sinó que els complementa (informació, suport logístic, atenció a afectats, simulacres)."
     },
     {
       id: 'q21-15',
       difficulty: 'Fàcil',
-      question: "Quin decret regula els Plans d'Autoprotecció (PAU) a Catalunya i mitjançant quina plataforma telemàtica s'inscriuen al registre oficial?",
+      question: "Quina afirmació recull correctament el capítol 6 (Divulgació i sensibilització) del manual MAN.GRAL.001?",
       options: [
-        "Decret 30/2015 i plataforma Hermes.",
-        "Llei 5/1994 i plataforma RESCAT.",
-        "RD 836/2012 i plataforma ES-Alert.",
-        "Decret 150/2000 i plataforma ECPP."
+        "La divulgació s'adreça únicament al personal professional de Bombers i evita la participació del voluntariat.",
+        "L'educació en autoprotecció genera por i per això només s'imparteix després que s'hagi produït una catàstrofe.",
+        "La divulgació ha de ser universal però segmentada (infants/joves, gent gran, persones amb discapacitat, professionals i ciutadania general), i l'autoprotecció genera confiança i capacitat de resposta.",
+        "L'únic format vàlid de divulgació són les alertes SMS enviades pel sistema ES-Alert durant l'emergència."
       ],
-      correctIndex: 0,
-      explanation: "El Decret 30/2015 aprova el catàleg d'activitats amb obligació de PAU a Catalunya, que es tramiten i registren a través de la plataforma Hermes i es revisen com a màxim cada 4 anys."
+      correctIndex: 2,
+      explanation: "El capítol 6 destaca que la divulgació ha de ser universal però segmentada per col·lectius (§6.4), combina formats com tallers escolars, campanyes, jornades/simulacres i voluntariat (§6.3), i recorda que l'autoprotecció no genera por, sinó confiança i capacitat de resposta (§6.5)."
     },
     {
       id: 'q21-16',
       difficulty: 'Difícil',
-      question: "En relació amb les mesures de protecció a la població i els centres de coordinació (Capítol 5 de MAN.GRAL.001), quina afirmació és INCORRECTA?",
+      question: "En relació amb les mesures de protecció a la població, el Comitè d'Emergències i els centres de coordinació (Capítol 5 de MAN.GRAL.001), quina afirmació és INCORRECTA?",
       options: [
-        "El sistema ES-Alert (Cell Broadcast) permet enviar una alerta sonora i visual immediata als telèfons mòbils connectats a les antenes de la zona d'emergència.",
-        "El telèfon únic europeu d'emergències 112 (CAT112) disposa de dues seus operatives redundants a Reus i a la Zona Franca de Barcelona.",
-        "Davant d'un edifici amb risc imminent d'esfondrament o explosió interior, la mesura prioritària és el confinament de tots els veïns dins els pisos.",
-        "El PAG (Punt d'Acollida General) / Punt de Trànsit és una zona segura fora del radi d'afectació per concentrar recursos pesants o reagrupar població evacuada."
+        "El Comitè d'Emergències (§5.3) està encapçalat pel Director del pla i integrat pel Consell assessor, el Gabinet d'informació i el CECAT o CECOPAL.",
+        "El sistema ES-Alert permet enviar alertes via SMS als telèfons mòbils de la zona afectada amb missatges breus, directes i instruccions concretes.",
+        "El PAG (Pla d'Actuació de Grup) és un espai físic situat fora del radi d'afectació per allotjar la població evacuada i repartir mantes.",
+        "Els punts d'acollida i suport a evacuats (§5.8.2) garanteixen aigua, aliments, mantes, assistència sanitària bàsica, descans, suport psicosocial, registre i seguretat."
       ],
       correctIndex: 2,
-      explanation: "Afirmació incorrecta: quan l'edifici mateix presenta risc d'esfondrament, incendi interior o explosió imminent, la mesura prioritària és l'EVACUACIÓ (el confinament és prioritari davant núvols tòxics químics exteriors o fum breu)."
+      explanation: "Afirmació incorrecta: el PAG (§5.6) és el Pla d'Actuació de Grup (document que detalla l'actuació i integració de cada grup actuant), no pas un espai físic d'acollida."
     },
     {
       id: 'q21-17',
       difficulty: 'Mitjà',
-      question: "Quins plans especials de protecció civil de Catalunya s'activen respectivament davant d'una contaminació marina al litoral i davant d'un accident d'aviació civil?",
+      question: "Quins plans especials de protecció civil de Catalunya citats a l'apartat 4.1.1 de MAN.GRAL.001 s'activen davant una contaminació del medi marí, un episodi de vent fort i una emergència aeronàutica?",
       options: [
-        "INUNCAT (contaminació marina al litoral) i VENCAT (accidents d'aviació civil).",
-        "CAMCAT (contaminació marina) i AEROCAT (accidents aeronàutics).",
-        "TRANSCAT (contaminació marina al litoral) i RADCAT (accidents aeronàutics).",
-        "VOLCAT (contaminació marina al litoral) i ALLAUCAT (accidents aeronàutics)."
+        "INUNCAT (medi marí), NEUCAT (vent fort) i TRANSCAT (aeronàutiques).",
+        "CAMCAT (medi marí), VENTCAT (vent fort) i AEROCAT (aeronàutiques).",
+        "PLASEQCAT (medi marí), VENCAT (vent fort) i RADCAT (aeronàutiques).",
+        "SISMICAT (medi marí), ALLAUCAT (vent fort) i Pla de Pandèmies (aeronàutiques)."
       ],
       correctIndex: 1,
-      explanation: "Segons el catàleg de Plans Especials de Catalunya: CAMCAT correspon a contaminació accidental de les aigües marines i AEROCAT a emergències aeronàutiques."
+      explanation: "Segons §4.1.1 del manual: CAMCAT (contaminació del medi marí), VENTCAT (episodis de vent fort) i AEROCAT (emergències aeronàutiques)."
     },
     {
       id: 'q21-18',
       difficulty: 'Mitjà',
-      question: "Dins dels 5 Grups d'Actuació operativa coordinats al CCA (secció 5.5 del manual), quin grup s'encarrega de l'alberg i avituallament de la població evacuada i del subministrament als equips intervinents, i quin fa el triatge al PMA?",
+      question: "Dins dels grups actuants descrits a l'apartat 5.5 de MAN.GRAL.001, quin grup inclou l'atenció psicològica i quin s'encarrega de l'atenció a la població afectada i la recuperació de serveis bàsics?",
       options: [
-        "Grup d'Ordre (alberg, avituallament i abastament) i Grup d'Intervenció (triatge al PMA i evacuació medicalitzada).",
-        "Grup Logístic (alberg, avituallament i abastament) i Grup Sanitari (triatge al PMA i evacuació medicalitzada).",
-        "Grup d'Assistència Social (alberg i avituallament pesant dels equips) i Grup Logístic (triatge inicial al PMA).",
-        "Grup Sanitari (control d'accessos i seguretat perimetral) i Grup d'Ordre (alberg i avituallament d'evacuats)."
+        "Grup d'Ordre (atenció psicològica) i Grup d'Intervenció (recuperació de serveis bàsics).",
+        "Grup Sanitari — coordinat pel SEM (inclou atenció psicològica) i Grup Logístic — coordinat per la DGPC (inclou atenció a la població i recuperació de serveis bàsics).",
+        "Grup d'Experts (atenció psicològica) i Grup Judicial (atenció a la població afectada).",
+        "Grup Logístic (atenció psicològica) i Grup Sanitari (recuperació de serveis bàsics i transport de mitjans)."
       ],
       correctIndex: 1,
-      explanation: "El Grup Logístic gestiona l'abastament dels equips, alberg i avituallament d'evacuats, mentre que el Grup Sanitari (SEM/Creu Roja) s'encarrega del triatge al PMA i el trasllat sanitari."
+      explanation: "Segons §5.5.2, el Grup Sanitari (coordinat pel SEM) realitza assistència sanitària, transport sanitari i atenció psicològica. Segons §5.5.4, el Grup Logístic (coordinat per la DGPC) assumeix l'atenció a la població afectada, la recuperació de serveis bàsics i el suport material/logístic."
     }
   ]
 };

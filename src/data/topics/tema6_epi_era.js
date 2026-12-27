@@ -11,16 +11,16 @@ export const tema6EpiEra = {
     summary:
       "Manual cabdal que combina normativa de prevenció (Llei 31/1995, RD 773/1997 i Reglament UE 2016/425), totes les normes UNE-EN de les peces d'EPI, els vestits químics Tipus 1 a 6, el funcionament i CÀLCUL D'AUTONOMIA de l'ERA (amb pàgina pròpia de càlcul a la Pàg. 4) i la descontaminació de partícules cancerígenes. A les Pàg. 6 i 7 tens el Formulari i Resum Executiu complet.",
     hotTopics: [
-      'Cap. 1-2.1: Llei 31/1995, RD 773/1997 i Categories d’EPI I (risc mínim), II (intermedi) i III (risc mortal/irreversible → ERA, EPI foc, arnesos).',
-      'Cap. 2.2-2.4: Normes EN 469 (foc estructural Xf/Xr/Y/Z Nivell 2), EN ISO 15384 (forestal), EN 443 (casc estructural), EN 16471 (casc forestal), EN 16473 (casc rescat), EN 15090 (botes F1/F2/F3), EN 659 (guants) i Vestits químics Tipus 1 a 6.',
-      'Cap. 3.1-3.3: ERA circuit obert (EN 137) a 300 bar → 1a etapa (6-8 bar) → pulmobanda (+1,5 a +3,9 mbar), avisos 170 / 110 / 60 bar (xiulet ≥ 90 dB a 55±5 bar) i Home Mort (30 s prealarma + 10 s alarma).',
-      'Cap. 3.4 (CÀLCUL): Volum d’aire (6,8 L × 300 bar = 2.040 L), Reserva 25% (510 L / 75 bar), Aire útil (1.530 L) i Autonomia a 50 L/min = 30,6 min.',
-      'Cap. 4: Gestió de contaminants (descontaminació In situ, A parc i Avançada industrial).'
+      'Cap. 1-2.1: Llei 31/1995, RD 773/1997 i Categories d’EPI I (risc mínim), II (intermedi: protecció auditiva, vestit lleuger/forestal i guant forestal!) i III (risc greu/mortal/irreversible: ERA, vestit i guant pesants, > 100 °C o < -50 °C, arnesos, guants dielèctrics).',
+      'Cap. 2.2-2.4: Normes EN 469 (estructural), EN ISO 15384 (forestal), EN 443 (casc estructural), EN 16471 (casc forestal), EN 16473 (casc rescat), EN 15090 (botes; pictogrames F, P, A), EN 659 (guants), i §2.4 Nivells d’EPI (lleuger, pesant, aquàtic i complements per 8 famílies de risc).',
+      'Cap. 3.1-3.3: ERA a 300 bar → reductor de pressió → regulador de pressió (a demanda/pulmoautomàtic), avisos 170 ("Bip-bip" meitat temps) / 110 ("Bip-bip"+"Bip-bip" iniciar sortida) / 60 bar (so continu fins a 0 bar, reserva ~25%), i Home Mort (30" + 10" amb desactivació manual).',
+      'Cap. 3.4 (CÀLCUL): Volum d’aire (6,8 L × 300 bar = 2.040 L), Reserva ~25% (510 L), Aire útil (1.530 L) i Autonomia a 50 L/min = 30,6 min.',
+      'Cap. 4: Revisió diària (§4.1: 4 principis i 4 criteris) i Gestió de contaminants (§4.2: in situ amb indicadors sensorials i tècnics, a parc a zona bruta, i avançada/especialitzada amb 4 factors).'
     ],
     traps: [
+      'Confondre la categoria del Vestit lleuger (forestal) i Guant forestal: són CATEGORIA II (§2.3.2–2.3.3), mentre que el Vestit pesant i el Guant pesant són CATEGORIA III!',
       'Confondre EN 443 (casc foc estructural), EN 16471 (casc foc forestal) i EN 16473 (casc rescat tècnic).',
-      'En el càlcul d’autonomia operativa de treball d’un ERA, oblidar descomptar el 25% de reserva de seguretat (només es calcula amb el 75% de l’aire total!).',
-      'Confondre la pressió de l’alarma de la balisa digital / xiulet (~55-60 bar) amb els 30 segons + 10 segons del sensor d’immobilitat (Home Mort).'
+      'En el càlcul d’autonomia operativa de treball d’un ERA, oblidar descomptar el ~25% de reserva de seguretat (només es calcula amb el 75% de l’aire total!).'
     ]
   },
   pages: [
@@ -44,61 +44,58 @@ export const tema6EpiEra = {
           subtitle: 'Classificació oficial, marcatge CE i exemples del manual MAN.SEGU.000',
           headers: ['Categoria', 'Nivell de Risc que Protegeix', 'Marcatge CE i Certificació', 'Exemples a Bombers'],
           rows: [
-            ['Categoria I', 'Riscos mínims i superficials (l’usuari pot avaluar l’eficàcia per si mateix).', 'Marcatge "CE" simple (autocertificació del fabricant).', 'Ulleres de sol, guants de jardineria lleugers, roba de pluja ordinària.'],
-            ['Categoria II', 'Riscos de gravetat intermèdia (no mortals ni irreversibles).', 'Marcatge "CE" amb examen UE de tipus per organisme notificat.', 'Guants de treball mecànic estàndard, calçat de seguretat bàsic, roba d’alta visibilitat.'],
-            ['Categoria III', 'Riscos molt greus amb conseqüències MORTALS o irreversibles per a la salut.', 'Marcatge "CE + 4 dígits" (ex: CE 0158) que identifiquen l’organisme notificat que controla la producció anualment.', 'TOTS els EPI principals d’intervenció: ERA, vestit d’incendi estructural (EN 469), cascs de bomber, guants de foc, botes de bomber, vestits NRBQ i arnesos anticaigudes.']
+            ['Categoria I', 'Riscos mínims (danys lleus o fàcilment reparables, efectes graduals).', 'Marcatge "CE" simple.', 'Guants de jardineria, calçat lleuger, guants rentavaixelles, folre polar, ulleres de sol.'],
+            ['Categoria II', 'Riscos que no poden qualificar-se ni de mínims ni de mortals (danys de gravetat mitjana).', 'Marcatge "CE" (examen UE de tipus).', 'Protecció auditiva, calçat de seguretat, jaquetes d’alta visibilitat, VESTIT LLEUGER / FORESTAL (§2.3.2) i GUANT FORESTAL (§2.3.3)!'],
+            ['Categoria III', 'Riscos greus per la salut o mortals (danys irreversibles).', 'Marcatge "CE + 4 dígits" (organisme notificat).', 'ERA, mascaretes autofiltrants, vestits químics, exposició a temperatures extremes (> 100 °C o < -50 °C): vestit pesant i guants pesants/criogènics, arnesos anticaigudes, guants dielèctrics.']
           ],
-          footnote: 'Pregunta clàssica: Què indiquen els 4 números al costat del marcatge CE (ex: CE 0158)? Indiquen que és un EPI de Categoria III i identifiquen l’organisme notificat controlador!'
+          footnote: 'Atenció al parany d’examen (§2.3.2–2.3.3): Vestit lleuger (forestal) i Guant forestal = Categoria II | Vestit pesant i Guant pesant = Categoria III!'
         },
         {
           type: 'text',
-          heading: 'No confondre! Categoria I vs. II vs. III d’EPI',
+          heading: 'No confondre! Categoria I vs. II vs. III d’EPI (§2.1.1)',
           paragraphs: [
-            "• Categoria I (risc mínim, danys lleus reversibles): autocertificació del fabricant i marcatge 'CE' sol.",
-            "• Categoria II (risc intermedi, ni mínim ni mortal): examen UE de tipus per organisme notificat i marcatge 'CE' sol.",
-            "• Categoria III (risc molt greu, MORTAL o irreversible): examen UE de tipus + control anual de producció, identificat pel marcatge 'CE + 4 dígits' (tots els EPI d'intervenció de bombers: ERA, EN 469, cascs, botes, guants de foc, arnesos i vestits químics)."
+            "• Categoria I (risc mínim, danys lleus reversibles): guants de jardineria, calçat lleuger, folre polar, ulleres de sol.",
+            "• Categoria II (gravetat mitjana, ni mínim ni mortal): protecció auditiva, calçat de seguretat, alta visibilitat, vestit lleuger (forestal) i guant d'incendis de vegetació.",
+            "• Categoria III (risc greu, mortal o irreversible): ERA, mascaretes autofiltrants, vestits químics, temperatures extremes (> 100 °C o < -50 °C), vestit i guant pesants, arnesos anticaigudes i guants dielèctrics."
           ]
         }
       ]
     },
     {
       pageNumber: 2,
-      shortLabel: 'Pàg. 2 · Cap. 2.2-2.4 Normes EN',
-      title: '2.2–2.4. Normes UNE-EN de les Peces d’EPI, Nivells Operatius i Vestits Químics',
-      subtitle: 'Taula mestra de normes EN (469, 15614, 443, 16471, 16473, 15090, 659) i Tipus 1 a 6 NRBQ.',
+      shortLabel: 'Pàg. 2 · Cap. 2.2-2.4 Normes i Nivells',
+      title: '2.2–2.4. Normes EN, Pictogrames de Botes i Nivells d’EPI al Cos de Bombers',
+      subtitle: 'EN 469, EN ISO 15384, EN 443/16471/16473, EN 15090 (F, P, A), EN 659 i §2.4 Nivells i Complements.',
       blocks: [
         {
           type: 'table',
-          title: '2.2–2.3. Taula Oficial de Normes UNE-EN dels EPI de Bombers (Memorització Obligatòria)',
-          subtitle: 'Codis normatius i paràmetres tècnics del Capítol 2 de MAN.SEGU.000',
-          headers: ['Peça d’EPI', 'Norma Oficial UNE-EN / ISO', 'Paràmetres i Nivells Clau d’Examen'],
+          title: '2.2–2.3. Taula Oficial de Normes UNE-EN dels EPI de Bombers (MAN.SEGU.000)',
+          subtitle: 'Codis normatius i paràmetres literals del Capítol 2 de MAN.SEGU.000',
+          headers: ['Peça d’EPI', 'Norma Oficial (MAN.SEGU.000)', 'Paràmetres i Detalls Clau'],
           rows: [
-            ['Jaqueta i Cubrepantaló Estructural (EPI Pesant)', 'UNE-EN 469', '4 capes (teixit exterior + membrana impermeable/transpirable + barrera tèrmica + folre). Avalua 4 índexs en Nivell 1 o Nivell 2 (Bombers usa Nivell 2!): Xf (transferència calor flama), Xr (calor radiant), Y (impermeabilitat a l’aigua) i Z (resistència al vapor d’aigua / transpirabilitat).'],
-            ['Roba d’Incendi Forestal i Rescat (EPI Lleuger)', 'EN ISO 15384', 'Monocapa ignífuga lleugera i molt transpirable (evita el cop de calor en esforç prolongat).'],
-            ['Casc d’Incendi Estructural', 'UNE-EN 443', 'Casc integral (Tipus B, cobreix orelles i clatell) amb pantalla facial i ocular, resistent a flama directa, impacte, perforació i aïllament elèctric.'],
-            ['Casc d’Incendi Forestal', 'UNE-EN 16471', 'Casc lleuger ventilat per a extinció d’incendis en espais naturals.'],
-            ['Casc de Rescat Tècnic', 'UNE-EN 16473', 'Casc per a salvament i rescat tècnic (sovint combinat en un sol casc dual forestal/rescat EN 16471 + EN 16473).'],
-            ['Botes de Bomber', 'UNE-EN 15090', 'Classificades en: Tipus 1 (F1: exterior/forestal sense riscos químics), Tipus 2 (F2: incendi estructural i rescat; F2A amb propietats antiestàtiques i F2I amb aïllament elèctric) i Tipus 3 (F3: emergències amb risc químic/NRBQ).'],
-            ['Guants d’Incendi Estructural', 'UNE-EN 659', 'Protecció contra flama, calor de contacte/convectiva/radiant, tall, abrasió i penetració d’aigua o químics. (Guants mecànics/rescat: EN 388).'],
-            ['Sotacasc (Capuz)', 'UNE-EN 13911', 'Teixit ignífug (aramida/viscosa) que protegeix coll, orelles i unió màscara-casc.'],
-            ['Alta Visibilitat', 'UNE-EN ISO 20471', 'Bandes retroreflectants i fluorescents ( groc/vermell) per a intervencions en vies de trànsit.']
+            ['Vestit estructural (EPI Pesant, Cat. III)', 'EN 469', 'Multicapa: capa exterior, barrera impermeable, barrera tèrmica i folre interior (§2.2.1; §2.3.2: conjunt 3 capes). Protecció contra flama, calor radiada, convectiva i per contacte, aigua i químics lleus.'],
+            ['Vestit forestal (EPI Lleuger, Cat. II)', 'EN ISO 15384', 'Una sola capa ignífuga (Nomex o equivalent), lleugera i transpirable davant flama breu, brases i calor radiant moderada.'],
+            ['Casc d’incendi estructural (pesant)', 'EN 443', 'Casc tancat i envoltant (cap, cara, coll i orelles), pantalla facial ampla, clatellera ignífuga i compatibilitat amb ERA.'],
+            ['Casc d’incendi forestal (lleuger)', 'EN 16471', 'Casc lleuger i ventilat (poliamida reforçada amb fibra de vidre).'],
+            ['Casc de rescat tècnic (lleuger)', 'EN 16473', 'Aplica al casc lleuger quan s’utilitza en rescats i assistències tècniques.'],
+            ['Botes de bomber (§2.2.3 i §2.3.4)', 'EN 15090', 'Pictogrames externs: "F" (resistència al foc), "P" (plantilla anti-perforació), "A" (propietat antiestàtica). Cuir estructural vs. forestals/trekking.'],
+            ['Guants de protecció (§2.2.3 i §2.3.3)', 'EN 659', 'Pesants (cuir, aramida/Kevlar, Cat. III; no rentar a màquina) vs. Incendis de vegetació (teixit ignífug, lleugers, Cat. II).']
           ],
-          footnote: 'Truc per als 3 cascs: 443 = Estructural | 16471 = Forestal (acaba en 1 d’Arbre) | 16473 = Rescat Tècnic.'
+          footnote: 'Truc per als 3 cascs: 443 = Estructural | 16471 = Forestal | 16473 = Rescat tècnic. Botes: F = Foc, P = anti-Perforació, A = Antiestàtica.'
         },
         {
           type: 'table',
-          title: '2.4. Classificació Europea dels Vestits de Protecció Química (Tipus 1 a Tipus 6)',
-          subtitle: 'De màxima hermeticitat (gasos) a protecció mínima (esquitxades lleugeres)',
-          headers: ['Tipus de Vestit Químic', 'Hermeticitat i Agent contra el qual Protegeix', 'Subtipus i Norma'],
+          title: '2.4. Nivells d’EPI al Cos de Bombers i Complements per Risc (MAN.SEGU.000 p. 10–16)',
+          subtitle: 'Els 3 nivells principals (§2.4.1–2.4.3) i les 8 famílies de risc dels complements (§2.4.4)',
+          headers: ['Nivell / Família de Risc', 'Descripció i Ús Oficial al Cos de Bombers'],
           rows: [
-            ['Tipus 1 (Hermètic a GASOS)', 'Estanc a gasos i vapors químics (pressió positiva interior).', 'EN 943: 1a (ERA a DINS del vestit, encapsulat), 1b (ERA a FORA del vestit), 1c (alimentat per línia d’aire exterior) i 1-ET (Emergències).'],
-            ['Tipus 2 (No hermètic a gasos)', 'Protegeix contra gasos mitjançant sobrepressió interna contínua per línia d’aire.', 'EN 943-1 (ús industrial, rar en emergències).'],
-            ['Tipus 3 (Raigs de LÍQUID a pressió)', 'Estanc a projeccions de líquids en forma de RAIG (jet) a pressió.', 'UNE-EN 14605 (costures termosellades).'],
-            ['Tipus 4 (Líquids POLVORITZATS)', 'Estanc a líquids polvoritzats (esprai / aerosol líquid).', 'UNE-EN 14605.'],
-            ['Tipus 5 (PARTÍCULES sòlides)', 'Protecció del cos complet contra pols i partícules sòlides en suspensió (ex: amiant/fibrociment).', 'UNE-EN ISO 13982-1.'],
-            ['Tipus 6 (Esquitxades lleugeres)', 'Protecció limitada contra petites esquitxades líquides sense pressió.', 'UNE-EN 13034.']
+            ['2.4.1. EPI lleuger', 'Incendis forestals, assistències tècniques i rescat en entorns urbans (mobilitat i rapidesa; riscos mecànics moderats, radiació solar, cops lleugers i exposicions tèrmiques puntuals).'],
+            ['2.4.2. EPI pesant', 'Situacions d’alt risc tèrmic i exposició intensa, especialment incendis estructurals (urbans, industrials, espais confinats).'],
+            ['2.4.3. EPI aquàtic', 'Actuacions en medi aquàtic (rius, llacs, embassaments, zones marítimes): protegeix contra ofegament, hipotèrmia i cops.'],
+            ['2.4.4. Complements (8 famílies)', '1) Risc mecànic · 2) Risc tèrmic · 3) Risc químic · 4) Risc biològic · 5) Risc elèctric · 6) Risc mediambiental i meteorològic · 7) Risc per vies aèries · 8) Risc medi aquàtic.'],
+            ['Permeabilitat química (§2.4.4)', 'En intervencions NRBQ, les etiquetes de permeabilitat dels vestits químics es determinen en base a 2 factors: 1) Estat d’agregació del producte (sòlid, líquid, gas) i 2) Forma en què s’aplica (esquitx, esprai, a pressió).']
           ],
-          footnote: 'Ordre fàcil de recordar (1 a 6): 1=Gas hermètic | 2=Gas no hermètic | 3=Raig líquid | 4=Esprai líquid | 5=Partícules/Pols | 6=Esquitxades.'
+          footnote: 'Memoritza els 2 factors de permeabilitat química NRBQ: estat d’agregació (sòlid/líquid/gas) i forma d’aplicació (esquitx/esprai/pressió).'
         }
       ]
     },
@@ -106,33 +103,30 @@ export const tema6EpiEra = {
       pageNumber: 3,
       shortLabel: 'Pàg. 3 · Cap. 3.1-3.3 ERA',
       title: '3.1–3.3. Equips de Protecció Respiratòria (ERA): Parts, Pressions i Alarmes',
-      subtitle: 'Circuit obert (EN 137), etapes de pressió (300 bar → 6-8 bar → +1,5-3,9 mbar), avisos i Home Mort.',
+      subtitle: 'Parts de l’ERA (300 bar, reductor, regulador de pressió/pulmoautomàtic), avisos 170/110/60 bar i Home Mort.',
       blocks: [
         {
           type: 'text',
-          heading: '3.1–3.2. Equips Filtrants vs. Aïllants i Circuit Obert vs. Tancat',
+          heading: '3.1–3.2. Parts Principals d’un ERA (MAN.SEGU.000 p. 17–20)',
           paragraphs: [
-            "Els equips filtrants (mascaretes FFP1/FFP2/FFP3 o filtres de gasos) depenen de l'atmosfera ambient: MAI es poden utilitzar en incendis en espais tancats, amb O₂ < 19,5% o davant d'un tòxic desconegut/molt concentrat.",
-            "En aquests escenaris cal un Equip Aïllant Autònom (ERA). L'equip reglamentari habitual a Bombers és l'ERA de CIRCUIT OBERT d'aire comprimit a pressió positiva (UNE-EN 137 Tipus 2 amb màscara UNE-EN 136 Classe 3): l'aire exhalat s'expulsa directament a l'exterior.",
-            "No confondre! ERA de Circuit Obert vs. Circuit Tancat (regeneració): Al circuit obert (300 bar) l'aire s'expulsa fora i l'autonomia operativa és d'uns 30–45 min. Al circuit tancat (per a túnels llargs o mines), l'aire exhalat es recicla passant per un cartutx absorbent de CO₂ i s'enriqueix amb O₂, oferint 2–4 hores d'autonomia però amb aire més calent i més resistència.",
-            "L'ERA de circuit obert consta de 5 parts: 1) Ampolla d'aire (6 L acer o 6,8 L composite a 300 bar), 2) Espatllera amb arnés, 3) Manoreductor (1a etapa), 4) Pulmobanda + Màscara (2a etapa) i 5) Unitat de control / Manòmetre + Xiulet + Home Mort (PASS)."
+            "L'ús de l'Equip de Respiració Autònoma (ERA) és obligatori en incendis, fuites de productes químics, atmosferes explosives o espais confinats, per subministrar aire respirable de forma segura i constant.",
+            "Les parts principals d'un ERA (§3.2) són: 1) Ampolla d'aire comprimit (composite per a ERA, habitualment 300 bar; metàl·liques per a altres usos concrets), 2) Reductor de pressió / Manoreductor (converteix alta pressió a baixa pressió de treball; inclou vàlvules de seguretat), 3) Manòmetre i indicador de pressió, 4) Regulador de pressió (també conegut com a pulmoautomàtic: subministra aire a demanda quan el bomber inspira, connectat directament a la màscara), 5) Màscara facial (segellament complet, visor panoràmic antientelament, pot incloure comunicacions integrades), 6) Arnès o suport dorsal i 7) Dispositiu de control electrònic / connexions i mànegues."
           ]
         },
         {
           type: 'table',
-          title: '3.2–3.3. Escala de Pressions, Avisos de la Balisa i Sensor d’Home Mort de l’ERA',
-          subtitle: 'Totes les xifres tècniques del Capítol 3 de MAN.SEGU.000 que pregunta el tribunal',
-          headers: ['Component / Alarma', 'Valor Numèric Oficial (MAN.SEGU.000)', 'Funció i Significat Operatiu'],
+          title: '3.2–3.3. Avisos de Pressió (170 / 110 / 60 bar), Reserva i Home Mort (PASS)',
+          subtitle: 'Valors literals del Capítol 3 de MAN.SEGU.000 (doc p. 19–20 / 26)',
+          headers: ['Component / Alarma', 'Valor Numèric / Senyal Oficial (MAN.SEGU.000)', 'Funció i Significat Operatiu'],
           rows: [
-            ['Alta Pressió (Ampolla)', '300 bar (ampolla de composite de 6,8 L o acer de 6 L)', 'Inclou un factor de compressibilitat real de l’aire (~0,9 a 300 bar, però en càlcul teòric d’examen es fa V × P).'],
-            ['Mitjana Pressió (1a Etapa: Manoreductor)', 'Redueix de 300 bar a 6 – 8 bar constants', 'Incorpora una vàlvula de seguretat tarada a ~11-12 bar per si falla el manoreductor.'],
-            ['Baixa Pressió Positiva (2a Etapa: Pulmobanda)', '+1,5 a +3,9 mbar (mil·libars) sobre la pressió atmosfèrica', 'La PRESSIÓ POSITIVA dins la màscara garanteix que, si hi ha una petita fuita al contorn facial, surti aire net cap a fora i MAI entri fum tòxic!'],
-            ['Avisos Visuals de la Balisa Electrònica', '170 bar (Verd → Groc) | 110 bar (Groc) | 60 bar (Vermell)', '1) >170 bar: Verd.\n2) 170 bar: Passa a Groc (avís d’atenció).\n3) 110 bar: Segon avís groc / intermitent.\n4) 60 bar: Vermell + Alarma acústica de retirada!'],
-            ['Xiulet Acústic de Reserva (EN 137)', 'S’activa a 55 ± 5 bar (≈ 60 bar) amb potència ≥ 90 dB', 'Consumeix ~5 L/min (si és pneumàtic) i ha de sonar contínuament fins que s’esgota l’aire. Indica sortida immediata a zona segura.'],
-            ['Dispositiu d’Home Mort (PASS)', '30 segons d’immobilitat (Prealarma) + 10 segons (Alarma total)', 'Si el bomber queda immòbil 30 s, sona una prealarma (que es cancel·la movent-se); si passen 10 s més sense moviment (40 s totals), es dispara l’alarma màxima d’emergència (>95 dB).'],
-            ['3.5. Caputxa de Rescat', 'Connectada a la presa auxiliar de mitjana pressió (6-8 bar)', 'Permet evacuar una víctima a través del fum compartint l’aire de l’ampolla del bomber (redueix l’autonomia a la meitat!).']
+            ['Alta Pressió (Ampolla)', 'Habitualment 300 bar (composite per a ERA)', 'Inclou vàlvula de sortida i manòmetre d’alta pressió.'],
+            ['1r Avís de pressió', '170 bar — «Bip-bip»', 'Arribada a la meitat del temps de treball.'],
+            ['2n Avís de pressió', '110 bar — «Bip-bip» + «Bip-bip»', 'Iniciar sortida de la zona calenta.'],
+            ['Alarma de reserva d’aire', '60 bar — So continu fins als 0 bar', 'S’activa aproximadament al 25% de la capacitat (60 bar en ampolles de 300 bar). Senyal acústic i/o vibratori per abandonar la zona de risc.'],
+            ['Alarma d’immobilitat («home mort»)', '30” sense moviment → alarma | +10” sense moviment → fixada', 'Un cop fixada passats els 10” següents, NOMÉS es pot desactivar manualment des dels botons del dispositiu de control electrònic!'],
+            ['3.5. Caputxa de rescat', 'Connectada a l’ERA del bomber', 'Evacuació ràpida de víctimes en fum/manca d’O₂; en compartir el subministrament d’aire, el temps disponible es redueix (no pensada per a ús prolongat).']
           ],
-          footnote: 'Memoritza la seqüència d’avisos de pressió: 300 bar (ple) → 170 bar → 110 bar → 60 bar (55±5 bar xiulet ≥90 dB). Home mort: 30 s + 10 s.'
+          footnote: 'Memoritza literalment: 170 bar = "Bip-bip" (meitat temps) · 110 bar = "Bip-bip" + "Bip-bip" (iniciar sortida) · 60 bar = so continu fins a 0 bar (reserva ~25%). Home mort: 30" + 10" (desactivació manual!).'
         }
       ]
     },
@@ -164,9 +158,9 @@ export const tema6EpiEra = {
             { symbol: 'C', meaning: 'Consum d’aire del bomber en L/min (estàndard d’intervenció = 50 L/min)' }
           ],
           trick:
-            'Memoritza les 4 xifres de l’ampolla reglamentària de 6,8 L a 300 bar amb consum d’intervenció de 50 L/min (exemple literal del PDF pàg. 19):\n• Aire Total = 2.040 L (Autonomia teòrica total fins a 0 bar = 2.040 / 50 = 40,8 min)\n• Reserva 25% = 510 L (10,2 min de reserva)\n• Aire Útil (75%) = 1.530 L\n• AUTONOMIA OPERATIVA DE TREBALL = 1.530 / 50 = 30,6 minuts (≈ 30 minuts)!',
+            'Memoritza les 4 xifres de l’ampolla reglamentària de 6,8 L a 300 bar amb consum d’intervenció de 50 L/min (exemple del PDF pàg. 22, doc p. 21/26):\n• Aire Total = 2.040 L (Autonomia teòrica total fins a 0 bar = 2.040 / 50 = 40,8 min)\n• Reserva ~25% = 510 L (10,2 min de reserva; 60 bar d’alarma en ampolles de 300 bar)\n• Aire Útil (75%) = 1.530 L\n• AUTONOMIA OPERATIVA DE TREBALL = 1.530 / 50 = 30,6 minuts (≈ 30 minuts)!',
           example:
-            'Problema resolt pas a pas (MAN.SEGU.000 pàg. 19):\nTenim una ampolla de 6,8 L carregada a 300 bar i un bomber amb un consum mitjà d’intervenció de 50 L/min. Quina és l’autonomia operativa de treball deixant el 25% de reserva?\n1) Volum total = 6,8 L × 300 bar = 2.040 L.\n2) Reserva (25%) = 2.040 × 0,25 = 510 L.\n3) Volum útil de treball (75%) = 2.040 - 510 = 1.530 L.\n4) Temps operatiu = 1.530 L / 50 L/min = 30,6 minuts.'
+            'Problema resolt pas a pas (MAN.SEGU.000 PDF pàg. 22, doc p. 21/26):\nTenim una ampolla de 6,8 L carregada a 300 bar i un bomber amb un consum mitjà d’intervenció de 50 L/min. Quina és l’autonomia operativa de treball deixant el 25% de reserva?\n1) Volum total = 6,8 L × 300 bar = 2.040 L.\n2) Reserva (25%) = 2.040 × 0,25 = 510 L.\n3) Volum útil de treball (75%) = 2.040 - 510 = 1.530 L.\n4) Temps operatiu = 1.530 L / 50 L/min = 30,6 minuts.'
         },
         {
           type: 'table',
@@ -187,28 +181,28 @@ export const tema6EpiEra = {
     {
       pageNumber: 5,
       shortLabel: 'Pàg. 5 · Cap. 4 Contaminants',
-      title: '4. Manteniment dels EPI i Gestió de Contaminants (3 Nivells de Descontaminació)',
-      subtitle: 'Prevenció de la toxicitat crònica (sutge, HAP, amiant) i protocol In situ, A parc i Avançat.',
+      title: '4. Revisió Diària (§4.1) i Gestió de Contaminants (§4.2)',
+      subtitle: 'Els 4 principis i 4 criteris de revisió diària, i les 3 etapes de gestió de contaminants (in situ, a parc, avançada).',
       blocks: [
         {
           type: 'text',
-          heading: '4.1–4.2. El Risc Silenciós dels Contaminants Cancerígens als EPI',
+          heading: '4.1. Revisió i Manteniment Diari (4 Principis i 4 Criteris)',
           paragraphs: [
-            "Durant un incendi estructural o industrial, les fibres de l'EPI absorbeixen hidrocarburs aromàtics policíclics (HAP), benzè, dioxines, metalls pesants i fibres d'amiant. Aquests compostos són cancerígens i penetren per via inhalatòria i per absorció DÈRMICA (la pell del coll i les engonals absorbeix tòxics molt més ràpid quan la temperatura corporal és alta).",
-            "Per trencar la cadena de contaminació creuada (no portar mai el sutge a la cabina del camió ni a les zones de vida del parc), el manual MAN.SEGU.000 estableix un protocol obligatori en 3 nivells de neteja i descontaminació."
+            "• §4.1.1 Principis bàsics de la revisió diària (4): 1) Regularitat i disciplina, 2) Rigor i detall, 3) Responsabilitat compartida (supervisió del cap de torn; cada bomber és responsable del seu equip) i 4) Traçabilitat i registre.",
+            "• §4.1.2 Criteris generals de manteniment (4): 1) Neteja i higiene (nets i secs), 2) Inspecció visual (desgasts, trencaments, cremades o deformacions), 3) Proves funcionals (ERA, detectors, emissores, llanternes) i 4) Emmagatzematge adequat (temperatura, ventilació, protecció contra sol, humitat o químics)."
           ]
         },
         {
           type: 'table',
-          title: '4.2. Els 3 Nivells Oficials de Neteja i Descontaminació dels EPI (MAN.SEGU.000)',
-          subtitle: 'Procediment des de l’escenari de l’incendi fins a la bugaderia industrial especialitzada',
-          headers: ['Nivell (Secció)', 'On i Quan es Realitza?', 'Accions Obligatòries del Protocol SGO'],
+          title: '4.2. Gestió dels Contaminants als EPI (MAN.SEGU.000 doc p. 24–26)',
+          subtitle: 'Els contaminants invisibles poden mantenir-se actius dies o setmanes (risc respiratori i de càncer)',
+          headers: ['Etapa (Secció)', 'On i Com es Gestiona?', 'Criteris i Factors Clau del Manual'],
           rows: [
-            ['4.2.2. Neteja IN SITU (Al lloc del servei)', 'Immediatament després de sortir de la zona calenta, abans de pujar al camió.', '1) Mantenir ERA o FFP3 posada en raspallar el sutge en sec o rentar a baixa pressió.\n2) Retirar l’EPI sense tocar l’exterior contaminat.\n3) Embossar les peces en bosses estanques i guardar-les al cofre exterior (MAI a la cabina!).\n4) Neteja de mans, cara i coll in situ.'],
-            ['4.2.3. Neteja A PARC (Zona Bruta)', 'En arribar al parc de bombers, a la zona de neteja d’EPI.', 'Dutxa immediata del bomber ("dins la primera hora") i rentat superficial d’eines, botes, casc i espatllera d’ERA a la zona bruta del parc. Mai entrar amb l’EPI d’intervenció a les dependències de descans, menjador o dormitoris!'],
-            ['4.2.4. Neteja AVANÇADA (Descontaminació profunda)', 'Servei de bugaderia industrial especialitzada.', 'Enviament de la bossa tancada (jaqueta, cubrepantaló, guants, sotacasc) al centre de rentat avançat per a desinfecció tèrmica/química controlada, re-impregnació hidròfuga i revisió de costures i bandes reflectants.']
+            ['4.2.2. Gestió IN SITU', 'En acabar la intervenció o pràctica, al mateix lloc.', 'Inspecció bàsica (i assistida si cal) per determinar el tipus de gestió segons 2 tipus d’indicadors: INDICADORS SENSORIALS (estat aparent) i INDICADORS TÈCNICS (perfil toxicològic i escenari d’exposició). Si requereix gestió a parc o avançada: encapsular i transportar com més separat millor i de manera segura.'],
+            ['4.2.3. Gestió A PARC', 'En un lloc adequat de la zona bruta del parc o instal·lacions amb mitjans adequats.', 'Per als equips que no s’han pogut gestionar in situ o quan la gestió in situ no ha estat suficient, sempre que els indicadors sensorials o tècnics no determinin el contrari.'],
+            ['4.2.4. Gestió AVANÇADA o ESPECIALITZADA (fora de parc)', 'Quan cal maquinària o coneixements/habilitats específiques (ex. màscares molt contaminades, jaqueta i sobrepantalons estructurals).', 'Motivada per qualsevol dels 4 factors: 1) L’estat de l’equip segons la inspecció; 2) La manca de mitjans necessaris; 3) Les instruccions del fabricant; 4) Els riscos derivats de la manipulació durant les accions de manteniment requerides.']
           ],
-          footnote: 'Regla d’or SGO: Els EPI bruts d’un incendi viatgen SEMPRE embossats dins d’un cofre o armari exterior del camió, mai dins la cabina de la dotació!'
+          footnote: 'Cada bomber és responsable de trencar la cadena de transmissió dels contaminants, evitar manipular l’EPI brut sense guants i respectar les zones netes i brutes del parc.'
         }
       ]
     },
@@ -231,9 +225,9 @@ export const tema6EpiEra = {
             ['3. Volum Útil de Treball (75%)', 'V_útil = 0,75 × V_total = V_total - V_reserva', '0,75 × 2.040 L = 1.530 litres útils (consumeix 225 bar)'],
             ['4. Autonomia Total (fins a 0 bar)', 't_total (min) = V_total / Consum (L/min)', 'A C = 50 L/min ⇒ 2.040 / 50 = 40,8 minuts totals'],
             ['5. Autonomia Operativa (75%)', 't_operatiu (min) = (0,75 × V_amp × P) / Consum', 'A C = 50 L/min ⇒ 1.530 / 50 = 30,6 minuts de treball!'],
-            ['6. Etapes de Pressió de l’ERA', '300 bar (Alta) → 6-8 bar (Mitjana) → +1,5 a +3,9 mbar (Baixa)', 'La màscara treballa sempre en lleugera sobrepressió positiva'],
-            ['7. Avisos de la Balisa Digital', '170 bar (Groc 1) → 110 bar (Groc 2) → 60 bar (Vermell)', 'Xiulet acústic EN 137: sona a 55 ± 5 bar amb ≥ 90 dB'],
-            ['8. Temps de l’Home Mort (PASS)', '30 segons (Prealarma) + 10 segons (Alarma total)', 'Total 40 segons d’immobilitat per activar l’alarma màxima']
+            ['6. Etapes / Components de l’ERA (§3.2)', 'Ampolla (300 bar) → Reductor de pressió → Regulador de pressió (pulmoautomàtic)', 'El regulador subministra aire a demanda quan el bomber inspira'],
+            ['7. Avisos de Pressió i Reserva (§3.2)', '170 bar ("Bip-bip") · 110 bar ("Bip-bip"+"Bip-bip") · 60 bar (so continu fins a 0 bar)', '170 = meitat temps · 110 = iniciar sortida · 60 = reserva (~25%)'],
+            ['8. Temps de l’Home Mort (PASS, §3.2)', '30” sense moviment → alarma | +10” → fixada', 'Un cop fixada, només desactivació manual des dels botons del dispositiu']
           ],
           footnote: 'Pàgina 1 de 2 del Resum i Formulari Final del Tema 20 (MAN.SEGU.000).'
         }
@@ -253,15 +247,15 @@ export const tema6EpiEra = {
           headers: ['Norma / Classificació', 'Peça d’EPI o Sistema', 'Dada Clau que Cal Recordar'],
           rows: [
             ['Llei 31/1995 i RD 773/1997', 'Marc legal d’ús dels EPI', 'Reglament (UE) 2016/425 per a comercialització i Categories I, II i III'],
-            ['Categoria III (CE + 4 dígits)', 'EPI contra riscos mortals o irreversibles', 'Inclou ERA, roba de foc, cascs, botes, guants de foc, vestits químics i arnesos'],
-            ['UNE-EN 469 (Nivell 2)', 'Jaqueta i cubrepantaló d’incendi estructural', '4 capes i 4 índexs: Xf (flama), Xr (radiació), Y (impermeabilitat), Z (vapor)'],
-            ['EN ISO 15384', 'Roba d’incendi forestal (EPI Lleuger)', 'Monocapa ignífuga transpirable per evitar l’estrès tèrmic'],
-            ['UNE-EN 443', 'Casc d’incendi estructural', 'Integral (Tipus B) per a foc en edificis'],
-            ['UNE-EN 16471 i UNE-EN 16473', 'Casc forestal (16471) i Casc rescat tècnic (16473)', '71 = Forestal | 73 = Rescat tècnic'],
-            ['UNE-EN 15090 (F1 / F2 / F3)', 'Botes de bomber', 'F1 = Forestal/exterior | F2 = Estructural (F2A antiestàtica) | F3 = Risc químic'],
-            ['UNE-EN 659 i UNE-EN 13911', 'Guants de foc (EN 659) i Sotacasc (EN 13911)', 'El sotacasc protegeix orelles, coll i contorn de màscara'],
-            ['UNE-EN 137 i UNE-EN 136', 'ERA circuit obert (EN 137 Tipus 2) i Màscara (EN 136 Cl. 3)', 'Obligatori quan l’O₂ ambient és < 19,5% o en espais confinats/incendis'],
-            ['Vestits Químics Tipus 1 a 6', '1=Gas estanc | 2=Gas no estanc | 3=Raig líquid | 4=Esprai | 5=Pols | 6=Esquitxada', 'Tipus 1a = ERA dins del vestit | Tipus 1b = ERA fora del vestit']
+            ['Categoria II (§2.1.1 i §2.3)', 'Riscos ni mínims ni mortals', 'Audició, calçat seguretat, alta visibilitat, vestit lleuger (forestal) i guant forestal'],
+            ['Categoria III (§2.1.1 i §2.3)', 'Riscos greus, mortals o irreversibles', 'ERA, autofiltrants, vestits químics, >100 °C o <-50 °C, vestit/guant pesants, arnesos, dielèctrics'],
+            ['EN 469 (§2.2.1)', 'Vestit estructural (incendis urbans/industrials)', 'Multicapa: capa exterior, barrera impermeable, barrera tèrmica i folre interior'],
+            ['EN ISO 15384 (§2.2.2)', 'Roba d’incendi forestal (EPI Lleuger)', 'Monocapa ignífuga transpirable (Nomex o equiv.)'],
+            ['EN 443 (§2.2.3)', 'Casc d’incendi estructural (pesant)', 'Tancat i envoltant, pantalla facial ampla, clatellera ignífuga, compatible ERA'],
+            ['EN 16471 i EN 16473 (§2.2.3)', 'Casc forestal (16471) i Casc rescat tècnic (16473)', 'Casc lleuger i ventilat'],
+            ['EN 15090 (§2.2.3 i §2.3.4)', 'Botes de bomber', 'Pictogrames: F (foc), P (anti-perforació), A (antiestàtica)'],
+            ['EN 659 (§2.2.3 i §2.3.3)', 'Guants de protecció per a bombers', 'Pesants Cat. III (no rentar a màquina) vs. vegetació Cat. II'],
+            ['§2.4 Nivells d’EPI i Complements', 'EPI lleuger · EPI pesant · EPI aquàtic + complements (8 famílies risc)', 'Permeabilitat química: 1) estat d’agregació i 2) forma d’aplicació']
           ],
           footnote: 'Pàgina 2 de 2 del Resum Executiu del Tema 20 (MAN.SEGU.000).'
         },
@@ -271,9 +265,9 @@ export const tema6EpiEra = {
           subtitle: 'Aplicació operativa del manual MAN.SEGU.000 en gestió d’ERA i protecció personal',
           headers: ['Supòsit Real en Servei', 'Protocol / Norma Aplicada', 'Resolució Operativa i Punt Clau'],
           rows: [
-            ['1. Alarma de xiulet a 55 bar dins d’un pis sense visibilitat', 'Gestió d’aire (reserva del 25%) i retirada immediata en binomi mantenint contacte', 'El xiulet EN 137 sona a 55 ± 5 bar (≥ 90 dB). El binomi NO se separa mai, avisa per ràdio, segueix la línia d’aigua o guia cap a la Ruta Freda i surt conjuntament abans d’esgotar l’aire.'],
-            ['2. Bomber immobile en edifici col·lapsat o ple de fum', 'Dispositiu Home Mort (PASS): 30 s prealarma + 10 s alarma total (40 s)', 'L’alarma acústica i lluminosa guia l’equip de rescat SOS. En el càlcul d’autonomia operativa s’aplica sempre el 75% útil: (0,75 × V × P) / Consum.'],
-            ['3. Retorn al parc després d’un incendi estructural amb sutge', 'Protocol de gestió de contaminants: descontaminació en escena + nivell «A parc»', 'Raspallar en sec i embossar EPI abans de pujar al camió; al parc, dutxa immediata dins la primera hora i neteja de casc, botes i espatllera a la zona bruta.']
+            ['1. Alarma de reserva a 60 bar dins d’un pis sense visibilitat', '170 bar ("Bip-bip") → 110 bar ("Bip-bip"+"Bip-bip") → 60 bar (so continu fins a 0 bar)', 'Reserva ~25% de la capacitat (60 bar en ampolles de 300 bar). Cal iniciar la sortida a 110 bar i abandonar la zona de risc abans d’esgotar l’aire.'],
+            ['2. Bomber immòbil en edifici ple de fum', 'Alarma d’immobilitat ("home mort"): 30” + 10” fixada', 'Si no detecta moviment en 30” s’activa l’alarma; passats els 10” següents queda fixada i només es desactiva manualment des dels botons del dispositiu.'],
+            ['3. Final d’incendi estructural amb contaminants invisibles', 'Gestió in situ (§4.2.2) → A parc (§4.2.3) → Avançada/especialitzada (§4.2.4)', 'Inspecció bàsica amb indicadors sensorials i tècnics; encapsular i transportar separat; a parc a zona bruta; avançada si concorre algun dels 4 factors de §4.2.4.']
           ],
           footnote: 'Recorda: mai treballar sol amb ERA i respectar sempre el marge de reserva del 25%.'
         }
@@ -284,15 +278,15 @@ export const tema6EpiEra = {
     {
       id: 'q20-1',
       difficulty: 'Fàcil',
-      question: "Quina norma europea regula el vestit d'intervenció per a incendis estructurals (jaqueta i cubrepantaló de 4 capes) i quins són els seus 4 paràmetres d'assaig?",
+      question: "Segons l'apartat 2.2.1 de MAN.SEGU.000, quina norma regula el vestuari de protecció per a incendis estructurals (urbans i industrials) i quines capes defineix?",
       options: [
-        'EN ISO 15384 (vestuari de protecció forestal)',
-        'UNE-EN 469 (paràmetres Xf, Xr, Y, Z)',
-        'UNE-EN 443 (paràmetres F1, F2, F3)',
-        'UNE-EN 137 (paràmetres Tipus 1 a Tipus 6)'
+        'EN ISO 15384 (una sola capa de teixit ignífug lleuger)',
+        'EN 469 (estructura multicapa: capa exterior, barrera impermeable, barrera tèrmica i folre interior)',
+        'EN 443 (protecció de cap i clatellera ignífuga)',
+        'EN 15090 (calçat de protecció)'
       ],
       correctIndex: 1,
-      explanation: 'La norma UNE-EN 469 regula la roba de protecció per a incendis estructurals mitjançant els 4 índexs: Xf (calor convectiva/flama), Xr (calor radiant), Y (penetració d’aigua) i Z (resistència al vapor d’aigua).'
+      explanation: 'Segons §2.2.1 de MAN.SEGU.000, la norma EN 469 regula el vestuari de protecció per a l’extinció d’incendis estructurals (urbans i industrials), amb estructura multicapa (capa exterior, barrera impermeable, barrera tèrmica i folre interior).'
     },
     {
       id: 'q20-2',
@@ -310,15 +304,15 @@ export const tema6EpiEra = {
     {
       id: 'q20-3',
       difficulty: 'Mitjà',
-      question: "Quines són les tres pressions a les quals la balisa electrònica de l'ERA emet avisos i quants segons d'immobilitat triga el dispositiu d'Home Mort a activar la prealarma i l'alarma total?",
+      question: "Segons l'apartat 3.2 de MAN.SEGU.000 (doc p. 19–20/26), quins avisos acústics i significats operatius corresponen a les pressions de 170, 110 i 60 bar en un ERA?",
       options: [
-        'Avisos a 200, 100 i 50 bar | Home mort: 60 s + 30 s',
-        'Avisos a 170, 110 i 60 bar | Home mort: 30 s (prealarma) + 10 s (alarma)',
-        'Avisos a 250, 150 i 75 bar | Home mort: 15 s + 15 s',
-        'Avisos a 180, 90 i 30 bar | Home mort: 45 s + 15 s'
+        '170 bar: so continu | 110 bar: «Bip-bip» | 60 bar: sense alarma sonora',
+        '170 bar: «Bip-bip» (meitat del temps de treball) | 110 bar: «Bip-bip» + «Bip-bip» (iniciar sortida de la zona calenta) | 60 bar: so continu fins als 0 bar (alarma de reserva ~25%)',
+        '250 bar: «Bip-bip» | 150 bar: so continu | 75 bar: apagada automàtica',
+        '180 bar: «Bip-bip» | 90 bar: «Bip-bip» + «Bip-bip» | 30 bar: so continu'
       ],
       correctIndex: 1,
-      explanation: "Segons el manual MAN.SEGU.000, la balisa avisa als 170 bar, 110 bar i 60 bar, i el sensor d'Home Mort salta en prealarma als 30 s d'immobilitat i en alarma total 10 s després."
+      explanation: "Segons §3.2 (doc p. 19/26): 170 bar = «Bip-bip» (arribada a la meitat del temps de treball); 110 bar = «Bip-bip» + «Bip-bip» (iniciar sortida de la zona calenta); 60 bar = so continu fins als 0 bar (alarma de reserva d'aire, ~25% capacitat en ampolles de 300 bar)."
     },
     {
       id: 'q20-4',
@@ -349,54 +343,54 @@ export const tema6EpiEra = {
     {
       id: 'q20-6',
       difficulty: 'Mitjà',
-      question: "Segons el Reglament (UE) 2016/425, què indiquen els 4 dígits que apareixen al costat del marcatge CE (per exemple, CE 0158) en un EPI com l'ERA o el vestit d'intervenció?",
+      question: "Segons l'apartat 2.1.1 de MAN.SEGU.000, quins límits de temperatura extrema determinen que un EPI sigui de Categoria III?",
       options: [
-        "L'any de fabricació i el trimestre límit de caducitat obligatòria del teixit ignífug abans de la seva retirada del servei.",
-        "El codi identificador intern del fabricant i el lot de producció assignat al cos de bombers que ha adquirit l'equip.",
-        "Que es tracta d'un EPI de Categoria III (riscos mortals o irreversibles) i identifiquen l'organisme notificat que en controla la producció anualment.",
-        "Que l'EPI pertany a la Categoria I amb autocertificació del fabricant i només requereix inspecció visual bianual sense organisme extern."
+        "Superiors a 50 °C o inferiors a 0 °C.",
+        "Superiors a 75 °C o inferiors a -20 °C.",
+        "Superiors a 100 °C o inferiors a -50 °C.",
+        "Superiors a 200 °C o inferiors a -10 °C."
       ],
       correctIndex: 2,
-      explanation: "Al Reglament (UE) 2016/425, el marcatge CE + 4 dígits correspon als EPI de Categoria III (riscos molt greus amb conseqüències mortals o irreversibles) i identifica l'organisme notificat controlador."
+      explanation: "Segons §2.1.1 (p. 4/26), la Categoria III inclou l'exposició a temperatures extremes superiors a 100 °C o inferiors a -50 °C (ex. jaquetó i sobrepantalons d'intervenció, guants de protecció criogènica)."
     },
     {
       id: 'q20-7',
-      difficulty: 'Mitjà',
-      question: "Quina norma UNE-EN regula les botes de bomber i a quin tipus d'intervenció correspon cadascuna de les tres categories (F1, F2 i F3)?",
+      difficulty: 'Fàcil',
+      question: "Segons l'apartat 2.3.4 de MAN.SEGU.000, què indiquen respectivament els pictogrames externs 'F', 'P' i 'A' en les botes d'intervenció (cuir, EN 15090)?",
       options: [
-        "UNE-EN 15090: Tipus 1 (F1) per a exterior/forestal sense risc químic, Tipus 2 (F2) per a incendi estructural i rescat, i Tipus 3 (F3) per a emergències amb risc químic/NRBQ.",
-        "UNE-EN 659: Tipus 1 (F1) per a fred extrem i rescat en neu, Tipus 2 (F2) per a rescat aquàtic en riuades, i Tipus 3 (F3) per a treballs amb risc d'alta tensió elèctrica.",
-        "UNE-EN 13911: Tipus 1 (F1) per a incendi estructural interior, Tipus 2 (F2) per a extinció forestal i crema prescrita, i Tipus 3 (F3) per a rescat tècnic en alçada.",
-        "UNE-EN 14605: Tipus 1 (F1) per a protecció contra gasos hermètics, Tipus 2 (F2) per a raigs líquids a pressió, i Tipus 3 (F3) per a partícules sòlides en suspensió."
+        "F = resistència al foc | P = plantilla anti-perforació | A = propietat antiestàtica.",
+        "F = fred extrem | P = protecció química | A = aïllament acústic.",
+        "F = flotabilitat | P = puntera plàstica | A = alta visibilitat.",
+        "F = fibra de vidre | P = permeabilitat a gasos | A = amortiment."
       ],
       correctIndex: 0,
-      explanation: "La norma UNE-EN 15090 classifica les botes de bomber en Tipus 1 (F1: forestal/exterior), Tipus 2 (F2: estructural/rescat, amb variants F2A antiestàtica i F2I aïllament elèctric) i Tipus 3 (F3: risc químic/NRBQ)."
+      explanation: "Segons §2.3.4 (doc p. 9/26): 'F' = resistència al foc, 'P' = plantilla anti-perforació i 'A' = propietat antiestàtica."
     },
     {
       id: 'q20-8',
       difficulty: 'Mitjà',
-      question: "Dins la classificació europea dels vestits de protecció química (Tipus 1 a Tipus 6), quina diferència hi ha entre un vestit Tipus 1a, un Tipus 1b i un Tipus 3?",
+      question: "Segons l'apartat 2.4.4 de MAN.SEGU.000, en base a quins DOS factors s'estableix la permeabilitat dels vestits de protecció química en intervencions NRBQ?",
       options: [
-        "El Tipus 1a protegeix contra partícules sòlides en suspensió (ISO 13982), el Tipus 1b contra esquitxades lleugeres de líquids i el Tipus 3 contra calor radiant intens.",
-        "Els Tipus 1a i 1b no són hermètics a gasos ni vapors tòxics, ja que porten costures transpirables, i només el Tipus 3 garanteix estanquitat total en atmosferes NRBQ.",
-        "Tots tres tipus són vestits d'un sol ús per a descontaminació superficial i s'han d'utilitzar exclusivament amb màscares filtrants FFP3 sense equip de respiració autònom.",
-        "El Tipus 1a i el 1b són hermètics a gasos (EN 943), portant l'ERA a dins del vestit en el 1a (encapsulat) i a fora en el 1b; el Tipus 3 protegeix contra raigs de líquid a pressió (EN 14605)."
+        "La marca del fabricant i l'any de fabricació.",
+        "El pes del vestit i la talla del bomber.",
+        "El color del teixit i la temperatura exterior.",
+        "1) Estat d'agregació del producte (sòlid, líquid, gas) i 2) Forma en què s'aplica el producte (esquitx, esprai, a pressió)."
       ],
       correctIndex: 3,
-      explanation: "Els vestits Tipus 1 (EN 943) són hermètics a gasos: l'1a porta l'ERA a l'interior (encapsulat) i l'1b porta l'ERA a l'exterior. El Tipus 3 (UNE-EN 14605) és estanc a projeccions de líquids en forma de raig a pressió."
+      explanation: "Segons §2.4.4 (doc p. 13/26), la permeabilitat química s'estableix en base a: 1) estat d'agregació del producte (sòlid, líquid, gas) i 2) forma en què s'aplica (esquitx, esprai, a pressió)."
     },
     {
       id: 'q20-9',
       difficulty: 'Mitjà',
-      question: "Quins són els valors de pressió en les dues etapes de reducció d'un ERA de circuit obert a 300 bar i quina funció té la pressió positiva dins la màscara?",
+      question: "Quina funció compleixen respectivament el Reductor de pressió (manoreductor) i el Regulador de pressió (pulmoautomàtic) en un ERA segons l'apartat 3.2 de MAN.SEGU.000?",
       options: [
-        "1a etapa (manoreductor): redueix a 6–8 bar | 2a etapa (pulmobanda): manté +1,5 a +3,9 mbar de sobrepressió perquè, en cas de petita fuita facial, surti aire net i mai entri fum tòxic.",
-        "1a etapa (manoreductor): redueix a 50–60 bar | 2a etapa (pulmobanda): genera una depressió de -5 mbar dins la màscara per activar la vàlvula d'aspiració i estalviar aire comprimit.",
-        "1a etapa (manoreductor): redueix a 15–20 bar | 2a etapa (pulmobanda): manté exactament 1 bar negatiu respecte de l'exterior per millorar l'ajust facial de la silicona contra el rostre.",
-        "1a etapa (manoreductor): redueix directament de 300 bar a +1,5 mbar sense circuit de mitjana pressió, regulant la pressió positiva només quan el bomber exhal·la amb força."
+        "El reductor converteix l'alta pressió de l'ampolla (300 bar) en una baixa pressió de treball segura (incloent vàlvules de seguretat); el regulador de pressió subministra aire a demanda quan el bomber inspira i va connectat directament a la màscara.",
+        "El reductor filtra partícules sòlides del fum i el regulador augmenta la pressió fins a 600 bar.",
+        "Tots dos elements fan exactament la mateixa funció i no porten vàlvules de seguretat.",
+        "El regulador redueix el soroll de l'alarma d'immobilitat i el reductor subjecta l'ampolla a l'esquena."
       ],
       correctIndex: 0,
-      explanation: "El manoreductor (1a etapa) passa de 300 bar a 6-8 bar (mitjana pressió) i la pulmobanda (2a etapa) manté una lleugera sobrepressió positiva (+1,5 a +3,9 mbar) dins la màscara per impedir l'entrada de gasos tòxics."
+      explanation: "Segons §3.2 (doc p. 18/26): el reductor de pressió transforma l'alta pressió de l'ampolla en una pressió de treball segura (amb vàlvules de seguretat), i el regulador de pressió (pulmoautomàtic) subministra aire a demanda quan el bomber inspira, connectat directament a la màscara."
     },
     {
       id: 'q20-10',
@@ -414,54 +408,54 @@ export const tema6EpiEra = {
     {
       id: 'q20-11',
       difficulty: 'Difícil',
-      question: "Quan està prohibit utilitzar equips filtrants (mascaretes FFP o filtres de gasos) i quines normes UNE-EN han de complir l'ERA i la màscara facial completa reglamentaris per a bombers?",
+      question: "Segons l'apartat 3.2 de MAN.SEGU.000, com funciona l'alarma d'immobilitat ('home mort') i com es desactiva un cop ha quedat fixada?",
       options: [
-        "Només es prohibeixen per sota del 10% d'oxigen en atmosferes confinades; l'ERA reglamentari segueix la norma UNE-EN 469 i la màscara facial la UNE-EN 659.",
-        "Es poden utilitzar en qualsevol incendi estructural si porten filtre combinat ABEK2P3; l'ERA reglamentari segueix la norma UNE-EN 15090 i la màscara la EN 443.",
-        "Només estan prohibits a l'exterior en incendis forestals amb vent fort; l'ERA reglamentari és UNE-EN 443 Tipus B i la màscara facial la UNE-EN 16471.",
-        "Estan prohibits en incendis en espais tancats, amb oxigen inferior al 19,5% o tòxic desconegut/molt concentrat; cal un ERA UNE-EN 137 Tipus 2 amb màscara UNE-EN 136 Classe 3."
+        "S'activa als 60” sense moviment i es desactiva sola en qualsevol moment encara que no es toqui el dispositiu.",
+        "S'activa als 10” i es desactiva prement el manòmetre.",
+        "S'activa als 45” i només la pot desactivar la Sala de Control remotament.",
+        "S'activa quan no detecta moviment durant 30”; si en els 10” següents tampoc detecta moviment, queda fixada i només es pot desactivar manualment des dels botons del dispositiu de control electrònic."
       ],
       correctIndex: 3,
-      explanation: "Els equips filtrants depenen de l'atmosfera ambient i mai es poden usar en incendis en espais tancats, amb O₂ < 19,5% o tòxics desconeguts/concentrats. L'ERA de bombers és UNE-EN 137 Tipus 2 amb màscara UNE-EN 136 Classe 3."
+      explanation: "Segons §3.2 (doc p. 20/26): s'activa després de 30” d'immobilitat; si passen 10” més sense moviment, l'alarma queda fixada i només es pot desactivar manualment des dels botons del dispositiu de control electrònic."
     },
     {
       id: 'q20-12',
-      difficulty: 'Difícil',
-      question: "A quina pressió i amb quina potència sonora mínima s'activa el xiulet acústic de reserva de l'ERA (EN 137), i quin efecte té connectar la caputxa de rescat (apartat 3.5) a la presa auxiliar?",
+      difficulty: 'Mitjà',
+      question: "Quina afirmació sobre l'alarma de reserva d'aire de l'ERA i l'ús de la caputxa de rescat (§3.5) és correcta segons MAN.SEGU.000?",
       options: [
-        "S'activa a 110 bar amb ≥ 70 dB; la caputxa de rescat no altera l'autonomia perquè porta filtre propi.",
-        "S'activa a 55 ± 5 bar amb ≥ 90 dB; la caputxa de rescat es connecta a la presa de mitjana pressió (6–8 bar) i redueix l'autonomia a la meitat.",
-        "S'activa a 170 bar amb ≥ 95 dB; la caputxa de rescat es connecta directament a l'alta pressió (300 bar).",
-        "S'activa a 30 bar amb ≥ 60 dB; la caputxa de rescat només funciona amb l'ampolla buida."
+        "La reserva s'activa al 50% de la capacitat; la caputxa de rescat no altera el temps disponible.",
+        "L'alarma de baixa pressió (reserva) s'activa aproximadament al 25% de la capacitat (60 bar en ampolles de 300 bar); la caputxa de rescat comparteix aire amb la víctima i redueix el temps disponible per a l'evacuació.",
+        "La reserva s'activa a 170 bar; la caputxa de rescat funciona per a ús operatiu prolongat sense control d'autonomia.",
+        "La reserva s'activa a 15 bar; la caputxa de rescat incorpora una ampolla independent de 300 bar."
       ],
       correctIndex: 1,
-      explanation: "El xiulet acústic EN 137 s'activa a 55 ± 5 bar amb una potència ≥ 90 dB (consumint ~5 L/min si és pneumàtic). La caputxa de rescat s'endolla a la presa auxiliar de mitjana pressió (6-8 bar) i divideix l'autonomia per dos en compartir aire."
+      explanation: "Segons §3.2 i §3.5: la reserva s'activa ~25% (60 bar en ampolles de 300 bar) i la caputxa de rescat comparteix aire de l'ERA del bomber, reduint el temps disponible per a l'evacuació (no està pensada per a ús prolongat)."
     },
     {
       id: 'q20-13',
       difficulty: 'Mitjà',
-      question: "Quina diferència funcional hi ha entre un ERA de circuit obert (reglamentari habitual a Bombers) i un ERA de circuit tancat o de regeneració?",
+      question: "Segons l'apartat 4.1.1 i 4.1.2 de MAN.SEGU.000, quins són els 4 principis bàsics de la revisió diària i els 4 criteris generals de manteniment dels EPI?",
       options: [
-        "En el circuit obert s'inhala aire de l'ambient filtrat per pressió negativa i en el tancat s'utilitza aire comprimit a 300 bar expulsat directament a l'exterior en cada exhalació.",
-        "En el circuit obert l'aire exhalat s'expulsa a l'atmosfera, mentre que en el tancat es recicla retenint el CO₂ amb un absorbent i afegint-hi O₂ per assolir autonomies de 2–4 h.",
-        "El circuit tancat només es pot usar en incendis forestals a l'aire lliure per la seva baixa resistència tèrmica i té una autonomia màxima limitada a 20 minuts de treball.",
-        "No presenten diferències en la gestió del gas exhalat: tots dos reciclen el CO₂ mitjançant cartutxos de calç sodada i ofereixen exactament la mateixa autonomia de 30 minuts."
+        "Principis: improvisació, rapidesa, delegació i confidencialitat | Criteris: pintura, assecat al sol, greixatge i substitució anual.",
+        "Principis: regularitat i disciplina, rigor i detall, responsabilitat compartida, traçabilitat i registre | Criteris: neteja i higiene, inspecció visual, proves funcionals i emmagatzematge adequat.",
+        "Només regularitat mensual i inspecció visual sense registre ni proves funcionals.",
+        "Només emmagatzematge exterior exposat al sol per desinfectar els teixits."
       ],
       correctIndex: 1,
-      explanation: "Al circuit obert (EN 137) l'aire exhalat surt fora a cada respiració; al circuit tancat l'aire es regenera en circuit tancat retenint el CO₂ i aportant O₂, fet que permet autonomies de 2 a 4 hores (túnels llargs, mines), tot i aportar aire més calent."
+      explanation: "Segons §4.1.1–4.1.2 (doc p. 23–24/26): 4 principis (regularitat i disciplina, rigor i detall, responsabilitat compartida, traçabilitat i registre) i 4 criteris generals (neteja i higiene, inspecció visual, proves funcionals, emmagatzematge adequat)."
     },
     {
       id: 'q20-14',
       difficulty: 'Mitjà',
-      question: "En relació amb les categories d'EPI del Reglament (UE) 2016/425, quina de les afirmacions següents és INCORRECTA?",
+      question: "Segons els apartats 2.1.1, 2.3.2 i 2.3.3 de MAN.SEGU.000, quina afirmació sobre les categories d'EPI és INCORRECTA?",
       options: [
-        "La Categoria I cobreix riscos mínims i permet l'autocertificació del fabricant amb marcatge CE simple.",
-        "La Categoria II cobreix riscos de gravetat intermèdia (ni mínims ni mortals) i requereix examen UE de tipus per un organisme notificat.",
-        "La Categoria III cobreix riscos molt greus amb conseqüències mortals o irreversibles i porta el marcatge CE seguit de 4 dígits.",
-        "Els guants de foc (EN 659) i els cascs estructurals (EN 443) pertanyen a la Categoria II perquè només protegeixen de riscos mecànics intermedis."
+        "La protecció auditiva, el calçat de seguretat i les jaquetes d'alta visibilitat són Categoria II.",
+        "El vestit d'intervenció pesant i el guant d'intervenció pesant són Categoria III.",
+        "El vestit d'intervenció lleuger (forestal) i el guant d'intervenció en incendis de vegetació són Categoria II.",
+        "El vestit lleuger (forestal) i el guant forestal pertanyen a la Categoria III igual que l'ERA."
       ],
       correctIndex: 3,
-      explanation: "Afirmació incorrecta: els guants de foc (EN 659), els cascs de bomber (EN 443), les botes (EN 15090), l'EPI estructural (EN 469), l'ERA i els arnesos pertanyen tots a la Categoria III (riscos mortals o irreversibles)."
+      explanation: "Afirmació incorrecta: segons §2.3.2 i §2.3.3 de MAN.SEGU.000, el vestit d'intervenció lleuger (forestal) i el guant d'intervenció en incendis de vegetació són CATEGORIA II, mentre que el vestit pesant, el guant pesant i l'ERA són CATEGORIA III!"
     },
     {
       id: 'q20-15',
@@ -479,41 +473,41 @@ export const tema6EpiEra = {
     {
       id: 'q20-16',
       difficulty: 'Mitjà',
-      question: "Quin tipus de vestit de protecció química correspon a una actuació de retirada d'amiant o fibrociment amb risc de partícules sòlides en suspensió, i quin a una protecció limitada contra esquitxades líquides lleugeres?",
+      question: "Segons l'apartat 2.4 de MAN.SEGU.000, quins són els 3 nivells principals d'EPI al Cos de Bombers de la Generalitat?",
       options: [
-        "Tipus 5 (partícules sòlides, ISO 13982-1) i Tipus 6 (esquitxades lleugeres, EN 13034).",
-        "Tipus 1a (partícules sòlides, EN 943) i Tipus 2 (esquitxades lleugeres, EN 14605).",
-        "Tipus 3 (partícules sòlides, EN 14605) i Tipus 4 (esquitxades lleugeres, EN 13034).",
-        "Tipus 6 (partícules sòlides, EN 13034) i Tipus 5 (gasos hermètics, ISO 13982-1)."
+        "EPI lleuger, EPI pesant i EPI aquàtic.",
+        "EPI urbà, EPI industrial i EPI aeri.",
+        "EPI bàsic, EPI intermedi i EPI nuclear.",
+        "Tipus 1, Tipus 3 i Tipus 6."
       ],
       correctIndex: 0,
-      explanation: "Dins dels vestits químics Tipus 1 a 6: el Tipus 5 (UNE-EN ISO 13982-1) protegeix contra partícules sòlides en suspensió (ex. amiant) i el Tipus 6 (UNE-EN 13034) contra petites esquitxades líquides sense pressió."
+      explanation: "Segons §2.4.1–2.4.3 de MAN.SEGU.000, els tres nivells principals d'EPI al Cos de Bombers són: EPI lleuger, EPI pesant i EPI aquàtic (que es complementen segons les 8 famílies de risc de §2.4.4)."
     },
     {
       id: 'q20-17',
       difficulty: 'Mitjà',
-      question: "Quines normes UNE-EN corresponen respectivament a la roba d'incendi forestal (EPI lleuger), als guants d'incendi estructural i al sotacasc (capuz) ignífug?",
+      question: "Quines normes corresponen respectivament al vestuari per a incendis forestals, als guants de protecció per a bombers i al calçat de protecció per a bombers segons §2.2.2–2.2.3 de MAN.SEGU.000?",
       options: [
-        "Roba forestal: UNE-EN 469 | Guants foc: UNE-EN 388 | Sotacasc: UNE-EN 443.",
-        "Roba forestal: EN ISO 15384 | Guants foc: UNE-EN 659 | Sotacasc: UNE-EN 13911.",
-        "Roba forestal: UNE-EN 16471 | Guants foc: UNE-EN 15090 | Sotacasc: ISO 20471.",
-        "Roba forestal: UNE-EN 136 | Guants foc: UNE-EN 137 | Sotacasc: UNE-EN 943."
+        "Vestuari forestal: EN 469 | Guants: EN 15090 | Calçat: EN 443.",
+        "Vestuari forestal: EN ISO 15384 | Guants: EN 659 | Calçat: EN 15090.",
+        "Vestuari forestal: EN 16471 | Guants: EN 16473 | Calçat: EN 659.",
+        "Vestuari forestal: EN 15090 | Guants: EN ISO 15384 | Calçat: EN 469."
       ],
       correctIndex: 1,
-      explanation: "Segons la taula de normes del manual: roba forestal = EN ISO 15384; guants d'incendi estructural = UNE-EN 659 (els de rescat mecànic són EN 388); sotacasc = UNE-EN 13911."
+      explanation: "Segons §2.2.2–2.2.3 de MAN.SEGU.000: vestuari per a incendis forestals = EN ISO 15384; guants de protecció per a bombers = EN 659; calçat de protecció per a bombers = EN 15090."
     },
     {
       id: 'q20-18',
       difficulty: 'Mitjà',
-      question: "Dins del protocol de gestió de contaminants del capítol 4 (MAN.SEGU.000), quines accions corresponen al nivell de neteja 'A Parc'?",
+      question: "Segons els apartats 4.2.2 i 4.2.4 de MAN.SEGU.000, quins dos tipus d'indicadors determinen la gestió in situ, i quins 4 factors poden motivar una gestió avançada o especialitzada?",
       options: [
-        "Raspallar l'EPI en sec abans de pujar al camió, desmuntar la màscara de l'ERA i introduir-lo en bosses estanques dins del cofre exterior del vehicle.",
-        "Enviar immediatament la jaqueta i el cubrepantaló en bossa soluble tancada a la bugaderia industrial per a rentat químic i re-impregnació hidròfuga.",
-        "Dutxa immediata del bomber ('dins la primera hora') i rentat superficial d'eines, botes, casc i espatllera d'ERA a la zona bruta del parc, sense entrar l'EPI brut a les zones de vida.",
-        "Bufar el vestit estructural i el sotacasc amb aire comprimit a alta pressió dins la zona de vestidors per eliminar el sutge sec abans de penjar-lo a l'armari."
+        "Indicadors meteorològics i econòmics | Factors: color, pes, marca i edat.",
+        "Només indicadors visuals aparents | Factors: únicament la decisió del fabricant.",
+        "Indicadors sensorials (estat aparent) i indicadors tècnics (perfil toxicològic i escenari d'exposició) | Factors: estat de l'equip, manca de mitjans necessaris, instruccions del fabricant i riscos derivats de la manipulació durant el manteniment.",
+        "Indicadors de pressió i de bateria | Factors: distància al parc, hora del dia, torn i clima."
       ],
       correctIndex: 2,
-      explanation: "El nivell 'A parc' (4.2.3) inclou la dutxa immediata del bomber ('dins la primera hora') i la neteja superficial de casc, botes, eines i espatllera a la zona bruta, mantenint els EPI contaminats fora de menjador i dormitoris."
+      explanation: "Segons §4.2.2, la gestió es determina per indicadors sensorials i indicadors tècnics. Segons §4.2.4, la gestió avançada o especialitzada pot estar motivada per: 1) estat de l'equip, 2) manca de mitjans necessaris, 3) instruccions del fabricant i 4) riscos derivats de la manipulació durant el manteniment requerit."
     }
   ]
 };

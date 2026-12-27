@@ -23,10 +23,10 @@ export const OUTLINES_PART1 = {
               ]
             },
             {
-              label: 'Les 3 úniques reformes constitucionals',
+              label: 'Les 4 reformes constitucionals',
               children: [
-                '1992 (art. 13.2): sufragi passiu d\'estrangers en eleccions municipals',
-                '2011 (art. 135): estabilitat pressupostària · 2024 (art. 49, vigor 15/02/2024): "persones amb discapacitat"'
+                '1992 (art. 13.2): sufragi passiu d\'estrangers en eleccions municipals · 2011 (art. 135): estabilitat pressupostària',
+                '2024 (art. 49, vigor BOE 17/02/2024): "persones amb discapacitat" · Maig 2026 (art. 69.3, BOE 20/05/2026): circumscripció pròpia de Formentera al Senat'
               ]
             }
           ]
@@ -1326,7 +1326,7 @@ export const OUTLINES_PART1 = {
             {
               label: 'Les 4 velocitats d\'oxidació i els 4 factors del foc',
               children: [
-                'Lenta (sense flama) · Simple (mm–cm/s, P=cte) · Deflagració (<340 m/s subsònica, 1–10×P) · Detonació (>340 m/s supersònica, fins 100×P)',
+                'Combustió lenta (sense flama, brasa) · Combustió ràpida (amb flama) · Explosió: Deflagració (> 1 m/s però subsònica) vs Detonació (supersònica amb ona de xoc)',
                 'Triangle (3, brases): Combustible + Comburent + Calor · Tetraedre (4, flama): + Reacció en cadena (radicals lliures OH*, H*)'
               ]
             }
@@ -1344,9 +1344,9 @@ export const OUTLINES_PART1 = {
             {
               label: 'Punts crítics, LII–LSI i Densitat de vapor',
               children: [
-                'Flash Point (inflamació: s\'apaga sense font; gasolina -40 °C, gasoil >60 °C) · Fire Point (combustió: ≥5 s) · Autoignició (sense font)',
+                'Flash Point (inflamació: s\'apaga sense font; gasolina < -20 °C, gasoil 60 °C) · Fire Point (combustió continuada) · Autoignició (gasolina ≈ 220 °C, gasoil 220–300 °C)',
                 'Rang LII–LSI: Propà 2,1–9,5% · Metà 5–15% · CO 12,5–74% · H₂ 4–75% · Acetilè 2,5–82% (↑Tª eixampla el rang)',
-                'Densitat vapor (Aire=1): d<1 puja (CH₄, H₂, CO) · d>1 baixa (Propà 1,5, Butà 2,0, gasolina 3–4) · PCS inclou condensació vs PCI no'
+                'Densitat vapor (Aire=1): d<1 puja (CH₄, H₂, CO) · d>1 baixa (Propà ≈ 1,55, Butà 2,0, gasolina 3–4) · PCI en MJ/kg'
               ]
             }
           ]
@@ -1376,9 +1376,9 @@ export const OUTLINES_PART1 = {
             {
               label: 'Flashover, Backdraft, Boil-over i BLEVE',
               children: [
-                'Flashover (recinte ventilat, radiació): 500–600 °C sostre i 20 kW/m² al terra (Rollover)',
-                'Backdraft (recinte tancat ILV + entrada O₂): fum dens groguenc a polsacions, vidres negres',
-                'Boil-over (tanc obert cru + aigua fons + ona calor) vs Slop-over/Froth-over · BLEVE (tanc tancat, flama a FASE GAS)'
+                'Flashover (§11.2): pot produir-se tant en espais ventilats com en espais amb ventilació limitada',
+                'Backdraft (§11.1): recinte tancat amb ventilació limitada + entrada sobtada d\'O₂',
+                'Boil-over (§13.2.1): aigua d\'extinció s\'enfonsa sota hidrocarbur menys dens, se sobreescalfa > 100 °C per pressió hidroestàtica i bull violentament'
               ]
             },
             {
@@ -1443,7 +1443,7 @@ export const OUTLINES_PART1 = {
             {
               label: 'Normativa vigent 2025',
               children: [
-                'A partir del 4 de juliol de 2025 queda PROHIBIT l\'ús d\'escumes amb compostos fluorats PFAS (substituïdes per F3 sense fluor)',
+                'A partir del 4 de juliol de 2025 queda PROHIBIT l\'ús d\'escumes amb compostos fluorats PFAS (AFFF/FFFP), substituïdes per 3F o FFF (Fluorine-Free Foams)',
                 'Incompatible amb pols química normal si aquesta no porta estearats'
               ]
             }
@@ -1681,7 +1681,7 @@ export const OUTLINES_PART1 = {
             {
               label: '7 tipus de reaccions, REDOX i escala pH',
               children: [
-                'Síntesi, Descomposició (piròlisi), Desplaçament, Doble substitució, Àcid-base (Sal + Aigua), REDOX i Precipitació',
+                'Síntesi, Descomposició, Substitució simple, Substitució doble, Àcid-base (neutralització), Combustió i Oxidació-reducció (redox)',
                 'pH: 0–<7 Àcid · 7 Neutre · >7–14 Base · REDOX: combustible s\'oxida (reductor, PORC) i O₂ es redueix (oxidant, GROC)'
               ]
             },
@@ -1781,7 +1781,7 @@ export const OUTLINES_PART1 = {
             {
               label: 'Alcans (CnH2n+2) i Alquens (CnH2n) · Tall d\'estats',
               children: [
-                'ME-E-PRO-BU: C₁–C₄ = GASOS (CH₄ puja d≈0,55; Propà d≈1,5 i Butà d≈2,0 baixen) · C₅–C₁₆ = LÍQUIDS · ≥C₁₇ = SÒLIDS',
+                'ME-E-PRO-BU: C₁–C₄ = GASOS (CH₄ puja d≈0,55; Propà d≈1,55 i Butà d≈2,0 baixen) · C₅–C₁₇ = LÍQUIDS · ≥C₁₈ = SÒLIDS',
                 'Alcans (-à, simple enllaç) vs Alquens (-è, doble enllaç C=C)'
               ]
             },
@@ -1918,8 +1918,8 @@ export const OUTLINES_PART1 = {
             {
               label: 'Diferències en Corrent Continu (DC)',
               children: [
-                'No sol produir fibril·lació a baixos mA i és més fàcil deixar anar el conductor',
-                'Predominen l\'electròlisi de la sang i les cremades internes profundes'
+                'Amb corrent continu (DC) no es produeix fibril·lació ventricular (MAN.GRAL.005 §9.1)',
+                'Amb intensitats superiors pot produir-se una contracció involuntària del cor amb aturada cardíaca'
               ]
             }
           ]
@@ -1972,9 +1972,9 @@ export const OUTLINES_PART1 = {
               ]
             },
             {
-              label: 'EPIs dielèctrics en sèrie i Subtensió en motors',
+              label: 'EPI i EPC dielèctrics en sèrie (§5.2.1) i Subtensió en motors (§9.2)',
               children: [
-                'Guants + botes + banqueta dielèctrica + perxa sumen resistències en SÈRIE amb el cos (R_tot enorme ⇒ I ≈ 0)',
+                'EPI (guants i botes dielèctriques) i EPC (banqueta i perxa dielèctriques) sumen resistències en SÈRIE amb el cos (R_tot enorme ⇒ I ≈ 0)',
                 'Subtensió (caiguda de V en motors): el motor manté P = V·I demanant més intensitat I ⇒ sobreescalfament per Joule (I²·R) i incendi!'
               ]
             }

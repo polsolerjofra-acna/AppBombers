@@ -1,20 +1,21 @@
 export const INITIAL_MNEMONICS = [
   {
     id: 'mnem-avisos-sonors-colapses',
-    pageNumber: 5,
-    reference: 'Tema 30 · Pàg. 5 (Avisos acústics INSARAG i codis d’evacuació)',
+    pageNumber: 3,
+    reference: 'Tema 30 · Pàg. 3 (Avisos acústics oficials MAN.SVES.000 §6.5)',
     topicNumber: 30,
     topicId: 'tema-30',
     category: 'Col·lapses i Rescat',
-    title: 'Avisos sonors en col·lapses estructurals (INSARAG)',
-    acronym: '1 i 3 → Tot Mort · 1 i 1 → Tothom Torna',
+    title: 'Avisos sonors en col·lapses estructurals (MAN.SVES.000 §6.5)',
+    acronym: '3 curts = Evacuar · 1 llarg = Aturar · 1 llarg + 1 curt = Reprendre · Repetitius = Socors',
     rules: [
-      { code: '1 i 3', meaning: 'Tot Mort (parat — aturada i silenci absolut)' },
-      { code: '1 i 1', meaning: 'Tothom Torna (a treballar — reprendre tasques)' },
-      { code: 'Altres senyals', meaning: 'Espai previst per ampliar amb la resta d\'avisos sonors (ex. evacuació urgent / 3 curts)' }
+      { code: '3 tocs curts', meaning: 'Evacuació immediata de la zona per perill imminent' },
+      { code: '1 toc llarg', meaning: 'Aturada de totes les operacions, mantenint posicions' },
+      { code: '1 toc llarg + 1 toc curt', meaning: 'Reprenem les operacions (situació estabilitzada)' },
+      { code: 'Tocs curts repetitius', meaning: 'Socors' }
     ],
     explanation:
-      'Relació ràpida per no dubtar mai quan soni la botzina en una estructura col·lapsada: "1 i 3 → Tot Mort (parat)" i "1 i 1 → Tothom Torna (a treballar)".'
+      'Codis oficials de MAN.SVES.000 §6.5 (doc pàg. 23 / PDF pàg. 24): 3 curts = evacuació immediata; 1 llarg = aturada mantenint posicions; 1 llarg + 1 curt = reprendre; tocs curts repetitius = socors.'
   },
   {
     id: 'mnem-fases-vs-etapes',
@@ -181,8 +182,8 @@ export const INITIAL_MNEMONICS = [
         meaning: 'Un DADO i un ÓS decideixen els 3 estats: Alarma (15 TELE dies, NO suspèn drets), Excepció (30 MAR dies) i Setge'
       },
       {
-        code: '3 Reformes (92 · 11 · 24)',
-        meaning: '92 BANYA (1992 art. 13.2) · 11 DADO (2011 art. 135) · 24 NUCA (2024 art. 49 discapacitat)'
+        code: '4 Reformes (92 · 11 · 24 · 26)',
+        meaning: '92 BANYA (1992 art. 13.2) · 11 DADO (2011 art. 135) · 24 NUCA (2024 art. 49, BOE 17/02/2024) · 26 NASA (maig 2026 art. 69.3 Formentera)'
       }
     ],
     explanation:
@@ -204,8 +205,8 @@ export const INITIAL_MNEMONICS = [
         meaning: 'Al MAR sota el déu RA l\'acer comença a perdre resistència (250–300 °C)'
       },
       {
-        code: '550 °C → 55 LALA + 0 RA',
-        meaning: 'La LALA amb el déu RA doblega la biga d\'acer: a 550 °C perd ~50% de resistència i col·lapsa'
+        code: '550–600 °C → 55 LALA + 0 RA',
+        meaning: 'La LALA amb el déu RA doblega la biga d\'acer: per sobre de 550–600 °C queda pràcticament inútil (MAN.GRAL.008 §10.2)'
       }
     ],
     explanation:

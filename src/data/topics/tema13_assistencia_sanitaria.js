@@ -9,33 +9,34 @@ export const tema13AssistenciaSanitaria = {
     title: "Radar d'Examen — Tema 28 (MAN.SANI.000 V.3): Assistència Sanitària",
     frequency: 'Molt Alta (5-7 preguntes fixes sobre XABCDE, Constants Vitals, Glasgow, RCP 30:2 i novetats V.3)',
     summary:
-      "Versió 3 actualitzada del manual MAN.SANI.000: incorpora la Cadena de Supervivència ERC de 4 baules, l'actualització en el control d'hemorràgies (l'elevació de l'extremitat i la compressió arterial indirecta ja NO són prioritàries!), el Pulsicooxímetre per a intoxicació per CO i totes les taules de constants vitals per edat. Inclou 5 pàgines de desenvolupament + 2 pàgines finals de Resum Executiu.",
+      "Versió 3 actualitzada del manual MAN.SANI.000: incorpora la Cadena de Supervivència V.3 de 4 baules (Bombers actuen principalment en les 2 primeres), la Cadena Assistencial, GROS Índia (bomber + infermer), actualització en control d'hemorràgies (pressió directa sense retirar 1a capa, embenat estàndard, compressiu, torniquet 5-7 cm), SPUMA (S = Succés), Pulsicooxímetre per a CO, RCP (5 ventilacions en pediatria/ofegats/allaus) i mobilització (Pont 3+1 i Pont millorat 4+1).",
     hotTopics: [
-      "Cap. 1-2: Llei 5/1994, creació del GROS (arran del terratrèmol de l'Índia) i GEM, Cadena de Supervivència ERC (4 baules V.3), diferència Urgència vs. Emergència, Signe vs. Símptoma, classificació d'edat actualitzada (Nadó/nounat, Lactant fins a 1 any, Nen/a d'1 a 12 anys, Adolescent de 13 a 18 anys, Adult/a ≥18 anys) i postures (Trendelemburg, Antitrendelemburg, Fowler 30-90°, PLS esquerra en embarassades).",
-      'Cap. 3: Valoració Primària XABCDE i Taules de Constants Vitals (FR 12-20 [alerta >30], SpO₂ 95-100% [<90% greu], FC 60-100, PA 120/80 [pols radial ≥80-90 mmHg; carotidi ≥60 mmHg], Ompliment capil·lar <2 s, AVDN, Pupil·les, Tª 36-37,5 °C [≤35 °C hipotèrmia]), Valoració Secundària SPUMA, Glasgow (3 a 15: TCE lleu ≥13, moderat 9-12, greu ≤8) i signes de fractura de base de crani.',
-      'Cap. 4.1-4.8: Hemorràgies V.3 (1r Compressió directa sense retirar mai la 1a gasa → 2n Torniquet 5-7 cm per sobre de la ferida anotant l’hora T; elevació i compressió arterial ja NO són prioritàries!), RCP Adult (30:2 a 100-120/min i 5-6 cm) vs. Pediàtrica/Ofegats/Allaus (5 ventilacions de rescat inicials!), DEA i Pulsicooxímetre per a CO.',
-      'Cap. 4.9-5: Cremades (1r, 2n, 3r grau i Regla dels 9 de Wallace), extracció de paparra (pinces arran de pell sense oli/alcohol), Hipotèrmia (≤35 °C) vs. Cop de calor (>40 °C) i Mobilització (Pont simple 3+1 vs. Pont millorat 4+1).'
+      'Cap. 1-2: Llei 5/1994, GEM (consolidat anys 90), GROS Índia (unitat mixta formada per un bomber i un infermer) i GROS (suport tàctic, logístic i sanitari en IMV/grans emergències), Cadena Assistencial (4 esglaons §1.3), Cadena de Supervivència V.3 (4 baules, Bombers = 1 i 2), Urgència (24-48 h) vs. Emergència, Classificació de la víctima (4 categories §2.1.h), Tipus d’intervencions (§2.2 a–c), edats i postures (§2.1.f).',
+      'Cap. 3: Valoració Primària XABCDE i Constants Vitals (FR 12-20 [alerta >30], SpO₂ 95-100% [hipòxia lleu 90-94%, greu <90%], FC 60-100, PA 120/80 [radial ≥80-90; carotidi ≥60], Ompliment capil·lar <2 s, AVDN, Pupil·les, Tª 36-37,5 °C [hipertèrmia ≥38 °C, hipotèrmia ≤35 °C]), SPUMA (S = Succés), Glasgow (3-15) i TCE (vòmits en escopeta).',
+      'Cap. 4.1-4.8: Hemorràgies V.3 (§4.1: pressió directa sense retirar 1a capa + guardar/comptar saturades → embenat estàndard → embenat compressiu → torniquet 5-7 cm anotant hora; elevació i compressió arterial NO prioritàries), Via aèria (§4.2: lactant neutra, nen lleugerament estesa), RCP (§4.5: 30:2, 5 ventilacions en pediatria/ofegats/allaus, ofegats i hipotèrmics = traumàtics, hipotèrmia severa = 1 min constants, 4 criteris d’aturada) i §4.8 Presa de constants (Pulsicooxímetre per a CO).',
+      'Cap. 4.9-5: Ferides (§4.9) i Cremades (1r/2n/3r grau), Picades/mossegades (§4.10: paparra sense girar), Hipotèrmia (§4.11: pulsioxímetre no fiable) vs. Cop de calor (§4.12: draps freds aixelles/engonals/coll, Trendelemburg si hipotensió) i Mobilització (§4.13: Pont 3+1 i Pont millorat 4+1 recomanat en trauma vertebral).'
     ],
     traps: [
-      'ACTUALITZACIÓ V.3 (Control d’hemorràgies 4.1): Si una gasa s’amara de sang, MAI es retira la primera gasa (s’hi posen més gases a sobre). A més, l’elevació del membre i la compressió arterial indirecta s’han eliminat com a mesures prioritàries (es passa de compressió directa a empaquetament/torniquet a 5-7 cm!).',
-      'Parany del Pulsioxímetre en incendi (4.8): Un pulsioxímetre convencional NO distingeix l’Oxihemoglobina de la Carboxihemoglobina (COHb) i dóna un fals 99-100% en intoxicats per CO! Cal un PULSICOOXÍMETRE.',
-      'Confondre la pressió arterial sistòlica mínima que indica la presència de pols RADIAL (≥ 80-90 mmHg) amb la del pols CAROTIDI (≥ 60 mmHg).'
+      'ACTUALITZACIÓ V.3 (Control d’hemorràgies §4.1): Mai es retira la primera capa en contacte amb la ferida (s’afegeixen/canvien capes de sobre i es guarden/compten les saturades). L’elevació i la compressió arterial indirecta ja NO són prioritàries!',
+      'Parany del Pulsioxímetre (§4.8 i §4.11): En intoxicació per CO no és fiable (cal un PULSICOOXÍMETRE); i en hipotèrmia severa tampoc és fiable per la baixa temperatura!',
+      'SPUMA i Cadena de Supervivència V.3: S = SUCCÉS (Què ha passat? Com es troba? — NO Símptomes!). I la baula 1 de la Cadena V.3 és Prevenció, reconeixement precoç i demanda d’ajuda (112); la 2 és RCP i desfibril·lació precoces!'
     ]
   },
   pages: [
     {
       pageNumber: 1,
       shortLabel: 'Pàg. 1 · Cap. 1-2 GEM/GROS i Conceptes',
-      title: '1–2. Introducció (GEM i GROS), Cadena de Supervivència ERC (4 Baules) i Conceptes Generals',
-      subtitle: 'Origen del GROS (Índia), Urgència vs. Emergència, Signe vs. Símptoma, edats ERC i postures.',
+      title: '1–2. Introducció (GEM, GROS i GROS Índia), Cadenes (V.3) i Conceptes Generals',
+      subtitle: 'Cadena Assistencial, Cadena de Supervivència V.3, Urgència vs. Emergència, 4 categories de víctima i postures (§2.1.f).',
       blocks: [
         {
           type: 'text',
-          heading: '1.1–1.4. Competència Sanitària, GEM, GROS i Cadena de Supervivència ERC (4 Baules)',
+          heading: '1.1–1.4. Competència Sanitària, GEM, GROS, GROS Índia i Cadenes (V.3)',
           paragraphs: [
-            "D'acord amb la Llei 5/1994, el salvament i l'assistència sanitària inicial de socors a les víctimes és una funció pròpia dels bombers fins a la transferència al SEM.",
-            "El Cos disposa del GEM (Grup d'Emergències Mèdiques) i del GROS (Grup Operatiu de Suport sanitari, nascut arran del terratrèmol de l'Índia), que donen suport mèdic al GRAE/GRIT i a grans intervencions.",
-            "A la Versió 3 del manual MAN.SANI.000 (secció 1.3), la Cadena de Supervivència de l'European Resuscitation Council (ERC) s'estructura en 4 BAULES: 1) Reconeixement precoç i alerta al 112, 2) RCP precoç per testimonis, 3) Desfibril·lació precoç (DEA) i 4) Suport Vital Avançat (SVA) i cures post-ressuscitació."
+            "D'acord amb la Llei 5/1994, la carta de serveis, els plans de protecció civil i els protocols SEM-Bombers, el Cos pot dur a terme assistència sanitària immediata i bàsica fins a l'arribada dels equips mèdics del SEM.",
+            "• GEM (Grup d'Emergències Mèdiques, §1.4.a): consolidat als anys 90; integrat per personal mèdic i d'infermeria per medicalitzar l'escena en entorns d'alta complexitat.\n• GROS (Grup Operatiu i de Suport, §1.4.b): suport tàctic, logístic i assistencial en grans emergències, IMV o serveis llargs (carpes, llum, aigua, climatització, zones de triatge).\n• GROS Índia (§1.2): unitat específica mixta formada per un bomber i un infermer que actua com a enllaç entre l'atenció tècnica i la sanitària en entorns crítics o de gran complexitat.",
+            "• Cadena Assistencial (4 esglaons, §1.3): 1) Testimonis o primers intervinents (112 i SVB), 2) Serveis d'emergència (gestió escena i SVB), 3) Equips especialitzats (SVA, fàrmacs, trasllat medicalitzat) i 4) Atenció hospitalària (diagnòstic, tractament i seguiment).",
+            "• Cadena de Supervivència V.3 (4 baules, §1.3): 1) Prevenció de l'aturada cardíaca, reconeixement precoç i demanda d'ajuda (112); 2) RCP i desfibril·lació precoces; 3) Suport vital avançat i cures postressuscitació; 4) Supervivència i recuperació (seguiment i rehabilitació física, neurològica, cognitiva i emocional). Els Bombers participen principalment en les dues primeres baules (1 i 2)!"
           ]
         },
         {
@@ -51,20 +52,22 @@ export const tema13AssistenciaSanitaria = {
           subtitle: 'Definicions literals del Capítol 2 de MAN.SANI.000 V.3',
           headers: ['Concepte / Categoria', 'Definició Oficial al Manual MAN.SANI.000', 'Detall i Parany d’Examen'],
           rows: [
-            ['Emergència vs. Urgència', '• EMERGÈNCIA: Risc vital imminent (real o potencial) on la vida o la funció d’un òrgan depèn d’una actuació immediata en pocs minuts (ex: ACR, hemorràgia exsanguinant).\n• URGÈNCIA: Situació que requereix atenció sanitària a curt termini però sense perill vital immediat.', 'Tota emergència és una urgència, però no tota urgència és una emergència vital.'],
-            ['Signe vs. Símptoma vs. Síndrome', '• SIGNE: Dada OBJECTIVA i mesurable que observa el socorrista (ex: fractures, cianosi, FC 120 bpm, Tª 39 °C, pupil·les dilatades).\n• SÍMPTOMA: Sensació SUBJECTIVA que només pot explicar el pacient (ex: mal de cap, mareig, nàusees, dolor).\n• SÍNDROME: Conjunt de signes i símptomes que concorren.', 'Si ho pots mesurar o veure tu mateix → SIGNE. Si t’ho ha de dir la víctima → SÍMPTOMA.'],
-            ['Classificació d’Edat de la Víctima (Punt 2.1 d · Correcció 2026)', '• Nadó o nounat: Immediatament després del part.\n• Lactant: Fins a 1 any.\n• Nen/a: D’1 a 12 anys.\n• Adolescent: De 13 a 18 anys.\n• Adult/a: A partir dels 18 anys o persona considerada adulta pel reanimador.', 'En lactants (<1 any) el pols es busca a l’artèria BRAQUIAL (cara interna del braç) i les compressions en RCP es fan preferentment amb encerclament del tòrax amb DOS POLZES sobre la meitat inferior de l’estèrnum.'],
-            ['Termes Topogràfics (Posició Anatòmica)', '• Cranial (superior) vs. Caudal (inferior).\n• Ventral (anterior) vs. Dorsal (posterior).\n• Medial (intern, cap a l’eix) vs. Lateral (extern).\n• Proximal (a prop del tronc) vs. Distal (lluny del tronc: mà/peu).', 'El canell és DISTAL respecte del colze, però PROXIMAL respecte dels dits de la mà.'],
-            ['Postures d’Espera i Transport (2.5)', '• Decúbit Supí: Estirat panxa enlaire (postura de RCP i d’immobilització traumàtica en tauler).\n• PLS (Posició Lateral de Seguretat): Inconscient que respira amb normalitat (sense trauma). En EMBARASSADES (>20 setmanes): sempre sobre el COSTAT ESQUERRE (evita comprimir la vena cava inferior!).\n• Fowler / Semifowler: Incorporat amb l’esquena a 30°–90° (45° semifowler) → per a dispnea/dificultat respiratòria o dolor toràcic.\n• Trendelemburg (potes aixecades) i Antitrendelemburg (cap més alt que els peus, en TCE).', 'En ferides penetrants a l’abdomen: decúbit supí amb les CAMES FLEXIONADES (relaxa la musculatura abdominal). En ferida al tòrax: semiassegut inclinat sobre el costat lesionat.']
+            ['Urgència vs. Emergència (§2.1.b)', '• URGÈNCIA: Situació percebuda per la víctima com a necessitat d’atenció mèdica immediata, sense risc vital imminent; des del punt de vista sanitari, si no és atesa en 24–48 h pot comportar complicacions.\n• EMERGÈNCIA: Risc real per a la vida o la salut; requereix actuació immediata al mateix lloc dels fets i recursos especialitzats disponibles les 24 h.', 'Memoritza: Urgència = percebuda + 24–48 h | Emergència = risc real vital + actuació immediata in situ + 24 h.'],
+            ['Signe vs. Símptoma vs. Síndrome (§2.1.c)', '• SIGNE: Manifestació observable i mesurable (pal·lidesa, febre, hemorràgia).\n• SÍMPTOMA: Sensació subjectiva que expressa la víctima i no pot ser mesurada (dolor, set, mareig).\n• SÍNDROME: Conjunt de signes i símptomes que poden indicar una patologia.', 'Si ho pots mesurar o veure tu mateix → SIGNE. Si t’ho ha de dir la víctima → SÍMPTOMA.'],
+            ['Classificació d’Edat de la Víctima (§2.1.d)', '• Nadó o nounat: Immediatament després del part.\n• Lactant: Fins a 1 any.\n• Nen/a: D’1 a 12 anys.\n• Adolescent: De 13 a 18 anys.\n• Adult/a: A partir dels 18 anys o persona considerada adulta pel reanimador.', 'En lactants (<1 any) les compressions en RCP es fan preferentment amb encerclament del tòrax amb dos polzes (§4.5).'],
+            ['Termes Topogràfics (§2.1.e)', '• Anterior / posterior · Dret / esquerre (sempre referit al cos de la víctima).\n• Superior / inferior · Proximal / distal (extremitats).\n• Intern / extern · Superficial / profund.\n• Cranial / caudal (cap / còccix) · Homolateral / contralateral (mateix costat / costats oposats).', 'El canell és DISTAL respecte del colze, però PROXIMAL respecte dels dits.'],
+            ['Postures Anatòmiques Habituals (§2.1.f)', '• Bipedestació o erecte (dempeus).\n• Decúbit supí (estirat d’esquena) · Decúbit pron (estirat de panxa) · Decúbit lateral (especificant costat; embarassades sobre el costat ESQUERRE, §4.7).\n• Trendelemburg: decúbit supí amb el cap més avall que els peus (afavoreix la circulació als òrgans principals).\n• Fowler: decúbit supí amb la part superior del cos a 30°–90° (afavoreix la respiració).', 'Nota: el manual §2.1.f cita aquestes 6 postures (no inclou Antitrendelemburg ni Semifowler).'],
+            ['Classificació de la Víctima (§2.1.h)', '• Lleu (menys urgent): estable, sense risc vital, lesions menors.\n• Greu (urgent): lesions importants, requereix atenció ràpida.\n• Molt greu (emergència): alteracions que comprometen la vida, pot derivar a risc vital.\n• Molt greu (reanimació): no respon i no respira o no respira normalment; risc vital imminent.', 'Distinció en 4 categories després de la valoració inicial!'],
+            ['Tipus d’Intervencions de Bombers (§2.2 a–c)', '• a) Bàsica (primera resposta): la més freqüent (XABCDE, SVB, OVACE, immobilització bàsica).\n• b) En context de rescat: combinada amb rescat tècnic (muntanya, trànsit, col·lapses).\n• c) Especialitzada (GEM): amb autorització prèvia (canalització venosa, intubació, ventilació assistida, medicació, monitoratge, suport psicològic).', 'Les tres modalitats d’intervenció sanitària del Cos de Bombers.']
           ],
-          footnote: 'Memoritza: Embarassada en PLS = sempre sobre el costat ESQUERRE | Dificultat respiratòria conscient = Fowler (30°-90°) | Abdomen agut = Supí amb cames flexionades.'
+          footnote: 'Memoritza: Embarassada en PLS = costat ESQUERRE (§4.7) | Fowler = 30°-90° (§2.1.f) | 4 categories de classificació (§2.1.h).'
         },
         {
           type: 'text',
           heading: '⚠️ No confondre! Emergència vs. Urgència i Signe vs. Símptoma',
           paragraphs: [
-            "• EMERGÈNCIA vs. URGÈNCIA: L'emergència comporta risc vital imminent en minuts (ACR, hemorràgia massiva); la urgència requereix atenció a curt termini sense perill vital immediat.",
-            "• SIGNE vs. SÍMPTOMA: El signe és objectiu i mesurable pel bomber (FC, cianosi, Tª 39 °C, fractura); el símptoma és subjectiu i només l'explica el pacient (mareig, dolor, nàusees)."
+            "• EMERGÈNCIA vs. URGÈNCIA (§2.1.b): L'emergència comporta risc real per a la vida o la salut i requereix actuació immediata in situ (recursos 24 h); la urgència és percebuda per la víctima i, si no s'atén en 24–48 h, pot comportar complicacions.",
+            "• SIGNE vs. SÍMPTOMA (§2.1.c): El signe és observable i mesurable (pal·lidesa, febre, hemorràgia); el símptoma és una sensació subjectiva no mesurable (dolor, set, mareig)."
           ]
         }
       ]
@@ -99,13 +102,13 @@ export const tema13AssistenciaSanitaria = {
           subtitle: 'Totes les xifres de les taules de valoració primària del manual — Memorització 100% obligatòria!',
           headers: ['Constant Vital (Lletra)', 'Valors Normals en Adult (i Pediatria)', 'Llindars Crítics i Equivalències del Manual'],
           rows: [
-            ['B — Freqüència Respiratòria (FR)', '• Adult: 12 a 20 rpm (respiracions/min).\n• Nen: 20 a 30 rpm.\n• Lactant (<1 any): 30 a 40 (fins a 60 en nounat) rpm.', '• Taquipnea: > 20 rpm en adult (ALERTA CRÍTICA: > 30 rpm!).\n• Bradipnea: < 12 rpm en adult (< 10 rpm crítica).\n• Apnea: Absència de respiració.'],
-            ['B — Saturació d’Oxigen (SpO₂)', '• Normal: 95% a 100%.', '• Hipòxia lleu: 91% – 94%.\n• Hipòxia moderada/GREU: < 90% (emergència hipòxica!).'],
-            ['C — Freqüència Cardíaca (FC)', '• Adult: 60 a 100 bpm (batecs/min).\n• Nen: 80 a 120 bpm.\n• Lactant: 100 a 160 bpm.', '• Taquicàrdia (adult): > 100 bpm.\n• Bradicàrdia (adult): < 60 bpm.'],
-            ['C — Pressió Arterial (PA) i Estimació pel Pols', '• Normal adult: Sistòlica 120 mmHg (<140) / Diastòlica 80 mmHg (<90).', 'REGLA D’ESTIMACIÓ SENSE TENSIÒMETRE:\n• Si hi ha pols RADIAL (canell) → PA Sistòlica ≥ 80 – 90 mmHg.\n• Si hi ha pols FEMORAL (engonal) → PA Sistòlica ≥ 70 mmHg.\n• Si NOMÉS hi ha pols CAROTIDI (coll) → PA Sistòlica ≥ 60 mmHg!'],
-            ['C — Temps d’Ompliment Capil·lar', '• Normal: < 2 segons (prement el llit unguial de l’ungla).', 'Si triga > 2 segons a recuperar el color rosat → indica hipoperfusió o XOC (o fred ambiental).'],
-            ['D — Pupil·les (Mida i Simetria)', '• Normals: Isocòriques (iguals) i Normoreactives a la llum.', '• MIOSI: Pupil·les puntiformes/contretes (intoxicació per opiacis/heroïna o organofosforats).\n• MIDRIASI: Pupil·les dilatades (hipòxia cerebral greu, ACR, cocaïna/adrenalina).\n• ANISOCÒRIA: Una pupil·la més gran que l’altra → signe d’alerta de TCE greu / compressió cerebral!'],
-            ['E — Temperatura Corporal (Tª)', '• Normal: 36,0 °C a 37,5 °C.', '• HIPOTÈRMIA: ≤ 35,0 °C (Lleu 35-32 °C | Moderada 32-28 °C | Greu < 28 °C).\n• Febrícula: 37,5-38 °C | Febre: > 38 °C | Hiperpirèxia / Cop de calor: > 40 °C.']
+            ['B — Freqüència Respiratòria (FR)', '• Adult (§3.1.3): 12 a 20 rpm.\n• Taquipnea: > 20 rpm · Bradipnea: < 12 rpm.', '• Signe d’alerta crítica en valoració primària: FR > 30 rpm (requereix actuació immediata!).\n• Sons respiratoris: sibilàncies (expiració), estridor (inspiració), crepitants, roncs. Color vermell cirera a la cara = sospita CO. Respiració paradoxal = fallida diafragmàtica.'],
+            ['B — Saturació d’Oxigen (SpO₂)', '• Normal: 95% a 100%.', '• Hipòxia lleu: 90% – 94%.\n• Hipòxia greu: < 90%!'],
+            ['C — Freqüència Cardíaca (FC)', '• Adult: 60 a 100 bpm.', '• Taquicàrdia: > 100 bpm.\n• Bradicàrdia: < 60 bpm.'],
+            ['C — Pressió Arterial (PA) i Estimació pel Pols', '• Normal adult: 120 mmHg (sistòlica) / 80 mmHg (diastòlica).\n• Hipertensió: > 140/90 mmHg · Hipotensió: < 90/60 mmHg.', '• Pols RADIAL present → PA sistòlica ≥ 80 – 90 mmHg.\n• Pols CAROTIDI (palpar un sol costat del coll!) → es manté fins a ~60 mmHg.\n• Hemorràgies internes (§3.1.4): abdomen rígid o «en taula», pelvis inestable (col·locar cinturó pelvià), alineació/deformitat de fèmurs.'],
+            ['C — Temps d’Ompliment Capil·lar', '• Normal: < 2 segons.', '• Perfusió reduïda: > 2 segons (hipoperfusió / xoc).'],
+            ['D — Pupil·les (Mida i Simetria)', '• Normals: iguals i reactives a la llum.', '• MIOSI (contretes): opioides, antipsicòtics, hemorràgia intracranial o alteracions metabòliques.\n• MIDRIASI (dilatades): TCE greu, hipòxia, estimulants o ACR.\n• ANISOCÒRIA (una més gran): lesió intracranial, compressió del nervi oculomotor o substàncies.'],
+            ['E — Temperatura Corporal (Tª)', '• Normal: 36 – 37,5 ºC.', '• Hipertèrmia: ≥ 38 ºC (cop de calor > 40 ºC, §4.12).\n• Hipotèrmia: ≤ 35 ºC (§3.1.6 i §4.11).']
           ],
           footnote: 'Memoritza l’estimació de PA pel pols: Radial ≥ 80-90 mmHg | Carotidi ≥ 60 mmHg. I les 3 pupil·les: Isocòriques (iguals), Miosi (petites), Midriasi (grans), Anisocòria (desiguals = TCE!).'
         },
@@ -147,52 +150,53 @@ export const tema13AssistenciaSanitaria = {
         },
         {
           type: 'text',
-          heading: '3.2–3.3. Anamnesi SPUMA i Signes de Fractura de Base de Crani',
+          heading: '3.2–3.3. Anamnesi SPUMA i Signes de TCE / Fractura de Base de Crani',
           paragraphs: [
-            "L'interrogatori SPUMA recull: Símptomes, Patologies prèvies, Última ingesta (hora d'aliments/líquids per a possible anestèsia), Medicació habitual (especialment anticoagulants) i Al·lèrgies.",
-            "Sospita fractura de base de crani davant: 1) Ulls d'ós rentador (hematoma periorbitari bilateral), 2) Signe de Battle (hematoma retroauricular sobre la mastoide), 3) Otorràgia/otorrea de LCR i 4) Epistaxi/rinorrea de LCR.",
-            "⚠️ PROHIBIT taponar l'oïda o el nas si hi ha otorràgia o rinorrea post-TCE: augmentaria la pressió intracranial (PIC). Només es cobreix suaument amb gasa estèril sense pressionar!"
+            "L'interrogatori SPUMA (§3.2) recull: S = Succés (Què ha passat? Com es troba?), P = Patologies prèvies, U = Última ingesta, M = Medicació habitual i A = Al·lèrgies.",
+            "Signes de TCE (§3.3): pèrdua de consciència, desorientació/amnèsia, vòmits no precedits de nàusees projectats violentament (en escopeta), mal de cap intens, somnolència exagerada, irritabilitat, anisocòria, convulsions, i sospita de fractura de base de crani (sortida de sang o líquid transparent per nas/orelles, hematoma periorbitari «ull de mapatxe» i hematoma retroauricular).",
+            "⚠️ Evitar mobilitzacions innecessàries, mantenir alineada la columna cervical i no taponar l'oïda o el nas (norma general de seguretat en fractura de base de crani)."
           ]
         },
         {
           type: 'mnemonic',
           variant: 'mnemonic',
           title: '3.2. Regla Mnemotècnica SPUMA i Fractura de Base de Crani',
-          acronym: 'SPUMA: Símptomes · Patologies · Última ingesta · Medicació · Al·lèrgies',
+          acronym: 'SPUMA: Succés · Patologies · Última ingesta · Medicació · Al·lèrgies',
           trick:
-            "• Base de crani = Ulls d'ós rentador + Signe de Battle + Otorràgia/Rinorrea de LCR.\n• Regla d'or: MAI taponar el conducte auditiu ni el nas en sospita de TCE.",
-          example: 'Si una víctima d’accident presenta "ulls d’ós rentador", hematoma darrere l’orella (Battle) i li surt sang aigualida per l’oïda: sospita fractura de base de crani i NO taponis el conducte auditiu!'
+            "• S = SUCCÉS (Què ha passat? Com es troba?) — NO Símptomes!\n• Base de crani (§3.3) = Ull de mapatxe + hematoma retroauricular + sang/líquid transparent per nas o orelles (+ vòmits en escopeta en TCE).",
+          example: 'Si una víctima presenta "ull de mapatxe", hematoma retroauricular i vòmits en escopeta: sospita TCE greu / fractura de base de crani i mantén alineada la columna cervical!'
         }
       ]
     },
     {
       pageNumber: 4,
       shortLabel: 'Pàg. 4 · Cap. 4.1-4.8 Hemorràgies i RCP',
-      title: '4.1–4.8. Control d’Hemorràgies (V.3), OVACE, RCP (30:2 i 5 Vent.), DEA i Pulsicooxímetre',
-      subtitle: 'Torniquet a 5-7 cm, no retirar la 1a gasa, algorisme SVB adult vs. pediàtric/ofegats i CO.',
+      title: '4.1–4.8. Control d’Hemorràgies (V.3), Via Aèria, OVACE, RCP, DEA i Constants (§4.8)',
+      subtitle: 'Passos exactes §4.1, lactant en posició neutra (§4.2), 5 ventilacions en pediatria/ofegats/allaus, hipotèrmia severa 1 min i pulsicooxímetre.',
       blocks: [
         {
           type: 'table',
-          title: '4.1–4.8. Protocols de Suport Vital Bàsic, Hemorràgies V.3 i Intoxicació per CO',
-          subtitle: 'Procediments actualitzats a la Versió 3 del manual MAN.SANI.000',
+          title: '4.1–4.8. Protocols de Suport Vital Bàsic, Hemorràgies V.3 i Presa de Constants',
+          subtitle: 'Procediments literals de la Versió 3 del manual MAN.SANI.000',
           headers: ['Maniobra Sanitària', 'Protocol Oficial Exacte (MAN.SANI.000 V.3)', 'Novetat V.3 / Parany del Tribunal'],
           rows: [
-            ['4.1. Control d’Hemorràgies Externes (X)', '1r) COMPRESSIÓ DIRECTA forta amb apòsits o gases estèrils sobre el punt sagnant. Si la 1a gasa s’amara de sang, MAI ES RETIRA (per no arrencar el coàgul que s’està formant: s’hi posen més gases a sobre!).\n2n) Empaquetament de ferida (Wound Packing) amb venda hemostàtica o benatge compressiu.\n3r) TORNIQUET homologat en extremitats (si la compressió directa falla o és una amputació/múltiples víctimes): col·locat de 5 a 7 cm per sobre de la ferida (mai sobre una articulació!), apretat fins que cessi el sagnat i el pols distal, i ANOTAR L’HORA exacta ("T + hora") de col·locació! Un cop posat, un bomber NO afluixa mai un torniquet.', 'NOVETAT CLAU V.3: L’elevació de l’extremitat i la compressió arterial indirecta a distància JA NO ES CONSIDEREN MESURES PRIORITÀRIES a les guies actuals per falta d’evidència!'],
-            ['4.3. OVACE (Ennuegament per Cos Estrany)', '• Obstrucció LLEu / INCOMPLETA (la víctima pot tossir, parlar o respirar): Animar-la a TOSSIR i vigilar (NO donar cops a l’esquena!).\n• Obstrucció GREU / COMPLETA (no pot parlar ni tossir, signe universal al coll):\n  - Conscient (>1 any): Alternar 5 COPS INTERESCAPULARS a l’esquena + 5 COMPRESSIONS ABDOMINALS (Maniobra de Heimlich). En embarassades o obesos: compressions TORÀCIQUES. En lactants (<1 any): 5 cops a l’esquena (cap avall) + 5 compressions TORÀCIQUES amb 2 dits (MAI Heimlich abdominal en lactants!).\n  - Si queda INCONSCIENT: Iniciar immediatament RCP (30:2)!', 'En lactants (<1 any) està prohibit fer compressions abdominals (Heimlich) pel risc de trencar el fetge: es fan 5 cops interescapulars + 5 compressions toràciques!'],
-            ['4.5. RCP en Adult (Origen Cardíac)', 'Relació 30 COMPRESSIONS : 2 VENTILACIONS.\n• Compressions al centre del pit (meitat inferior de l’estern).\n• Profunditat: 5 a 6 cm (sense superar els 6 cm).\n• Ritme: 100 a 120 compressions/minut.\n• Relleu del reanimador cada 2 minuts (5 cicles de 30:2).', 'En adult s’inicia directament amb les 30 compressions toràciques tan bon punt es confirma que no respon i no respira normalment (la respiració agònica o "gasping" es considera NO respirar!).'],
-            ['4.5. RCP Pediàtrica, Ofegats, Allaus i Intoxicats per Fum (Origen Asfíctic)', '1r) Fer 5 VENTILACIONS DE RESCAT INICIALS abans de començar les compressions!\n2n) Compressions toràciques sobre la meitat inferior de l’estèrnum (15:2 en equips entrenats o 30:2 protocol general SVB, deprimint 1/3 del tòrax: ~4 cm lactant / ~5 cm infant):\n  - Lactants: utilitzar preferentment la tècnica d’encerclament del tòrax amb dos polzes.\n  - Infants majors d’1 any: tècnica d’una mà o de dues mans, segons la mida de l’infant i la qualitat de les compressions (també si no es poden fer compressions de qualitat amb dos polzes).\n3r) Si el rescatador està sol, inicia la RCP durant 1 MINUT abans d’anar a demanar ajuda.', 'Diferència vital d’examen: En infants i lactants, ofegats en aigua, sepultats per allau o intoxicats per fum, l’aturada sovint té origen respiratori → per això es comença sempre amb 5 VENTILACIONS DE RESCAT!'],
-            ['4.6. DEA (Desfibril·lador Extern Automatitzat)', 'Col·locar pegats sobre tòrax nu i sec (1 sota clavícula dreta, 1 a l’aixella/costat esquerre; en nens <8 anys o <25 kg usar pegats pediàtrics o posició anteroposterior).', 'Només desfibril·la 2 ritmes: Fibril·lació Ventricular (FV) i Taquicàrdia Ventricular sense pols (TVsp). En Asistòlia NO dóna descàrrega (cal continuar RCP 30:2).'],
-            ['4.8. Intoxicació per Fum (CO + HCN) i Pulsicooxímetre', 'Retirar de l’ambient, administrar Oxigen al 100% d’alt flux (màscara amb reservori 15 L/min) i valoració pel SEM (antídot de l’HCN = Hidroxocobalamina / Cyanokit).', 'DADA CLAU DEL MANUAL (4.8): Per mesurar la carboxihemoglobina (COHb) cal un PULSICOOXÍMETRE (CO-oxímetre), perquè el pulsioxímetre normal confon el CO amb l’O₂ i marca falsament 100%!']
+            ['4.1. Control d’Hemorràgies Externes (X)', '1r) PRESSIÓ DIRECTA amb la mà (gasa, drap net o el mateix guant). NO retirar la primera capa en contacte amb la ferida; afegir i canviar les capes de sobre si se saturen, i GUARDAR o COMPTAR totes les capes saturades per valorar la pèrdua de sang.\n2n) EMBENAT ESTÀNDARD directament sobre la ferida + pressió manual ferma i directa sobre l’embenat.\n3r) EMBENAT COMPRESSIU un cop controlat el sagnat.\n4t) TORNIQUET en extremitats amb risc vital no controlable amb pressió directa manual: 5–7 cm per sobre la lesió, mai sobre una articulació (si cal per sobre d’ella) i registrar l’hora d’aplicació.', 'NOVETAT CLAU V.3: L’elevació de l’extremitat i la compressió de l’artèria proximal (húmer/engonal) JA NO es consideren tècniques prioritàries!'],
+            ['4.2. Obertura de la Via Aèria', '• Front-mentó (inconscients no traumàtics) · Tracció mandibular (traumàtics).\n• LACTANTS: cap en posició neutra (ja tenen la via aèria oberta).\n• NENS: cap lleugerament estesa segons l’edat.', 'Principi clau del manual: "La vida per sobre de la qualitat de vida" (prioritzar la permeabilitat encara que impliqui mobilitzar el coll).'],
+            ['4.3. OVACE (Ennuegament per Cos Estrany)', '• Obstrucció parcial (pot tossir): encoratjar-la a tossir amb força.\n• Obstrucció completa (no tus o ho fa molt dèbil): alternar 5 cops interescapulars + 5 compressions abdominals (Heimlich). En embarassades/obesos: compressions toràciques. En lactants (<1 any): 5 copets interescapulars + 5 compressions toràciques (MAI abdominals!).\n• Si queda inconscient: iniciar RCP (30:2) immediatament, retirar cossos estranys visibles i valorar Guedel.', 'En lactants (<1 any) i embarassades NO es fa Heimlich abdominal: compressions toràciques!'],
+            ['4.5. RCP en Adult (30:2)', 'Centre del tòrax (meitat inferior de l’estèrnum), 5–6 cm, 100–120 compressions/min, reexpansió completa, mínimes interrupcions. Alternar 30:2 (o compressions contínues si no és possible ventilar).\n• 4 CRITERIS D’ATURADA: 1) mostra signes de vida i respira normalment, 2) equips sanitaris indiquen aturar, 3) entorn insegur, 4) esgotament del rescatador.', 'El manual recull la relació 30:2 (no 15:2) i els 4 criteris exactes d’aturada de la RCP!'],
+            ['4.5. RCP Pediàtrica, Ofegats, Allaus i Hipotèrmia Severa', '• PEDIATRIA, OFEGATS (adults i nens) i ALLAUS: iniciar amb 5 VENTILACIONS DE RESCAT abans de les compressions (si el rescatador està sol: 1 minut de RCP abans d’anar a demanar ajuda).\n• Pediatria: lactants = encerclament del tòrax amb dos polzes; >1 any = 1 o 2 mans segons mida i qualitat.\n• Ofegats i hipotèrmics es consideren VÍCTIMES TRAUMÀTIQUES!\n• HIPOTÈRMIA SEVERA: comprovar constants vitals durant 1 MINUT i protegir del fred.', 'PARANY: les 5 ventilacions inicials són per a pediatria, ofegats i allaus (NO intox. per fum!). I en hipotèrmia severa comprovar constants 1 minut!'],
+            ['4.6. DEA (Desfibril·lador Extern Automatitzat)', 'No aturar les compressions mentre es col·loquen els pegats, es rasura o s’eixuga el tòrax. Aturar-se NOMÉS quan el DEA analitzi o descarregui. Després, reprendre immediatament RCP (2 minuts fins a nova anàlisi).', 'Minimitzar al màxim les interrupcions de les compressions!'],
+            ['4.8. Presa de Constants Vitals (i CO)', 'Un cop estabilitzada la víctima (si hi ha material): FR, FC i SpO₂ (pulsioxímetre). En pediatria adaptar i interpretar segons edat.\n• En sospita d’intoxicació per monòxid de carboni (CO), el pulsioxímetre convencional NO és fiable → cal utilitzar un PULSICOOXÍMETRE.', 'DADA CLAU §4.8: Per descartar intoxicació per CO cal un PULSICOOXÍMETRE (CO-oxímetre)!']
           ],
-          footnote: 'Memoritza: Torniquet = 5 a 7 cm sobre la ferida | RCP Adult = 30:2 (100-120/min, 5-6 cm) | Pediatria/Ofegats/Allaus = 5 ventilacions de rescat inicials!'
+          footnote: 'Memoritza: Torniquet = 5–7 cm | RCP = 30:2 (100–120/min, 5–6 cm) | 5 ventilacions = Pediatria, Ofegats i Allaus | Hipotèrmia severa = comprovar constants 1 minut.'
         },
         {
           type: 'text',
-          heading: '⚠️ No confondre! Hemorràgies V.3, Pulsicooxímetre i RCP Adult vs. Asfíctica',
+          heading: '⚠️ No confondre! Hemorràgies V.3, Pulsicooxímetre i RCP Adult vs. Ped./Ofegats/Allaus',
           paragraphs: [
-            "• HEMORRÀGIES V.3: Mai retirar la 1a gasa amarada (se n'hi posen a sobre). L'elevació del membre i la compressió arterial indirecta ja NO són prioritàries: es passa de compressió directa/empaquetament a torniquet (5–7 cm sobre la ferida).",
-            "• PULSIOXÍMETRE vs. PULSICOOXÍMETRE: El pulsioxímetre normal confon la carboxihemoglobina (COHb) amb oxigen i marca 99–100% en intoxicats per fum; cal un pulsicooxímetre.",
-            "• RCP ADULT vs. PED./OFEGATS/ALLAUS: En adult d'origen cardíac es comença amb 30 compressions (30:2); en pediatria, ofegats i allaus (origen asfíctic) s'inicia amb 5 ventilacions de rescat."
+            "• HEMORRÀGIES V.3 (§4.1): 1) Pressió directa (no retirar 1a capa; guardar/comptar saturades) → 2) Embenat estàndard + pressió manual → 3) Embenat compressiu → 4) Torniquet (5–7 cm sobre la lesió, mai articulació, anotar hora).",
+            "• PULSIOXÍMETRE vs. PULSICOOXÍMETRE (§4.8 i §4.11): El pulsioxímetre normal no és fiable ni en intoxicació per CO (cal pulsicooxímetre) ni en hipotèrmia severa.",
+            "• RCP ADULT vs. PED./OFEGATS/ALLAUS (§4.5): En pediatria, ofegats i allaus s'inicia amb 5 ventilacions de rescat. A més, ofegats i hipotèrmics es consideren víctimes traumàtiques."
           ]
         }
       ]
@@ -200,22 +204,22 @@ export const tema13AssistenciaSanitaria = {
     {
       pageNumber: 5,
       shortLabel: 'Pàg. 5 · Cap. 4.9-5 Cremades i Pont',
-      title: '4.9–5. Cremades (Regla dels 9), Paparra, Hipotèrmia/Cop de Calor i Mobilització (Pont 3+1 i 4+1)',
-      subtitle: 'Classificació de cremades, extracció de paparra, emergències tèrmiques i tècniques de pont.',
+      title: '4.9–5. Ferides, Cremades, Paparra, Hipotèrmia/Cop de Calor i Mobilització (Pont 3+1 i 4+1)',
+      subtitle: 'Ferides (§4.9), cremades, picades/mossegades (§4.10), emergències tèrmiques (§4.11–4.12) i tècniques de pont (§4.13).',
       blocks: [
         {
           type: 'table',
-          title: '4.9–4.13. Cremades, Picades (Paparra), Patologies Tèrmiques i Mobilització de Traumatitzats',
+          title: '4.9–4.13. Ferides, Cremades, Picades (Paparra), Patologies Tèrmiques i Mobilització',
           subtitle: 'Tots els detalls pràctics de la segona meitat del Capítol 4 de MAN.SANI.000 V.3',
           headers: ['Situació / Maniobra', 'Classificació i Procediment Oficial (MAN.SANI.000 V.3)', 'Prohibicions i Detalls d’Examen'],
           rows: [
-            ['4.9. Cremades per Profunditat (1r, 2n i 3r Grau)', '• 1r Grau (Epidermis): Eritema (pell vermella), dolorosa, SENSE butllofes.\n• 2n Grau (Dermis): Aparició de FLICTENES (butllofes plenes de líquid) i dolor intens.\n• 3r Grau (Subcutània/Total): Escara seca nacrada, marró o carbonitzada i INDOLORA (per destrucció de les terminacions nervioses!).', 'Tractament: Refredar amb aigua tèbia/fresca corrent (15-20 min, sense gel directe per no causar hipotèrmia), retirar anells/rellotges, NO rebentar mai les butllofes (flictenes) i NO arrencar la roba adherida a la pell!'],
-            ['4.9. Regla dels 9 de Wallace (Superfície Corporal Cremada %SCQ en Adult)', '• Cap i coll = 9%\n• Cada extremitat superior (braç) = 9% (×2 = 18%)\n• Tronc anterior (pit + abdomen) = 18%\n• Tronc posterior (esquena) = 18%\n• Cada extremitat inferior (cama) = 18% (×2 = 36%)\n• Perineu / Genitals = 1%  (Total = 100%).', 'El palmell de la mà de la pròpia víctima (incloent els dits) equival sempre a l’1% de la seva superfície corporal!'],
-            ['4.10. Extracció d’una Paparra (Picades)', 'S’extreu amb PINCES DE PUNTA FINA agafant-la tan a prop de la pell com sigui possible (pel cap/aparell bucal) i estirant cap amunt amb tracció contínua, suau i perpendicular, i després es desinfecta.', 'PARANY D’EXAMEN: Està PROHIBIT aplicar alcohol, oli, vaselina, benzina o calor sobre la paparra abans de treure-la (això l’estressa i fa que regurgiti els bacteris infecciosos dins la sang de la víctima!).'],
-            ['4.11–4.12. Hipotèrmia (≤ 35 °C) vs. Cop de Calor (> 40 °C)', '• Hipotèrmia (Tª ≤ 35 °C): En hipotèrmia moderada/greu (<32-28 °C), moure la víctima amb EXTREMA SUAVITAT en horitzontal (un moviment brusc envia sang freda perifèrica al cor i provoca Fibril·lació Ventricular mortal!).\n• Cop de Calor (Tª > 40 °C): Pell molt calenta, vermella i SECA (fracàs de la sudoració) + alteració neurològica → refredament físic immediat a l’ombra.', 'Compara: En Esgotament per calor la pell està pàl·lida, freda i MOLT SUADA (Tª < 40 °C); en el COP DE CALOR (>40 °C) el termòstat hipotalàmic falla, sovint cessa la suor i és una emergència mortal.'],
-            ['4.13. Mobilització: Pont Simple (3+1) vs. Pont Millorat / Holandès (4+1)', 'Per passar una víctima amb sospita de lesió medul·lar a la llitera de cullereta o tauler espinal mantenint l’eix Cap-Coll-Tronc:\n• PONT SIMPLE = 4 socorristes (3 aixequen a cavall de la víctima: 1 al cap/coll que dirigeix + 1 a espatlles/pelvis + 1 a cames, i el 4t introdueix la llitera per sota).\n• PONT MILLORAT = 5 socorristes (4 aixequen: 1 exclusivament al control cervical del cap + 3 al cos, i el 5è llisca el tauler).', 'Qui dóna l’ordre de "Preparats per aixecar... Amunt!"? SEMPRE el socorrista que subjecta el CAP i el control cervical!']
+            ['4.9. Ferides i Cremades (1r, 2n i 3r Grau)', '• FERIDES: valorar profunditat, extensió, sagnat i cossos estranys; netejar amb sèrum fisiològic o aigua neta, assecar suaument i cobrir amb apòsits estèrils. NO retirar cossos estranys clavats profundament (protegir i fixar).\n• 1r Grau (vermellor, dolor): refrescar amb aigua freda uns minuts i cobrir amb apòsits no adherents (evitar aigua massa freda, gel i refredament general).\n• 2n Grau (butllofes): NO rebentar les butllofes; netejar suaument i cobrir amb apòsits no adherents.\n• 3r Grau (carbonització o pell blanca/negra): NO aplicar cap substància, cobrir amb gasa estèril i evitar la pèrdua de calor.', 'Evitar cremes, olis o remeis casolans. Mantenir hidratació i evitar hipotèrmia (manta tèrmica).'],
+            ['4.10. Picades i Mossegades (Insectes, Paparra, Animals)', 'Netejar abundantment amb aigua i sabó; NO tallar, xuclar ni aplicar torniquets.\n• Insectes (abelles, vespes): retirar fibló amb cura (no esprémer), fred local, vigilar anafilaxi.\n• Paparra: extreure amb pinces fines, fent tracció suau i contínua SENSE GIRAR. Vigilar aparició d’eritema.\n• Mossegades (gossos, serps, rosegadors): consulta urgent per valorar profilaxi antiràbica i antibiòtica.', 'Paparra (§4.10): pinces fines + tracció suau i contínua SENSE GIRAR!'],
+            ['4.11. Hipotèrmia (Tª ≤ 35 ºC)', 'Retirar del fred/vent, treure roba humida si és segur, aïllament tèrmic (mantes seques / manta tèrmica), escalfament progressiu (evitar fonts de calor directes), minimitzar moviments bruscos (en horitzontal), NO donar begudes calentes si alteració de consciència.', 'Valorar pols central; les lectures del PULSIOXÍMETRE NO SÓN FIABLES per la baixa temperatura (§4.11)!'],
+            ['4.12. Cop de Calor (Tª > 40 ºC)', 'Retirar a zona ombrívola i ventilada; refredament actiu (aigua fresca, ventilació o draps freds a AIXELLES, ENGONALS i COLL); petits glops d’aigua només si conscient i pot empassar; monitoritzar SpO₂; valorar pols perifèric.', 'En cas d’hipotensió posar la víctima en TRENDELEMBURG! Valorar PLS si no hi ha trauma.'],
+            ['4.13. Mobilització: Pont (3+1) vs. Pont Millorat (4+1)', '• PONT: 3 rescatadors aixequen (1 cap/espatlla, 1 pelvis, 1 cames) + 1 introdueix la fusta espinal (3+1 = 4).\n• PONT MILLORAT: 4 rescatadors aixequen (cap, espatlles, pelvis i cames amb avantbraços paral·lels) + 1 introdueix la fusta espinal (4+1 = 5).', 'El PONT MILLORAT (4+1) és la tècnica RECOMANADA per a víctimes traumàtiques amb sospita de lesió vertebral! L’ordre la dóna sempre qui està al cap.']
           ],
-          footnote: 'Memoritza: Pont Simple = 4 bombers (3 aixequen + 1 llitera) | Pont Millorat = 5 bombers (4 aixequen + 1 llitera) | L’ordre la dóna sempre qui està al CAP.'
+          footnote: 'Memoritza: Pont = 3+1 (4) | Pont Millorat = 4+1 (5, recomanat en trauma vertebral) | Cop de calor = draps freds a aixelles, engonals i coll + Trendelemburg si hipotensió.'
         }
       ]
     },
@@ -232,22 +236,22 @@ export const tema13AssistenciaSanitaria = {
           subtitle: 'Els 16 valors oficials que has de clavar al test de MAN.SANI.000',
           headers: ['Paràmetre / Protocol', 'Valor Oficial Exacte (MAN.SANI.000 V.3)', 'Detall Crític d’Examen'],
           rows: [
-            ['1. Cadena de Supervivència ERC (V.3)', '4 baules (1. Reconeixement/112 → 2. RCP → 3. DEA → 4. SVA)', 'Actualitzada a 4 anelles al manual V.3'],
-            ['2. Temps màxim per comprovar respiració (VOS)', 'Màxim 10 segons', 'Si no respira o té "gasping" (agònica) → iniciar RCP immediatament'],
-            ['3. Freqüència Respiratòria (FR) Adult', 'Normal: 12 a 20 rpm | Alerta crítica: > 30 rpm (o < 10 rpm)', 'Nen: 20-30 rpm | Lactant (<1 any): 30-40 rpm'],
-            ['4. Saturació d’Oxigen (SpO₂)', 'Normal: 95% – 100% | Hipòxia greu: < 90%', 'En incendi (CO) usar sempre PULSICOOXÍMETRE (CO-oxímetre)'],
-            ['5. Freqüència Cardíaca (FC) Adult', 'Normal: 60 a 100 bpm (<60 bradicàrdia; >100 taquicàrdia)', 'Nen: 80-120 bpm | Lactant: 100-160 bpm (pols braquial)'],
-            ['6. Pressió Arterial (PA) i Polsos', 'Normal: 120/80 mmHg | Pols Radial ≥ 80-90 mmHg | Carotidi ≥ 60 mmHg', 'Pols femoral indica PA sistòlica ≥ 70 mmHg'],
-            ['7. Temps d’Ompliment Capil·lar', 'Normal: < 2 segons', '> 2 segons indica hipoperfusió perifèrica / xoc'],
-            ['8. Temperatura Corporal i Hipotèrmia', 'Normal: 36 – 37,5 °C | Hipotèrmia: ≤ 35 °C | Cop calor: > 40 °C', 'Hipotèrmia lleu 35-32 °C | moderada 32-28 °C | greu < 28 °C'],
-            ['9. Escala de Coma de Glasgow (GCS)', 'Mínim 3 punts — Màxim 15 punts (Ocular 4 + Verbal 5 + Motora 6)', 'TCE lleu: 13-15 | TCE moderat: 9-12 | TCE greu (coma): ≤ 8'],
-            ['10. Distància de col·locació del Torniquet', '5 a 7 cm per sobre de la ferida (mai sobre articulació)', 'Anotar sempre l’hora ("T") i no afluixar-lo mai en prehospitalària'],
-            ['11. RCP Adult (Compressions : Ventilacions)', '30 : 2 | Ritme: 100–120/min | Profunditat: 5–6 cm', 'Relleu del reanimador que comprimeix cada 2 minuts'],
-            ['12. Inici de RCP en Pediatria, Ofegats i Allaus', '5 ventilacions de rescat inicials abans de les compressions', 'Si estàs sol sense telèfon: fer 1 minut de RCP abans d’anar a avisar'],
-            ['13. OVACE (Ennuegament greu conscient)', '5 cops interescapulars + 5 compressions abdominals (Heimlich)', 'En lactants (<1 any) i embarassades: 5 cops + 5 compressions TORÀCIQUES'],
-            ['14. Postura Fowler / Semifowler', 'Inclinació del respatller de 30° a 90° (45° semifowler)', 'Per a pacients conscients amb dispnea (dificultat respiratòria)'],
-            ['15. Regla dels 9 de Wallace (Adult %SCQ)', 'Cap 9% | Cada braç 9% | Pit/Abd 18% | Esquena 18% | Cada cama 18% | Genitals 1%', 'El palmell de la mà del pacient equival a l’1% de la seva superfície'],
-            ['16. Tècnica del Pont Simple vs. Pont Millorat', 'Pont Simple = 4 socorristes (3+1) | Pont Millorat = 5 socorristes (4+1)', 'Les ordres de moviment les dóna sempre qui subjecta el CAP']
+            ['1. Cadena de Supervivència V.3 (§1.3)', '1) Prevenció/reconeixement/112 · 2) RCP i DEA · 3) SVA i postressuscitació · 4) Supervivència i recuperació', 'Bombers actuen principalment en les baules 1 i 2'],
+            ['2. GROS Índia (§1.2) vs. GEM (§1.4.a)', 'GROS Índia = bomber + infermer | GEM = consolidat anys 90 (metge i infermeria)', 'GROS = suport tàctic, logístic i sanitari en grans emergències/IMV'],
+            ['3. Freqüència Respiratòria (FR) Adult', 'Normal: 12–20 rpm | Taquipnea > 20 | Bradipnea < 12 | Alerta crítica: > 30 rpm', 'Sibilàncies, estridor, crepitants, color cirera (CO), paradoxal'],
+            ['4. Saturació d’Oxigen (SpO₂)', 'Normal: 95–100% | Hipòxia lleu: 90–94% | Hipòxia greu: < 90%', 'Pulsioxímetre no fiable ni en CO (pulsicooxímetre) ni en hipotèrmia severa'],
+            ['5. Freqüència Cardíaca (FC) Adult', 'Normal: 60–100 bpm (bradicàrdia < 60; taquicàrdia > 100)', 'Regular o irregular; valorar força del pols'],
+            ['6. Pressió Arterial (PA) i Polsos', 'Normal: 120/80 mmHg | HTA > 140/90 | Hipotensió < 90/60', 'Radial ≥ 80–90 mmHg | Carotidi ~60 mmHg (un sol costat del coll!)'],
+            ['7. Temps d’Ompliment Capil·lar', 'Normal: < 2 segons', '> 2 segons = perfusió reduïda'],
+            ['8. Temperatura Corporal (§3.1.6)', 'Normal: 36–37,5 ºC | Hipertèrmia: ≥ 38 ºC | Hipotèrmia: ≤ 35 ºC', 'Cop de calor > 40 ºC (§4.12): draps freds aixelles/engonals/coll'],
+            ['9. Escala de Coma de Glasgow (GCS)', 'Mínim 3 punts — Màxim 15 punts (Ocular 4 + Verbal 5 + Motora 6)', 'TCE lleu ≥ 13 | moderat 9–12 | greu ≤ 8 (risc vital)'],
+            ['10. Control d’hemorràgies (§4.1)', '1) Pressió directa (no retirar 1a capa) · 2) Embenat estàndard · 3) Compressiu · 4) Torniquet 5–7 cm', 'Guardar/comptar capes saturades; mai sobre articulació; anotar hora'],
+            ['11. RCP Adult (§4.5)', '30 : 2 | Ritme: 100–120/min | Profunditat: 5–6 cm', '4 criteris d’aturada: signes vida, sanitaris, insegur, esgotament'],
+            ['12. 5 Ventilacions Inicials (§4.5)', 'Pediatria (infants/lactants), Ofegats i Allaus', 'Si sol: 1 min RCP abans d’alertar | Hipotèrmia severa: constants 1 min'],
+            ['13. OVACE (§4.3)', '5 cops interescapulars + 5 compressions abdominals (Heimlich)', 'Lactants, embarassades i obesos: compressions toràciques'],
+            ['14. Postura Fowler (§2.1.f) i PLS (§4.7)', 'Fowler: 30°–90° | Embarassada PLS: costat esquerre', 'Trendelemburg en cop de calor si hipotensió (§4.12)'],
+            ['15. SPUMA (§3.2)', 'S = Succés · P = Patologies · U = Última ingesta · M = Medicació · A = Al·lèrgies', 'S = Què ha passat? Com es troba? (NO Símptomes!)'],
+            ['16. Pont vs. Pont Millorat (§4.13)', 'Pont = 3+1 (4) | Pont Millorat = 4+1 (5, recomanat en trauma vertebral)', 'Les ordres de moviment les dóna sempre qui està al cap']
           ],
           footnote: 'Pàgina 1 de 2 del Resum Executiu del Tema 28 (MAN.SANI.000 V.3).'
         }
@@ -264,10 +268,10 @@ export const tema13AssistenciaSanitaria = {
           type: 'mnemonic',
           variant: 'mnemonic',
           title: 'Els 6 Paranys Clínics del Manual MAN.SANI.000 V.3',
-          acronym: '1a GASA ES QUEDA | ELEVACIÓ NO PRIORITÀRIA | PULSICOOXÍMETRE | NO TAPONAR OTORRÀGIA | PAPARRA EN SEC | PLS ESQUERRA',
+          acronym: '1a CAPA ES QUEDA | S = SUCCÉS | PULSICOOXÍMETRE | 5 VENT. PED./OFEG./ALLAUS | PAPARRA SENSE GIRAR | PLS ESQUERRA',
           trick:
-            "1) HEMORRÀGIES V.3: Mai retirar la 1a gasa xopa; elevació i compressió arterial ja no són prioritàries (torniquet a 5–7 cm).\n2) CO: El pulsioxímetre normal marca un fals 100%; cal un PULSICOOXÍMETRE.\n3) BASE DE CRANI: Prohibida la pressió o taponament en otorràgia/rinorrea post-TCE.\n4) PAPARRA: Extracció en sec amb pinces fines arran de pell (mai oli, alcohol ni calor).\n5) CREMADES 3r GRAU: Indolores per destrucció nerviosa (2n grau tenen flictenes).\n6) EMBARASSADA EN PLS: Sempre sobre el costat ESQUERRE.",
-          example: 'Si el tribunal pregunta: "Què fem quan la primera gasa sobre una hemorràgia queda totalment amarada de sang?", la resposta és sempre: Col·locar una segona gasa a sobre sense retirar mai la primera.'
+            "1) HEMORRÀGIES V.3 (§4.1): Mai retirar la 1a capa en contacte (guardar/comptar saturades); elevació i compressió arterial ja no són prioritàries (torniquet 5–7 cm).\n2) SPUMA (§3.2): S = SUCCÉS (Què ha passat? Com es troba?), NO Símptomes!\n3) PULSIOXÍMETRE (§4.8 i §4.11): No fiable en CO (cal PULSICOOXÍMETRE) ni en hipotèrmia severa.\n4) HIPOTÈRMIA SEVERA (§4.5): Comprovar constants durant 1 minut; ofegats i hipotèrmics es consideren víctimes traumàtiques.\n5) PAPARRA (§4.10): Pinces fines, tracció suau i contínua SENSE GIRAR.\n6) EMBARASSADA EN PLS (§4.7): Sobre el costat ESQUERRE.",
+          example: 'Si el tribunal pregunta: "Què fem amb les capes saturades de sang en el control d’hemorràgies (§4.1)?", la resposta és: No retirar la primera capa, afegir/canviar capes de sobre i guardar o comptar totes les saturades!'
         }
       ]
     }
@@ -276,15 +280,15 @@ export const tema13AssistenciaSanitaria = {
     {
       id: 'q28-1',
       difficulty: 'Difícil',
-      question: "Segons l'actualització de la Versió 3 del manual MAN.SANI.000 sobre el control d'hemorràgies externes (apartat 4.1), què s'ha de fer si la primera gasa queda amarada de sang i a quina distància es col·loca un torniquet?",
+      question: "Segons l'actualització de la Versió 3 del manual MAN.SANI.000 sobre el control d'hemorràgies externes (apartat 4.1), quina seqüència és correcta?",
       options: [
-        'Retirar la primera gasa per netejar el coàgul i aplicar-ne una d’estèril; el torniquet es col·loca directament sobre la ferida o a 1-2 cm per sota, i s’ha de prioritzar sempre l’elevació de l’extremitat abans de comprimir.',
-        'NO retirar mai la primera gasa (aplicar noves gases a sobre); si cal torniquet, es col·loca entre 5 i 7 cm per sobre de la ferida (mai sobre una articulació), anotant l’hora. L’elevació i la compressió arterial indirecta ja no són mesures prioritàries.',
-        'Substituir la primera gasa cada 3 minuts per evitar infeccions; el torniquet s’aplica sobre l’articulació proximal per bloquejar el flux arterial, i la compressió arterial indirecta continua sent la primera mesura abans que el torniquet.',
-        'Mantenir la primera gasa però afluixar la pressió manual cada 5 minuts; si cal torniquet, es col·loca entre 10 i 15 cm per sota de la ferida i s’afluixa cada 15 minuts per evitar la isquèmia irreversible del membre.'
+        'Retirar la primera gasa saturada per netejar el coàgul, elevar l’extremitat, comprimir l’artèria proximal i posar el torniquet a 1-2 cm per sota de la ferida.',
+        'Pressió directa (NO retirar la primera capa; afegir/canviar capes de sobre i guardar/comptar les saturades) → embenat estàndard + pressió manual → embenat compressiu → torniquet 5–7 cm per sobre la lesió (mai sobre articulació) registrant l’hora.',
+        'Aplicar directament venda hemostàtica (wound packing), elevar l’extremitat i substituir totes les gases cada 3 minuts sense comptar-les.',
+        'Realitzar compressió arterial indirecta a l’húmer o l’engonal com a primera mesura i col·locar el torniquet sobre l’articulació proximal afluixant-lo cada 15 minuts.'
       ],
       correctIndex: 1,
-      explanation: "La V.3 del manual especifica que no s'ha de retirar mai el primer apòsit per no trencar el coàgul, que l'elevació i compressió arterial ja no són prioritàries i que el torniquet es posa 5-7 cm per sobre de la ferida anotant l'hora."
+      explanation: "L'apartat 4.1 de MAN.SANI.000 V.3 fixa exactament: 1) pressió directa sense retirar la primera capa (guardar/comptar saturades), 2) embenat estàndard + pressió manual ferma, 3) embenat compressiu un cop controlat, 4) torniquet 5–7 cm per sobre la lesió (mai sobre articulació) registrant l'hora. L'elevació i compressió arterial proximal ja no són prioritàries."
     },
     {
       id: 'q28-2',
@@ -341,28 +345,28 @@ export const tema13AssistenciaSanitaria = {
     {
       id: 'q28-6',
       difficulty: 'Mitjà',
-      question: "En la seqüència de valoració primària XABCDE (apartat 3.1 de MAN.SANI.000 V.3), què significa la 'X' inicial i quant de temps màxim s'ha de dedicar a comprovar la respiració (VOS) al pas B?",
+      question: "Segons la Cadena de Supervivència V.3 de l'apartat 1.3 de MAN.SANI.000, quines són les 4 baules oficials i en quines participen principalment els Bombers?",
       options: [
-        "X = Control immediat d'hemorràgies externes exsanguinants (abans fins i tot d'obrir la via aèria) | Pas B (VOS): màxim 10 segons.",
-        "X = Estabilització cervical bimanual immediata (abans d'avaluar la consciència del ferit) | Pas B (VOS): mínim 30 segons.",
-        "X = Exploració secundària ràpida de lesions ocultes mitjançant l'esquema SPUMA | Pas B (VOS): entre 20 i 30 segons.",
-        "X = Extricació urgent d'un vehicle sinistrat en risc d'incendi o explosió imminent | Pas B (VOS): màxim 5 segons."
+        '1) Prevenció de l’aturada cardíaca, reconeixement precoç i demanda d’ajuda (112) · 2) RCP i desfibril·lació precoces · 3) Suport vital avançat i cures postressuscitació · 4) Supervivència i recuperació | Bombers participen principalment en les baules 1 i 2.',
+        '1) Alerta al 112 · 2) RCP per testimonis · 3) Desfibril·lació precoç · 4) SVA | Bombers participen únicament en la baula 3.',
+        '1) Seguretat de l’escena · 2) Triatge START · 3) Evacuació medicalitzada · 4) Rehabilitació hospitalària | Bombers participen en totes quatre baules.',
+        '1) Detecció de signes vitals · 2) Intubació endotraqueal · 3) Administració de fàrmacs · 4) Cures postressuscitació | Bombers participen en les baules 2 i 3.'
       ],
       correctIndex: 0,
-      explanation: "La 'X' prioritza el control d'hemorràgies massives exsanguinants que maten en menys de 3 minuts; al pas B, la maniobra VOS (Veure, Oir, Sentir) dura com a màxim 10 segons."
+      explanation: "Segons MAN.SANI.000 V.3 (§1.3), les 4 baules són: 1) Prevenció, reconeixement precoç i 112; 2) RCP i desfibril·lació precoces; 3) SVA i cures postressuscitació; 4) Supervivència i recuperació. Els Bombers participen principalment en les dues primeres baules (1 i 2)."
     },
     {
       id: 'q28-7',
       difficulty: 'Mitjà',
-      question: "Quina postura d'espera o trasllat és correcta per a una dona embarassada (>20 setmanes) inconscient que respira normalment sense trauma, i quina per a un pacient conscient amb dificultat respiratòria (dispnea)?",
+      question: "Quina postura d'espera és correcta per a una dona embarassada inconscient que respira normalment sense trauma (§4.7), i quin rang d'inclinació defineix la postura Fowler (§2.1.f)?",
       options: [
-        'Embarassada: decúbit supí estricte amb coixí sota les espatlles | Dispnea: posició de Trendelemburg amb les cames elevades a 30°.',
-        'Embarassada: Posició Lateral de Seguretat (PLS) sobre el costat DRET per protegir el cor fetal | Dispnea: decúbit pron amb el cap lateralitzat.',
-        'Embarassada: Posició Lateral de Seguretat (PLS) sempre sobre el costat ESQUERRE (per no comprimir la vena cava inferior) | Dispnea: Fowler / Semifowler (30°–90°).',
-        'Embarassada: posició d’Antitrendelemburg a 45° en decúbit supí | Dispnea: Posició Lateral de Seguretat sobre el costat esquerre amb cames flexionades.'
+        'Embarassada: decúbit supí estricte | Fowler: 10°–20°.',
+        'Embarassada: PLS sobre el costat DRET | Fowler: decúbit pron amb cap lateralitzat.',
+        'Embarassada: PLS sobre el costat ESQUERRE (afavoreix la circulació) | Fowler: part superior del cos a 30°–90° (afavoreix la respiració).',
+        'Embarassada: Trendelemburg | Fowler: 90°–120°.'
       ],
       correctIndex: 2,
-      explanation: "L'embarassada (>20 setmanes) en PLS es col·loca sempre sobre el costat esquerre per evitar la compressió de la vena cava inferior; per a dispnea en pacient conscient s'usa Fowler/Semifowler (30°–90°)."
+      explanation: "Segons §4.7, en embarassades cal prioritzar la PLS sobre el costat esquerre per afavorir la circulació. Segons §2.1.f, la postura Fowler situa la part superior del cos a 30°–90° per afavorir la respiració."
     },
     {
       id: 'q28-8',
@@ -380,15 +384,15 @@ export const tema13AssistenciaSanitaria = {
     {
       id: 'q28-9',
       difficulty: 'Mitjà',
-      question: "En la RCP bàsica d'un adult i l'ús del DEA (apartats 4.5 i 4.6), quins són els paràmetres exactes de compressió i quins dos ritmes són desfibril·lables?",
+      question: "Què és la unitat GROS Índia segons l'apartat 1.2 del manual MAN.SANI.000 V.3?",
       options: [
-        'Relació 30:2, ritme 100–120/min, profunditat 5–6 cm (relleu cada 2 min) | Només desfibril·la Fibril·lació Ventricular (FV) i Taquicàrdia Ventricular sense pols (TVsp).',
-        'Relació 15:2, ritme 80–100/min, profunditat 3–4 cm (relleu cada 4 min) | Només desfibril·la l’Asistòlia i l’Activitat Elèctrica sense Pols (AESP).',
-        'Relació 30:2, ritme 120–140/min, profunditat 7–8 cm (relleu cada 5 min) | Desfibril·la tots els ritmes d’aturada cardíaca, inclosa l’asistòlia sostinguda.',
-        'Relació 15:1, ritme 100–110/min, profunditat 4–5 cm (relleu cada 3 min) | Només desfibril·la la Bradicàrdia extrema i la Fibril·lació Auricular ràpida.'
+        'Un equip internacional creat arran del terratrèmol de l’Índia format per metges cirurgians i enginyers estructurals.',
+        'Una unitat específica mixta formada per un bomber i un infermer que actua com a enllaç entre l’atenció tècnica i la sanitària en entorns de gran complexitat.',
+        'Una dotació exclusiva de logística per muntar carpes i generadors en incidents de múltiples víctimes.',
+        'La denominació històrica del Grup d’Emergències Mèdiques (GEM) abans de consolidar-se als anys 90.'
       ],
-      correctIndex: 0,
-      explanation: "La RCP en adult és 30:2 a 100–120 compressions/min i 5–6 cm de profunditat, amb relleu cada 2 minuts. El DEA només dóna descàrrega en FV i TVsp (mai en asistòlia)."
+      correctIndex: 1,
+      explanation: "Segons §1.2 de MAN.SANI.000 V.3, GROS Índia és una unitat específica mixta formada per un bomber i un infermer que pot actuar com a enllaç entre l'atenció tècnica i la sanitària en entorns de gran complexitat."
     },
     {
       id: 'q28-10',
@@ -406,15 +410,15 @@ export const tema13AssistenciaSanitaria = {
     {
       id: 'q28-11',
       difficulty: 'Mitjà',
-      question: "Segons la Regla dels 9 de Wallace en un adult (apartat 4.9), quin percentatge de superfície corporal cremada representen les dues cames completes més el tronc anterior, i com s'ha d'extreure correctament una paparra (apartat 4.10)?",
+      question: "Quines són les 4 categories de classificació de la víctima recollides a l'apartat 2.1.h del manual MAN.SANI.000 V.3?",
       options: [
-        '27% (9% cada cama + 9% pit) | Aplicant oli mineral o vaselina estèril sobre la paparra abans d’estirar-la per asfixiar-la i evitar que es trenqui el cap.',
-        '36% (9% cada cama + 18% tronc anterior) | Aproximant una font de calor controlada o alcohol de 96° perquè la paparra deixi anar la pell espontàniament.',
-        '45% (18% cada cama + 9% abdomen) | Retorçant-la en sentit horari amb els dits enguantats després d’impregnar-la amb pomada antibiòtica i antisèptic iodat.',
-        '54% (18% cada cama + 18% pit/abdomen) | En sec, amb pinces de punta fina arran de pell i tracció perpendicular contínua (prohibit aplicar oli, alcohol o calor).'
+        'Lleu (menys urgent), Greu (urgent), Molt greu (emergència) i Molt greu (reanimació).',
+        'Verd (lleu), Groc (moderat), Vermell (crític) i Negre (expectant/mort).',
+        'Classe I (<15%), Classe II (15–30%), Classe III (30–40%) i Classe IV (>40%).',
+        'Prioritat 1 (immediata), Prioritat 2 (demorable), Prioritat 3 (ambulatòria) i Prioritat 4 (sense recursos).'
       ],
-      correctIndex: 3,
-      explanation: "Cada extremitat inferior equival al 18% (36% les dues) i el tronc anterior al 18% (total 54%). La paparra s'extreu sempre en sec amb pinces fines arran de pell; oli/alcohol/calor la fan regurgitar bacteris."
+      correctIndex: 0,
+      explanation: "Segons §2.1.h de MAN.SANI.000 V.3, després de la valoració inicial es classifica la víctima en: 1) Lleu (menys urgent), 2) Greu (urgent), 3) Molt greu (emergència) i 4) Molt greu (reanimació)."
     },
     {
       id: 'q28-12',
@@ -432,15 +436,15 @@ export const tema13AssistenciaSanitaria = {
     {
       id: 'q28-13',
       difficulty: 'Mitjà',
-      question: "Segons la classificació del xoc hipovolèmic per hemorràgia (Classes I–IV de l'ATLS), quin volum aproximat de pèrdua sanguínia en un adult de 70 kg correspon al Grau III (on apareix clarament hipotensió arterial)?",
+      question: "En la valoració secundària (§3.2 de MAN.SANI.000 V.3), què significa la primera 'S' de l'acrònim SPUMA?",
       options: [
-        "Fins a 750 ml (< 15% de la volèmia).",
-        "Entre 750 i 1.500 ml (15–30% de la volèmia).",
-        "Entre 1.500 i 2.000 ml (30–40% de la volèmia).",
-        "Superior a 2.500 ml (> 50% de la volèmia)."
+        'Símptomes (dolor i sensacions subjectives descrites per la víctima).',
+        'Saturació d’oxigen (mesurada amb pulsioxímetre).',
+        'Succés (Què ha passat? Com es troba? Mecanisme de lesió o inici del malestar).',
+        'Síndrome (conjunt de signes i símptomes simultanis).'
       ],
       correctIndex: 2,
-      explanation: "El xoc hipovolèmic Grau III implica una pèrdua del 30–40% de la volèmia (1.500–2.000 ml en un adult de 70 kg), moment en què fallen els mecanismes compensatoris i cau la pressió arterial sistòlica, amb FC > 120 bpm, FR 30–40 rpm i ansietat/confusió."
+      explanation: "Segons §3.2 de MAN.SANI.000 V.3, SPUMA correspon a: S = Succés (Què ha passat? Com es troba?), P = Patologies prèvies, U = Última ingesta, M = Medicació habitual i A = Al·lèrgies."
     },
     {
       id: 'q28-14',
@@ -470,16 +474,16 @@ export const tema13AssistenciaSanitaria = {
     },
     {
       id: 'q28-16',
-      difficulty: 'Fàcil',
-      question: "En un lactant (< 1 any), quina és la localització anatòmica recomanada per comprovar el pols arterial central?",
+      difficulty: 'Mitjà',
+      question: "Segons l'apartat 4.5 del manual MAN.SANI.000 V.3, durant quant de temps s'han de comprovar les constants vitals en una víctima amb hipotèrmia severa i quina consideració comparteix amb els ofegats?",
       options: [
-        "A l'artèria radial, a la cara anterior i lateral del canell, just per sota del polze.",
-        "A l'artèria braquial (humeral), a la cara interna del braç entre el colze i l'aixella.",
-        "A l'artèria pèdia dorsal, a la cara superior de l'empenya del peu, prop dels dits.",
-        "A l'artèria caròtide primitiva, a la cara anterolateral del coll, al costat de la tràquea."
+        'Comprovar constants durant 10 segons | Només els ofegats es consideren víctimes traumàtiques.',
+        'Comprovar constants durant 1 minut i protegir del fred | Tant els ofegats com els hipotèrmics es consideren víctimes traumàtiques.',
+        'Comprovar constants durant 30 segons | Ni els ofegats ni els hipotèrmics es consideren traumàtics si no hi ha ferida visible.',
+        'No comprovar constants i iniciar directament descàrrega amb DEA | Els hipotèrmics requereixen 5 ventilacions inicials abans de les compressions.'
       ],
       correctIndex: 1,
-      explanation: "En lactants, el coll curt i adipós dificulta palpar el pols carotidi, per la qual cosa es recomana palpar el pols braquial a la cara interna del braç (o alternativament el femoral)."
+      explanation: "Segons §4.5 de MAN.SANI.000 V.3, en hipotèrmia severa cal comprovar les constants vitals durant 1 minut i protegir la víctima del fred. A més, tant els ofegats com els hipotèrmics es consideren víctimes traumàtiques."
     },
     {
       id: 'q28-17',

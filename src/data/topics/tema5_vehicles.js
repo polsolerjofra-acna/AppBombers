@@ -11,16 +11,16 @@ export const tema5Vehicles = {
     summary:
       "Manual de 7 capítols que regula tota la flota terrestre, aèria i aquàtica de Bombers de la Generalitat. Inclou 4 pàgines de desenvolupament seguint l'índex oficial del PDF + 2 pàgines finals de Resum Executiu amb totes les taules de litres, codis i pesos.",
     hotTopics: [
-      'Cap. 1-2: Codificació numèrica de 5 xifres X.YY.ZZ (X=Regió, YY=Parc, ZZ=Tipus de vehicle).',
-      'Cap. 3: Autobombes BUL (1.000–2.000 L), BUP (>3.000 L), BRP (~3.000–3.500 L 4×4) i BNP (≥8.000 L).',
-      'Cap. 4: Vehicles d’alçada AEA (20 a 42 m, habitual 30 m) i Grua de rescat (Pesada vs. Lleugera), FSV i FRQ.',
-      'Cap. 5: Vehicles sanitaris segons RD 836/2012 (A1, A2, B=SVB, C=SVA i VIR), Comandament (UCL, UCM, UCP) i Logístics (UPC).',
-      'Cap. 6-7: Mitjans aeris (Helicòpters 500–1.500 L amb helibalde/dipòsit ventral vs. Avions 3.000–6.000 L) i Revisió diària al canvi de torn.'
+      'Cap. 1-2: Codificació numèrica de 5 xifres X.YY.ZZ (X=Regió/Divisió, YY=Unitat/Parc, ZZ=Tipus de vehicle) i §2.3 Mitjans aquàtics (llanxes ràpides de rescat, motos d’aigua en adquisició, embarcacions semirígides/rígides).',
+      'Cap. 3: Autobombes BUL (1.000–1.650 L), BUP (3.000–4.000 L), BRP (3.000–4.000 L 4×4) i BNP (7.000–10.000 L, bomba fins a 5.000 L/min a 10 bar, 500–1.000 L escumogen).',
+      'Cap. 4: Autoescales AEA (20 a 42 m, sense braç articulat vs. amb braç articulat) i els 2 modes de grua de l’AEA (Grua pesada vs. Grua lleugera), FSV i FRQ/NRBQ.',
+      'Cap. 5: Vehicles sanitaris segons RD 836/2012 i Ordre PRE/1435/2013 (A1, A2, B=SVB, C=SVA i VIR = 1 TES + 1 Metge/sa), Comandament (UCL, UCM, UCP) i Logístics (UPC, transport material, logístiques, vehicles de gran càrrega).',
+      'Cap. 6-7: Mitjans aeris (Helicòpters 500–1.500 L vs. Avions 3.000–6.000 L) i Revisió diària (ralentí en fred, prova bomba, seguretat passiva i neteja postoperativa).'
     ],
     traps: [
-      'Confondre l’ordre dels dígits X.YY.ZZ: el primer dígit (X) és sempre la Regió d’Emergències, els dos centrals (YY) el Parc i els dos últims (ZZ) el Tipus de vehicle.',
-      'Confondre ambulància Classe B (Suport Vital Bàsic - SVB) amb Classe C (Suport Vital Avançat - SVA / UVI mòbil) del RD 836/2012.',
-      'Confondre la capacitat d’aigua d’un helicòpter bombarder (500 a 1.500 L) amb la d’un avió amfibi/AVA (3.000 a 6.000 L).'
+      'Confondre l’ordre dels dígits X.YY.ZZ: el primer dígit (X) és la Regió/Divisió, els dos centrals (YY) la Unitat/Parc i els dos últims (ZZ) el Tipus de vehicle.',
+      'Creure que Grua pesada i Grua lleugera són dos camions grua diferents: són DOS MODES de funcionament d’una Autoescala (AEA) (§4.2.1)! (Els camions amb grua són a §5.3.4 Vehicles de gran càrrega.)',
+      'Confondre la capacitat d’aigua d’un helicòpter d’extinció (500 a 1.500 L) amb la d’un avió d’extinció (3.000 a 6.000 L).'
     ]
   },
   pages: [
@@ -50,19 +50,19 @@ export const tema5Vehicles = {
           subtitle: 'Capacitats de cisterna d’aigua, xassís, bomba combinada i ús operatiu principal',
           headers: ['Sigla i Nom Oficial', 'Capacitat Cisterna d’Aigua', 'Xassís i Tracció', 'Dotació i Funció Principal'],
           rows: [
-            ['3.2. BUL (Bomba Urbana Lleugera)', '1.000 a 2.000 litres', 'Urbà compacte i estreta (4×2)', 'Carrers estrets, nuclis històrics i primera sortida urbana ràpida (cabina doble per a 5-6 bombers).'],
-            ['3.3. BUP (Bomba Urbana Pesant)', '> 3.000 litres (3.000–4.000 L + escumogen)', 'Urbà / Carretera (4×2)', 'Incendis estructurals, industrials i accidents de trànsit (porta equip complet d’excarceració, ERA i bomba combinada baixa/alta pressió).'],
-            ['3.4. BRP (Bomba Rural Pesant)', '~3.000 a 3.500 litres (amb autoprotecció)', 'Tot terreny (4×4) amb reductora i bloqueig de diferencials', 'Polivalent: incendis forestals i rurals + serveis urbans. Incorpora ruixadors d’autoprotecció de cabina i rodes amb dipòsit de reserva propi (~300-500 L).'],
-            ['3.5. BNP (Bomba Nodrissa Pesant)', '≥ 8.000 litres (8.000 a 12.000 L)', 'Pesant 2 o 3 eixos', 'Abastament massiu d’aigua a altres autobombes (alimentació en incendi industrial o forestal sense hidrants). Cabina simple (2-3 places).']
+            ['3.2. BUL (Bomba Urbana Lleugera)', '1.000 – 1.650 litres (taula p. 7: 1.000 L)', '4×2 (alguns models 4×4)', '3 a 6 bombers. Compacte per a nuclis urbans densos i carrers estrets; primers atacs.'],
+            ['3.3. BUP (Bomba Urbana Pesada)', '3.000 – 4.000 litres (taula p. 7: 4.000 L)', '4×2 (alguns models 4×4)', '3 a 6 bombers. Incendis estructurals, accidents de trànsit, rescat urbà i funció de "camió llançadora".'],
+            ['3.4. BRP (Bomba Rural Pesada)', '3.000 – 4.000 litres (taula p. 7: 3.000 L)', '4×4 reforçada, suspensió elevada', '3 a 6 bombers. Polivalent (urbà, rural, forestal). Mànegues especialment de 25 mm, ruixadors d’autoprotecció i barres antibolcada.'],
+            ['3.5. BNP (Bomba Nodrissa Pesada)', '7.000 – 10.000 litres (taula p. 7: 10.000 L)', '4×2 o 6×4', '2 a 3 bombers. Bomba fins a 5.000 L/min a 10 bar, 500–1.000 L escumogen multiexpansió i AR (baixa, mitja i alta expansió).']
           ],
-          footnote: 'Les autobombes d’extinció (BUL, BUP, BRP) munten bomba centrífuga combinada: Baixa Pressió (10-15 bar, gran cabal 2.000-3.000 L/min) i Alta Pressió (35-40 bar, 250-400 L/min).'
+          footnote: 'Totes les autobombes munten bomba centrífuga d’alta i baixa pressió. §2.3 Mitjans aquàtics: llanxes ràpides de rescat, motos d’aigua (en adquisició) i embarcacions semirígides o rígides.'
         },
         {
           type: 'text',
           heading: 'No confondre! BUP vs. BRP i BUL vs. BNP',
           paragraphs: [
-            "• BUP vs. BRP: Totes dues porten al voltant de 3.000–3.500 L d'aigua, però la BUP és 4×2 urbana/carretera (amb equip d'excarceració i escumogen), mentre que la BRP és 4×4 tot terreny amb reductora, bloqueig de diferencials i ruixadors d'autoprotecció (amb reserva pròpia de ~300–500 L).",
-            "• BUL vs. BNP: La BUL és compacta (1.000–2.000 L, cabina doble per a 5–6 bombers) per a nuclis antics estrets; la BNP és pesant (≥ 8.000 L, cabina simple de 2–3 places) pensada únicament per abastir d'aigua altres autobombes."
+            "• BUP vs. BRP: Totes dues porten 3.000–4.000 L d'aigua, però la BUP és 4×2 (alguns 4×4) urbana, mentre que la BRP és 4×4 reforçada amb mànegues especialment de 25 mm, ruixadors d'autoprotecció i barres de protecció per bolcada.",
+            "• BUL vs. BNP: La BUL és compacta (1.000–1.650 L, 3–6 bombers) per a carrers estrets; la BNP és pesant (7.000–10.000 L, 2–3 bombers, 4×2 o 6×4) amb bomba fins a 5.000 L/min a 10 bar i 500–1.000 L d'escumogen multiexpansió i AR."
           ]
         }
       ]
@@ -70,8 +70,8 @@ export const tema5Vehicles = {
     {
       pageNumber: 2,
       shortLabel: 'Pàg. 2 · Cap. 4 Especials',
-      title: '4. Vehicles Especials: Alçada (AEA / ABA), Grues i Furgons (FSV / FRQ)',
-      subtitle: 'Autoescales de 20 a 42 m, diferència entre Grua Pesada i Lleugera, salvaments i risc químic.',
+      title: '4. Vehicles Especials: Autoescales (AEA), Modes de Grua, FSV i NRBQ',
+      subtitle: 'Autoescales de 20 a 42 m (sense/amb braç articulat), grua pesada i lleugera com a modes de l’AEA, FSV i FRQ.',
       blocks: [
         {
           type: 'table',
@@ -79,14 +79,13 @@ export const tema5Vehicles = {
           subtitle: 'Prestacions tècniques i diferències operatives exigides a l’examen',
           headers: ['Vehicle Especial', 'Abast / Característiques Tècniques', 'Equipament i Funció Operativa'],
           rows: [
-            ['4.2. AEA (Autoescala Automàtica) / ABA (Autobraç Articulat)', 'Abast de 20 a 42 metres d’alçada (l’estàndard habitual als parcs és de 30 metres ≈ Planta 8).', 'Rescat de persones en façana, atac exterior amb monitor des de cistella i sanejament en alçada. Incorpora 4 estabilitzadors hidràulics i comandament a torreta i cistella.'],
-            ['4.2. Grua de Rescat PESADA', 'Ploma telescòpica de gran tonatge, cabrestants d’arrossegament pesant i potes estabilitzadores.', 'Aixecament i remolc de camions, autobusos o vagons bolcats i desbloqueig de grans càrregues en accidents greus.'],
-            ['4.2. Grua de Rescat LLEUGERA', 'Capacitat d’elevació moderada i dimensions més contingudes.', 'Suport en rescat d’animals de gran pes (cavalls/vaques en pous), mobilització de vehicles lleugers i càrregues mitjanes.'],
-            ['4.3. FSV (Furgó de Salvaments Varis)', 'Sense cisterna d’aigua; carrossat amb armaris perimetrals per a eines.', 'Transport d’equipament específic d’assistències tècniques: apuntalaments (fusta/puntals), esgotament d’aigua (bombes submergibles), generadors, il·luminació i rescat urbà.'],
-            ['4.4. FRQ (Furgó de Risc Químic / NRBQ)', 'Unitat especialitzada en mercaderies perilloses i incidents tecnològics.', 'Porta vestits hermètics Tipus 1 (EN 943), detectors multigas, coixins i falques de taponament de fuites, bombes de transvasament ATEX i línia de descontaminació NRBQ.'],
-            ['Altres Furgons Especials', 'Furgó de Rescat Aquàtic (FRA) / Muntanya (GRAE) / Contenidors.', 'Transport de material dels grups operatius de suport (GRAE Subaquàtic, GRAE Muntanya, GRIT).']
+            ['4.2. AEA (Autoescala Automàtica)', 'Alçada útil entre 20 i 42 m. Tipologies: 1) Sense braç articulat (trams rígids) i 2) Amb braç articulat (trams rígids i articulats).', 'Salvament en alçada, rescat amb llitera, extinció (monitor integrat opcional), sanejament, obertura d’habitatges, pont entre zones i estabilitzadors extensibles.'],
+            ['4.2.1. AEA en mode GRUA PESADA', 'Primer tram d’escala amb la resta de trams totalment recollits.', 'Només en casos d’emergència (l’AEA no està dissenyada per moure càrregues!).'],
+            ['4.2.1. AEA en mode GRUA LLEUGERA', 'Tot el braç d’escala subjectant la càrrega a l’extrem de l’últim tram.', 'Elevació i salvament de càrregues lleugeres. (Els camions amb grua de gran elevació són a §5.3.4 Vehicles de gran càrrega.)'],
+            ['4.3. FSV (Furgó de Salvament)', 'Gran quantitat de material en calaixos, prestatgeries i safates extensibles.', 'Eines hidràuliques d’excarceració (talladores, separadores, bombes), elevadors pneumàtics, eines manuals/elèctriques, trípodes, llums, cordes i material de treballs verticals/espais confinats (salvament atrapats, excarceració, estructures col·lapsades).'],
+            ['4.4. Vehicles de risc químic (FRQ / NRBQ)', 'Unitats tipus furgó operades per personal amb formació específica en riscos tecnològics.', 'Equips de detecció i mesura (sensors, detectors, kits anàlisi ràpida), vestits de protecció tipus 1, sistemes de descontaminació ràpida i materials de contenció o transvasament de fuites.']
           ],
-          footnote: 'Recorda la relació amb MAN.INES.000: una AEA estàndard de 30 metres arriba com a màxim fins a una Planta 8 (PL+8).'
+          footnote: 'No confondre! Grua pesada i grua lleugera (§4.2.1) són DOS MODES DE FUNCIONAMENT d’una Autoescala (AEA), NO dos tipus de camions grua!'
         }
       ]
     },
@@ -94,21 +93,21 @@ export const tema5Vehicles = {
       pageNumber: 3,
       shortLabel: 'Pàg. 3 · Cap. 5 Sanitaris i Comand.',
       title: '5. Vehicles Sanitaris (RD 836/2012), de Comandament (UCL/UCM/UCP) i Logístics',
-      subtitle: 'Classificació estatal d’ambulàncies (A1, A2, B, C, VIR), unitats de comandament i UPC.',
+      subtitle: 'Classificació estatal d’ambulàncies (RD 836/2012 i Ordre PRE/1435/2013), unitats de comandament i suport logístic.',
       blocks: [
         {
           type: 'table',
-          title: '5.1. Classificació Oficial dels Vehicles Sanitaris segons el RD 836/2012',
-          subtitle: 'Taula literal del manual MAN.EQIP.000 (Secció 5.1) + dotació mínima de personal (art. 4 RD 836/2012)',
-          headers: ['Classe / Tipus (RD 836/2012)', 'Denominació Oficial', 'Capacitat i Funció Sanitària', 'Personal Sanitari (TES / Infermer / Metge)'],
+          title: '5.1. Classificació Oficial dels Vehicles Sanitaris (RD 836/2012 i Ordre PRE/1435/2013)',
+          subtitle: 'Taula literal del manual MAN.EQIP.000 (p. 18–19)',
+          headers: ['Classe / Tipus', 'Funció', 'Personal (Taula oficial p. 18–19)'],
           rows: [
-            ['Classe A1 (No assistencial)', 'Ambulància de transport individual', 'Transport de pacients en llitera que NO requereixen assistència tècnica sanitària en ruta (1 sol pacient).', 'Conductor (certificat transport sanitari / TES) + ajudant (mateixa qualificació) si cal. Sense metge ni infermer.'],
-            ['Classe A2 (No assistencial)', 'Ambulància de transport col·lectiu', 'Transport conjunt de diversos pacients (asseguts o en cadira) sense malaltia infectocontagiosa ni urgència vital.', 'Conductor (certificat transport sanitari / TES) + ajudant (mateixa qualificació) si cal. Sense metge ni infermer.'],
-            ['Classe B (Assistencial)', 'Ambulància de Suport Vital Bàsic (SVB)', 'Destinada a proporcionar Suport Vital Bàsic i atenció sanitària inicial a urgències i emergències.', 'Mínim 2 TES: 1 conductor TES + 1 TES amb funcions d’ajudant. Sense metge ni infermer.'],
-            ['Classe C (Assistencial)', 'Ambulància de Suport Vital Avançat (SVA)', 'Equipada com a UVI mòbil per proporcionar Suport Vital Avançat (monitor desfibril·lador, respirador).', 'Mínim 1 conductor TES + 1 infermer/a (DUE/Grau) + 1 metge/essa (si fa assistència mèdica avançada; en SVA-I SEM: TES + infermer/a).'],
-            ['VIR', 'Vehicle d’Intervenció Ràpida', 'Vehicle lleuger (4×4 o turisme) que desplaça ràpidament l’equip sanitari (ex: GEM/GROS) i l’equipament SVA al lloc, però NO pot traslladar pacients en llitera.', 'Conductor TES + metge/essa i/o infermer/a (equip SVA / GEM / GROS).']
+            ['A1 o convencionals', 'Transport de pacients en llitera (no urgent)', '1 Tècnic/a Emergències Sanitàries (TES)'],
+            ['A2 o transport col·lectiu', 'Transport no urgent', '1 Tècnic/a Emergències Sanitàries (TES)'],
+            ['B (SVB)', 'Suport vital bàsic', '2 Tècnics Emergències Sanitàries (TES)'],
+            ['C (SVA)', 'Suport vital avançat', '1 TES + 1 Infermer/a (+1 Metge/sa)'],
+            ['VIR (Vehicle d’intervenció ràpida)', 'Atenció sanitària in situ, no transport', '1 TES + 1 Metge/sa']
           ],
-          footnote: 'Truc per no fallar mai el RD 836/2012: A1 = Individual no assistencial | A2 = Col·lectiva no assistencial | B = SVB (Bàsic) | C = SVA (Avançat / Crítics).'
+          footnote: '*Hi ha consideracions especials per a voluntaris, Creu Roja Espanyola i militars. Truc: A1/A2 = 1 TES | B = 2 TES | C = 1 TES + 1 Infermer/a (+1 Metge/sa) | VIR = 1 TES + 1 Metge/sa.'
         },
         {
           type: 'table',
@@ -146,18 +145,17 @@ export const tema5Vehicles = {
           subtitle: 'Comparativa entre ala rotatòria (helicòpters) i ala fixa (avions) segons Capítol 6 de MAN.EQIP.000',
           headers: ['Mitjà Aeri', 'Capacitat d’Aigua / Escumant', 'Sistema de Càrrega i Descàrrega', 'Funcions Principals'],
           rows: [
-            ['6.1. Helicòpters (Comandament, Rescat i Bombarders)', '500 a 1.500 litres', '1) Helibalde (Bambi Bucket) suspès amb ganxo de càrrega o 2) Dipòsit ventral rígid amb trompa d’aspiració (snorkel).', 'Transport d’heliportats (GRAF / GRAE), rescat amb grua d’hissat, coordinació aèria (imatges tèrmiques) i descàrregues quirúrgiques d’extinció.'],
-            ['6.2. Avions d’Extinció (AVA / Amfibis)', '3.000 a 6.000 litres', '1) Avions de càrrega en terra (AVA, ~3.100 L amb retardant) o 2) Avions amfibis (Foca / Canadair, ~5.500-6.000 L que carreguen lliscant sobre mar o pantà).', 'Atac amb gran volum d’aigua o retardant químic als flancs i cap de grans incendis forestals (GIF).']
+            ['6.1. Helicòpters d’extinció', '500 a 1.500 litres', 'Recollida d’aigua en basses, rius, piscines o dipòsits instal·lats (helibases).', 'Màxima precisió en descàrregues; possibilitat de transportar brigades lleugeres a peu de foc.'],
+            ['6.1. Avions d’extinció', '3.000 a 6.000 litres', 'Descàrregues d’aigua o retardants des de l’aire.', 'Principalment en grans incendis forestals o zones obertes (franges retardant, refredament, protecció puntual).']
           ],
-          footnote: 'Xifres clau d’examen: Helicòpter = 500 a 1.500 L | Avió = 3.000 a 6.000 L.'
+          footnote: 'Xifres clau d’examen: Helicòpter = 500 a 1.500 L | Avió = 3.000 a 6.000 L. §6.2 Helicòpters de salvament: grua de rescat, cabina adaptada i capacitat sanitària.'
         },
         {
           type: 'text',
-          heading: '7. Consideracions Operatives, Conducció d’Urgència i Revisió Diària',
+          heading: '7. Consideracions Operatives i Revisió Diària (§7.2)',
           paragraphs: [
-            "Al començament de cada guàrdia (canvi de torn), la dotació entrant realitza la REVISIÓ DIÀRIA del vehicle assignat: comprovació de nivells (combustible, oli, refrigerant, AdBlue i cisterna d'aigua/escumogen plena), pressió de pneumàtics i circuit de frens pneumàtics.",
-            "També s'engega el motor per verificar la presa de força (PTO) de la bomba, els senyals prioritaris (V-1 blaus i acústics), l'emissora RESCAT i l'inventari complet d'armaris (ampolles d'ERA a 300 bar, llanternes i eines).",
-            "En conducció d'urgència, els vehicles prioritaris tenen preferència quan circulen amb els senyals lluminosos i acústics activats, sota responsabilitat del conductor de garantir la seguretat i estacionar protegint l'escena amb una via de sortida lliure."
+            "La revisió diària es realitza a l'inici de la jornada per comprovar l'estat bàsic del vehicle, elements de seguretat passiva i accessos (portes, calaixos, persianes).",
+            "Passos oficials (§7.2): 1) Inspecció visual inicial (exterior i interior abans d'engegar per detectar fuites o anomalies); 2) Comprovacions mecàniques bàsiques (amb el vehicle en marxa i sense accelerar en fred, uns minuts al ralentí; comprovar absència de llums d'error; prova del sistema de bomba d'aigua); 3) Revisions estructurals i seguretat passiva (accessos, elements mòbils, carrosseria, entapissats, graons, gomes d'estanqueïtat i mànecs d'accés); 4) Revisió del material transportat i neteja postoperativa (eliminar brutícia, productes químics o sutge en acabar un servei)."
           ]
         }
       ]
@@ -175,18 +173,18 @@ export const tema5Vehicles = {
           subtitle: 'Els 12 valors oficials del manual MAN.EQIP.000 que has de saber de memòria',
           headers: ['Vehicle / Sistema', 'Valor Oficial Exacte (MAN.EQIP.000)', 'Clau Operativa'],
           rows: [
-            ['1. Codi Numèric X.YY.ZZ', '5 dígits: X (Regió) . YY (Parc) . ZZ (Vehicle)', 'Exemple: 3.20.11 → Regió 3, Parc 20, Vehicle 11'],
-            ['2. Cisterna BUL (Bomba Urbana Lleugera)', '1.000 a 2.000 litres', 'Dimensions compactes per a nuclis urbans estrets'],
-            ['3. Cisterna BUP (Bomba Urbana Pesant)', '> 3.000 litres (3.000 – 4.000 L)', 'Vehicle estàndard per a incendi estructural i rescat viari'],
-            ['4. Cisterna BRP (Bomba Rural Pesant)', '~3.000 a 3.500 litres (xassís 4×4)', 'Polivalent forestal/urbà amb ruixadors d’autoprotecció'],
-            ['5. Cisterna BNP (Bomba Nodrissa Pesant)', '≥ 8.000 litres (8.000 – 12.000 L)', 'Abastament d’aigua a altres autobombes'],
-            ['6. Abast d’Alçada AEA (Autoescala)', '20 a 42 metres (habitual = 30 metres)', '30 m equivalen aproximadament a una Planta 8 (PL+8)'],
-            ['7. Capacitat d’Aigua dels Helicòpters', '500 a 1.500 litres', 'Amb helibalde suspès (Bambi) o dipòsit ventral'],
-            ['8. Capacitat d’Aigua dels Avions', '3.000 a 6.000 litres', 'AVA de càrrega a terra (~3.100 L) o amfibis (~6.000 L)'],
-            ['9. Ambulàncies No Assistencials (RD 836/2012)', 'Classe A1 (Individual) i Classe A2 (Col·lectiva)', 'Transport sanitari sense assistència tècnica en ruta'],
-            ['10. Ambulàncies Assistencials (RD 836/2012)', 'Classe B (SVB - Bàsic) i Classe C (SVA - Avançat)', 'VIR = Vehicle d’Intervenció Ràpida (no trasllada en llitera)'],
-            ['11. Vehicles de Comandament', 'UCL (Lleugera) | UCM (Mitjana) | UCP (Pesant)', 'Constitució i suport logístic del Centre de Comandament Avançat (CCA)'],
-            ['12. Vehicle de Personal i Càrrega', 'UPC (Unitat de Personal i Càrrega)', 'Transport d’efectius, relleus i logística lleugera']
+            ['1. Codi Numèric X.YY.ZZ (§1.4)', '5 dígits: X (Regió/Divisió) . YY (Unitat/Parc) . ZZ (Tipus de vehicle)', 'Exemple: 3.20.11 → Regió 3, Parc 20, Tipus 11'],
+            ['2. Cisterna BUL (§3.2)', '1.000 a 1.650 litres (taula p. 7: 1.000 L)', '3–6 bombers · 4×2 (alguns 4×4) · Carrers estrets'],
+            ['3. Cisterna BUP (§3.3)', '3.000 a 4.000 litres (taula p. 7: 4.000 L)', '3–6 bombers · 4×2 (alguns 4×4) · Incendis i salvament urbà'],
+            ['4. Cisterna BRP (§3.4)', '3.000 a 4.000 litres (taula p. 7: 3.000 L)', '3–6 bombers · 4×4 · Mànegues 25 mm · Ruixadors autoprotecció'],
+            ['5. Cisterna BNP (§3.5)', '7.000 a 10.000 litres (taula p. 7: 10.000 L)', '2–3 bombers · 5.000 L/min a 10 bar · 500–1.000 L escumogen'],
+            ['6. Abast d’Alçada AEA (§4.2)', '20 a 42 metres', 'Tipologies: sense braç articulat vs. amb braç articulat'],
+            ['7. Capacitat Helicòpters (§6.1)', '500 a 1.500 litres', 'Descàrrega precisa i transport brigades lleugeres'],
+            ['8. Capacitat Avions (§6.1)', '3.000 a 6.000 litres', 'Aigua o retardants en grans incendis forestals'],
+            ['9. Ambulàncies No Assistencials (§5.1)', 'A1 (1 TES) i A2 (1 TES)', 'RD 836/2012 i Ordre PRE/1435/2013'],
+            ['10. Ambulàncies Assistencials i VIR (§5.1)', 'B = 2 TES · C = 1 TES + 1 Inf. (+1 Metge/sa) · VIR = 1 TES + 1 Metge/sa', 'VIR: atenció sanitària in situ, no transport'],
+            ['11. Vehicles de Comandament (§5.2)', 'UCL (Lleugera) | UCM (Mitjana) | UCP (Pesada)', 'Desplegament progressiu del CCA'],
+            ['12. Suport Logístic (§5.3) i Aquàtics (§2.3)', 'UPC, transport material, logístiques, gran càrrega (grua)', 'Aquàtics: llanxes ràpides, motos d’aigua, semirígides/rígides']
           ],
           footnote: 'Pàgina 1 de 2 del Resum Executiu del Tema 18 (MAN.EQIP.000).'
         }
@@ -203,10 +201,10 @@ export const tema5Vehicles = {
           type: 'mnemonic',
           variant: 'mnemonic',
           title: 'Regles Mnemotècniques per Clavar les Preguntes del Tema 18',
-          acronym: 'X.YY.ZZ = Regió.Parc.Vehicle | BUL-BUP-BRP-BNP (1k-3k-3k5-8k) | A1-A2-B-C (RD 836/2012)',
+          acronym: 'X.YY.ZZ = Regió.Parc.Vehicle | BUL-BUP-BRP-BNP (1k6-4k-4k-10k) | A1/A2/B/C/VIR',
           trick:
-            "• LITRES D'AUTOBOMBA: BUL (1.000–2.000 L, estreta) | BUP (>3.000 L, 4×2) | BRP (~3.000–3.500 L, 4×4 autoprotecció) | BNP (≥8.000 L, nodrissa).\n• GRUA PESADA vs. LLEUGERA: Pesada = camions/autobusos bolcats | Lleugera = animals grans (cavalls/vaques) i càrregues mitjanes.\n• FSV vs. FRQ: FSV = Salvaments Varis (apuntalaments, esgotament) | FRQ = Risc Químic (vestits Tipus 1, ATEX, descontaminació).\n• RD 836/2012: A1 (individual) / A2 (col·lectiva) no assistencials | B (SVB) | C (SVA) | VIR (sense llitera).",
-          example: 'Si et pregunten quin vehicle 4×4 té aproximadament 3.000-3.500 L i sistema d’autoprotecció per a foc forestal: BRP (Bomba Rural Pesant).'
+            "• LITRES D'AUTOBOMBA: BUL (1.000–1.650 L) | BUP (3.000–4.000 L) | BRP (3.000–4.000 L, 4×4 autoprotecció) | BNP (7.000–10.000 L, 5.000 L/min a 10 bar).\n• GRUA PESADA vs. LLEUGERA (§4.2.1): Són DOS MODES d'una AEA! Pesada = 1r tram (resta recollits, només emergència) | Lleugera = tot el braç (extrem últim tram).\n• FSV vs. FRQ: FSV = eines hidràuliques excarceració, elevadors pneumàtics, trípodes, cordes | FRQ = detecció, vestits tipus 1, descontaminació ràpida, contenció/transvasament.\n• RD 836/2012 + PRE/1435/2013: A1/A2 (1 TES) | B (2 TES) | C (1 TES + 1 Inf. [+1 Metge/sa]) | VIR (1 TES + 1 Metge/sa).",
+          example: 'Si et pregunten què és la "Grua pesada": és el mode de l’Autoescala (AEA) usant només el primer tram amb la resta recollits (només emergència)!'
         }
       ]
     }
@@ -228,15 +226,15 @@ export const tema5Vehicles = {
     {
       id: 'q18-2',
       difficulty: 'Mitjà',
-      question: "Quina és la capacitat aproximada de la cisterna d'aigua d'una Bomba Urbana Lleugera (BUL) i d'una Bomba Nodrissa Pesant (BNP) segons el manual MAN.EQIP.000?",
+      question: "Quina és la capacitat de la cisterna d'aigua d'una Bomba Urbana Lleugera (BUL) i d'una Bomba Nodrissa Pesant (BNP) segons les fitxes del capítol 3 de MAN.EQIP.000?",
       options: [
         'BUL: 500 L | BNP: 3.000 L',
-        'BUL: 1.000 a 2.000 L | BNP: 8.000 L o més',
+        'BUL: 1.000 a 1.650 L | BNP: 7.000 a 10.000 L',
         'BUL: 3.500 L | BNP: 5.000 L',
         'BUL: 2.500 a 3.500 L | BNP: 15.000 L'
       ],
       correctIndex: 1,
-      explanation: 'La BUL porta entre 1.000 i 2.000 litres per mantenir dimensions compactes, mentre que la BNP supera els 8.000 litres per a abastament.'
+      explanation: 'Segons §3.2 i §3.5 de MAN.EQIP.000: la BUL té entre 1.000 i 1.650 L (taula p. 7: 1.000 L) i la BNP entre 7.000 i 10.000 L (taula p. 7: 10.000 L).'
     },
     {
       id: 'q18-3',
@@ -254,15 +252,15 @@ export const tema5Vehicles = {
     {
       id: 'q18-4',
       difficulty: 'Fàcil',
-      question: "Quin és el rang habitual d'alçada de treball de les Autoescales Automàtiques (AEA) i quina és la mesura més estesa als parcs de Bombers de la Generalitat?",
+      question: "Quin rang d'alçada útil i quines dues tipologies constructives d'Autoescales (AEA) recull l'apartat 4.2 de MAN.EQIP.000?",
       options: [
-        'De 10 a 20 m (habitual 15 m)',
-        'De 20 a 42 m (habitual 30 m)',
-        'De 40 a 70 m (habitual 55 m)',
-        'De 25 a 35 m (habitual 25 m)'
+        'De 10 a 20 m | Amb cistella fixa vs. sense cistella',
+        'De 20 a 42 m | Sense braç articulat (trams rígids) vs. amb braç articulat',
+        'De 40 a 70 m | Tracció 4×2 vs. erugues',
+        'De 25 a 35 m | Només amb braç telescòpic sense estabilitzadors'
       ],
       correctIndex: 1,
-      explanation: "L'apartat 4.2 del manual estableix que les AEA abasten entre 20 i 42 metres, sent la de 30 metres la més habitual als parcs."
+      explanation: "L'apartat 4.2 del manual estableix que les AEA tenen una alçada útil entre 20 i 42 metres i es divideixen en dues tipologies: sense braç articulat (trams rígids) i amb braç articulat."
     },
     {
       id: 'q18-5',
@@ -280,54 +278,54 @@ export const tema5Vehicles = {
     {
       id: 'q18-6',
       difficulty: 'Mitjà',
-      question: 'Quines diferències tècniques principals hi ha entre una BUP (Bomba Urbana Pesant) i una BRP (Bomba Rural Pesant) segons el capítol 3 de MAN.EQIP.000?',
+      question: 'Quines diferències tècniques principals hi ha entre una BUP (Bomba Urbana Pesada) i una BRP (Bomba Rural Pesada) segons el capítol 3 de MAN.EQIP.000?',
       options: [
-        "La BUP té xassís tot terreny 4×4 (~3.500 L) amb ruixadors d'autoprotecció i la BRP té xassís 4×2 (<2.000 L) sense reductora per a carrers estrets.",
-        "La BUP té xassís 4×2 (>3.000 L) orientada a urbà/trànsit i la BRP té xassís tot terreny 4×4 (~3.000–3.500 L) amb ruixadors d'autoprotecció de cabina i rodes.",
-        "Totes dues munten xassís tot terreny 4×4 amb reductora, però la BUP porta ≥8.000 L per a abastament i la BRP només incorpora bomba de baixa pressió.",
-        "La BUP incorpora tracció 4×4 amb bloqueig de diferencials i la BRP té xassís 4×2 (>3.000 L) sense dipòsit de reserva per a ruixadors de cabina."
+        "La BUP té xassís 4×4 reforçat i la BRP té xassís 4×2 (<1.650 L) per a carrers estrets.",
+        "Totes dues porten 3.000–4.000 L (taula p. 7: BUP 4.000 L, BRP 3.000 L), però la BUP és 4×2 (alguns 4×4) orientada a àmbit urbà i la BRP té tracció 4×4 reforçada, mànegues especialment de 25 mm, ruixadors d'autoprotecció i barres antibolcada.",
+        "Totes dues són 6×4 amb 10.000 L i bomba de 5.000 L/min.",
+        "La BUP porta ruixadors d'autoprotecció i barres antibolcada i la BRP no disposa de bomba d'alta pressió."
       ],
       correctIndex: 1,
-      explanation: "La BUP munta xassís urbà/carretera 4×2 (>3.000 L), mentre que la BRP és tot terreny 4×4 (~3.000–3.500 L) amb reductora, bloqueig de diferencials i ruixadors d'autoprotecció."
+      explanation: "Segons §3.3 i §3.4: BUP = 3.000–4.000 L, 4×2 (alguns 4×4); BRP = 3.000–4.000 L, 4×4 reforçada, mànegues especialment de 25 mm, ruixadors d'autoprotecció i barres de protecció per bolcada."
     },
     {
       id: 'q18-7',
-      difficulty: 'Difícil',
-      question: "Quins són els rangs de pressió i cabal de la bomba centrífuga combinada que munten les autobombes d'extinció (BUL, BUP, BRP)?",
+      difficulty: 'Mitjà',
+      question: "Quin cabal i pressió màxima de bomba i quina capacitat d'escumogen especifica l'apartat 3.5 de MAN.EQIP.000 per a la Bomba Nodrissa Pesada (BNP)?",
       options: [
-        'Baixa Pressió: 2–4 bar (500 L/min) | Alta Pressió: 80–100 bar (1.500 L/min)',
-        'Baixa Pressió: 35–40 bar (250–400 L/min) | Alta Pressió: 10–15 bar (2.000–3.000 L/min)',
-        'Baixa Pressió: 10–15 bar (2.000–3.000 L/min) | Alta Pressió: 35–40 bar (250–400 L/min)',
-        'Baixa Pressió: 1 bar (5.000 L/min) | Alta Pressió: 150 bar (50 L/min)'
+        'Fins a 1.000 L/min a 5 bar | 100 L d’escumogen simple',
+        'Fins a 2.000 L/min a 40 bar | 200 L d’escumogen',
+        'Fins a 5.000 L/min a 10 bar | 500 a 1.000 L d’escumogen multiexpansió i AR',
+        'Fins a 10.000 L/min a 2 bar | Sense dipòsit d’escumogen'
       ],
       correctIndex: 2,
-      explanation: 'Les autobombes combinen Baixa Pressió (10–15 bar, gran cabal de 2.000–3.000 L/min) i Alta Pressió (35–40 bar, cabal de 250–400 L/min).'
+      explanation: 'Segons §3.5 de MAN.EQIP.000, la BNP equipa bomba d’alta capacitat fins a 5.000 L/min a 10 bar i transporta entre 500 i 1.000 L d’escumogen multiexpansió i AR (baixa, mitja i alta expansió).'
     },
     {
       id: 'q18-8',
       difficulty: 'Fàcil',
-      question: 'Quin furgó especialitzat transporta vestits hermètics Tipus 1 (EN 943), detectors multigas, bombes de transvasament ATEX i línia de descontaminació NRBQ?',
+      question: 'Quin vehicle especial (§4.4) transporta equips de detecció i mesura, vestits de protecció tipus 1, sistemes de descontaminació ràpida i materials de contenció o transvasament de fuites?',
       options: [
-        'FRQ (Furgó de Risc Químic)',
-        'FSV (Furgó de Salvaments Varis)',
+        'FRQ / Vehicle de risc químic (NRBQ)',
+        'FSV (Furgó de Salvament)',
         'UPC (Unitat de Personal i Càrrega)',
         'UCM (Unitat de Comandament Mitjana)'
       ],
       correctIndex: 0,
-      explanation: "Segons l'apartat 4.4 del manual, el FRQ (Furgó de Risc Químic) porta vestits hermètics Tipus 1 (EN 943), detectors multigas, bombes ATEX i línia de descontaminació NRBQ."
+      explanation: "Segons l'apartat 4.4 del manual, els vehicles de risc químic (FRQ / NRBQ) porten equips de detecció i mesura, vestits de protecció tipus 1, sistemes de descontaminació ràpida i materials de contenció o transvasament de fuites."
     },
     {
       id: 'q18-9',
       difficulty: 'Mitjà',
-      question: "Quina diferència d'ús operatiu estableix el manual MAN.EQIP.000 entre la Grua de Rescat Pesada i la Grua de Rescat Lleugera?",
+      question: "Què són la 'Grua pesada' i la 'Grua lleugera' segons l'apartat 4.2.1 (p. 16) del manual MAN.EQIP.000?",
       options: [
-        "La Grua Pesada s'assigna exclusivament a incendis forestals i pistes de muntanya, mentre que la Grua Lleugera s'utilitza per a sanejament de façanes i tales d'arbres.",
-        "La Grua Pesada es destina a aixecar i remolcar camions, autobusos o vagons bolcats, mentre que la Grua Lleugera dona suport en rescat d'animals grans (cavalls/vaques) i càrregues mitjanes.",
-        "La Grua Lleugera actua únicament dins de túnels ferroviaris amb tracció elèctrica, mentre que la Grua Pesada queda restringida a tasques logístiques dins dels parcs.",
-        "No presenten diferències operatives ni de capacitat d'elevació, ja que totes dues comparteixen el mateix braç hidràulic i només varia el nombre de places de cabina."
+        "Dos tipus de camions grua independents assignats exclusivament al Furgó de Salvaments Varis.",
+        "Dos modes de funcionament d'una Autoescala (AEA): la grua pesada usa el primer tram amb la resta recollits (només emergència), i la grua lleugera usa tot el braç subjectant la càrrega a l'extrem de l'últim tram.",
+        "Dos models d'helicòpter de salvament segons la potència del motor.",
+        "Dues categories de remolc logístic per a transport d'escumogen i aigua potable."
       ],
       correctIndex: 1,
-      explanation: "La Grua Pesada s'utilitza per a grans tonatges (camions, autobusos, vagons), mentre que la Grua Lleugera s'empra per a càrregues mitjanes i rescat d'animals de gran pes."
+      explanation: "Segons §4.2.1, Grua pesada i Grua lleugera són dos modes de funcionament de les Autoescales (AEA). Els camions amb grua i gran capacitat d'elevació apareixen separadament a §5.3.4 (Vehicles de gran càrrega)."
     },
     {
       id: 'q18-10',
@@ -345,28 +343,28 @@ export const tema5Vehicles = {
     {
       id: 'q18-11',
       difficulty: 'Mitjà',
-      question: 'Segons el RD 836/2012, quina diferència hi ha entre una ambulància Classe A1 i una Classe A2, i fins a quina planta aproximada arriba una AEA estàndard de 30 metres?',
+      question: 'Segons la taula oficial de vehicles sanitaris (§5.1, RD 836/2012 i Ordre PRE/1435/2013), quina dotació correspon respectivament a una ambulància Classe B, Classe C i a un VIR?',
       options: [
-        'A1 és de Suport Vital Bàsic i A2 de Suport Vital Avançat (ambdues assistencials) | Planta 12 (PL+12)',
-        'A1 és de transport col·lectiu i A2 de transport individual (ambdues no assistencials) | Planta 5 (PL+5)',
-        'A1 és de transport individual i A2 de transport col·lectiu (ambdues no assistencials) | Planta 8 (PL+8)',
-        'A1 és per a urgències pediàtriques i A2 per a cures intensives (sense conductor) | Planta 10 (PL+10)'
+        'B: 1 TES | C: 2 TES | VIR: 1 TES + 1 Infermer/a',
+        'B: 1 TES + 1 Metge/sa | C: 2 TES | VIR: 1 TES',
+        'B: 2 TES | C: 1 TES + 1 Infermer/a (+1 Metge/sa) | VIR: 1 TES + 1 Metge/sa',
+        'B: 2 Metges | C: 1 Infermer/a | VIR: 2 TES (sense metge)'
       ],
       correctIndex: 2,
-      explanation: 'Les ambulàncies A1 (individual) i A2 (col·lectiva) són no assistencials, i una AEA estàndard de 30 metres arriba aproximadament fins a una Planta 8 (PL+8).'
+      explanation: 'Taula oficial p. 18–19 (RD 836/2012 i Ordre PRE/1435/2013): A1/A2 = 1 TES; B = 2 TES; C = 1 TES + 1 Infermer/a (+1 Metge/sa); VIR = 1 TES + 1 Metge/sa (atenció sanitària, no transport).'
     },
     {
       id: 'q18-12',
-      difficulty: 'Difícil',
-      question: "En els mitjans aeris (Cap. 6) i la revisió diària (Cap. 7) del manual, quins sistemes de càrrega d'aigua fan servir els helicòpters i quina pressió han de tenir les ampolles d'ERA comprovades al canvi de torn?",
+      difficulty: 'Mitjà',
+      question: "Segons l'apartat 7.2 (Revisió diària) de MAN.EQIP.000, com s'ha de procedir durant les comprovacions bàsiques de funcionament mecànic amb el vehicle en marxa?",
       options: [
-        "Exclusivament dipòsit ventral rígid amb càrrega per gravetat en superfície lliscant | 200 bar",
-        'Càrrega directa en vol rasant sobre pantà o mar mitjançant comportes inferiors | 150 bar',
-        'Únicament càrrega en base terrestre amb bomba centrífuga de baixa pressió (10 bar) | 350 bar',
-        "Helibalde suspès (Bambi Bucket) o dipòsit ventral rígid amb trompa d'aspiració (snorkel) | 300 bar"
+        "Accelerar a fons immediatament en fred per verificar el tall d'injecció.",
+        "Sense accelerar en fred, deixar passar uns minuts al ralentí, comprovar que no s'encén cap llum d'error i fer una prova del sistema de bomba d'aigua.",
+        "Ometre la prova de la bomba d'aigua i centrar-se només en la neteja exterior.",
+        "Fer la revisió únicament una vegada al mes quan el vehicle entra al taller."
       ],
-      correctIndex: 3,
-      explanation: "Els helicòpters utilitzen helibalde (Bambi Bucket) o dipòsit ventral amb snorkel; a la revisió diària del canvi de torn es comprova, entre d'altres, que les ampolles d'ERA estiguin a 300 bar."
+      correctIndex: 1,
+      explanation: "Segons §7.2: després de la inspecció visual inicial, amb el vehicle en marxa i sempre sense accelerar en fred, es deixen passar uns minuts al ralentí, es comprova l'absència de llums d'error a la cabina i es prova el sistema de bomba d'aigua."
     },
     {
       id: 'q18-13',
@@ -386,39 +384,39 @@ export const tema5Vehicles = {
       difficulty: 'Difícil',
       question: "En relació amb les autobombes de Bombers de la Generalitat (Capítol 3 de MAN.EQIP.000), quina de les afirmacions següents és INCORRECTA?",
       options: [
-        'La BUL disposa de cabina doble per a 5–6 bombers i una cisterna d’entre 1.000 i 2.000 litres per accedir a carrers estrets.',
-        'La BNP compta amb una cisterna de ≥ 8.000 litres i una cabina doble de 6 places per fer atacs interiors amb mànegues de Ø45.',
-        'La BRP té tracció 4×4 amb reductora i bloqueig de diferencials, i incorpora un dipòsit de reserva per als ruixadors d’autoprotecció de cabina i rodes.',
-        'La BUP supera els 3.000 litres d’aigua i transporta equip complet d’excarceració, ERA i bomba combinada de baixa/alta pressió.'
+        'La BUL transporta entre 3 i 6 bombers i una cisterna d’entre 1.000 i 1.650 litres per accedir a carrers estrets.',
+        'La BNP compta amb una cisterna de 7.000 a 10.000 litres i una cabina de 6 places per fer atacs interiors.',
+        'La BRP té tracció 4×4 reforçada, mànegues especialment de 25 mm, ruixadors d’autoprotecció i barres antibolcada.',
+        'La BUP té entre 3.000 i 4.000 litres d’aigua i pot funcionar com a «camió llançadora» en cadenes de reompliment.'
       ],
       correctIndex: 1,
-      explanation: 'Afirmació incorrecta: la BNP (Bomba Nodrissa Pesant, ≥ 8.000 L) té cabina SIMPLE de 2–3 places, perquè la seva funció és l’abastament massiu d’aigua a altres autobombes, no el transport d’una dotació completa d’atac.'
+      explanation: 'Afirmació incorrecta: la BNP (Bomba Nodrissa Pesada, 7.000–10.000 L) transporta de 2 a 3 bombers (no 6!), perquè la seva funció principal és el subministrament d’aigua a altres vehicles o zones sense hidrants.'
     },
     {
       id: 'q18-15',
       difficulty: 'Mitjà',
-      question: "Quin vehicle especialitzat NO té cisterna d'aigua pròpia i transporta apuntalaments, bombes d'esgotament d'aigua, generadors elèctrics i il·luminació per a assistències tècniques i rescat urbà?",
+      question: "Quin vehicle especial (§4.3) transporta eines hidràuliques d'excarceració (talladores, separadores, bombes), elevadors pneumàtics, trípodes, llums, cordes i material per a treballs verticals o espais confinats?",
       options: [
-        'FSV (Furgó de Salvaments Varis).',
+        'FSV (Furgó de Salvament).',
         'FRQ (Furgó de Risc Químic).',
         'BUL (Bomba Urbana Lleugera).',
-        'BNP (Bomba Nodrissa Pesant).'
+        'BNP (Bomba Nodrissa Pesada).'
       ],
       correctIndex: 0,
-      explanation: 'Segons l’apartat 4.3 del manual, l’FSV (Furgó de Salvaments Varis) no té cisterna i carrega equipament d’apuntalaments, esgotaments, generadors, il·luminació i rescat urbà.'
+      explanation: 'Segons l’apartat 4.3 del manual, l’FSV (Furgó de Salvament) transporta eines hidràuliques d’excarceració, elevadors pneumàtics, eines manuals/elèctriques, trípodes, llums, cordes i material de seguretat per a treballs verticals o espais confinats (salvament atrapats, excarceració, estructures col·lapsades).'
     },
     {
       id: 'q18-16',
       difficulty: 'Mitjà',
-      question: "Quina diferència operativa hi ha entre un avió AVA (càrrega en terra) i un avió amfibi (tipus Foca / Canadair) dins dels Mitjans Aeris (Capítol 6)?",
+      question: "Segons el capítol 7.2 (Revisió diària) de MAN.EQIP.000, quins blocs d'accions formen part de la revisió diària i postoperativa del vehicle?",
       options: [
-        'L’AVA carrega a terra (~3.100 L, sovint amb retardant químic), mentre que l’amfibi (~5.500–6.000 L) pot carregar aigua lliscant directament sobre el mar o un pantà.',
-        'L’amfibi només pot carregar 1.500 litres mitjançant helibalde suspès en estacionari, mentre que l’AVA és un helicòpter pesant de doble rotor per a transport de brigada.',
-        'L’AVA actua exclusivament en incendis urbans i industrials amb escuma, mentre que l’amfibi queda reservat a emergències de risc químic en zones portuàries i costaneres.',
-        'No existeix diferència operativa en la càrrega: tots dos models carreguen únicament en pistes d’aeroport mitjançant motobombes terrestres de gran cabal abans de l’enlairament.'
+        'Únicament la revisió visual del motor un cop al mes.',
+        'Inspecció visual inicial, comprovacions mecàniques bàsiques (ralentí en fred, llums d’error, prova bomba), revisions estructurals/seguretat passiva (accessos, graons, gomes, mànecs) i revisió del material + neteja postoperativa.',
+        'Només comprovar la pressió dels pneumàtics sense engegar el vehicle ni provar la bomba d’aigua.',
+        'Només la neteja exterior amb aigua a pressió al final del mes.'
       ],
-      correctIndex: 0,
-      explanation: 'Dins dels avions d’extinció (3.000 a 6.000 L), els AVA carreguen en bases terrestres (~3.100 L amb aigua o retardant), mentre que els amfibis (Foca/Canadair, ~5.500–6.000 L) carreguen directament lliscant sobre superfícies d’aigua.'
+      correctIndex: 1,
+      explanation: 'Segons §7.2, la revisió diària inclou inspecció visual inicial, comprovacions mecàniques bàsiques (ralentí en fred, llums d’error, prova bomba), revisions estructurals i seguretat passiva (accessos, carrosseria, graons, gomes, mànecs), i revisió del material transportat + neteja postoperativa.'
     },
     {
       id: 'q18-17',

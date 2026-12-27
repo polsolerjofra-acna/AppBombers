@@ -72,15 +72,15 @@ export const QUESTIONS_PUNYETERES_2 = [
   {
     topic: 20,
     difficulty: 'Difícil',
-    question: '[PUNYETERA · T20] En un Equip Respiratori Autònom (ERA) de circuit obert conforme a la norma EN 137, a quina pressió s\'activa el xiulet acústic de reserva i quin llindar marca la balisa electrònica amb llum vermella i alarma de retirada?',
+    question: '[PUNYETERA · T20] En un Equip Respiratori Autònom (ERA) de circuit obert conforme a la norma EN 137, a quina pressió s\'activa el xiulet acústic pneumàtic de reserva i quins són els tres avisos acústics oficials (170, 110 i 60 bar)?',
     options: [
-      'El xiulet acústic s\'activa a 60 bar i la balisa electrònica entra en vermell a 55 ± 5 bar',
-      'El xiulet acústic s\'activa a 55 ± 5 bar i la balisa electrònica entra en vermell a 60 bar',
-      'Tant el xiulet acústic com l\'alarma vermella de la balisa electrònica s\'activen simultàniament a 75 bar (25% de reserva)',
-      'El xiulet acústic s\'activa a 55 ± 5 bar i la balisa electrònica entra en vermell a 110 bar'
+      'Xiulet a 60 bar; avisos: 170 bar so continu, 110 bar «Bip-bip» i 60 bar «Bip-bip»+«Bip-bip»',
+      'Xiulet a 55 ± 5 bar (≥ 90 dB); avisos: 170 bar «Bip-bip» (meitat temps), 110 bar «Bip-bip»+«Bip-bip» (iniciar sortida) i 60 bar so continu fins a 0 bar (reserva ~25%)',
+      'Tant el xiulet acústic com l\'avís continu s\'activen simultàniament a 75 bar (25% de reserva)',
+      'Xiulet a 55 ± 5 bar; avisos: 170 bar «Bip-bip»+«Bip-bip», 110 bar so continu i 60 bar silenci'
     ],
     correctIndex: 1,
-    explanation: 'El detall decisiu és no invertir els dos llindars: la balisa electrònica marca vermell + alarma de retirada als 60 bar (170 bar groc 1, 110 bar groc 2 intermitent), mentre que el xiulet acústic pneumàtic EN 137 s\'activa als 55 ± 5 bar (≥ 90 dB).'
+    explanation: 'El detall decisiu són els avisos acústics oficials de l\'ERA: 170 bar = «Bip-bip» (meitat temps de treball), 110 bar = «Bip-bip»+«Bip-bip» (iniciar sortida de zona calenta) i 60 bar = so continu fins a 0 bar (reserva ~25%), juntament amb el xiulet pneumàtic EN 137 a 55 ± 5 bar (≥ 90 dB).'
   },
   {
     topic: 21,
@@ -244,12 +244,12 @@ export const QUESTIONS_PUNYETERES_2 = [
     question: '[PUNYETERA · T27] En una intervenció amb risc químic (NRBQ), quan i on s\'ha d\'ubicar l\'Àrea Bàsica de Descontaminació (ABD)?',
     options: [
       'Muntada i amb línia d\'aigua ABANS que entri el primer binomi, ubicada al límit exterior però DINS de la Zona Calenta',
-      'Muntada i amb línia d\'aigua ABANS que entri el primer binomi, ubicada a l\'interior de la Zona Temperada',
+      'Muntada i amb línia d\'aigua ABANS que entri el primer binomi, ubicada a l\'interior de la Zona Tèbia',
       'Muntada i amb línia d\'aigua quan el primer binomi iniciï la sortida, ubicada al límit exterior però DINS de la Zona Calenta',
       'Muntada quan surti el primer binomi, ubicada a la Zona Freda al costat del Centre de Comandament Avançat'
     ],
     correctIndex: 0,
-    explanation: 'El doble detall decisiu (parany 5.4) és el QUAN i l\'ON: l\'ABD ha d\'estar completament muntada i amb línia d\'aigua ABANS que entri el primer binomi, i s\'ubica al límit exterior però DINS DE LA ZONA CALENTA (per sortir-ne net abans de trepitjar la Zona Temperada).'
+    explanation: 'El doble detall decisiu (MAN.RRTT.000 §5.1 i §5.4) és el QUAN i l\'ON: l\'ABD ha d\'estar completament muntada i amb línia d\'aigua ABANS que entri el primer binomi, i s\'ubica obligatòriament DINS DE LA ZONA CALENTA com a pas de sortida cap a la Zona Tèbia.'
   },
   {
     topic: 27,
@@ -358,15 +358,15 @@ export const QUESTIONS_PUNYETERES_2 = [
   {
     topic: 32,
     difficulty: 'Difícil',
-    question: '[PUNYETERA · T32] En la seqüència d\'estabilització d\'un accident on un vehicle (Vehicle B) es troba recolzat sobre o contra un altre vehicle que conté les víctimes (Vehicle A), quin s\'ha d\'estabilitzar primer, i en quin ordre s\'apliquen els tipus d\'alliberament si el pacient entra en descompensació crítica (XABCDE)?',
+    question: '[PUNYETERA · T32] Segons MAN.SVVH.000, en un accident amb diversos vehicles on els Vehicles A contenen víctimes i els Vehicles B no en contenen, quins s\'han d\'estabilitzar preferentment, i quin alliberament s\'aplica si el pacient entra en descompensació crítica (XABCDE)?',
     options: [
-      'Estabilitzar sempre primer el Vehicle A (on són les víctimes) i executar un alliberament controlat (Pla A, ~20 min) per mantenir l\'alineació a 0°',
-      'Estabilitzar sempre primer el Vehicle B (el que està sobre o contra A) i passar a un alliberament immediat (Pla B ràpid, ~5–10 min)',
-      'Estabilitzar sempre primer el Vehicle B i executar un alliberament d\'emergència amb maniobra Rautek en tots els casos de pacient crític',
+      'Estabilitzar preferentment els Vehicles B (sense víctimes) i executar un alliberament controlat (Pla A, ~20 min) per mantenir l\'alineació a 0°',
+      'Estabilitzar preferentment els Vehicles A (amb víctimes) i passar a un alliberament immediat (Pla B ràpid, ~5–10 min)',
+      'Estabilitzar preferentment els Vehicles B i executar un alliberament d\'emergència amb maniobra Rautek en tots els casos de pacient crític',
       'Estabilitzar simultàniament A i B només amb 4 bombers a les cantonades i executar un alliberament controlat de 20 minuts'
     ],
     correctIndex: 1,
-    explanation: 'El doble detall decisiu: 1) S\'estabilitza SEMPRE PRIMER el Vehicle B (el que està a sobre o contra A); 2) Davant d\'un pacient crític per XABCDE s\'aplica el Pla B d\'alliberament IMMEDIAT (~5–10 min), reservant l\'alliberament d\'EMERGÈNCIA (Rautek en segons) per a risc vital extern imminent com foc, explosió o ACR.'
+    explanation: 'El doble detall decisiu: 1) Vehicle A = amb víctimes, Vehicle B = sense víctimes, i s\'aplica estabilització PREFERENT dels Vehicles A; 2) Davant d\'un pacient crític per XABCDE s\'aplica el Pla B d\'alliberament IMMEDIAT (~5–10 min), reservant l\'alliberament d\'EMERGÈNCIA (Rautek en segons) per a risc vital extern imminent com foc, explosió o ACR.'
   },
   {
     topic: 33,

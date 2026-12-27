@@ -255,15 +255,15 @@ export const QUESTIONS_EXTRA_OPERATIVA_B = [
     "id": "ex-opb-19",
     "topic": 28,
     "difficulty": "Mitjà",
-    "question": "Aplicant la regla dels 9 de Wallace en un adult, quin percentatge aproximat de superfície corporal cremada (SCC) correspon a una víctima amb cremades completes a tota l'extremitat inferior dreta i a tot el tronc anterior?",
+    "question": "Segons MAN.SANI.000 V.3 (§4.13), quina diferència hi ha entre la tècnica de mobilització «Pont» i el «Pont millorat», i quina es recomana per a víctimes traumàtiques amb sospita de lesió vertebral?",
     "options": [
-      "18%.",
-      "27%.",
-      "45%.",
-      "36%."
+      "Pont: 2 socorristes sense tauler | Pont millorat: 3 socorristes sense tauler.",
+      "Pont: 3 aixecadors + 1 tauler | Pont millorat: 4 aixecadors + 1 tauler (recomanat per a sospita de lesió vertebral).",
+      "Totes dues requereixen exactament 6 socorristes.",
+      "El Pont millorat està contraindicat en sospita de lesió vertebral."
     ],
-    "correctIndex": 3,
-    "explanation": "Segons la regla dels 9 de Wallace en adults, una extremitat inferior completa representa el 18% i la cara anterior del tronc representa el 18%, sumant un total del 36%."
+    "correctIndex": 1,
+    "explanation": "Segons MAN.SANI.000 V.3 (§4.13), el Pont utilitza 3 aixecadors + 1 tauler i el Pont millorat 4 aixecadors + 1 tauler, essent la tècnica recomanada per a víctimes traumàtiques amb sospita de lesió vertebral."
   },
   {
     "id": "ex-opb-20",
@@ -288,7 +288,7 @@ export const QUESTIONS_EXTRA_OPERATIVA_B = [
       "Verd (Prioritat 3).",
       "Groc (Prioritat 2).",
       "Vermell (Prioritat 1).",
-      "Negre (Prioritat 0)."
+      "Negre (Prioritat 4)."
     ],
     "correctIndex": 1,
     "explanation": "No camina (descarta verd), freqüència respiratòria <= 30 rpm (24), perfusió correcta (reompliment <= 2 s) i estat mental conservat (obeeix ordres senzilles) -> classificació Groc (Prioritat 2 / diferible)."

@@ -9,13 +9,13 @@ export const tema19Instalacions = {
     title: "Radar d'Examen — Tema 12 (MAN.GRAL.007 v.2): Instal·lacions d’Edificis i Xarxes",
     frequency: 'Molt Alta (4-5 preguntes fixes sobre tensions ferroviàries, 5 Regles d’Or, pressions de gas i sanejament)',
     summary:
-      "Aquest manual de 47 pàgines és un dels més densos en xifres d'examen: tensions ferroviàries (750 / 1.500 / 3.000 V DC i 25.000 V AC), regla dels aïlladors (11 kV/disc), instal·lació d'enllaç elèctrica, 5 Regles d'Or, casc aïllant fins a 440 V, ordre de l'armari del comptador d'aigua (filtre Y 25–50 μm), clavegueres (ventilació cada 250 m a 9 m d'alçada, pendent ≥ 2% i registres cada 15 m) i pressions de gas (APB → APA → MPB → MPA → BP 20 mbar i graus d'accessibilitat 1, 2 i 3). Inclou 5 pàgines d'estudi i 2 pàgines finals de Resum.",
+      "Aquest manual de 47 pàgines és un dels més densos en xifres d'examen: tensions ferroviàries (750 / 1.500 / 3.000 V DC i 25.000 V AC), regla dels aïlladors (11 kV/disc), instal·lació d'enllaç elèctrica, 5 Regles d'Or, casc aïllant fins a 440 V, ordre de l'armari del comptador d'aigua (filtre Y 25–50 μm), clavegueres (ventilació cada 250 m a 9 m d'alçada, pendent ≥ 2% i registres cada 15 m) i xarxes de gas (bàsica > 60 bar, transport secundari 16–60 bar, distribució fins a 16 bar i 20 mbar en aparells domèstics, amb graus d'accessibilitat 1, 2 i 3). Inclou 5 pàgines d'estudi i 2 pàgines finals de Resum.",
     hotTopics: [
       'Cap. 2.1-2.2: Ferrocarrils (TRAM 750 V DC, Metro/FGC 1.500 V DC, ADIF 3.000 V DC, AVE 25.000 V AC), Transport REE (220/400 kV; ≈11 kV per disc d’aïllador) vs. Distribució (MT 1–36 kV 3 cables nus; BT ≤1.000 V AC / 1.500 V DC 4 cables).',
       'Cap. 2.2.6-2.3: Instal·lació d’enllaç (Escomesa → CGP → LGA → IGM [>2 usuaris] → Comptadors → DI → Quadre) i Proteccions (Magnetotèrmic = bimetàl·lic + electroimant; Diferencial ID = 30 mA habitatge / 10 mA humit / 100–300 mA indústria).',
       'Cap. 2.4-2.6: Les 5 Regles d’Or en ordre estricte i EPI dielèctric (casc d’intervenció pesant certificat fins a 440 V; eines 1.000 V; guants de cuir NO són aïllants!).',
       'Cap. 3: Armari d’aigua potable (1. Clau tall → 2. Filtre Y 25–50 μm → 3. Comptador → 4. Aixeta prova → 5. Retenció → 6. Sortida) i Sanejament (ventilació cada 250 m a ≥9 m d’alt i Ø<20 cm; pendent col·lectors ≥2% i registres cada 15 m).',
-      'Cap. 4: Xarxa de Gas (APB >16–45 bar → APA >4–16 bar → MPB >0,4–4 bar → MPA >0,05–0,4 bar → BP ≤0,05 bar / 20 mbar ús), graus d’accessibilitat (Grau 1, 2 i 3), tub flexible ≤1,5 m i evacuació de fums si ≥4,7 kW.'
+      'Cap. 4: Xarxa de Gas (Xarxa bàsica > 60 bar · Transport secundari 16–60 bar · Distribució fins a 16 bar / 20 mbar en aparells domèstics), graus d’accessibilitat (Grau 1, 2 i 3), tub flexible ≤1,5 m i evacuació de fums si ≥4,7 kW.'
     ],
     traps: [
       'Confondre la tensió de Metro/FGC (1.500 V DC) amb Tramvia (750 V DC) o ADIF convencional (3.000 V DC). L’únic en Corrent Altern és l’AVE (25.000 V AC)!',
@@ -35,7 +35,7 @@ export const tema19Instalacions = {
           heading: '2.1. Autoconsum solar (On-grid vs. Híbrid) i Grups Electrògens',
           paragraphs: [
             "Instal·lacions fotovoltaiques d'autoconsum:",
-            "• Sense excedents o connectades a xarxa (ON-GRID): l'inversor té protecció 'anti-illa' i deixa d'injectar AC si es talla el subministrament del carrer. ATENCIÓ: els panells solars i el cablejat DC fins a l'inversor continuen en tensió mentre rebin llum (fins a 1.000–1.500 V DC)!",
+            "• Autoconsum sense acumulació (on-grid): generen electricitat per al consum immediat; els excedents es poden injectar a la xarxa. En cas de tall de subministrament de la xarxa, l'inversor s'atura per protecció 'anti-illa' i no dona electricitat a la instal·lació. ATENCIÓ: la part de corrent continu (DC) —panells solars i cables fins a l'inversor— sempre està en tensió mentre hi hagi llum, encara que sigui poca (fins a 1.000–1.500 V DC)!",
             "• Instal·lacions HÍBRIDES amb bateries: les bateries domèstiques treballen habitualment a 48 V DC, però les industrials o d'alt voltatge arriben fins a 800 V DC.",
             "Grups electrògens: els portàtils de Bombers no tenen connexió a terra de neutre (esquema IT) i per això no porten diferencial convencional. En canvi, els grups fixos d'edificis i hospitals tenen ARRENCADA AUTOMÀTICA quan detecten un tall de xarxa (risc de realimentació sobtada si no es desconnecten!)."
           ]
@@ -90,8 +90,8 @@ export const tema19Instalacions = {
           title: 'Mode Nen Petit · No confondre CGP vs. CPM vs. IGM!',
           metaphor: 'Imagina la porta d’entrada de l’electricitat a casa teva: en una casa unifamiliar tot cap en una capseta, però en un bloc de pisos cal un interruptor mestre per a tots els veïns.',
           explanation:
-            "• CGP (Caixa General de Protecció): és la caixa exterior amb els FUSIBLES generals (frontera companyia–propietat). S'usa en edificis amb 3 o més usuaris.\n\n• CPM (Caixa de Protecció i Mesura): quan només hi ha 1 o 2 usuaris (casa unifamiliar o adossada), la CGP i el comptador van fusionats en UNA sola caixa al mur exterior (en aquest cas NO hi ha LGA ni IGM!).\n\n• IGM (Interruptor General de Maniobra): és la palanca de tall general que trobem ABANS dels comptadors quan hi ha MÉS DE 2 USUARIS (> 2). Permet deixar tot el bloc sense llum d'un sol cop sense haver d'extreure fusibles de la CGP!",
-          takeaway: '1 o 2 usuaris = CPM (CGP + comptador junts, sense IGM). Més de 2 usuaris = CGP + LGA + IGM + Centralització de comptadors.'
+            "• CGP (Caixa General de Protecció): és la caixa exterior amb els FUSIBLES generals (frontera companyia–propietat). S'usa en edificis amb 3 o més usuaris.\n\n• CPM (Caixa de Protecció i Mesura): en els subministraments per a un únic usuari (§2.2.6), la CGP i l'equip de mesura es poden agrupar en una sola caixa (en aquesta configuració NO hi ha LGA ni centralització de comptadors, i la derivació individual surt directament de la CPM!).\n\n• IGM (Interruptor General de Maniobra): és la palanca de tall general que trobem ABANS dels comptadors quan hi ha MÉS DE 2 USUARIS (> 2). Permet deixar tot el bloc sense llum d'un sol cop sense haver d'extreure fusibles de la CGP!",
+          takeaway: '1 únic usuari = CPM (CGP + comptador junts, sense LGA ni centralització). Més de 2 usuaris = CGP + LGA + IGM + Centralització de comptadors.'
         },
         {
           type: 'diagram',
@@ -165,7 +165,7 @@ export const tema19Instalacions = {
             "Escomesa d'aigua potable (connexió amb la xarxa exterior, Cap. 3.1.1): consta de 3 elements principals — 1) Clau o collet de presa (en càrrega, connectat a la canonada de distribució), 2) Tub d'escomesa (uneix la presa amb la clau general) i 3) Clau de tall exterior (accessible des de fora de la propietat dins una arqueta amb tapa sobre llit de sorra i solera de formigó). Després segueixen: instal·lació general → tubs d'alimentació → distribuïdor principal (en anell en edificis sanitaris) → ascendents/muntants → comptadors divisionaris → instal·lació particular.",
             "Aigua potable — Armari o arqueta del comptador general (6 elements en ordre de pas de l'aigua):\n1) Clau de tall general → 2) Filtre tipus Y (malla d'acer inoxidable de 25 a 50 μm per retenir sorres) → 3) Comptador general → 4) Aixeta o ràcord de prova → 5) Vàlvula de retenció (antiretorn perquè l'aigua no torni a la xarxa pública) → 6) Clau de sortida.",
             "A la base de cada muntant ascendent hi ha: 1) Vàlvula de retenció, 2) Clau de tall i 3) Aixeta de buidatge (i dalt de tot de l'edifici una vàlvula purgadora d'aire).",
-            "Sanejament i evacuació:\n• Tipus d'aigües: negres o fecals (vàters), grises (piques, dutxes, rentadores) i pluvials (pluja).\n• Xarxes: unitàries (tot al mateix col·lector) o separatives (residuals i pluvials separades).\n• Sifó hidràulic: reté un tap d'aigua permanent de 5 cm que impedeix l'entrada de gasos tòxics i olors de la claveguera al pis."
+            "Sanejament i evacuació:\n• Tipus d'aigües: negres o fecals (vàters), grises (piques, dutxes, rentadores) i pluvials (pluja).\n• Xarxes: unitàries (tot al mateix col·lector) o separatives (residuals i pluvials separades).\n• Sifó (§3.2.1): tub en forma d'\"U\" invertida que permet desguassar un líquid per gravetat. Necessita estar ple perquè la columna de líquid d'una branca arrossegui la de l'altra, i funciona mentre el nivell de sortida estigui situat per sota de la superfície lliure del dipòsit."
           ]
         },
         {
@@ -186,42 +186,40 @@ export const tema19Instalacions = {
       pageNumber: 5,
       shortLabel: 'Pàg. 5 · Cap. 4 Gas Natural i GLP',
       title: '4. Instal·lacions de Gas (GLP i Gas Natural): Pressions, Materials i Claus de Pas',
-      subtitle: 'Escala de pressions (APB → APA → MPB → MPA → BP 20 mbar), graus d’accessibilitat 1-2-3 i evacuació (≥ 4,7 kW).',
+      subtitle: 'Xarxes de gas (bàsica > 60 bar · transport secundari 16–60 bar · distribució fins a 16 bar / 20 mbar), graus d’accessibilitat 1-2-3 i evacuació (≥ 4,7 kW).',
       blocks: [
         {
           type: 'text',
           heading: '4.1–4.2. GLP vs. Gas Natural, Canonades i Graus d’Accessibilitat (1, 2 i 3)',
           paragraphs: [
             "Els Gasos Liquats del Petroli (GLP: Butà i Propà) són MÉS PESANTS que l'aire (s'acumulen a soterranis i parts baixes; bombona domèstica UD-125 = 12,5 kg de butà). El Gas Natural (90–95% metà CH₄) és MÉS LLEUGER que l'aire (puja cap al sostre) i s'odoritza amb mercaptans (THT).",
-            "Materials de les canonades de gas:\n• 1) Acer: xarxes d'alta i mitja pressió.\n• 2) Polietilè (PE, color groc/taronja): EXCLUSIVAMENT per a xarxes ENTERRADES exteriors (totalment PROHIBIT a l'interior d'edificis perquè es fon amb el foc!).\n• 3) Coure o acer inoxidable: instal·lacions vistes interiors (si travessen falsos sostres, cambres o murs han d'anar embeinades en acer ventilat; tub flexible ≤ 1,5 m).",
+            "Materials de les canonades de gas (§4.2):\n• 1) Acer: xarxes de transport i distribució, especialment de mitjana o alta pressió (unions soldades o embridades; requereix protecció contra la corrosió).\n• 2) Polietilè (PE): xarxes de distribució enterrades i escomeses (com a criteri general, NO s'instal·la en trams interiors dels edificis; unions per electrofusió o termofusió).\n• 3) Coure: el més habitual en instal·lacions interiors domèstiques de baixa pressió (si travessen falsos sostres, parets o murs han d'anar embeinades en tub d'acer; tub flexible ≤ 1,5 m).\n• 4) Acer galvanitzat (instal·lacions antigues): actualment en desús per a gas natural, però encara present en instal·lacions antigues o circuits de GLP (unions roscades).",
             "Evacuació de fums i tipus d'aparells:\n• Tots els aparells a gas de potència ≥ 4,7 kW (escalfadors i calderes) estan obligats a tenir conducte d'evacuació de fums a l'exterior.\n• Circuit OBERT (agafen l'O₂ del local: cuines, estufes catalítiques → risc de CO sense ventilació) vs. Circuit ESTANC (cambra hermètica amb tub concèntric que agafa l'aire de fora i treu els fums fora: calderes modernes)."
           ]
         },
         {
           type: 'table',
-          title: 'Escala Oficial de Pressions de Gas i Ordre de les Claus de Tall (MAN.GRAL.007 Cap. 4.2)',
-          subtitle: 'Rangs exactes en bar/mbar i Grau d’Accessibilitat (Grau 1, Grau 2 i Grau 3)',
-          headers: ['Nivell de Pressió / Clau de Pas', 'Rang Exacte de Pressió / Grau d’Accés', 'Ubicació i Detall Operatiu per a Bombers'],
+          title: 'Xarxes de Gas i Ordre de les Claus de Tall (MAN.GRAL.007 Cap. 4.2)',
+          subtitle: 'Els 3 nivells de la xarxa de subministrament i els Graus d’Accessibilitat (Grau 1, Grau 2 i Grau 3)',
+          headers: ['Nivell de Xarxa / Clau de Pas', 'Rang Exacte de Pressió / Grau d’Accés', 'Ubicació i Detall Operatiu per a Bombers'],
           rows: [
-            ['Transport (Bàsica / Secundari)', 'Bàsica: > 60 bar | Secundari: 16 a 60 bar', 'Gasoductes d’acer d’alta capacitat'],
-            ['APB (Alta Pressió B)', '> 16 bar fins a 45 bar', 'Xarxa de distribució primària'],
-            ['APA (Alta Pressió A)', '> 4 bar fins a 16 bar', 'Subministrament a grans indústries i estacions de regulació'],
-            ['MPB (Mitja Pressió B)', '> 0,4 bar fins a 4 bar', 'Xarxa urbana principal als carrers'],
-            ['MPA (Mitja Pressió A)', '> 0,05 bar fins a 0,4 bar (50 a 400 mbar)', 'Escomeses i muntants amb regulador abans del comptador'],
-            ['BP (Baixa Pressió)', '≤ 0,05 bar (≤ 50 mbar) · Ús aparells ≈ 20 mbar!', 'Pressió final de treball als cremadors domèstics (0,020 bar = 20 mbar)'],
-            ['1. Clau d’Escomesa (Carrer)', 'Grau 1 o Grau 2', 'A la vorera/façana exterior. Grau 1 = accés directe sense clau ni escala'],
-            ['2. Clau d’Edifici i 3. Clau de Muntant', 'Grau 2 o Grau 3', 'Grau 2 = amb clau normalitzada de companyia, sense escala. Grau 3 = cal escala o zona privada'],
-            ['4. Clau d’Usuari i 6. Clau d’Aparell', 'Usuari = Grau 2 | Aparell = Grau 1 per a l’usuari', 'Abans del comptador (Usuari) i just abans de cada caldera o fogó (Aparell)']
+            ['Xarxa bàsica (Transport primari)', 'Superior a 60 bar (> 60 bar)', 'Grans gasoductes de transport primari i plantes de regasificació de GNL'],
+            ['Xarxa de transport secundari', 'De 16 a 60 bar', 'Transport de gas entre la xarxa bàsica i les estacions de regulació i mesura'],
+            ['Xarxa de distribució', 'Fins a 16 bar en trams principals (reguladors fins a 4 bar)', 'Des de les estacions de regulació i mesura fins a la clau d’escomesa; pot ser ramificada o mallada'],
+            ['Pressió d’utilització domèstica', '≈ 20 mbar (0,020 bar)', 'Pressió habitual als aparells domèstics de gas natural després dels reguladors'],
+            ['1. Clau d’Escomesa (Límit propietat)', 'Grau 1 o Grau 2', 'Accessible des de zona pública. Grau 1 = accés directe sense clau ni escala'],
+            ['2. Clau d’Edifici i 3. Clau de Muntant', 'Grau 2 o Grau 3', 'La d’edifici no sempre existeix. Grau 2 = amb clau normalitzada, sense escala. Grau 3 = cal escala o zona privada'],
+            ['4. Clau d’Usuari, 5. Comptador i 6. Aparell', 'Usuari = Grau 2 | Aparell = Grau 1 per a l’usuari', 'Clau d’usuari (inici individual) → Clau de comptador (a l’entrada del comptador/regulador) → Clau de connexió d’aparell']
           ],
           footnote: 'Ordre de les 6 claus des del carrer fins al fogó: 1. Escomesa → 2. Edifici → 3. Muntant col·lectiu → 4. Usuari → 5. Comptador → 6. Connexió d’aparell.'
         },
         {
           type: 'mnemonic',
-          title: 'Truc Mnemotècnic per a les Pressions de Distribució de Gas: "L’Escala del 4 (16 – 4 – 0,4 – 0,05)"',
+          title: 'Truc Mnemotècnic per a les Xarxes de Gas i Graus d’Accessibilitat',
           trick:
-            'Fixa’t com baixa el límit entre trams dividint per 4 i per 10:\n• APB: > 16 bar (4²)\n• APA: > 4 bar\n• MPB: > 0,4 bar (4 ÷ 10)\n• MPA: > 0,05 bar (50 mbar)\n• BP: ≤ 0,05 bar (i a la cuina de casa arriba a 20 mbar = 0,020 bar!).',
+            'Memoritza els 3 esglaons de pressió del manual MAN.GRAL.007 §4.2:\n• Xarxa bàsica: > 60 bar.\n• Transport secundari: 16 a 60 bar.\n• Distribució: fins a 16 bar (i als aparells domèstics ≈ 20 mbar = 0,020 bar!).',
           example:
-            'Diferència entre Grau 1, Grau 2 i Grau 3 d’accessibilitat d’una clau de gas:\n• Grau 1: Accés immediat a mà, SENSE armari amb pany i SENSE escala.\n• Grau 2: Dins d’armari o arqueta que s’obre amb clau normalitzada (quadradet de bombers), però SENSE necessitat d’escala.\n• Grau 3: Cal utilitzar una ESCALA o entrar en propietat privada.'
+            'Diferència entre Grau 1, Grau 2 i Grau 3 d’accessibilitat d’una clau de gas:\n• Grau 1: Accés directe a mà, SENSE pany i SENSE escala.\n• Grau 2: Dins d’armari o registre amb clau normalitzada, però SENSE necessitat d’escala.\n• Grau 3: Cal utilitzar una ESCALA o mitjans mecànics especials, o entrar en zona privada.'
         }
       ]
     },
@@ -267,7 +265,7 @@ export const tema19Instalacions = {
             ['Ventilació Clavegueres', 'Sortides cada 250 m · Alçada mínima ≥ 9 m · Diàmetre < 20 cm', 'Sifó dels aparells evita l’entrada de gasos de claveguera'],
             ['Col·lectors i Arquetes', 'Per sota de l’aigua potable · Pendent ≥ 2% · Registres cada 15 m', 'Arquetes: 1 col·lector d’entrada per cara i angle > 90°'],
             ['GLP vs. Gas Natural', 'GLP (Butà/Propà): més pesant que l’aire (UD-125 = 12,5 kg) | GN (CH₄): més lleuger', 'Polietilè (PE) prohibit dins d’edificis! Tub flexible ≤ 1,5 m'],
-            ['Pressions Xarxa de Gas', 'APB (>16–45) → APA (>4–16) → MPB (>0,4–4) → MPA (>0,05–0,4) → BP (≤0,05 bar)', 'Pressió d’ús als aparells domèstics en BP ≈ 20 mbar (0,020 bar)'],
+            ['Pressions Xarxa de Gas', 'Bàsica: > 60 bar | Transport secundari: 16–60 bar | Distribució: fins a 16 bar', 'Pressió d’ús habitual als aparells domèstics de gas natural ≈ 20 mbar (0,020 bar)'],
             ['Ordre de Claus de Gas', '1. Escomesa (G1/2) → 2. Edifici (G2/3) → 3. Muntant (G2/3) → 4. Usuari (G2) → 5. Comptador → 6. Aparell (G1)', 'Evacuació de fums obligatòria en aparells de potència ≥ 4,7 kW']
           ]
         },
@@ -277,7 +275,7 @@ export const tema19Instalacions = {
           subtitle: 'Maniobra de claus de tall en xarxes de gas i escomeses d’aigua (MAN.GRAL.007)',
           headers: ['Supòsit d’Intervenció', 'Diagnòstic de la Instal·lació', 'Actuació Operativa de Bombers'],
           rows: [
-            ['Fuita de gas en edifici: canonada en MPB (>0,4–4 bar) vs. instal·lació interior en BP (≤0,05 bar)', 'En MPB hi ha armari de regulació que redueix a BP (~20 mbar). Tancar la clau d’edifici (G2/3) o d’escomesa (G1/2) a l’armari/vorera talla tot l’immoble.', 'Tancar la clau corresponent (gir de 90°, perpendicular a la canonada), no accionar interruptors elèctrics, ventilar i avisar la companyia.'],
+            ['Fuita de gas en edifici: xarxa de distribució (fins a 16 bar; reguladors fins a 4 bar) vs. ús domèstic (~20 mbar)', 'Els reguladors redueixen la pressió fins a la de servei (~20 mbar). Tancar la clau d’edifici (G2/3) o d’escomesa (G1/2) talla tot l’immoble.', 'Tancar la clau corresponent (gir de 90°, perpendicular a la canonada), no accionar interruptors elèctrics, ventilar i avisar la companyia.'],
             ['Trencament de canonada interior d’aigua o inundació en habitatge', 'La seqüència a l’armari és: Clau de tall → Filtre Y → Comptador → Aixeta de prova → VÀLVULA DE RETENCIÓ.', 'Tancar la clau d’abonat o general d’edifici (o clau d’escomesa a vorera amb clau de T); si cal buidar muntant, usar la clau de tall i aixeta de buidatge a la base.']
           ],
           footnote: 'Recorda: en claus de gas de quart de volta, maneta paral·lela al tub = OBERTA | perpendicular = TANCADA.'
@@ -367,15 +365,15 @@ export const tema19Instalacions = {
     {
       id: 't12-q7',
       difficulty: 'Mitjà',
-      question: 'Quin és el rang de pressió de la xarxa de gas en Mitja Pressió B (MPB), Mitja Pressió A (MPA) i Baixa Pressió (BP), i a quina pressió aproximada treballen els aparells domèstics?',
+      question: 'Segons el manual MAN.GRAL.007 (§4.2), quins són els 3 nivells de pressió de la xarxa de subministrament de gas natural i quina és la pressió d’utilització habitual als aparells domèstics?',
       options: [
-        'MPB: > 4 a 16 bar | MPA: > 0,4 a 4 bar | BP: ≤ 0,4 bar (400 mbar), amb pressió d’ús als aparells ≈ 100 mbar (0,10 bar).',
-        'MPB: > 0,4 a 4 bar | MPA: > 0,05 a 0,4 bar | BP: ≤ 0,05 bar (50 mbar), amb pressió d’ús als aparells ≈ 20 mbar (0,020 bar).',
-        'MPB: > 16 a 45 bar | MPA: > 4 a 16 bar | BP: ≤ 0,4 bar (400 mbar), amb pressió d’ús als aparells ≈ 50 mbar (0,050 bar).',
-        'MPB: > 0,05 a 0,4 bar | MPA: > 0,4 a 4 bar | BP: ≤ 0,02 bar (20 mbar), amb pressió d’ús als aparells ≈ 10 mbar (0,010 bar).'
+        'Xarxa bàsica: > 45 bar | Transport secundari: 4 a 45 bar | Distribució: fins a 4 bar | Ús domèstic ≈ 50 mbar.',
+        'Xarxa bàsica: > 60 bar | Transport secundari: 16 a 60 bar | Distribució: fins a 16 bar en trams principals | Ús domèstic ≈ 20 mbar (0,020 bar).',
+        'Xarxa bàsica: > 100 bar | Transport secundari: 20 a 100 bar | Distribució: fins a 20 bar | Ús domèstic ≈ 100 mbar.',
+        'Xarxa bàsica: > 16 bar | Transport secundari: 4 a 16 bar | Distribució: fins a 4 bar | Ús domèstic ≈ 5 mbar.'
       ],
       correctIndex: 1,
-      explanation: 'Escala de gas (Cap. 4.2): APB (>16–45 bar), APA (>4–16 bar), MPB (>0,4–4 bar), MPA (>0,05–0,4 bar) i BP (≤0,05 bar = 50 mbar, amb pressió d’ús als aparells de 20 mbar).'
+      explanation: 'Segons l’apartat 4.2 del manual MAN.GRAL.007 v.2: xarxa bàsica (> 60 bar), transport secundari (16 a 60 bar), xarxa de distribució (fins a 16 bar en trams principals) i pressió d’utilització habitual als aparells domèstics ≈ 20 mbar (0,020 bar).'
     },
     {
       id: 't12-q8',
@@ -473,7 +471,7 @@ export const tema19Instalacions = {
       difficulty: 'Mitjà',
       question: 'Quina afirmació és INCORRECTA sobre els elements d’una instal·lació receptora de gas natural i els requisits del local de comptadors centralitzats?',
       options: [
-        'L’ordre habitual des de la xarxa exterior cap a l’habitatge és: clau d’escomesa → clau d’edifici → regulador (si escau) → muntant → comptador → clau d’abonat/aparell.',
+        'L’ordre habitual des de la xarxa exterior cap a l’aparell és: clau d’escomesa → clau d’edifici (no sempre existeix) → clau de muntant col·lectiu → clau d’usuari → clau de comptador → clau de connexió d’aparell.',
         'El local o recinte de comptadors centralitzats pot ubicar-se en un segon soterrani (-2) sempre que tingui un extractor mecànic i la porta obri cap endins.',
         'La porta del recinte de comptadors centralitzats ha d’obrir cap enfora (cap a l’exterior) i disposar de ventilació adequada.',
         'Està prohibit ubicar un recinte de comptadors centralitzats de gas natural per sota del primer soterrani (i els de GLP estan prohibits en qualsevol soterrani).'
@@ -486,13 +484,13 @@ export const tema19Instalacions = {
       difficulty: 'Mitjà',
       question: 'En una instal·lació elèctrica d’enllaç, quina diferència hi ha entre la CGP, la CPM i l’IGM?',
       options: [
-        'La CGP conté els fusibles generals de l’edifici; la CPM fusiona CGP i comptador en edificis d’1 o 2 usuaris (sense LGA ni IGM); i l’IGM és l’interruptor obligatori abans dels comptadors quan hi ha més de 2 usuaris',
-        'La CPM és obligatòria en edificis plurifamiliars de més de 16 habitatges per centralitzar les derivacions individuals, mentre que l’IGM només s’instal·la en cases unifamiliars d’1 o 2 usuaris sense LGA',
+        'La CGP conté els fusibles generals de l’edifici; la CPM fusiona CGP i comptador en subministraments per a un únic usuari (sense LGA ni centralització de comptadors); i l’IGM és l’interruptor obligatori abans dels comptadors quan hi ha més de 2 usuaris',
+        'La CPM és obligatòria en edificis plurifamiliars de més de 16 habitatges per centralitzar les derivacions individuals, mentre que l’IGM només s’instal·la en cases unifamiliars d’un únic usuari sense LGA',
         'La CGP es troba sempre dins de cada habitatge al costat dels PIAs i del diferencial, la CPM és la caixa de pas de planta de la LGA, i l’IGM és l’element de protecció contra sobretensions de la companyia',
         'L’IGM substitueix l’Interruptor Diferencial de 30 mA i l’IGA de cada habitatge en edificis de nova construcció, mentre que la CGP i la CPM compleixen exactament la mateixa funció de mesura sense fusibles'
       ],
       correctIndex: 0,
-      explanation: 'CGP = Caixa General de Protecció (fusibles generals). CPM = Caixa de Protecció i Mesura (integra CGP + comptador per a 1 o 2 usuaris). IGM = Interruptor General de Maniobra (obligatori abans de la centralització de comptadors si > 2 usuaris).'
+      explanation: 'CGP = Caixa General de Protecció (fusibles generals). CPM = Caixa de Protecció i Mesura (integra CGP + equip de mesura per a un únic usuari, sense LGA ni centralització). IGM = Interruptor General de Maniobra (obligatori abans de la centralització de comptadors si > 2 usuaris).'
     },
     {
       id: 't12-q17',

@@ -132,15 +132,15 @@ export const QUESTIONS_EXTRA_BLOC4 = [
     id: "ex-b4-t31-10",
     topic: 31,
     difficulty: "Difícil",
-    question: "Una dotació convencional ha d’assegurar ràpidament l’accés d’un binomi per una cornisa o talús inclinat per arribar fins a un ciclista caigut. Quina de les 8 maniobres amb cordes és la més ràpida per assegurar aquest accés i quina queda reservada al GRAE?",
+    question: "Una dotació ha d’assegurar ràpidament l’accés d’un binomi per una cornisa o talús inclinat per arribar fins a un ciclista caigut. Quina de les 8 maniobres amb cordes és la més ràpida per assegurar aquest accés i quina genera tensions més elevades?",
     options: [
-      "La més ràpida és la tirolina; la reservada al GRAE és el passamans.",
-      "La més ràpida és el passamans; la reservada al GRAE és la tirolina per les altes tensions que genera.",
-      "La més ràpida és l’ascens tipus escalada; la reservada al GRAE és el polispast simple.",
-      "La més ràpida és el ràpel sense davallador; la reservada al GRAE són els ancoratges naturals."
+      "La més ràpida és la tirolina; la que genera tensions més elevades és el passamans.",
+      "La més ràpida és el passamans; la que genera tensions més elevades és la tirolina (requereix muntatge i seguretat reforçats).",
+      "La més ràpida és l’ascens tipus escalada; la que genera tensions més elevades és el polispast simple.",
+      "La més ràpida és el ràpel sense davallador; la que genera tensions més elevades són els ancoratges naturals."
     ],
     correctIndex: 1,
-    explanation: "Al Capítol 4.2 del manual, el passamans (línia de vida horitzontal/inclinada) és la maniobra més ràpida per assegurar un accés per talús, mentre que la tirolina queda reservada als especialistes GRAE per les altes tensions que genera."
+    explanation: "Al Capítol 4.2 del manual, el passamans (línia de vida horitzontal/inclinada) és la maniobra més ràpida per assegurar un accés per talús, mentre que la tirolina requereix una atenció i un muntatge tècnic rigorosos per les altes tensions que genera."
   },
   {
     id: "ex-b4-t31-11",
@@ -430,15 +430,15 @@ export const QUESTIONS_EXTRA_BLOC4 = [
     id: "ex-b4-t32-1",
     topic: 32,
     difficulty: "Mitjà",
-    question: "En una col·lisió múltiple, un turisme ha quedat bolcat sobre un altre turisme que té dues persones ferides a l’interior. Segons l’apartat 3.2.3 de MAN.SVVH.000, com s’identifiquen els vehicles i quin s’estabilitza primer?",
+    question: "En una col·lisió múltiple, un turisme ha quedat implicat amb un altre vehicle: un té dues persones ferides a l’interior i l’altre no té víctimes. Segons l’apartat 3.2.3 de MAN.SVVH.000, com s’identifiquen els vehicles i quina és la preferència d’estabilització?",
     options: [
-      "El vehicle inferior amb les víctimes és el Vehicle B i el superior és el Vehicle A; s’estabilitza primer el Vehicle A.",
+      "El vehicle amb víctimes és el Vehicle B i el sense víctimes és el Vehicle A; s’estabilitza preferentment el Vehicle B.",
       "Tots dos reben la mateixa prioritat i s’estabilitzen simultàniament només després d’iniciar el tall del sostre.",
-      "El vehicle que conté les víctimes a rescatar és el Vehicle A i el que hi ha a sobre és el Vehicle B; s’estabilitza sempre primer el Vehicle B.",
-      "Només s’estabilitza el Vehicle A inferior perquè el Vehicle B superior queda bloquejat pel seu propi pes."
+      "El vehicle amb víctimes és el Vehicle A i el vehicle sense víctimes és el Vehicle B; s’estabilitzen preferentment els vehicles A.",
+      "Només s’estabilitza el Vehicle B perquè el Vehicle A queda bloquejat pel seu propi pes."
     ],
     correctIndex: 2,
-    explanation: "L’apartat 3.2.3 defineix Vehicle A com el que conté les víctimes a rescatar i Vehicle B com el que està a sobre o recolzat. Per seguretat s’estabilitza sempre primer el Vehicle B."
+    explanation: "L’apartat 3.2.3 defineix Vehicle A com el que conté víctimes i Vehicle B com el que no conté víctimes, establint l’estabilització preferent dels vehicles A."
   },
   {
     id: "ex-b4-t32-2",
@@ -475,12 +475,12 @@ export const QUESTIONS_EXTRA_BLOC4 = [
     question: "Durant l’estabilització primària d’un turisme sobre les 4 rodes, on es col·loca la \"cinquena falca\" (estabilització en 5 punts) i quin risc evita?",
     options: [
       "Sota el càrter del motor per evitar que el vehicle llisqui cap endavant.",
-      "A la part posterior central o sota el muntant C del costat d’extracció per evitar que la part posterior s’enfonsi quan es talla el sostre o hi pugen bombers.",
+      "Als baixos de la part de darrere (evitant els para-xocs), recomanable en vehicles A amb extracció posterior.",
       "Sota el retrovisor exterior per impedir el balanceig lateral.",
       "Entre el muntant A i el muntant B abans de punxar els vidres laterals."
     ],
     correctIndex: 1,
-    explanation: "Segons l’apartat 4.1.2, la 5a falca es col·loca sota la part posterior central o sota el muntant C del costat d’extracció per evitar l’enfonsament posterior en debilitar el xassís tallant el sostre o en pujar-hi rescatadors."
+    explanation: "Segons l’apartat 4.1.2, la 5a falca es col·loca als baixos de la part de darrere (evitant els para-xocs) i és recomanable en vehicles A amb extracció posterior per evitar que la part posterior cedeixi."
   },
   {
     id: "ex-b4-t32-5",
@@ -494,7 +494,7 @@ export const QUESTIONS_EXTRA_BLOC4 = [
       "Maniobra de tercera porta."
     ],
     correctIndex: 1,
-    explanation: "L’apartat 4.3 de MAN.SVVH.000 anomena \"Llauna de sardines\" el desmunt parcial de sostre amb serra de sabre en vehicle en ordre de marxa (dos talls paral·lels als travessers longitudinals del sostre aixecant-lo cap davant o cap darrere)."
+    explanation: "L’apartat 4.2 Maniobres d’abordatge (4.2.4.b) de MAN.SVVH.000 anomena \"Llauna de sardines\" el desmunt parcial de sostre amb serra de sabre en vehicle en ordre de marxa (dos talls paral·lels als travessers longitudinals del sostre aixecant-lo cap davant o cap darrere)."
   },
   {
     id: "ex-b4-t32-6",
@@ -528,29 +528,29 @@ export const QUESTIONS_EXTRA_BLOC4 = [
     id: "ex-b4-t32-8",
     topic: 32,
     difficulty: "Mitjà",
-    question: "Segons l’apartat 3.2.6 de biomecànica, quin mecanisme de força produeix una fractura en \"ala de papallona\" (transversal o obliqua curta) i quin produeix una fractura per avulsió?",
+    question: "Segons l’apartat 3.2.6 de biomecànica, quin mecanisme de força produeix una fractura en \"ala de papallona\" (transversal o obliqua curta) i quin provoca estrips cutanis/musculars i luxacions?",
     options: [
-      "Compressió = \"ala de papallona\" | Cisallament = avulsió.",
-      "Flexió = \"ala de papallona\" | Tracció (estirament) = avulsió.",
-      "Torsió = \"ala de papallona\" | Flexió = avulsió.",
-      "Cisallament = \"ala de papallona\" | Compressió = avulsió."
+      "Compressió = \"ala de papallona\" | Extensió = estrips cutanis/musculars i luxacions.",
+      "Flexió = \"ala de papallona\" | Tracció = estrips cutanis/musculars i luxacions.",
+      "Torsió = \"ala de papallona\" | Flexió = estrips cutanis/musculars i luxacions.",
+      "Extensió = \"ala de papallona\" | Compressió = estrips cutanis/musculars i luxacions."
     ],
     correctIndex: 1,
-    explanation: "Segons la taula dels 5 mecanismes de fractura (3.2.6): Flexió = transversal/obliqua curta (sovint 3r fragment en \"ala de papallona\"); Tracció = avulsió; Compressió = comminuta; Torsió = espiroide; Cisallament = transversal per forces paral·leles oposades."
+    explanation: "Segons la taula dels 5 mecanismes lesiogenètics (3.2.6): Flexió = fractura transversal/obliqua curta (sovint 3r fragment en \"ala de papallona\"); Tracció = estrips cutanis/musculars i luxacions; Compressió = comminuta; Torsió = espiroide; Extensió = estirament excessiu de teixits/articulacions."
   },
   {
     id: "ex-b4-t32-9",
     topic: 32,
     difficulty: "Mitjà",
-    question: "Quin ordre de magnitud de MMA (Massa Màxima Autoritzada) correspon oficialment a un camió rígid de 2 eixos, un de 3 eixos, un de 4 eixos i un tràiler articulat al Capítol 2.3 de MAN.SVVH.000?",
+    question: "Quines configuracions d’eixos en vehicles pesants (camions) descriu el Capítol 2.3 del manual MAN.SVVH.000?",
     options: [
-      "2 eixos = 12 t | 3 eixos = 18 t | 4 eixos = 24 t | Tràiler = 32 t.",
-      "2 eixos = 15 t | 3 eixos = 22 t | 4 eixos = 28 t | Tràiler = 38 t.",
-      "2 eixos = 18 t | 3 eixos = 25–26 t | 4 eixos = 31–32 t | Tràiler articulat = 40 t.",
-      "2 eixos = 20 t | 3 eixos = 30 t | 4 eixos = 40 t | Tràiler = 50 t."
+      "Únicament 2×2 i 4×4 lleugers.",
+      "3×2, 5×2 i 7×4.",
+      "4×2, 6×2/6×4 i 8×4.",
+      "Només xassís articulats 10×6."
     ],
     correctIndex: 2,
-    explanation: "L’apartat 2.3 del manual estableix: camió rígid 2 eixos = 18 t; 3 eixos = 25–26 t; 4 eixos = 31–32 t; tràiler articulat = 40 t (44 t intermodal)."
+    explanation: "L’apartat 2.3 del manual MAN.SVVH.000 classifica les configuracions d’eixos dels camions en 4×2, 6×2/6×4 i 8×4 (sense assignar-hi una sèrie fixa de MMA en tones)."
   },
   {
     id: "ex-b4-t32-10",
@@ -612,15 +612,15 @@ export const QUESTIONS_EXTRA_BLOC4 = [
     id: "ex-b4-t32-14",
     topic: 32,
     difficulty: "Mitjà",
-    question: "Quin radi tenen el Cercle Interior i el Cercle Exterior de l’Àrea de Gestió Operativa (AGO) en un rescat viari, i quines tres àrees funcionals s’ubiquen al Cercle Exterior?",
+    question: "Què signifiquen les sigles AGO en un rescat viari segons el Capítol 5 de MAN.SVVH.000 i en quines tres zones operatives s’estructura l’escenari?",
     options: [
-      "Cercle Interior (1–2 m) i Cercle Exterior (2–4 m): Zona Calenta, Zona Temperada i Zona Freda.",
-      "Cercle Interior (3–5 m) i Cercle Exterior (15–30 m): Àrea de Vehicles, Àrea de Premsa i Àrea de Ferralla.",
-      "Cercle Interior (5–10 m) i Cercle Exterior (10–20 m): PMA, CCA i Helisuperfície.",
-      "Cercle Interior (3–5 m) i Cercle Exterior (5–10 m): Àrea d’Eines, Àrea de Ferralla i Àrea de Relleu."
+      "Accés General de l’Operatiu: Zona Negra, Zona Groga i Zona Verda.",
+      "Àrea de Gestió d’Obstacles: Zona 1, Zona 2 i Zona 3.",
+      "Àrea General d’Organització: PMA, CCA i Helisuperfície.",
+      "Àrea General d’Operacions: Zona calenta, Zona tèbia i Zona freda."
     ],
     correctIndex: 3,
-    explanation: "El Capítol 5 organitza el Cercle Interior (3–5 m, equip actiu) i el Cercle Exterior (5–10 m) amb les 3 àrees AGO: Àrea d’Eines (sobre lona), Àrea de Ferralla (parts punxants cap a terra) i Àrea de Relleu/Espera."
+    explanation: "El Capítol 5 de MAN.SVVH.000 defineix l’AGO (Àrea General d’Operacions) i estructura la intervenció en tres zones concèntriques: Zona calenta, Zona tèbia i Zona freda."
   },
   {
     id: "ex-b4-t32-15",
@@ -682,15 +682,15 @@ export const QUESTIONS_EXTRA_BLOC4 = [
     id: "ex-b4-t32-19",
     topic: 32,
     difficulty: "Difícil",
-    question: "Un turisme ha patit un impacte lateral amb una intrusió a l’habitacle de 35 cm, i l’ocupant d’una motocicleta implicada ha estat projectat 9 metres. Quins indicadors biomecànics d’alta energia es compleixen segons l’apartat 3.2.6?",
+    question: "Un turisme ha patit un impacte lateral amb una intrusió a l’habitacle de 35 cm, i un altre vehicle implicat ha patit un desplaçament de 9 metres. Quins indicadors biomecànics d’alta energia es compleixen segons l’apartat 3.2.6?",
     options: [
-      "Tots dos: intrusió lateral > 30 cm i projecció > 7 metres.",
-      "Cap, perquè el llindar lateral és > 45 cm i el de projecció és > 12 m.",
-      "Només el de projecció (> 7 m), però no el d’intrusió lateral (> 45 cm).",
-      "Només el d’intrusió lateral (> 30 cm), però no el de projecció (> 10 m)."
+      "Tots dos: intrusió lateral > 30 cm i desplaçament del vehicle > 7 metres.",
+      "Cap, perquè el llindar lateral és > 45 cm i el de desplaçament és > 12 m.",
+      "Només el de desplaçament (> 7 m), però no el d’intrusió lateral (> 45 cm).",
+      "Només el d’intrusió lateral (> 30 cm), però no el de desplaçament (> 10 m)."
     ],
     correctIndex: 0,
-    explanation: "L’apartat 3.2.6 fixa com a indicadors d’alta energia: deformació/intrusió > 30 cm en impacte lateral (> 45 cm global), projecció/ejecció > 7 m, caiguda > 3 m, velocitat > 30–45 km/h, mort d’un altre ocupant o excarceració > 20 min."
+    explanation: "L’apartat 3.2.6 fixa com a indicadors d’alta energia: deformació/intrusió > 30 cm en impacte lateral (> 45 cm global), desplaçament del vehicle > 7 m, caiguda > 3 m, velocitat > 30 km/h sense cinturó / > 45 km/h amb cinturó, mort d’un altre ocupant o excarceració > 20 min."
   },
   {
     id: "ex-b4-t32-20",
@@ -728,7 +728,7 @@ export const QUESTIONS_EXTRA_BLOC4 = [
     options: [
       "Compressió axial → fractura espiroide | Torsió → fractura comminuta.",
       "Flexió → fractura comminuta | Compressió → fractura per avulsió.",
-      "Cisallament → fractura per avulsió | Tracció → fractura en ala de papallona.",
+      "Extensió → estirament excessiu | Tracció → fractura en ala de papallona.",
       "Compressió axial → fractura comminuta (múltiples fragments) | Torsió → fractura espiroide."
     ],
     correctIndex: 3,
@@ -1398,7 +1398,7 @@ export const QUESTIONS_EXTRA_BLOC4 = [
       "No cal equipament aquàtic a la Zona Humida si no es trepitja l’aigua."
     ],
     correctIndex: 2,
-    explanation: "Segons l’apartat 5.4, la Zona Calenta inclou la Zona d’Aigua i la Zona Humida (marges amb risc de caiguda); a la Zona Humida ja és obligatori portar armilla de flotació i casc, i mai l’EPI de foc pesant."
+    explanation: "Segons l’apartat 5.2, la Zona Calenta inclou la Zona d’Aigua i la Zona Humida (marges amb risc de caiguda); a la Zona Humida ja és obligatori portar armilla de flotació i casc, i mai l’EPI de foc pesant."
   },
   {
     id: "ex-b4-t34-10",
@@ -1580,7 +1580,7 @@ export const QUESTIONS_EXTRA_BLOC4 = [
       "El visor SAIH Ebro."
     ],
     correctIndex: 3,
-    explanation: "Segons l’apartat 3.3, els aforadors de l’ACA cobreixen les conques internes de Catalunya i el visor SAIH Ebro cobreix la conca hidrogràfica de l’Ebre."
+    explanation: "Segons l’apartat 3.2 (que recull els 3 visors oficials: Mapa interactiu de Protecció Civil, ACA i SAIH Ebro), els aforadors de l’ACA cobreixen les conques internes de Catalunya i el visor SAIH Ebro cobreix la conca hidrogràfica de l’Ebre."
   },
   {
     id: "ex-b4-t34-23",
@@ -1614,7 +1614,7 @@ export const QUESTIONS_EXTRA_BLOC4 = [
     id: "ex-b4-t34-25",
     topic: 34,
     difficulty: "Mitjà",
-    question: "Quines dues zones formen la Zona Calenta en una intervenció de rescat aquàtic segons l’apartat 5.4 de MAN.SVMN.001?",
+    question: "Quines dues zones formen la Zona Calenta en una intervenció de rescat aquàtic segons l’apartat 5.2 de MAN.SVMN.001?",
     options: [
       "Zona de Comandament i Zona de Buidatge.",
       "Zona d’Embarcació i Zona d’Helicòpter.",
@@ -1622,7 +1622,7 @@ export const QUESTIONS_EXTRA_BLOC4 = [
       "Zona Aigües Amunt i Zona Aigües Avall."
     ],
     correctIndex: 2,
-    explanation: "L’apartat 5.4 defineix: Zona Calenta = Zona d’Aigua (crítica) + Zona Humida (marges i riberes amb risc de caiguda)."
+    explanation: "L’apartat 5.2 defineix: Zona Calenta = Zona d’Aigua (crítica) + Zona Humida (marges i riberes amb risc de caiguda)."
   },
   {
     id: "ex-b4-t34-26",

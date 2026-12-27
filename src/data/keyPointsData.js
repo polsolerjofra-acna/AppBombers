@@ -27,7 +27,7 @@ export const KEY_POINT_GROUPS = [
       {
         concept: 'Vies d\'escapament en tala amb motoserra (Tema 16)',
         value: 'Dues vies d\'escapament a 45° enrere respecte la direcció de caiguda',
-        confusionWarning: 'En atrapament d\'autobomba forestal (Situació 2 · Tema 25), l\'angle d\'atac al front és de 45°–60°.',
+        confusionWarning: 'En atrapament d\'autobomba forestal (Situació 2 · Tema 25), és el VEHICLE el que s\'aparca a 45°–60° respecte al front (dotació dins la cabina!).',
         topicNumber: 16
       },
       {
@@ -47,7 +47,7 @@ export const KEY_POINT_GROUPS = [
     items: [
       {
         concept: 'ERA (Tema 20)',
-        value: 'Ampolla: 300 bar · Mitjana pressió: 6–8 bar · Xiulet reserva: 55 ± 5 bar (≥ 90 dB) · Sobrepressió màscara: +1,5 a +3,9 mbar',
+        value: 'Ampolla: 300 bar · 170 bar ("Bip-bip" meitat temps) · 110 bar (doble "Bip-bip" iniciar sortida) · 60 bar (so continu reserva ~25%)',
         confusionWarning: 'No confondre 55±5 bar de reserva de l\'ERA amb 5 bar de pressió mínima en hidrant!',
         topicNumber: 20
       },
@@ -125,7 +125,7 @@ export const KEY_POINT_GROUPS = [
     items: [
       {
         concept: 'Acer estructural en incendi (Tema 24 / Tema 15)',
-        value: '300 °C comença a perdre resistència · ~500–550 °C perd ~50% (temperatura crítica)',
+        value: '300 °C comença a perdre capacitat de càrrega · > 550–600 °C pràcticament inútil (MAN.GRAL.008 §10.2)',
         confusionWarning: 'El formigó pateix spalling per pressió de vapor d\'aigua a l\'interior.',
         topicNumber: 24
       },
@@ -138,7 +138,7 @@ export const KEY_POINT_GROUPS = [
       {
         concept: 'Combustibles i vehicles alternatius (Tema 26)',
         value: 'GNC TPRD dispara a ~110 °C · GNL criogènic a -162 °C (risc RPT amb aigua!)',
-        confusionWarning: 'En GNC no s\'aplica aigua sobre l\'ampolla per no refredar el TPRD i impedir que alliberi.',
+        confusionWarning: 'Tant GNC com Hidrogen (H₂) poden generar flames invisibles a simple vista (MAN.INXX.000). En GNC no s\'aplica aigua sobre l\'ampolla per no refredar el TPRD.',
         topicNumber: 26
       },
       {

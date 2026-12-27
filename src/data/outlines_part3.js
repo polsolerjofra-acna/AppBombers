@@ -43,27 +43,26 @@ export const OUTLINES_PART3 = {
               children: [
                 'Amplada ≥ 5,0 m · Alçada lliure ≥ 4,5 m · Pendent màxim ≤ 10% (anivellament AEA)',
                 'Paviment: 20 kN/m² + punxonament de 125 kN sobre cercles de Ø 20 cm (potes AEA)',
-                'Separació màx. a façana: h ≤ 15 m → 30 m | 15–20 m → 23 m | > 20 m → 18 m (mín. ≥ 3 m del bordó)'
+                'Separació màx. a façana (normativa CTE DB-SI 5 complementària): h ≤ 15 m → 23 m | 15–20 m → 18 m | > 20 m → 10 m (30 m fins a l’accés de l’edifici)'
               ]
             }
           ]
         },
         {
-          title: 'Façana Accessible i Escales Protegides (CTE + SP-133)',
+          title: 'Façana Accessible i Escales Protegides (MAN.SP.000 §2.1–2.2)',
           items: [
             {
-              label: 'Façana Accessible (Secció 2.1.3)',
+              label: 'Façana Accessible (Secció 2.1)',
               children: [
-                'Mínim el 15% del perímetre de l’edifici accessible als bombers',
-                'Buits d’accés: mín. 0,80 m (ample) × 1,20 m (alt), ampit interior ≤ 1,20 m i separació horitzontal ≤ 25 m'
+                'En establiments industrials (RSCIEI): mínim el 15% del perímetre accessible als bombers'
               ]
             },
             {
-              label: 'Escala Protegida vs. Especialment Protegida',
+              label: 'Escala Protegida vs. Especialment Protegida (§2.2 i SP-133)',
               children: [
-                'Distància màx. des de la porta de l’escala a qualsevol accés: ≤ 15 m',
-                'Recinte Paret EI-120 · Portes EI₂ 60-C5 · Especialment Protegida afegeix vestíbul amb doble EI₂ 30-C5 (soterranis i EGA > 28 m)',
-                'Ventilació (ITC SP-133): finestres ≥ 1 m² per planta o pressió diferencial EN 12101-6 (~50 Pa)'
+                'A la planta de sortida de l’edifici: recorregut ≤ 15 m des de la porta/desembarcament de l’escala fins a una sortida de l’edifici',
+                'Recinte Paret EI-120 · Portes EI₂ 60-C5 · Especialment Protegida afegeix vestíbul amb doble EI₂ 30-C5',
+                'ITC SP-133: a la planta de sortides, escales ascendents i descendents protegides/esp. protegides en sectors d’incendi diferents!'
               ]
             }
           ]
@@ -114,24 +113,24 @@ export const OUTLINES_PART3 = {
       shortLabel: 'Esquema 2 · Activa, PCI, CER i FOER',
       title: 'Prevenció Activa: BIE, Hidrants, Columna Seca i Extintors',
       overview:
-        'Instal·lacions actives PCI (RIPCI RD 513/2017, ITC SP-109/112/120/136/146), hidrants, columna seca, grup UNE 23500, SCTiEF, Classe L, CER i FOER.',
+        'Instal·lacions actives PCI (RIPCI RD 513/2017, ITC SP-113/120/133 i DT-12 TINSCI), hidrants, columna seca, grup UNE 23500, SCTiEF, Classe L (ISO), CER i FOER.',
       branches: [
         {
-          title: 'RIPCI, BIE, Extintors i Classe L',
+          title: 'RIPCI, BIE, Extintors i Classe L (ISO)',
           items: [
             {
-              label: 'RIPCI (RD 513/2017) i Manteniment',
+              label: 'RIPCI (RD 513/2017) i ITC Oficials del Manual',
               children: [
                 'Regula disseny, instal·lació i revisions periòdiques: trimestral, anual i quinquennal (proves hidràuliques)',
-                'ITCs específiques Catalunya: SP-109 (aparcaments robotitzats), SP-136 (cuines/olis), SP-146 (fotovoltaiques en coberta)'
+                'ITCs recollides a MAN.SP.000 V.2: SP-113 (vials sense sortida), SP-120 (hidrants públics), SP-133 (compartimentació escales ascendents/descendents) i DT-12 (TINSCI)'
               ]
             },
             {
-              label: 'BIE, Extintors i Nova Classe L (V.2)',
+              label: 'BIE, Extintors i Classe L (ISO, bateries ió-liti)',
               children: [
                 'BIE (Boques d’Incendi Equipades): Ø25 mm (mànega semirígida, ús ocupants) i Ø45 mm (mànega plana, major cabal)',
-                'Extintors portàtils: classificació per focs A, B, C, D, F · Ruixadors (Sprinklers): bulb 68 °C vermell (ordinari), 57 °C taronja, 79 °C groc, 93 °C verd',
-                'Novetat V.2 Glossari (Cap. 7): Classe L per a incendis en bateries d’ió liti (risc d’embalaçament tèrmic)'
+                'Extintors portàtils: classificació UNE-EN 2 (només A, B, C, D, F) · Ruixadors: bulb 68 °C vermell (ordinari), 57 °C taronja, 79 °C groc, 93 °C verd',
+                'Cap. 7: Classe L (ISO) per a bateries d’ió liti SENSE liti metàl·lic (el liti metàl·lic segueix sent Classe D!)'
               ]
             }
           ]
@@ -164,7 +163,7 @@ export const OUTLINES_PART3 = {
                 'Canonada d’acer galvanitzat buida DN 80 mm (3") · Presa en façana a 0,90 m amb 2 entrades Ø70 mm',
                 'Sortides dobles Ø45 mm: plantes PARELLS fins a la 8a i TOTES a partir de la 8a · Clau de seccionament cada 4 plantes',
                 'Obligatòria: alçada evacuació > 24 m (general), > 15 m (hospitals) o aparcaments > 3 soterranis / > 4 sobre rasant',
-                'Prova d’estanquitat: 1.470 kPa (15 bar) canonada i 2.450 kPa (25 bar) amb vàlvules'
+                'Prova d’estanquitat (MAN.SP.000 §4.2.4, 2 h): 1.470 kPa (15 kg/cm²) en columnes seques fins a 30 m d’alçada i 2.450 kPa (25 kg/cm²) per sobre de 30 m'
               ]
             },
             {
@@ -178,15 +177,13 @@ export const OUTLINES_PART3 = {
           ]
         },
         {
-          title: 'Construccions d’Especial Risc (CER)',
+          title: 'Catàleg d’Elements de Risc (CER)',
           items: [
             {
-              label: 'Els 4 Llindars Numèrics CER (Secció 5.1)',
+              label: 'Llindars CER (MAN.SP.000 §5.1)',
               children: [
-                '1. EGA (Edificis Gran Alçada): alçada d’evacuació ≥ 50 m (supera l’AEA)',
-                '2. Túnels viaris o ferroviaris: longitud ≥ 400 m',
-                '3. Soterranis de gran profunditat: P1 ≥ 3.000 m² o múltiples plantes sota rasant',
-                '4. Aparcaments soterrats: superfície construïda ≥ 2.500 m² (o robotitzats SP-109)'
+                'EGA (Edificis Gran Alçada): alçada d’evacuació ≥ 50 m · Túnels viaris o ferroviaris: longitud ≥ 400 m',
+                'Residencial públic: > 20 places · Càmpings: < 500 m de terreny forestal i/o zona inundable · Hospitalització 24 hores'
               ]
             },
             {
@@ -204,15 +201,15 @@ export const OUTLINES_PART3 = {
             {
               label: 'Estructura del Codi FOER',
               children: [
-                'Format: [MUNICIPI 3 lletres] - [TIPUS 3 lletres] - [5 DÍGITS] (exemple del manual: BAD-HOS-00001)',
+                'Format: [PARC 3–4 lletres] - [ESTABLIMENT 3 lletres] - [Núm. ELEMENT GIS 5 dígits] (ex.: BAD-HOS-00001 = parc de Badalona)',
                 'Tipologies: HOS (Hospital), IND (Indústria), TUN (Túnel), EGA (Gran Alçada)'
               ]
             },
             {
               label: 'Les 6 Fases del Cicle FOER (Secció 5.2)',
               children: [
-                '1. Detecció i selecció de l’element (CER) → 2. Recopilació documental (PAU, plànols) → 3. Visita in situ del parc',
-                '4. Redacció i disseny gràfic → 5. Validació i publicació al SIG/tauletes → 6. Pràctica/simulacre i actualització'
+                '1. Preparació de la visita → 2. Visita a l’establiment → 3. Elaboració i introducció de dades (SIG)',
+                '4. Validació → 5. Distribució (digital i paper) → 6. Manteniment'
               ]
             }
           ]
@@ -319,7 +316,7 @@ export const OUTLINES_PART3 = {
             {
               label: 'Senyals de Backdraft abans d’Obrir',
               children: [
-                'Fum groguenc-marronós espès que surt a polsacions ("respira") per esquerdes i vidres ennegrits vibrants',
+                'Colors oficials (§3.3.1): negre fosc/negre, gris fosc i gris clar/blanc · Densitat, velocitat/turbulència i direcció/punt de sortida (§3.3.2–3.3.4)',
                 'Tàctica: refredar/inertitzar o ventilar en altura abans d’aportar oxigen a cota zero'
               ]
             }
@@ -358,8 +355,8 @@ export const OUTLINES_PART3 = {
             {
               label: 'Elecció de Mànega d’Atac',
               children: [
-                'Ø 25 mm: cabal mínim operatiu 250 L/min · pes plena (40 m) ≈ 150 kg (habitatges, càrrega moderada)',
-                'Ø 45 mm: cabal mínim operatiu 400 L/min · pes plena (40 m) ≈ 250 kg (locals, indústries, pàrquings, foc desenvolupat)'
+                'Ø 25 mm: cabal genèric 250 L/min (MAN.INES.000 §4.1.3)',
+                'Ø 45 mm: cabal genèric ~400 L/min (locals, indústries, pàrquings, foc desenvolupat)'
               ]
             },
             {
@@ -435,16 +432,16 @@ export const OUTLINES_PART3 = {
             {
               label: 'Zonatge, CACE i Emergències',
               children: [
-                'Zonatge en façana: ≥ 15 m ordinari (caiguda vidres/objectes) · 2 × Alçada de l’edifici si hi ha risc de col·lapse',
-                'Taula CACE: control d’accés i ERA (nom, pressió inicial 300 bar, hora entrada, ubicació, hora límit sortida)',
-                'Codi Vermell (evacuació col·lectiva de tot el sector) vs. SOS (bomber/binomi atrapat) · Regla indissoluble del binomi'
+                'Zonatge en façana (§5.2.2): 15 m en habitatges/edificis convencionals · 2 × Alçada de la façana en naus industrials',
+                'Taula CACE (§5.3): registre d’hora d’entrada, binomi, zona de treball assignada i tasca/objectiu',
+                'Codi Vermell (§5.4): protocol d’emergència quan un binomi pateix una incidència greu, que activa l’Equip SOS de rescat · Prohibit equips de 3 (§5.5)'
               ]
             },
             {
-              label: '4 Fases d’Entrada Segura (5.7)',
+              label: '4 Fases d’Entrada Segura (5.7.2)',
               children: [
-                '1. Valorar porta (fum, frontisses, Tª dors mà/càmera) → 2. Posició lateral al pany i obertura de control (2–3 s)',
-                '3. Refredament de gasos (polsació curta) → 4. Progressió ajupit sota pla neutre deixant falca/mànega a la porta'
+                '1. Avaluació de la porta → 2. Obertura parcial i pols d’aigua',
+                '3. Tancament i valoració → 4. Entrada i tancament immediat de la porta al darrere (evitar entrada d’aire exterior i reactivació del foc)'
               ]
             }
           ]
@@ -457,7 +454,7 @@ export const OUTLINES_PART3 = {
       shortLabel: 'Esquema 1 · Comportament i Tipologia',
       title: 'Comportament Foc Forestal i Tipologia',
       overview:
-        'Història i creació del GRAF (01/03/1999), 6 Generacions, parts i sectors (0/imparells/parells), Gran Triad (30-30-30), Lf, superfície i CPS de Campbell.',
+        'Història i creació del GRAF (01/03/1999), 6 Generacions, parts i sectors, classificació per entorn (§2.3), superfície i CPS de Campbell.',
       branches: [
         {
           title: 'Història, GRAF i Paradoxa de l’Extinció',
@@ -465,15 +462,15 @@ export const OUTLINES_PART3 = {
             {
               label: 'Fites Cronològiques a Catalunya (Cap. 1)',
               children: [
-                '1982 Pla FOC VERD · 1986 Montserrat/Empordà · 1994 GIF Catalunya Central (> 70.000 ha)',
-                '1998 Solsonès → 01/03/1999 creació oficial del GRAF · 2005/2009 atrapaments (Guadalajara, Horta de Sant Joan)'
+                '1982: institucionalització Cos de Bombers de la Generalitat · 1986: > 65.000 ha i naixement ADF · 1994: > 76.000 ha i creació Foc Verd',
+                '01/03/1999: creació GRAF (Grup de Recolzament d’Actuacions Forestals) · 2006: regulació de l’ús del foc (foc tècnic i cremes prescrites)'
               ]
             },
             {
               label: 'Paradoxa de l’Extinció (1.3)',
               children: [
-                'El 99% dels focs s’apaguen com a conats i cremen < 10% de la superfície total',
-                'Menys de l’1% dels incendis (els GIF) cremen el 90% de les hectàrees acumulades per manca de gestió'
+                'El 99% dels incendis afecten menys de 10 hectàrees (< 10 ha)',
+                'Els GIF són responsables de més del 90% de la superfície cremada total'
               ]
             }
           ]
@@ -517,20 +514,19 @@ export const OUTLINES_PART3 = {
           ]
         },
         {
-          title: 'La Gran Triad i Regla del 30-30-30',
+          title: 'Classificació segons l’Entorn de l’Incendi (§2.3)',
           items: [
             {
-              label: 'Topografia i Meteorologia (30-30-30)',
+              label: 'Les 4 Tipologies d’Entorn (MAN.INVE.000 §2.3)',
               children: [
-                'Topografia (factor més constant: pendent, orientació, relleu) · Meteorologia (factor més variable)',
-                'Regla del 30-30-30: Temperatura > 30 °C + Humitat Relativa < 30% + Vent > 30 km/h'
+                '2.3.1 Incendi agrícola · 2.3.2 Incendi forestal',
+                '2.3.3 Incendi d’interfície urbà-forestal (IUF) · 2.3.4 Incendi de vegetació urbana'
               ]
             },
             {
-              label: 'Combustibles per Temps de Retard d’Humitat',
+              label: 'Indicadors de la Columna de Fum (§3.2)',
               children: [
-                '1 h (< 6 mm: herba, acícules — governa ignició i velocitat del front) · 10 h (6–25 mm)',
-                '100 h (25–75 mm) · 1.000 h (> 75 mm: troncs gruixuts)'
+                'Inclinació · Concentració · Color (blanca, grisa, negra) · Nombre/dispersió de focus'
               ]
             }
           ]
@@ -539,10 +535,10 @@ export const OUTLINES_PART3 = {
           title: 'Estrats, Llargada de Flama (Lf) i Superfície',
           items: [
             {
-              label: 'Estrats i Escala de Llargada de Flama (Lf)',
+              label: 'Estrats i Escala d’Intensitat (§2.4.2–2.4.3)',
               children: [
-                'Estrats: Subsòl (torba/arrels sense flama), Superfície i Capçades (passiu/torching, actiu, independent)',
-                'Lf < 1 m: eines manuals · Lf 1–3 m: autobombes/helicòpters · Lf 3–5 m: límit directe (maquinària) · Lf > 5 m: fora de capacitat (indirecte)'
+                'Superfície (§2.4.2, 3 nivells): Baixa (< 1 m) · Mitjana (fins a 3 m) · Alta (> 5 m)',
+                'Capçades (§2.4.3, 3 categories): Antorxeig · Passiu (superfície + capçades) · Actiu (propagació sostinguda per capçades)'
               ]
             },
             {
@@ -561,7 +557,7 @@ export const OUTLINES_PART3 = {
               label: 'Els 4 Patrons Oficials (Cap. 3.1)',
               children: [
                 '1. Topogràfic (pendent/brises, frena a la carena/nit) · 2. Conduït per Vent (> 30 km/h, ignora pendent, flancs rectes)',
-                '3. Convectiu (columna genera Indraft d’aspiració i Downdraft de desplom) · 4. Tempesta de foc (PyroCb / esclafits 360°)'
+                '3. Convectiu (§3.1.3: pirocúmuls/PyroCb, indraft i downdraft) · 4. Incendi amb tempesta propera (§3.1.4: tempesta meteorològica externa)'
               ]
             },
             {
@@ -621,54 +617,53 @@ export const OUTLINES_PART3 = {
           ]
         },
         {
-          title: 'Protocol RAF (Emergència d’Atrapament)',
+          title: 'RAF (Recomanació d’Actuacions Forestals · §5.3)',
           items: [
             {
-              label: 'Ordre Ràpid d’Autoprotecció (Cap. 5.3)',
+              label: 'Butlletí Diari de Campanya Forestal',
               children: [
-                'R — Reagrupament immediat de tota la dotació',
-                'A — Autoprotecció (EPI complet, casc, guants, cobricoll/màscara)',
-                'F — Fugida ordenada cap a Zona Segura per ruta coneguda (mai córrer pendent amunt davant d’un front)'
+                'RAF = Recomanació d’Actuacions Forestals emesa diàriament per la guàrdia de suport en campanya forestal',
+                'Recull situació de risc, disponibilitat de combustible i recomanacions operatives preventives'
               ]
             }
           ]
         },
         {
-          title: 'Protocol LACES / OCEL i Càlcul de Zona Segura',
+          title: 'Protocol LACES / OACEL i Càlcul de Zona Segura',
           items: [
             {
-              label: 'Els 5 Components LACES (Cap. 5.4)',
+              label: 'Els 5 Components OACEL / LACES (Cap. 5.4)',
               children: [
                 'L (Lookouts / Guaites): visió permanent del front i dels companys',
-                'A (Anchor / Awareness): punt d’ancoratge segur (cua/carretera/cremat) i consciència situacional',
+                'A (Anchor / Awareness): punt d’ancoratge segur i consciència situacional',
                 'C (Communications): comunicacions garantides · E (Escape routes): mínim 2 rutes transitables',
-                'S (Safety zones): zona lliure de combustible (ex. Zona Negra) on sobreviure SENSE cabina ni mitjans d’autoprotecció'
+                'S (Safety zones): zona lliure de combustible on sobreviure SENSE cabina ni mitjans d’autoprotecció'
               ]
             },
             {
               label: 'Fórmula del Radi de Zona Segura',
               children: [
-                'Radi mínim de separació: R ≥ 4 × Llargada de Flama (Lf) → Diàmetre de la clariana ≥ 8 × Lf',
-                'Exemple: flama Lf = 15 m → radi mínim fins a vegetació = 60 m (+ espai per a vehicles)'
+                'Radi mínim de separació: R ≥ 4 × alçada de flama esperada (MAN.INVE.000 §5.4)',
+                'Exemple: alçada de flama = 15 m → radi mínim fins a vegetació = 60 m (+ espai per a vehicles)'
               ]
             }
           ]
         },
         {
-          title: 'Atrapament en Autobomba: Situacions 1, 2 i 3',
+          title: 'Atrapament en Autobomba: Situacions 1, 2 i 3 (§5.5)',
           items: [
             {
-              label: 'Situació 1 (Evacuació) i Situació 2 (Defensa Exterior)',
+              label: 'Situació 1 (Prevenció) i Situació 2 (Vehicle com a Protecció)',
               children: [
-                'Situació 1: hi ha temps → RAF, recollir o tallar/abandonar mànegues i conduir a Zona Segura / Zona Negra',
-                'Situació 2: estacionar sense vegetació sota el xassís (motor en marxa), 2 línies curtes Ø25 a l’altre costat del camió amb angle de 45° a 60°'
+                'Situació 1 (prèvia): revisió de finestres/ventilacions/ruixadors al parc i vigilància/planificació de rutes i zones segures',
+                'Situació 2 (protecció amb vehicle): estacionar el vehicle a 45°–60° respecte al front, cabina a l’ombra del foc, línia Ø25 pressuritzada, dotació agrupada DINS LA CABINA, activar ruixadors i declarar «CODI VERMELL»'
               ]
             },
             {
-              label: 'Situació 3 (Confinament Extrem dins Cabina)',
+              label: 'Situació 3 (Fase Crítica i Sortida del Vehicle)',
               children: [
-                'Impacte directe imminent (1–2 min): tota la dotació dins la cabina amb EPI complet, sotacasc i ERA posat',
-                'Tancar finestres i aire exterior, encendre llums, activar ruixadors d’autoprotecció del camió i ajupir-se sota el nivell dels vidres'
+                'Si les condicions dins la cabina esdevenen insostenibles (o sorpresa sense temps per Sit. 2): SORTIR del vehicle',
+                'Desplegar línies de protecció a l’ombra del vehicle o protegir-se a terra amb EPI/aïllants; declarar «CODI VERMELL, dotacions atrapades en fase crítica»'
               ]
             }
           ]
@@ -974,7 +969,7 @@ export const OUTLINES_PART3 = {
             {
               label: 'Xifres Oficials de Catalunya i GRIT',
               children: [
-                'GRIT (Grup de Riscos Tecnològics): creat el 2020 i operatiu l’1 de maig de 2021',
+                'GRIT (Grup de Recolzament en Intervencions Tecnològiques): creat el 2020 (desplegament previst 01/01/2021, avançat al febrer de 2020 per la Covid-19)',
                 'Nuclear: 3 reactors (Ascó I, Ascó II, Vandellòs II — Pla PENTA) · Radiològic: 234 instal·lacions autoritzades (RADCAT)',
                 'Químic: 9 milions de tones MMPP/any (TRANSCAT) i 164 establiments Seveso (PLASEQCAT/PLASEQTA) · Efecte dòmino'
               ]
@@ -1081,10 +1076,10 @@ export const OUTLINES_PART3 = {
           title: 'Les 12 Maniobres Ofensives: Sobre el Flux (Cap. 4)',
           items: [
             {
-              label: 'Absorció vs. Adsorció i Contenció',
+              label: 'Contenció i Mitigació (Taula §4.2)',
               children: [
-                '1. Absorció (penetra al porus, augmenta volum: sepiolita/vermiculita) vs. 2. Adsorció (adhesió superficial: carbó actiu)',
-                '3. Contenció (dics/barreres) · 4. Obturació d’embornals (coixins/catifes neoprè) · 5. Cobriment amb escuma (blanketing)'
+                'Contenció: Embridament, Taponament, Transvasament, Reducció de fuita (lona evita escalfament gas liquat), Tancament/aïllament, Despressuritzar, Contenció i reconducció',
+                'Mitigació: Abatiment de núvol, Supressió de vapors, Diluir, Absorbir, Ventilació (prioritzar natural en ambients explosius)'
               ]
             },
             {
@@ -1102,8 +1097,8 @@ export const OUTLINES_PART3 = {
             {
               label: 'Taponament (< 1,5 bar) i Lona',
               children: [
-                '9. Taponament i obturació (falques, pegats, coixins de cinturó): NOMÉS segur en fuites a baixa pressió (< 1,5 bar)!',
-                '10. Reducció de fuita amb lona: frena l’energia cinètica del raig perquè caigui verticalment a un col·lector'
+                '9. Taponament (falques, coixins): líquid a pressió atmosfèrica; el < 1,5 bar és la pressió d’aire d’inflat dels coixins (§4.2.2)!',
+                '10. Reducció de fuita amb lona (§4.2.6): cobreix gas liquat per evitar que absorbeixi calor de l’ambient'
               ]
             },
             {
@@ -1120,7 +1115,7 @@ export const OUTLINES_PART3 = {
             {
               label: 'Les 3 Zones Operatives i Emplaçament',
               children: [
-                'Zona Calenta (Vermella): contaminant, accés per 1 sol corredor amb CACE · Zona Temperada (Groga): transició i binomi SOS · Zona Freda (Verda): CCA, SEM',
+                'Zona Calenta (Vermella): contaminant, accés amb CACE · Zona Tèbia (Groga): preparació logística · Zona Freda (Verda): CCA, SEM',
                 'Vehicles i CCA sempre a Zona Freda, a SOBREVENT i a la PART ALTA del pendent'
               ]
             },
@@ -1128,26 +1123,25 @@ export const OUTLINES_PART3 = {
               label: 'Àrea Bàsica de Descontaminació (ABD — Parany 5.4)',
               children: [
                 'QUAN: completament muntada i amb línia d’aigua ABANS que entri el primer binomi',
-                'ON: al límit exterior però DINS DE LA ZONA CALENTA (per sortir net abans de trepitjar la Zona Temperada)'
+                'ON: obligatòriament DINS DE LA ZONA CALENTA com a pas de sortida a la Zona Tèbia'
               ]
             }
           ]
         },
         {
-          title: 'Descontaminació, Radioprotecció i Vestits Químics',
+          title: 'Descontaminació i Vestits Químics',
           items: [
             {
-              label: 'Solució Descontaminant i Irradiació vs. Contaminació',
+              label: 'Solució Descontaminant (§5.3)',
               children: [
-                'Descontaminant estàndard: dissolució d’hipoclorit sòdic (lleixiu) al 0,5% (dilució ~1:10) o aigua i sabó neutre',
-                'Irradiació (externa, no contagia): combatre amb Distància (I ∝ 1/d²) + Temps + Blindatge · Contaminació (partícules): vestit + ERA + rentat'
+                'Contaminants BIOLÒGICS: hipoclorit sòdic (lleixiu) al 0,5% · Contaminants QUÍMICS: solucions sabonoses o agents amfòters (mai lleixiu amb NH₃!)'
               ]
             },
             {
-              label: 'Normativa de Vestits Químics (5.5)',
+              label: 'Normativa de Vestits Químics (§5.5)',
               children: [
-                'UNE-EN 465 / EN 14605: Tipus 3 (raig líquid) i Tipus 4 (esprai líquid)',
-                'UNE-EN 943-1 i EN 943-2 (ET): Tipus 1 hermètics a gasos (1a = ERA dins; 1b = ERA fora; 1c = línia d’aire; autonomia efectiva ~15–20 min)'
+                'Antiesquitxos (§5.5.1): Tipus 3 i Tipus 4 segons EN 465',
+                'Equips d’emergència (§5.5.2): Tipus 1 (ET) segons EN 943-2! (EN 943-1 tipus 1a/1b/1c és per a indústria química, NO bombers)'
               ]
             }
           ]
@@ -1168,8 +1162,8 @@ export const OUTLINES_PART3 = {
             {
               label: 'Competència, GEM, GROS i Cadena ERC (V.3)',
               children: [
-                'Llei 5/1994: salvament i assistència inicial fins a transferència al SEM · GEM (mèdics) i GROS (suport sanitari creat arran del terratrèmol de l’Índia)',
-                'Cadena de Supervivència ERC (4 baules): 1. Reconeixement i 112 → 2. RCP precoç → 3. Desfibril·lació (DEA) → 4. SVA i cures post-ACR'
+                'Llei 5/1994: salvament i assistència inicial fins a transferència al SEM · GEM (mèdics/infermeria) i GROS Índia (unitat específica mixta formada per un bomber i un infermer)',
+                'Cadena de Supervivència V.3 (4 baules, Bombers a la 1a i 2a): 1. Prevenció de l’aturada cardíaca, reconeixement precoç i demanda d’ajuda (112) → 2. RCP i desfibril·lació precoces → 3. Suport vital avançat i cures postressuscitació → 4. Supervivència i recuperació'
               ]
             },
             {
@@ -1187,7 +1181,7 @@ export const OUTLINES_PART3 = {
             {
               label: 'Seqüència Prioritària XABCDE',
               children: [
-                'X: hemorràgia exsanguinant (< 3 min) → A: via aèria (front-mentó / tracció mandibular) + control cervical → B: VOS ≤ 10 s + FR + SpO₂',
+                'X: hemorràgia massiva → A: via aèria + control cervical → B: respiració (FR + SpO₂: normal 95–100%, lleu 90–94%, greu < 90%)',
                 'C: pols/PA/ompliment capil·lar (< 2 s) → D: AVDN, Glasgow (3–15), pupil·les → E: exposició evitant hipotèrmia'
               ]
             },
@@ -1211,10 +1205,10 @@ export const OUTLINES_PART3 = {
               ]
             },
             {
-              label: 'RCP Pediàtrica, Ofegats, Allaus i Fum (Asfíctica)',
+              label: 'RCP Pediàtrica, Ofegats i Allaus (§4.5)',
               children: [
-                'Començar SEMPRE amb 5 VENTILACIONS DE RESCAT INICIALS abans de comprimir (després 15:2 entrenats o 30:2; 1/3 tòrax: ~4 cm lactant / ~5 cm nen)',
-                'Si estàs sol sense telèfon en cas pediàtric/asfíctic: fer 1 minut de RCP abans d’anar a trucar al 112'
+                '5 ventilacions inicials en: pediatria (infants i lactants), ofegats (adults i nens) i víctimes d’allaus · relació 30:2 (compressions contínues si no es pot ventilar)',
+                'Ofegats i hipotèrmics es consideren VÍCTIMES TRAUMÀTIQUES · En hipotèrmia severa comprovar constants vitals durant 1 MINUT'
               ]
             }
           ]
@@ -1257,7 +1251,7 @@ export const OUTLINES_PART3 = {
       shortLabel: 'Esquema 2 · Trauma, Hemorràgies i Pont',
       title: 'Trauma, Hemorràgies, Xoc i Mobilització',
       overview:
-        'Control d’hemorràgies V.3, xoc i pupil·les, Glasgow (3–15), TCE base de crani, cremades (Wallace), paparra, hipotèrmia vs. cop de calor, postures i Pont 3+1/4+1.',
+        'Control d’hemorràgies V.3, xoc i pupil·les, classificació de la víctima (§2.1.h), Glasgow (3–15), TCE, ferides/cremades (§4.9), paparra (§4.10), hipotèrmia vs. cop de calor, postures i Pont / Pont millorat.',
       branches: [
         {
           title: 'Control d’Hemorràgies Externes (Novetat V.3)',
@@ -1265,9 +1259,9 @@ export const OUTLINES_PART3 = {
             {
               label: 'Ordre Actualitzat d’Actuació (4.1)',
               children: [
-                '1r Compressió directa forta: si la 1a gasa s’amara, MAI es retira (s’hi posen més gases a sobre per no trencar el coàgul!)',
-                '2n Empaquetament de ferida (wound packing) i embenat compressiu',
-                '3r Torniquet homologat (extremitats): 5 a 7 cm per sobre de la ferida (mai sobre articulació), anotar hora ("T"), no afluixar mai'
+                '1r Pressió directa (no retirar la 1a capa; afegir/canviar capes superiors i guardar/comptar capes saturades)',
+                '2n Embenat estàndard + pressió manual ferma → 3r Embenat compressiu un cop controlat',
+                '4t Torniquet en extremitats amb risc vital no controlable: 5–7 cm per sobre (mai sobre articulació), registrar hora'
               ]
             },
             {
@@ -1291,7 +1285,7 @@ export const OUTLINES_PART3 = {
             {
               label: 'Anamnesi SPUMA (3.2)',
               children: [
-                'S (Signes/Símptomes) · P (Patologies prèvies) · U (Última ingesta) · M (Medicació, ex. anticoagulants) · A (Al·lèrgies)'
+                'S (Succés: què ha passat? com es troba?) · P (Patologies prèvies) · U (Última ingesta) · M (Medicació habitual) · A (Al·lèrgies)'
               ]
             }
           ]
@@ -1316,21 +1310,19 @@ export const OUTLINES_PART3 = {
           ]
         },
         {
-          title: 'Cremades (Regla dels 9) i Extracció de Paparra',
+          title: 'Classificació de la Víctima (§2.1.h), Ferides (§4.9) i Paparra (§4.10)',
           items: [
             {
-              label: 'Graus i Regla dels 9 de Wallace (4.9)',
+              label: 'Les 4 Categories Oficials de Víctima (MAN.SANI.000 V.3 §2.1.h)',
               children: [
-                '1r grau (eritema, dolorosa) · 2n grau (flictenes/butllofes, molt dolor) · 3r grau (escara seca, INDOLORA per destrucció nerviosa)',
-                'Wallace adult: Cap 9% · Cada braç 9% · Pit/Abd 18% · Esquena 18% · Cada cama 18% · Perineu 1% (palmell pacient = 1%)',
-                'Refredar amb aigua tèbia/fresca 15–20 min (sense gel), NO rebentar butllofes, NO arrencar roba adherida'
+                'Lleu (menys urgent) · Greu (urgent) · Molt greu (emergència) · Molt greu (reanimació: no respon i no respira o no respira normalment)'
               ]
             },
             {
-              label: 'Extracció de Paparra (4.10)',
+              label: 'Ferides/Cremades (§4.9) i Extracció de Paparra (§4.10)',
               children: [
-                'Pinces fines arran de pell amb tracció perpendicular contínua en sec',
-                'PROHIBIT aplicar oli, alcohol, vaselina o calor (provoca regurgitació infecciosa)'
+                'Ferides: no retirar cossos estranys clavats profundament · Cremades: refredar amb aigua tèbia/fresca, NO rebentar butllofes ni arrencar roba adherida',
+                'Paparra (§4.10): tracció suau i contínua SENSE GIRAR + seguiment d’eritema · Picades/mossegades: aigua i sabó; no tallar, xuclar ni torniquet'
               ]
             }
           ]
@@ -1461,27 +1453,27 @@ export const OUTLINES_PART3 = {
             {
               label: 'Equivalència Cercles Mossos vs. Zones Bombers (3.4)',
               children: [
-                '1r Cercle de Seguretat (Mossos) = Zona Calenta + Zona Tèbia de Bombers (rescat, 1r triatge i 1a noria)',
-                '2n Cercle de Seguretat (Mossos) = Zona Freda de Bombers (Àrea Sanitària/CMA del SEM, CCA i noria d’ambulàncies)'
+                '1r Cercle de Seguretat (Mossos) = Zona Calenta + Zona Tèbia de Bombers (rescat i 1r triatge)',
+                '2n Cercle de Seguretat (Mossos) = Zona Freda de Bombers (Àrea Sanitària del SEM amb accés únic controlat, suport logístic de Bombers i CCA)'
               ]
             }
           ]
         },
         {
-          title: 'Filiació de Víctimes i Nories d’Evacuació (Cap. 3.8)',
+          title: 'Filiació de Víctimes i Nivells Hospitalaris (§3.7–3.8)',
           items: [
             {
-              label: 'Responsables de la Filiació (Taula pàg. 20)',
+              label: 'Responsables de la Filiació (doc pàg. 19 / PDF pàg. 20)',
               children: [
                 'Persones IL·LESES (no ateses pel SEM): Grup d’Ordre (Mossos / Policia)',
                 'Ferits VERDS, GROCS i VERMELLS: Grup Sanitari (SEM — assistència, registre i hospital de destí)',
-                'Víctimes MORTALS (NEGRES): Grup d’Ordre (Mossos / Policia Judicial i Forenses — no moure sense perill imminent)'
+                'Víctimes MORTALS (NEGRES, Prioritat 4): Grup d’Ordre (Mossos / Policia Judicial i Forenses — no moure sense perill imminent)'
               ]
             },
             {
-              label: 'Nories de Rescat i Evacuació',
+              label: 'Nivells Hospitalaris de Derivació (§3.7)',
               children: [
-                '1a noria (de rescat/recollida): del punt d’impacte al PMA/Àrea Sanitària · 2a noria (d’evacuació): del PMA cap als hospitals'
+                'Hospitals comarcals / bàsics · Hospitals de referència · Hospitals d’alta tecnologia (segons gravetat i especialitat)'
               ]
             }
           ]
@@ -1600,52 +1592,39 @@ export const OUTLINES_PART3 = {
           ]
         },
         {
-          title: 'Emplaçament de Vehicles i Perímetre 2×h (Cap. 6.1)',
+          title: 'Emplaçament de Vehicles i LACES (§6.1 i §6.4)',
           items: [
             {
-              label: 'Distància i Pendent de Seguretat',
+              label: 'Distància, Pendent i LACES',
               children: [
-                'Distància mínima d’emplaçament: ≥ 2 × h (dues vegades l’alçada de l’edifici) o a ≥ 2 edificacions no afectades',
-                'Estacionar sempre a la PART ALTA del pendent i garantint ruta lliure per a grues i evacuació'
+                'Distància mínima d’emplaçament (§6.1): dues edificacions no afectades; per sobre de l’edificació afectada en carrers amb pendent',
+                'LACES (§6.4): L (Look/guaita) · A (Ancoratge/punt entrada) · C (Comunicacions) · E (Escapament) · S (Seguretat/refugi)'
               ]
             }
           ]
         },
         {
-          title: 'Abalisament i Marcatge INSARAG d’Estructura',
+          title: 'Abalisament i Marcatge INSARAG de Víctimes (Cap. 5)',
           items: [
             {
-              label: 'Cintes, Bastons Lluminosos (Sticks) i Quadrat',
+              label: 'Codi "V" (50 cm), L-n i D-n',
               children: [
-                'Color VERMELL = zona de perill / accés prohibit (creu "X" = no passar) · Color VERD = ruta segura / accés habilitat',
-                'Quadrat INSARAG d’estructura: centre (estat/habitable), dalt (perills gas/aigua), esquerra (equip USAR), dreta (data/hora), baix (víctimes)'
+                'Esprai taronja/vermell: gran lletra "V" (~50 cm) + fletxa cap al punt de víctima potencial no confirmada',
+                'Sota la V: "L - n" (vives) i "D - n" (mortes); es ratllen línies en evacuar-les fins que totes ratllades = revisada "Clear"'
               ]
             }
           ]
         },
         {
-          title: 'Marcatge INSARAG de Víctimes (Cap. 5)',
-          items: [
-            {
-              label: 'Codi "V" (50 cm), L-n, D-n i Rombe "C"',
-              children: [
-                'Esprai taronja/vermell: gran lletra "V" de 50 cm d’alçada + fletxa cap al punt de víctima potencial no confirmada',
-                'Sota la V: "L - n" (Live = nombre de víctimes VIVES confirmades) i "D - n" (Dead = víctimes MORTES confirmades)',
-                'En rescatar les vives es ratlla L-n horitzontalment; en extreure TOTES (vives i mortes) es dibuixa un rombe "C" (Clear = net)'
-              ]
-            }
-          ]
-        },
-        {
-          title: 'Senyals Acústics d’Emergència (Taula 6.5)',
+          title: 'Senyals Acústics d’Emergència (§6.5)',
           items: [
             {
               label: 'Codi Universal de Botzina / Xiulet',
               children: [
-                'EVACUAR IMMEDIATAMENT: 3 tocs curts d’1 segon (▄ ▄ ▄) → sortir deixant les eines cap al punt de reunió',
-                'ATURAR OPERACIONS / SILENCI: 1 toc llarg de 3 segons (▄▄▄▄) → aturar motors i fer silenci per geòfons/perill',
-                'CONTINUAR / REPRENDRE: 1 toc llarg (3 s) + 1 toc curt (1 s) (▄▄▄▄ ▄)',
-                'S.O.S. (bomber atrapat): tocs curts repetitius i continus (▄ ▄ ▄ ▄...)'
+                'EVACUAR IMMEDIATAMENT: 3 tocs curts → evacuació immediata per perill imminent',
+                'ATURAR OPERACIONS: 1 toc llarg → aturada de totes les operacions mantenint posicions',
+                'REPRENDRE: 1 toc llarg + 1 toc curt → situació estabilitzada',
+                'SOCORS: tocs curts repetitius'
               ]
             }
           ]
@@ -1706,14 +1685,14 @@ export const OUTLINES_PART3 = {
             {
               label: 'Ancoratges, Progressió i Descens',
               children: [
-                '1. Ancoratges (naturals: arbres/roques; artificials: vehicles/claus; mínim 2 punts i angle < 60°)',
-                '2. Ràpel (descens controlat amb nus al final) · 3. Ascens tipus escalada · 4. Ascens per corda fixa (bloquejadors)'
+                '1. Ancoratges (naturals i artificials: pitons, parabolts, espits, friends o tascons)',
+                '2. Ràpel · 3. Ascens tipus escalada · 4. Ascens per corda fixa'
               ]
             },
             {
               label: 'Assegurament, Passamans, Polispast i Tirolina',
               children: [
-                '5. Tirolina (pas aeri tensat: RESERVADA A ESPECIALISTES GRAE per les altes tensions!) · 6. Assegurament de víctima (triangle/arnès/llitera)',
+                '5. Tirolina (una o més cordes tensionades amb politja) · 6. Assegurament de víctima (triangle/arnès/llitera)',
                 '7. Polispast (avantatge mecànic per hissar) · 8. Passamans (línia horitzontal/inclinada en cornises o talussos)'
               ]
             }
@@ -1726,8 +1705,8 @@ export const OUTLINES_PART3 = {
               label: 'Extensiva vs. Intensiva (Hipòtesi Clau)',
               children: [
                 '1. Recerca Extensiva (1a fase): hipòtesi = víctima EN MOVIMENT · poc personal, alta velocitat per pistes, camins i carenes',
-                '2a. Intensiva per Línies Naturals: hipòtesi = víctima ESTÀTICA prop de vorals/marges/barrancs (10–20 m) → ALTA EFECTIVITAT NOCTURNA!',
-                '2b. Intensiva per Sectors: hipòtesi = víctima ESTÀTICA al bosc → molt personal en filera paral·lela, baixa velocitat, màxima minuciositat'
+                '2a. Intensiva per Línies Naturals (§5.2.1): més personal, alta velocitat d’execució i ALTA EFECTIVITAT NOCTURNA (vorals/zones fosques de camins i rieres)',
+                '2b. Intensiva per Sectors (§5.2.2): molt personal en filera paral·lela, baixa velocitat, màxima minuciositat'
               ]
             },
             {
@@ -1818,15 +1797,15 @@ export const OUTLINES_PART3 = {
             {
               label: 'Vehicle A vs. Vehicle B (3.2.3)',
               children: [
-                'Vehicle A = el que conté les víctimes a rescatar · Vehicle B = el que es troba a sobre o contra A',
-                'ORDRE D’ESTABILITZACIÓ: estabilitzar SEMPRE PRIMER el Vehicle B!'
+                'Vehicle A = el que conté les víctimes a l’interior · Vehicle B = el que NO conté víctimes a l’interior',
+                'ORDRE D’ESTABILITZACIÓ (MAN.SVVH.000 §4.1): l’estabilització dels Vehicles A serà PREFERENT respecte a la dels Vehicles B!'
               ]
             },
             {
               label: 'Estabilització Manual i en 3, 4 i 5 Punts (4.1)',
               children: [
-                'Manual d’urgència: 4 bombers (un a cada cantonada) per permetre accés sanitari immediat',
-                'Primària: blocs/falques sota els 4 punts del xassís + falcat de roda · 5 PUNTS ("Cinquena Falca"): sota part posterior o Muntant C del costat d’extracció (evita enfonsament en tallar sostre)'
+                'Manual d’urgència (§4.1.1): només víctima inconscient (accés sanitari urgent), mínim 4 bombers als ponts de roda',
+                'Primària (§4.1.2.a): 3 punts (normalment vehicles B) · 4 punts (B o A sense extracció posterior) · 5 punts ("cinquena falca" als baixos de la part de darrere evitant para-xocs, recomanable en cotxes A amb extracció posterior)'
               ]
             }
           ]
@@ -1854,10 +1833,10 @@ export const OUTLINES_PART3 = {
           title: 'Seguretat en Intervenció i Àrea AGO (Cap. 5)',
           items: [
             {
-              label: 'Cercles d’Acció i les 3 Àrees de l’AGO',
+              label: 'Zonificació de l’AGO (Àrea General d’Operacions)',
               children: [
-                'Cercle interior (3–5 m): només comandament 360°, bomber sanitari i binomi tècnic d’eines',
-                'Cercle exterior (5–10 m): 1. Àrea d’Eines (lona) · 2. Àrea de Ferralla (parts punxants a terra, lluny del SEM) · 3. Àrea de Relleu · posar protectors de talls vius!'
+                'Zona calenta, Zona tèbia i Zona freda (§5.1.a): les 3 àrees se situen a la transició entre la zona calenta i la zona tèbia',
+                '1. Àrea d’eines · 2. Àrea per ferralla · 3. Àrea de relleu i SOS · posar protectors de talls vius!'
               ]
             }
           ]
@@ -1897,13 +1876,13 @@ export const OUTLINES_PART3 = {
               label: 'Energia Cinètica, 3 Impactes i Indicadors',
               children: [
                 'Ec = ½ · m · v² (duplicar velocitat multiplica l’energia × 4) · 3 Impactes: 1. Vehicle · 2. Cos vs. habitacle · 3. Òrgans vs. ossos',
-                'Indicadors d’alta energia: deformació > 30 cm lateral / > 45 cm global, projecció > 7 m, caiguda > 3 m, mort d’un altre ocupant, excarceració > 20 min'
+                'Indicadors d’alta energia (§3.2.6.a): impacte > 30 km/h sense cinturó/SRI o > 45 km/h amb cinturó/SRI, desplaçament del vehicle > 7 m, deformacions evidents (especialment habitacle), airbags activats, bolcada lateral/total, precipitació > 3 m, expulsió de víctimes, TCE sever, fractures d’extremitats'
               ]
             },
             {
-              label: 'Els 5 Mecanismes de Fractura i PAI',
+              label: 'Els 5 Mecanismes de Fractura (§3.2.6.b) i PAI',
               children: [
-                '1. Flexió · 2. Cisallament · 3. Compressió (Fractura COMMINUTA) · 4. Torsió (Fractura ESPIROIDE) · 5. Tracció (avulsió)',
+                '1. Flexió (fractures transversals) · 2. Extensió (transversals i luxacions) · 3. Tracció (estrips cutanis/musculars i luxacions) · 4. Compressió (comminutes) · 5. Torsió (espiroides)',
                 'PAI obligatori des del minut 1: definir sempre un Pla A (òptim) i un Pla B (ràpid per descompensació)'
               ]
             }
@@ -1946,7 +1925,7 @@ export const OUTLINES_PART3 = {
             {
               label: 'Llauna de Sardines, La Catalana i La Tenda',
               children: [
-                '"Llauna de sardines" (4.3, ordre de marxa): desmunt parcial de sostre amb serra de sabre (dos talls paral·lels als travessers longitudinals, obrint en direcció de la marxa)',
+                '"Llauna de sardines" (§4.2.4.b, Maniobres d’abordatge): desmunt parcial de sostre en direcció de la marxa',
                 '"La Catalana" (4.4.c): abatiment de seient amb cisalla o separador per extreure la víctima en sentit de la marxa / pel maleter',
                 '"La Tenda" (4.4.e): elevació de sostre amb separador (espai útil o extracció urgent per lluna posterior)'
               ]
@@ -1967,9 +1946,9 @@ export const OUTLINES_PART3 = {
           title: 'Tipologies de Rescat Urbà i Marc Normatiu (Cap. 1–2.1)',
           items: [
             {
-              label: 'Les 3 Tipologies Oficials i Llindar Legal',
+              label: 'Les 3 Tipologies Oficials (§1.3) i Llindar Legal',
               children: [
-                '1. Intervencions en alçada (façanes, cobertes, bastides, grues) · 2. Sota rasant / espais confinats verticals (pous, fossats, patis) · 3. Ascensors',
+                '1. Intervencions en alçada · 2. Rescats en ascensors · 3. Altres tipus de salvament urbà (mobiliari, patis/pous, espais confinats lleus)',
                 'Marc: Llei 31/1995, RD 486/1997, RD 1215/1997 i RD 2177/2004 → Treball en alçada a partir de > 2 METRES!'
               ]
             }
@@ -2006,10 +1985,10 @@ export const OUTLINES_PART3 = {
               ]
             },
             {
-              label: 'Les 10 Maniobres i Regles d’Or de Cordes en AEA',
+              label: 'Les 10 Maniobres (§2.3.1–2.3.10) i Regles en AEA (§2.4.2)',
               children: [
-                '10 maniobres: retenció, línia de vida, escala, ràpel, corda fixa, descens víctima, polispast, rescat company suspès, llitera, AEA',
-                'Seguretat en AEA: 1. Operador a TORRETA · 2. MOTOR ATURAT un cop ancorades les cordes · 3. Mode MGO (punts homologats)'
+                '1. Retenció · 2. Progressió tipus escalada · 3. Ràpel · 4. Ascens corda fixa · 5. Sistema MGO (Mosquetons de Gran Obertura) · 6. Assegurament víctima (llitera/triangle) · 7. Polispast · 8. Rescat AEA (gruatge lleuger) · 9. Escala colissa/ganxos · 10. Ràpel del bomber',
+                'Seguretat en AEA (§2.4.2): bomber a la torreta; per moure’s pels trams cal MOTOR ATURAT i assegurar-se amb el sistema MGO (mans lliures)'
               ]
             }
           ]
@@ -2040,8 +2019,8 @@ export const OUTLINES_PART3 = {
               label: 'Electromecànic vs. Hidràulic vs. MRL Gearless',
               children: [
                 'Electromecànic: contrapès = cabina buida + 50% càrrega màxima (si hi ha poca càrrega, en obrir fre la cabina PUJA sola!)',
-                'Hidràulic (pistó oli, sense contrapès): amb la vàlvula vermella d’emergència la cabina NOMÉS POT BAIXAR per gravetat!',
-                'MRL (Gearless, sense cambra de màquines): motor compacte dins del forat superior; quadre i botonera SAI al replà superior'
+                'Hidràulic (generalment sense contrapès, alguna configuració indirecta pot dur-ne): amb vàlvula d’emergència la cabina NOMÉS BAIXA per gravetat!',
+                'MRL (Gearless, sense cambra de màquines): motor dins del forat superior; quadre a la planta superior o intermèdia'
               ]
             }
           ]
@@ -2153,13 +2132,12 @@ export const OUTLINES_PART3 = {
           ]
         },
         {
-          title: 'Visors Hidrològics en Temps Real (3.3)',
+          title: 'Visors Hidrològics en Temps Real (Apartat 3.2)',
           items: [
             {
-              label: 'Control de Cabals (m³/s) i Làmina d’Aigua',
+              label: 'Control de Cabals i Risc (3 visors oficials)',
               children: [
-                'Visor d’Aforadors de l’ACA (Agència Catalana de l’Aigua): per a les conques internes de Catalunya',
-                'Visor SAIH Ebro: per a la conca de l’Ebre (Segre, Noguera Pallaresa, Ebre)'
+                '1. Mapa interactiu de Protecció Civil de Catalunya · 2. Mapa d’aforadors de l’ACA (conques internes) · 3. Mapa SAIH Ebro (conca de l’Ebre)'
               ]
             }
           ]
@@ -2230,7 +2208,7 @@ export const OUTLINES_PART3 = {
           ]
         },
         {
-          title: 'Zonatge Aquàtic i EPI Obligatori (Cap. 5.4)',
+          title: 'Zonatge Aquàtic i EPI Obligatori (Apartat 5.2)',
           items: [
             {
               label: 'Zona Calenta = Zona d’Aigua + Zona Humida',
