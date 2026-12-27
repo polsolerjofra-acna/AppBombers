@@ -1054,6 +1054,13 @@ export default function App() {
                     window.scrollTo({ top: 0, behavior: 'smooth' });
                   }}
                   onOpenCalcTricks={() => navigateWithHistory('calctricks')}
+                  onOpenMistakesReview={() => {
+                    setPracticeInitialTopicId(null);
+                    setPracticeInitialTopicIds(null);
+                    setPracticeInitialMistakesOnly(true);
+                    navigateWithHistory('practice');
+                  }}
+                  onOpenKeyPoints={() => navigateWithHistory('keypoints')}
                   onAddWeakSubtopic={addWeakSubtopic}
                   onRemoveWeakSubtopic={removeWeakSubtopic}
                   onTogglePrintedSimulacrum={togglePrintedSimulacrum}
@@ -1109,6 +1116,13 @@ export default function App() {
                 window.scrollTo({ top: 0, behavior: 'smooth' });
               }}
               onOpenCalcTricks={() => navigateWithHistory('calctricks')}
+              onOpenMistakesReview={() => {
+                setPracticeInitialTopicId(null);
+                setPracticeInitialTopicIds(null);
+                setPracticeInitialMistakesOnly(true);
+                navigateWithHistory('practice');
+              }}
+              onOpenKeyPoints={() => navigateWithHistory('keypoints')}
               onAddWeakSubtopic={addWeakSubtopic}
               onRemoveWeakSubtopic={removeWeakSubtopic}
               onTogglePrintedSimulacrum={togglePrintedSimulacrum}
