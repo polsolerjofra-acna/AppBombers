@@ -234,33 +234,32 @@ export default function CalendarView({
   const BRIDGE_DAYS_PLAN = React.useMemo(
     () => ({
       '2026-12-29': {
-        tag: 'D32 · Pont',
+        tag: 'D32 · 4h',
         cellLine: 'T8 T19 T15 T28 T9',
         cellBadge: '📝 Diag.',
-        title: '📅 Dia Pont (29/12) · Simulacre Diagnòstic + Top 5 Històric',
-        subtitle: 'Mesura el punt de partida real després de l’alineació als 34 manuals oficials.',
+        title: '📅 Dia Pont (29/12 · 4 h exactes) · Simulacre Diagnòstic + Top 5 Històric',
+        subtitle: 'Total: 75 + 35 + 130 = 240 min (4 h). Active Recall amb fitxes PDF, sense rellegir manuals.',
         reviewTopicNums: [8, 19, 15, 28, 9],
         extraTopicNums: [],
         tasks: [
-          { label: 'Matí · Simulacre diagnòstic (77 preg. · -0,25 · cronometrat)', action: 'sim' },
-          { label: 'Auditoria 4 caixes (20 min): apunta els subapartats on fallis ≥ 2 cops', action: 'mistakes' },
-          { label: 'Tarda · Top 5 històric (fitxes PDF, tapant columna dreta): T8, T19, T15, T28, T9', action: 'keypoints' },
-          { label: '20 min finals · Preguntes fallades + repàs canvis manuals 2026', action: 'mistakes' }
+          { label: '75 min · Simulacre diagnòstic (77 preg. · -0,25 · cronometrat)', action: 'sim' },
+          { label: '35 min · Auditoria 4 caixes + preguntes fallades (apunta subapartats ≥ 2 errors)', action: 'mistakes' },
+          { label: '130 min · Top 5 històric (26 min/tema, fitxa PDF tapant dreta): T8, T19, T15, T28, T9', action: 'keypoints' }
         ]
       },
       '2026-12-30': {
-        tag: 'D31 · Pont',
+        tag: 'D31 · 4h',
         cellLine: 'T1–7 · T10–14,23,27',
         cellBadge: '⚡ Trampes',
-        title: '📅 Dia Pont (30/12) · Parells Trampa + Lleis + 2n Bloc Pesant',
-        subtitle: 'Posa a punt les xifres frontera i deixa imprès el material de paper abans d’entrar a D30.',
+        title: '📅 Dia Pont (30/12 · 4 h exactes) · Parells Trampa + Lleis + 2n Bloc Pesant',
+        subtitle: 'Total: 45 + 140 + 35 + 20 = 240 min (4 h). Ritme ràpid de taules i fitxes PDF.',
         reviewTopicNums: [12, 13, 27, 10, 11, 23, 14],
         extraTopicNums: [1, 2, 3, 4, 5, 6, 7],
         tasks: [
-          { label: 'Matí · Parells trampa i xifres frontera (Punts Clau PDF)', action: 'keypoints' },
-          { label: 'Lleis T1–T7: 4 reformes CE, TU vs EBEP, 20k/50k, 5–15–10 dies, D.276/2016', action: null },
-          { label: 'Migdia · 2n bloc d’alt pes: T12, T13, T27, T10, T11, T23, T14', action: null },
-          { label: 'Tarda · 15 min deducció mental + 20 min fallades + imprimir 9 simulacres en paper', action: 'tricks' }
+          { label: '45 min · Parells trampa (Punts Clau PDF) + flash Lleis T1–T7 (xifres clau)', action: 'keypoints' },
+          { label: '140 min · 2n bloc pesant (20 min/tema, fitxa PDF): T12, T13, T27, T10, T11, T23, T14', action: null },
+          { label: '35 min · 15 min deducció mental + 20 min fallades', action: 'tricks' },
+          { label: '20 min · Imprimir i deixar llestos els 9 simulacres en paper (Fase 2)', action: null }
         ]
       }
     }),
@@ -1308,15 +1307,26 @@ export default function CalendarView({
 
                   {meta.isPhase1 && (
                     <div className="rounded-2xl border border-indigo-200 dark:border-indigo-800 bg-indigo-50/50 dark:bg-indigo-950/25 p-4 space-y-2.5">
-                      <div className="text-[11px] font-extrabold uppercase tracking-wider text-indigo-800 dark:text-indigo-300">
-                        Blocs del Dia · Fase 1 (Cicle de 10 dies · 34 temes amb Active Recall)
+                      <div className="flex flex-wrap items-center justify-between gap-2">
+                        <div className="text-[11px] font-extrabold uppercase tracking-wider text-indigo-800 dark:text-indigo-300">
+                          Blocs del Dia · Fase 1 (Cicle 10 dies · Pressupost màx. 4 h)
+                        </div>
+                        <span className="text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-indigo-200/80 dark:bg-indigo-900/60 text-indigo-900 dark:text-indigo-200">
+                          {meta.isSundayReview
+                            ? '⏱ 3 h (descans extra)'
+                            : meta.isFridayDeepFix
+                            ? '⏱ 4 h (150m temes + 35m càlc + 45m errors + 10m fórm.)'
+                            : meta.isCalcDay
+                            ? '⏱ 4 h (115m temes + 75m sim + 25m errors + 20m càlc + 5m fórm.)'
+                            : '⏱ 4 h (130m temes + 75m sim + 25m errors + 10m fórm.)'}
+                        </span>
                       </div>
 
                       {meta.isSimDay && (
                         <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl bg-white dark:bg-slate-900 border border-purple-200 dark:border-purple-900/60 px-3 py-2.5">
                           <div>
                             <div className="text-xs font-extrabold text-purple-700 dark:text-purple-300">
-                              📝 Simulacre 77 preguntes (-0,25/error · 5/setmana)
+                              📝 75 min · Simulacre 77 preguntes (-0,25/error · 5/setmana)
                             </div>
                             <div className="text-[11px] text-slate-500 dark:text-slate-400">
                               Regla EV: 0 descartades = en blanc · 2 descartades (50/50) = contesta sempre!
@@ -1337,10 +1347,10 @@ export default function CalendarView({
                       {meta.isSundayReview && (
                         <div className="rounded-xl bg-amber-50 dark:bg-amber-950/30 border border-amber-300 dark:border-amber-800 px-3 py-2.5">
                           <div className="text-xs font-extrabold text-amber-800 dark:text-amber-300">
-                            🌿 Diumenge de Consolidació i Descans Actiu
+                            🌿 Diumenge de Consolidació (3 h · 1 h extra de descans!)
                           </div>
                           <div className="text-[11px] text-amber-700/90 dark:text-amber-200/80">
-                            0 simulacres nous i 0 càlcul pesat. Dedica&apos;l a consolidar errors de la setmana, fitxes PDF i recuperar energia mental.
+                            0 simulacres nous i 0 càlcul pesat: 90m temes del dia (fitxa ràpida) + 45m fallades + 45m subapartats febles.
                           </div>
                         </div>
                       )}
@@ -1348,12 +1358,12 @@ export default function CalendarView({
                       <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl bg-white dark:bg-slate-900 border border-rose-200 dark:border-rose-900/60 px-3 py-2.5">
                         <div>
                           <div className="text-xs font-extrabold text-rose-700 dark:text-rose-300">
-                            🔍 Auditoria d&apos;Errors (4 Caixes) + Preguntes Fallades (1–3–7–30)
+                            🔍 {meta.isSundayReview || meta.isFridayDeepFix ? '45 min' : '25 min'} · Auditoria d&apos;Errors (4 Caixes) + Fallades (1–3–7–30)
                           </div>
                           <div className="text-[11px] text-slate-500 dark:text-slate-400">
                             {meta.isSundayReview || meta.isFridayDeepFix
-                              ? 'Sessió ampliada (30–40 min): liquida tots els errors de manual, lectura, càlcul i risc.'
-                              : '15–20 min: classifica cada fallada (Manual / Lectura / Càlcul / Risc -0,25).'}
+                              ? 'Sessió ampliada: liquida els errors de la setmana (Manual / Lectura / Càlcul / Risc).'
+                              : 'Classifica cada fallada (Manual / Lectura / Càlcul / Risc -0,25) i repassa les pendents.'}
                           </div>
                         </div>
                         {onOpenMistakesReview && (
@@ -1371,7 +1381,7 @@ export default function CalendarView({
                         <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl bg-white dark:bg-slate-900 border border-indigo-200 dark:border-indigo-900/60 px-3 py-2.5">
                           <div>
                             <div className="text-xs font-extrabold text-indigo-700 dark:text-indigo-300">
-                              🧮 Càlcul Quirúrgic Adaptatiu (20–25 min · 2 cops/setmana)
+                              🧮 {meta.isFridayDeepFix ? '35 min' : '20 min'} · Càlcul Quirúrgic Adaptatiu (2 cops/setmana)
                             </div>
                             <div className="text-[11px] text-slate-500 dark:text-slate-400">
                               Només Dt i Dv: prioritza els problemes on falles més, amb valors canviats.
@@ -1390,7 +1400,7 @@ export default function CalendarView({
                       <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl bg-white dark:bg-slate-900 border border-amber-200 dark:border-slate-800 px-3 py-2">
                         <div>
                           <div className="text-xs font-extrabold text-slate-900 dark:text-white">
-                            ⚡ 5 min · Fórmules i Deducció Sense Càlculs {meta.isSundayReview ? '(opcional)' : '(diari)'}
+                            ⚡ {meta.isCalcDay ? '5 min' : '10 min'} · Fórmules i Deducció Sense Càlculs {meta.isSundayReview ? '(opcional)' : '(diari)'}
                           </div>
                           <div className="text-[11px] text-slate-500 dark:text-slate-400">
                             Aproximacions, unitats i descarts ràpids per ordre de magnitud.
@@ -1410,7 +1420,7 @@ export default function CalendarView({
                       {(meta.isSundayReview || meta.isFridayDeepFix) && weakSubtopics.length > 0 && (
                         <div className="pt-2 border-t border-indigo-200 dark:border-indigo-800/60 space-y-1.5">
                           <div className="text-[11px] font-extrabold text-rose-800 dark:text-rose-300">
-                            🎯 Subapartats febles per atacar avui:
+                            🎯 {meta.isSundayReview ? '45 min · ' : ''}Subapartats febles per atacar avui:
                           </div>
                           <div className="flex flex-wrap gap-1.5">
                             {weakSubtopics.map((ws) => (
@@ -1434,10 +1444,10 @@ export default function CalendarView({
                       <div className="flex flex-wrap items-center justify-between gap-2">
                         <div>
                           <div className="text-xs font-extrabold text-rose-800 dark:text-rose-300">
-                            📄 Simulacre Diari IMPRÈS en Paper (77 preg. · hora real d&apos;examen)
+                            📄 75 min · Simulacre Diari IMPRÈS en Paper (77 preg. · hora real)
                           </div>
                           <div className="text-[11px] text-rose-700/80 dark:text-rose-300/80">
-                            Fase 2 (D9–D3): paper + cronòmetre + full de respostes. Marca&apos;l quan acabis.
+                            Pressupost total 4 h: 75m paper + 30m errors + 60m subapartats + {meta.isCalcDay ? '45m temes + 15m càlc + 15m fórm./pausa' : '60m temes + 15m fórm./pausa'}.
                           </div>
                         </div>
                         {onTogglePrintedSimulacrum && (
@@ -1457,7 +1467,7 @@ export default function CalendarView({
 
                       <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl bg-white dark:bg-slate-900 border border-rose-200 dark:border-rose-900/60 px-3 py-2">
                         <div className="text-xs font-bold text-slate-800 dark:text-slate-200">
-                          🔍 Auditoria d&apos;Errors (20 min) + Preguntes Fallades (1–3–7–30)
+                          🔍 30 min · Auditoria d&apos;Errors + Preguntes Fallades (1–3–7–30)
                         </div>
                         {onOpenMistakesReview && (
                           <button
@@ -1516,7 +1526,7 @@ export default function CalendarView({
                   {meta.isPhase3Taper && (
                     <div className="rounded-2xl border border-teal-300 dark:border-teal-800 bg-teal-50/70 dark:bg-teal-950/30 p-4 space-y-2.5">
                       <div className="text-xs font-extrabold text-teal-900 dark:text-teal-200">
-                        🧘 Fase 3 · Últimes 48h (Descàrrega Cognitiva — 0 simulacres, 0 càlcul pesat)
+                        🧘 Fase 3 · Últimes 48h (màx. 2 h 15 min/dia — 0 simulacres, 0 càlcul pesat)
                       </div>
                       <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl bg-white dark:bg-slate-900 border border-teal-200 dark:border-teal-800 px-3 py-2.5">
                         <div>
