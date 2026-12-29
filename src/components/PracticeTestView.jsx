@@ -907,8 +907,8 @@ export default function PracticeTestView({
     const correctCount = mainQuestions.filter((q) => answers[q.id] === q.correctIndex).length;
     const wrongCount = mainAnswered - correctCount;
     const blankCount = mainTotal - mainAnswered;
-    // Penalització oficial 4 opcions: 3 errades resten 1 encert (-1/3)
-    const netPoints = Math.max(0, correctCount - wrongCount / 3);
+    // Penalització oficial Bombers Generalitat (4 opcions): cada errada resta 1/4 (-0,25)
+    const netPoints = Math.max(0, correctCount - wrongCount * 0.25);
     const score10 = mainTotal > 0 ? ((netPoints / mainTotal) * 10).toFixed(2) : '0.00';
 
     return (
@@ -1015,7 +1015,7 @@ export default function PracticeTestView({
                 </h2>
                 <p className="text-xs sm:text-sm text-slate-700 dark:text-slate-300 mt-0.5">
                   Encerts: <strong className="text-emerald-700 dark:text-emerald-400">{correctCount}</strong> ·{' '}
-                  Fallades: <strong className="text-red-600 dark:text-red-400">{wrongCount}</strong> (-0,33/errada) ·{' '}
+                  Fallades: <strong className="text-red-600 dark:text-red-400">{wrongCount}</strong> (-0,25/errada) ·{' '}
                   En blanc: <strong>{blankCount}</strong>
                   {mode === 'practice' && practiceWithTimer && (
                     <>
@@ -1606,7 +1606,7 @@ export default function PracticeTestView({
           Pràctica de Tests i Simulacre Oficial
         </h1>
         <p className="text-sm text-slate-600 dark:text-slate-300 max-w-3xl leading-relaxed">
-          Escull entre <strong>Mode Pràctica</strong> (sense límit de temps, triant els temes i el nombre de preguntes) o <strong>Simulacre Oficial</strong> (70 preguntes + 7 de reserva en 85 minuts amb penalització -0,33 i distribució estadística IA + històric 81/16–81/25).
+          Escull entre <strong>Mode Pràctica</strong> (sense límit de temps, triant els temes i el nombre de preguntes) o <strong>Simulacre Oficial</strong> (70 preguntes + 7 de reserva en 85 minuts amb penalització -0,25 i distribució estadística IA + històric 81/16–81/25).
         </p>
 
         {/* Targetes de Mode */}
@@ -1649,7 +1649,7 @@ export default function PracticeTestView({
               </span>
             </div>
             <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300">
-              Temps oficial de 85 minuts, 70 preguntes puntuables + 7 de reserva, possibilitat de deixar en blanc, penalització -0,33 per error i proporció ponderada.
+              Temps oficial de 85 minuts, 70 preguntes puntuables + 7 de reserva, possibilitat de deixar en blanc, penalització -0,25 per error i proporció ponderada.
             </p>
           </div>
         </div>
