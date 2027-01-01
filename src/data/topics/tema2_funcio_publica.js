@@ -48,6 +48,17 @@ export const tema2FuncioPublica = {
           ]
         },
         {
+          type: 'table',
+          title: 'Mirall d’Aplicació i Personal: EBEP (RDL 5/2015) vs Text Únic (DL 1/1997)',
+          subtitle: 'A qui s’aplica, a qui NO s’aplica i les 4 categories clau',
+          headers: ['Eix', 'EBEP (RDL 5/2015 · estatal)', 'Text Únic (DL 1/1997 · català)'],
+          rows: [
+            ['Personal inclòs', 'Funcionaris i personal laboral d’Estat, CCAA, Ceuta/Melilla, ens locals, organismes vinculats i universitats públiques.', 'Personal funcionari i laboral de la Generalitat, universitats, corporacions locals i Consell Consultiu (inclou expressament Bombers, art. 3).'],
+            ['Exclosos destacats', 'Art. 4: 8 col·lectius amb normativa específica (ex. Forces Armades, Policia/Mossos, Jutges…); els bombers NO hi són.', 'NO s’aplica a: personal del Parlament, Síndic de Greuges, Sindicatura de Comptes ni ens de dret públic subjectes a dret privat.'],
+            ['Classes d’empleats', 'Carrera (art. 9) · Interí (art. 10) · Laboral fix/indefinit/temporal (art. 11) · Eventual (art. 12). Alerta: el Personal Directiu Professional (art. 13) NO és empleat públic!', 'Funcionari (art. 11) · Interí (art. 13, places reservades a carrera) · Laboral (art. 14).']
+          ]
+        },
+        {
           type: 'diagram',
           title: 'Radar de Divergències: Text Únic 1/1997 vs EBEP 5/2015',
           diagramType: 'public_service_map',
@@ -149,6 +160,19 @@ export const tema2FuncioPublica = {
           footnote: 'Per a bombers i personal de l\'Administració de la Generalitat, l\'autorització de compatibilitat correspon a Funció Pública.'
         },
         {
+          type: 'table',
+          title: 'Suspensió (EBEP vs TU) i les 4 Caixes de la Llei 21/1987 d’Incompatibilitats',
+          subtitle: 'Contrast directe terminològic i casos pràctics de compatibilitat/incompatibilitat',
+          headers: ['Bloc / Norma', 'Regla Exacta i Exemples Clau'],
+          rows: [
+            ['Suspensió: EBEP (art. 90) vs TU (art. 89)', '• EBEP: «Suspensió de funcions» (privació temporal arran d’expedient disciplinari o judicial).\n• TU (DL 1/97): «Suspensió d’ocupació» (provisional o ferma; pèrdua del lloc si supera 6 mesos, sense retribució).'],
+            ['Llei 21/1987 · Art. 1 (Aplicació)', 'Personal de la Generalitat, Sindicatura, Consell Consultiu, corporacions locals, empreses públiques > 50% capital públic i ens dotats > 50% per ingressos públics.'],
+            ['Llei 21/1987 · Art. 2 (Directament compatible)', 'Gestió del patrimoni personal/familiar · Seminaris/cursos/conferències de formació (≤ 75 h/any) · Tribunals/òrgans de selecció i exàmens · Patronats/mutualitats no retribuïts · Creació literària/artística/científica/tècnica · Col·loquis/mitjans ocasionals.'],
+            ['Llei 21/1987 · Art. 4 (2n lloc públic compatible)', 'Només per interès públic: docència vinculada al lloc principal, formació/selecció de personal, professor universitari associat a temps parcial o catedràtics/titulars universitaris d’infermeria/sanitat.'],
+            ['Llei 21/1987 · Art. 11 (Privada incompatible)', 'Activitats privades relacionades directament amb el servei · Consells d’administració d’empreses relacionades · Assumptes on s’hagi intervingut els 2 darrers anys · Empreses contractistes/participades pel sector públic o tenir > 10% del seu capital.']
+          ]
+        },
+        {
           type: 'mnemonic',
           title: 'Truc Incompatibilitats: 30 – 35 – 40 – 45 – 50',
           trick: 'Com menys sou base té el grup (A → E), més percentatge pot sumar del segon lloc públic (puja de 5 en 5!).',
@@ -189,6 +213,18 @@ export const tema2FuncioPublica = {
             ['Lleu', '2 mesos', '6 mesos']
           ],
           footnote: 'Fixa\'t que s\'inverteixen els extrems! A més, a l\'EBEP (art. 97.1), les FALTES lleus prescriuen als 6 mesos, mentre que les SANCIONS per faltes lleus prescriuen a l\'1 any! Al TU/Decret 243/1995 tant faltes com sancions lleus prescriuen als 2 mesos.'
+        },
+        {
+          type: 'table',
+          title: 'Qui incoa, qui informa i qui sanciona? (Text Únic / Decret 243/1995)',
+          subtitle: 'Cadena de poder disciplinari dins la Generalitat',
+          headers: ['Gravetat / Sanció', 'Òrgan competent per imposar', 'Procediment i garantia'],
+          rows: [
+            ['Faltes lleus', 'Secretaris Generals, Directors Generals o assimilats', 'Expedient sumari (5 + 5 + 3 dies) garantint audiència prèvia'],
+            ['Faltes greus', 'Secretari General del departament', 'Expedient ordinari (màx. 6 mesos) · dret a assistència lletrada'],
+            ['Faltes molt greus', 'Titular del Departament (Conseller/a)', 'Expedient ordinari (màx. 6 mesos) · dret a assistència lletrada'],
+            ['Separació del servei', 'Titular del Departament (Conseller/a)', 'Informe previ obligatori de la Comissió Tècnica de la Funció Pública']
+          ]
         },
         {
           type: 'diagram',

@@ -219,6 +219,43 @@ export const tema7GuardiaOrganigrama = {
           ]
         },
         {
+          type: 'table',
+          title: '4.4. Àmbit de Coordinació (Decret 276/2016, arts. 12–18): 3 Centres, Dependències i Funcions',
+          subtitle: 'Qui coordina, de qui depèn cada sala i diferències SCB vs SCT vs Parcs',
+          headers: ['Centre (Torn · Modalitat)', 'Posició i Habilitació', 'Dependència (qui mana sobre qui)', 'Funcions Clau (comunes vs pròpies)'],
+          rows: [
+            ['Sala Central de Bombers (SCB)\nTorn I · DI (presencial)', 'Cap de coordinació SCB\n(cal habilitació Ordre Conseller)', 'SGO = màxim responsable de la guàrdia. Disposa del CCB. Garanteix cobertura equilibrada a tot Catalunya.', '9 comunes (coordinar serveis, supervisar nivell, activar/mobilitzar, incidències, demanar recursos aliens, suport/peticions, informar CECAT, recopilar info) + Pròpies SCB: anàlisi diària del risc, brífings diaris, elaborar la TRI (Taula de Recursos d’Intervenció), constituir el CCB i facilitar info pública. Cap SCB: supervisa TRI i activa CCB.'],
+            ['Sales de Control Territorial (SCT)\nTorn I-SI · DI (presencial)', 'Cap de coordinació Territorial\n(cal habilitació Ordre Conseller)', 'Depèn OPERATIVAMENT de l’SCB i FUNCIONALMENT de la Divisió corresponent (avui 6 Sales per 8 Regions: Ebre→Tgn, Pirineus→Lleida).', 'Mateixes 9 comunes en el seu àmbit territorial + art. 22: determina el nivell de comandament inicial. Pròpia Cap SCT: encomanar als caps/sotscaps territorials activitats complementàries de la guàrdia. Participa als brífings diaris de l’SCB.'],
+            ['Parcs de Bombers\nTorn S-C-B1 · DI (presencial)', 'Cap de torn\n(sergent > caporal > bomber 1a; B1 excepcional = més antic)', 'Depèn FUNCIONALMENT del Cap de coordinació territorial.', '7 funcions pròpies del Cap de torn: assegurar relleu, comunicar incidències a l’SCT, vetllar per seguretat personal/instal·lacions, dirigir reunió informativa inicial, organitzar activitats diàries (revisió, manteniment i neteja de vehicles), supervisar informes d’actuació i omplir documents de gestió ordinària.']
+          ],
+          footnote: 'Caps de coordinació SCB i SCT: 14 funcions comunes (comandament sala, recursos, brífings, crides de reforç, relleu, coordinació externa, informar SGO/caps i informes). Exigeixen curs ISPC, pràctiques i aval final (Ordre del Conseller/a).'
+        },
+        {
+          type: 'table',
+          title: '4.5. Àmbit de Suport / Logístic (Decret 276/2016, art. 19) i Equivalència 2026',
+          subtitle: 'Estructura d’assessorament i suport tècnic, especialitzat i logístic als àmbits operatiu i de coordinació',
+          headers: ['Eix de l’art. 19', 'Contingut Vigent (Decret 276/2016)', 'Equivalència Organigrama 2026 (D. 12/2023 + 16/2026)'],
+          rows: [
+            ['Qui l’exerceix i modalitat', 'Posició de guàrdia o personal tècnic adscrit a la unitat de DGPEIS. Modalitat DI (presencial) o DLMI (localització) en torn rotatori.', 'Complementat per les noves categories de l’Escala de Suport (DL 14/2025: TECOR, TEOV, EPAF, TELOG).'],
+            ['Qui l’activa', 'Per instrucció del DG de DGPEIS, o activada per l’SCB a petició del cap d’intervenció, del cap de coordinació SCT o del de la SCB.', 'Mateix circuit operatiu a través de l’SCB i les 6 Sales Territorials.'],
+            ['Especialitats d’assessorament i logística', 'Comandament de sectors funcionals i suport:\n• GRAF (forestals)\n• GRAE (especials/rescat)\n• GRIT (riscos tecnològics)\n• GREC (estructures col·lapsades)\n• GROS (suport logístic)', 'Correspondència vigent dels noms antics:\n• GRAF → Àrea GRAF (Div. Emerg. Climàtiques i GOE)\n• GRAE → Àrea GEA (Unitat Muntanya/Caní + Aquàtica)\n• GRIT → Unitat de Riscos Tecnològics (Àrea Tècnica, Div. Operacions)\n• GREC → Unitat de Col·lapses Estructurals (Àrea Tècnica, Div. Operacions)\n• GROS → Suport logístic desplegat entre Àrea de Logística (nova 2026, Div. Planificació i Gestió) i USO (Div. Coordinació).'],
+            ['Les 6 funcions de suport', '1) Suport tècnic i logístic en intervencions · 2) Comandament del sector funcional propi · 3) Analitzar i identificar riscos · 4) Elaborar el pronòstic avançat de l’evolució · 5) Participar als brífings diaris de l’SCB · 6) Suport d’informes i investigacions de sinistres.', 'Missió transversal: assessorament i disseny d’estratègies tant per a l’àmbit operatiu com per al de coordinació.']
+          ],
+          footnote: 'Trampa d’examen: no confondre les sigles històriques del Decret 276/2016 (GRIT/GREC/GROS) amb la denominació vigent del Decret 12/2023 + 16/2026!'
+        },
+        {
+          type: 'table',
+          title: '4.6. Cadena de Comandaments (SISCOM) i Variabilitat del Nivell',
+          subtitle: 'Qui mana sobre qui des del Conseller fins al Cap d’Intervenció al sinistre',
+          headers: ['Nivell / Comandament', 'Abast i Competència Jeràrquica', 'Detall Clau / Variabilitat'],
+          rows: [
+            ['Conseller/a d’Interior', 'Comandament i direcció superior del Cos de Bombers de la Generalitat.', 'Habilita les posicions superiors mitjançant Ordre.'],
+            ['Director/a General (DGPEIS)', 'Comandament del Cos i direcció, coordinació i inspecció dels SPEIS i instal·lacions.', 'Desenvolupa els 5 nivells SISCOM per Circular (art. 23).'],
+            ['SGO (Cap de Bombers)', 'Màxim responsable de la guàrdia (els 3 àmbits) i comandament operatiu del Cos, tècnics i BV. Modalitat DLMI.', 'Pot exercir com a màxim comandament operatiu (Nivell 5). Suplent: inspector habilitat com a cap operatiu.'],
+            ['Cap Operatiu (N4) → Cap d’Intervenció (N1–N5)', 'El Cap Operatiu és el màxim comandament operatiu en l’àmbit territorial. El Cap d’Intervenció és el màxim comandament present al sinistre (N1–N5).', 'Variabilitat del nivell: el fixa el Cap de coordinació SCT, i es pot variar a petició del Cap d’intervenció o del Cap de coordinació territorial, per decisió del SGO via cap de coordinació SCB.']
+          ]
+        },
+        {
           type: 'diagram',
           title: 'Mapa Funcional: Departament d\'Interior (7+3) i Funcions de les 5 Subdireccions de la DGPEIS',
           diagramType: 't7_interior_funcions_esquema',

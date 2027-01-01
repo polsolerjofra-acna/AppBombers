@@ -336,17 +336,19 @@ export const tema1TeoriaFoc = {
         {
           type: 'table',
           title: 'Matriu Ràpida d’Agents Extintors: Principi d’Actuació i Idoneïtat per Classe de Foc',
-          subtitle: 'Síntesi operativa del Capítol 13 de MAN.GRAL.008 (mecanisme principal, secundari i usos)',
-          headers: ['Agent Extintor', 'Principi d’Extinció (Principal / Secundari)', 'Classe A (Sòlids)', 'Classe B (Líquids)', 'Classe C (Gasos)', 'Classe D (Metalls)', 'Presència Elèctrica'],
+          subtitle: 'Síntesi operativa del Capítol 13 de MAN.GRAL.008 + RIPCI vigent (RD 513/2017): principal, secundari i usos A–F',
+          headers: ['Agent Extintor', 'Principi d’Extinció (Principal / Secundari)', 'Classe A', 'Classe B', 'Classe C', 'Classe D', 'Classe F (Olis)', 'Tensió Elèctrica'],
           rows: [
-            ['Aigua a Raig', 'REFREDAMENT (principal, c = 1 kcal/kg·°C + vaporització endotèrmica 540 kcal/kg)', 'Excel·lent (focs profunds)', 'PROHIBIT (escampa)', 'No (només refrigerar envàs)', 'PROHIBIT (explosió H₂)', 'PROHIBIT (conductora)'],
-            ['Aigua Polvoritzada', 'REFREDAMENT (principal) + SUFOCACIÓ (secundari per vapor 1:1.700)', 'Excel·lent (superficials)', 'Acceptable (olis pesants)', 'Refrigeració i abatiment', 'PROHIBIT', 'Amb prudència / distància en BT'],
-            ['Escuma Física', 'SUFOCACIÓ (principal: manta aïllant) + REFREDAMENT (secundari per l’aigua)', 'Bona (humecta i cobreix)', 'EXCEL·LENT (AR en polars)', 'No (excepte GNL amb alta exp.)', 'PROHIBIT (porta aigua)', 'PROHIBIT (conductora)'],
-            ['Pols ABC (Polivalent)', 'INHIBICIÓ (radicals lliures) + SUFOCACIÓ (crosta vítria sobre brases)', 'Molt bona (fa crosta)', 'Molt bona', 'Bona (tallar gas primer)', 'NO (cal Pols Especial D)', 'Apta fins a 1.000 V (1 kV)'],
-            ['Pols BC (Convencional)', 'INHIBICIÓ catalítica negativa (principal; nul refredament)', 'Inadequada (no apaga brasa)', 'Excel·lent', 'Bona', 'NO', 'Apta fins a 1.000 V'],
-            ['CO₂ (Anhídrid carbònic)', 'SUFOCACIÓ (principal: desplaça O₂) + REFREDAMENT lleu (-78,5 °C)', 'Focs petits superficials', 'Bona en interiors', 'Poca eficàcia', 'PROHIBIT (reacciona amb Mg)', 'EXCEL·LENT (dielèctric i net)']
+            ['Aigua a Raig', 'REFREDAMENT (principal) + SUFOCACIÓ (secundari)', 'Excel·lent', 'PROHIBIT', 'No (refrigerar)', 'PROHIBIT (H₂)', 'PROHIBIT', 'PROHIBIT'],
+            ['Aigua Polvoritzada', 'REFREDAMENT (principal) + SUFOCACIÓ (vapor 1:1.700)', 'Excel·lent', 'Acceptable', 'Refrigeració', 'PROHIBIT', 'PROHIBIT', 'Amb prudència BT'],
+            ['Escuma Física', 'SUFOCACIÓ (manta) + REFREDAMENT (secundari)', 'Bona', 'EXCEL·LENT (AR polars)', 'No (tret GNL)', 'PROHIBIT', 'No específica', 'PROHIBIT'],
+            ['Pols ABC (Polivalent)', 'INHIBICIÓ (radicals) + SUFOCACIÓ (crosta)', 'Molt bona', 'Molt bona', 'Bona', 'NO', 'No recomanada', 'Fins a 1.000 V'],
+            ['Pols BC (Convencional)', 'INHIBICIÓ (principal; nul refredament)', 'Inadequada', 'Excel·lent', 'Bona', 'NO', 'No recomanada', 'Fins a 1.000 V'],
+            ['CO₂ (Anhídrid carbònic)', 'SUFOCACIÓ (principal) + REFREDAMENT (-78,5 °C)', 'Petits superf.', 'Bona interior', 'Poca eficàcia', 'PROHIBIT (Mg)', 'No recomanada', 'EXCEL·LENT (net)'],
+            ['Gasos / Halons (substituts FK-5-1-12, HFC)', 'INHIBICIÓ (principal) + SUFOCACIÓ / refredament', 'Acceptable', 'Adequada', 'Limitada', 'NO', 'NO', 'EXCEL·LENT (net)'],
+            ['Acetat de potassi (sals)', 'SUFOCACIÓ (principal: capa sabonosa) + REFREDAMENT (secundari)', 'No', 'No', 'No', 'NO', 'EXCEL·LENT', 'No (solució aquosa)']
           ],
-          footnote: 'Pàgina 2 de 2 del Resum Executiu del Tema 8. Recorda: combustió = EXOTÈRMICA (ΔH < 0) | vaporització/piròlisi = ENDOTÈRMICA (ΔH > 0).'
+          footnote: 'Pàgina 2 de 2 del Resum Executiu del Tema 8. Normativa vigent de manteniment/instal·lació: RIPCI RD 513/2017 (l’antic RD 1942/1993 està derogat!). Combustió = EXOTÈRMICA (ΔH < 0) | vaporització/piròlisi = ENDOTÈRMICA (ΔH > 0).'
         },
         {
           type: 'table',

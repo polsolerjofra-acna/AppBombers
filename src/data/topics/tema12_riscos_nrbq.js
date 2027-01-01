@@ -126,6 +126,25 @@ export const tema12RiscosNrbq = {
         },
         {
           type: 'table',
+          title: '2.2.2c. Parells NIP / ONU més preguntats a Examen (Referència ADR)',
+          subtitle: 'Els codis de panell taronja de més rendibilitat per memoritzar d’un cop d’ull',
+          headers: ['NIP (Kemler)', 'ONU', 'Substància', 'NIP (Kemler)', 'ONU', 'Substància'],
+          rows: [
+            ['239', '1001', 'Acetilè dissolt', '33', '1090', 'Acetona'],
+            ['268', '1005', 'Amoníac anhidre', '33', '1170', 'Etanol (alcohol etílic)'],
+            ['23', '1011/1012', 'Butà / Butilè', '30', '1202', 'Gasoil'],
+            ['20', '1013', 'Diòxid de carboni (CO₂)', '33', '1203', 'Gasolina'],
+            ['263', '1016', 'Monòxid de carboni (CO)', '23', '1965/1978', 'Butà / Propà comercial'],
+            ['268', '1017', 'Clor', '223', '1966', 'Hidrogen líquid refrigerat'],
+            ['23', '1049', 'Hidrogen comprimit', '23', '1971', 'Gas natural comprimit (GNC)'],
+            ['25', '1072', 'Oxigen comprimit', '223', '1972', 'Gas natural liquat (GNL)'],
+            ['225', '1073', 'Oxigen líquid refrigerat', '25', '1070', 'Òxid nitrós'],
+            ['23', '1075', 'GLP', '80', '1789', 'Àcid clorhídric']
+          ],
+          footnote: 'Truc: tots els ONU de la Classe 1 (explosius) comencen per 0 (0004–0513). Recorda 1202 = Gasoil (30) vs 1203 = Gasolina (33) i 1072 = O₂ comprimit (25) vs 1073 = O₂ líquid (225)!'
+        },
+        {
+          type: 'table',
           title: '2.2.3–2.4. Tipologia de Cisternes, Diamant NFPA 704, Detectors (Raman/FTIR) i Fitxes FDS',
           subtitle: 'Eines de reconeixement visual i instrumental del Capítol 2 de MAN.RRTT.000',
           headers: ['Element / Equip', 'Característica Tècnica Oficial', 'Clau d’Examen'],

@@ -62,6 +62,19 @@ export const tema6LleiBombersPc = {
           footnote: 'Art. 39–40 Segona activitat: tribunal de 3 metges (1 Departament, 1 interessat, 1 per sorteig CatSalut).'
         },
         {
+          type: 'table',
+          title: 'Jerarquia i Accés al Cos de Bombers (Llei 5/1994 + DL 14/2025)',
+          subtitle: 'Conseller/a d’Interior (comandament superior i potestat disciplinària) → 4 Escales',
+          headers: ['Categoria', 'Escala / Grup', 'Titulació i Antiguitat', 'Sistema d’Accés'],
+          rows: [
+            ['Inspector/a', 'Superior (A1)', 'Grau universitari · 3 anys com a sotsinspector (PI)', 'Lliure o PI (fins al 65% reserva) · Concurs-oposició + ISPC'],
+            ['Sotsinspector/a', 'Executiva (A2)', 'Grau universitari · 3 anys com a oficial (PI)', 'Lliure o PI (fins al 65% reserva) · Concurs-oposició + ISPC'],
+            ['Oficial · Sergent · Caporal · Bomber 1a', 'Tècnica (C1)', 'BTX / Grau mitjà · Bomber 1a: 2a/10a/5a · Caporal: 4a · Sergent/Oficial: 2a', 'Bomber 1a: lliure + ISPC + pràctiques · Comandaments: PI'],
+            ['TECOR · TEOV · EPAF · TELOG', 'De suport (DL 14/2025 · C1/C2)', 'Segons categoria (EPAF = C2)', 'Concurs-oposició lliure · NO promociona a les altres escales!']
+          ],
+          footnote: 'Conseller/a d’Interior: direcció, coordinació i inspecció del Cos, desplegament territorial, distincions i potestat disciplinària.'
+        },
+        {
           type: 'diagram',
           title: 'Esquema Visual: Escales, Categories, Suport (DL 14/2025) i Faltes (Llei 5/1994)',
           diagramType: 't6_bombers_escales_esquema',
@@ -147,6 +160,16 @@ export const tema6LleiBombersPc = {
             ['SO.2', 'Emergència', 'Màxim nivell d’emergència a escala autonòmica.', 'Requereix recursos d’altres AAPP no assignats al pla (inclosa l’AGE).'],
             ['SO.3', 'Emergència', 'Emergència d’Interès Nacional (supracomunitària o estats art. 116 CE).', 'Declara i dirigeix el Ministre de l’Interior (tots els recursos).'],
             ['SO.4', 'Recuperació', 'Consecutiva o simultània a l’emergència fins a restablir serveis bàsics.', 'Ajudes no indemnitzatòries; coordinació estatal-autonòmica-local.']
+          ]
+        },
+        {
+          type: 'table',
+          title: 'Les 2 Autoritats de Protecció Civil (Llei 4/1997): Qui mana i què és delegable?',
+          subtitle: 'El Govern NO és autoritat de PC: només ho són el Conseller/a d’Interior i l’Alcalde',
+          headers: ['Autoritat', 'Competències Principals', 'Delegació / Indelegables'],
+          rows: [
+            ['Conseller/a d’Interior\n(autoritat superior a Catalunya)', '• Elaborar i sotmetre al Govern PROCICAT i plans especials.\n• Catàleg de recursos mobilitzables.\n• Activar i desactivar plans d’àmbit de Catalunya.\n• Direcció superior del CECAT i presidir la CPCC.\n• Potestat sancionadora.', 'Sense perjudici de la direcció/coordinació del Govern. Presideix la CPCC (òrgan consultiu, coordinador i homologador superior).'],
+            ['Alcalde\n(autoritat local superior)', '• Elaborar i sotmetre al Ple municipal PBEM, PEM i PAM.\n• Activar/desactivar plans municipals.\n• Direcció superior del CECOPAL i presidir la CMPC.\n• Requerir col·laboració i inspecció (art. 25).', 'DELEGABLES: disposicions, activar/desactivar plans municipals, CECOPAL, requerir col·laboració, inspecció i presidir CMPC (art. 40.3: tinents d’alcalde o regidors).\nINDELEGABLES: sotmetre plans al Ple, catàleg de recursos i comandament superior local.']
           ]
         }
       ]

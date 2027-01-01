@@ -211,6 +211,14 @@ export const OUTLINES_PART3 = {
                 '1. Preparació de la visita → 2. Visita a l’establiment → 3. Elaboració i introducció de dades (SIG)',
                 '4. Validació → 5. Distribució (digital i paper) → 6. Manteniment'
               ]
+            },
+            {
+              title: 'Extintors (ref. complementària CTE DB-SI + RIPCI RD 513/2017)',
+              bullets: [
+                'Portàtil ≤ 20 kg · Mòbil > 20 kg · Eficàcia mínima estàndard: 21A-113B (pols ABC 6 kg)',
+                'Recorregut màx. ≤ 15 m · Part superior a 80–120 cm del terra',
+                'Manteniment: 3 mesos · 1 any (UNE 23210) · retimbratge cada 5 anys (màx. 3 cops: 5, 10, 15a) · Vida útil màxima: 20 anys'
+              ]
             }
           ]
         }
@@ -1142,6 +1150,13 @@ export const OUTLINES_PART3 = {
               children: [
                 'Antiesquitxos (§5.5.1): Tipus 3 i Tipus 4 segons EN 465',
                 'Equips d’emergència (§5.5.2): Tipus 1 (ET) segons EN 943-2! (EN 943-1 tipus 1a/1b/1c és per a indústria química, NO bombers)'
+              ]
+            },
+            {
+              title: 'Parells NIP / ONU més preguntats (Referència ADR)',
+              bullets: [
+                '239/1001 Acetilè · 268/1005 Amoníac · 268/1017 Clor · 263/1016 CO · 20/1013 CO₂ · 23/1049 H₂',
+                '25/1072 O₂ comprimit vs 225/1073 O₂ líquid · 30/1202 Gasoil vs 33/1203 Gasolina · 23/1965 GLP (butà/propà) · 223/1972 GNL · 80/1789 HCl'
               ]
             }
           ]

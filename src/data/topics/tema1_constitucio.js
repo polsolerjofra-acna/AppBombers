@@ -77,6 +77,17 @@ export const tema1Constitucio = {
           footnote: 'Disposicions EAC: 15 Addicionals · 2 Transitòries · 1 Derogatòria · 4 Finals.'
         },
         {
+          type: 'table',
+          title: 'Taula Mirall llampec: CE (1978) vs EAC (2006)',
+          subtitle: 'Dates clau i fórmula estructural per memoritzar en 10 segons',
+          headers: ['Eix', 'CE (1978) — 1 · 1 · 10 · 4 · 9 · 1 · 1', 'EAC (LO 6/2006) — 1 · 1 · 7 · 15 · 2 · 1 · 4'],
+          rows: [
+            ['Dates clau', 'Aprovació Corts: 31/10/78 · Referèndum: 06/12/78 · Sanció: 27/12/78 · Publicació i vigor: 29/12/78', 'Parlament: 30/09/05 · Congrés: 30/03/06 · Senat: 10/05/06 · Referèndum: 18/06/06 · Sanció: 19/07/06 · Publicació: 20/07/06 · Vigor: 09/08/06'],
+            ['Articles i estructura', '169 articles · 1 Preàmbul · 1 T. Preliminar · 10 Títols (I–X)', '223 articles · 1 Preàmbul · 1 T. Preliminar · 7 Títols (I–VII)'],
+            ['Disposicions', '4 Addicionals · 9 Transitòries · 1 Derogatòria · 1 Final', '15 Addicionals · 2 Transitòries · 1 Derogatòria · 4 Finals']
+          ]
+        },
+        {
           type: 'text',
           heading: '1.2 Títol Preliminar: definició d\'Estat (art. 1) i 7 principis (art. 9.3)',
           paragraphs: [
@@ -290,6 +301,20 @@ export const tema1Constitucio = {
             ['Director General (art. 14)', '5 facultats: gestió àmbit assignat i informe anual al Conseller sobre funcionament del servei']
           ],
           footnote: 'Les comissions interdepartamentals (art. 49) les crea el Govern i tenen 5 continguts tancats. L\'art. 50 preveu òrgans temporals a termini fix.'
+        },
+        {
+          type: 'table',
+          title: 'Taula Mirall de Poder: Òrgans de l’Estat ↔ Òrgans de Catalunya (qui nomena i controla a qui)',
+          subtitle: 'Comparativa corregida i vigent (inclou Llei 3/2022 del CGE i LO 3/1980 del Consell d’Estat)',
+          headers: ['Àmbit / Funció', 'Òrgan Estatal (qui nomena / mandat)', 'Òrgan Català (qui nomena / mandat)'],
+          rows: [
+            ['Alt òrgan consultiu del Govern', 'Consell d’Estat (LO 3/1980): suprem òrgan consultiu. Composició variable (president + consellers permanents + nats —incl. expresidents— + 10 electius per 4 anys).', 'Comissió Jurídica Assessora (CJA): 15 membres (13 electius nomenats pel Govern per 6 anys, renovats per terços cada 2 anys + 2 nats: Dir. Gabinet Jurídic i Dir. IEA).'],
+            ['Defensa de drets (control)', 'Defensor del Poble: 1 membre elegit pel Congrés (3/5) i ratificat pel Senat (3/5). Mandat: 5 anys.', 'Síndic de Greuges: 1 membre elegit pel Parlament (3/5). Mandat: 6 anys (no renovable).'],
+            ['Cúspide judicial ordinària', 'Tribunal Suprem (5 sales: Civil, Penal, Contenciós, Social, Militar) · mateix president que el CGPJ (20 vocals + president, 5 anys).', 'Tribunal Superior de Justícia de Catalunya (TSJC, 4 sales: civil/penal, contenciós, social) · president proposat pel CGPJ i nomenat pel Rei.'],
+            ['Control de constitucionalitat / estatutari', 'Tribunal Constitucional: 12 membres nomenats pel Rei (4 Congrés 3/5 · 4 Senat 3/5 · 2 Govern · 2 CGPJ). Mandat: 9 anys (renovació 1/3 cada 3; president 3 anys).', 'Consell de Garanties Estatutàries (CGE): 9 membres nomenats pel President de la Generalitat (6 Parlament 3/5 + 3 Govern). Mandat: 6 anys no reelegibles (Llei 3/2022); dictàmens NO vinculants (art. 76.4 anul·lat).'],
+            ['Fiscalització econòmica externa', 'Tribunal de Comptes: fiscalitzador suprem dels comptes públics. Depèn directament de les Corts Generals.', 'Sindicatura de Comptes: 7 síndics (15 anys exp.) elegits pel Parlament (3/5). Mandat: 6 anys (renovable 1 cop). Síndic Major elegit entre ells per 3 anys. Depèn del Parlament.']
+          ],
+          footnote: 'Alerta amb resums antics: el mandat dels membres del CGE ja NO és de 9 anys sinó de 6 anys (reforma Llei 3/2022), i el Consell d’Estat no té un número fix de 29 membres.'
         },
         {
           type: 'text',

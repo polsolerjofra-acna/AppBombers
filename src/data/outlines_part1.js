@@ -324,6 +324,16 @@ export const OUTLINES_PART1 = {
                 'Suplència: substitució temporal del titular en casos de vacant, absència o malaltia sense alterar la competència de l\'òrgan',
                 'Ex. Conseller: suplit per un altre Conseller designat pel President · Secretari/Director General: segons prevegi el decret d\'estructura'
               ]
+            },
+            {
+              title: 'Mirall Estat ↔ Catalunya (qui nomena i controla)',
+              bullets: [
+                'CE (1-1-10-4-9-1-1 · 169 arts.) vs EAC (1-1-7-15-2-1-4 · 223 arts.)',
+                'Consell d\'Estat (LO 3/1980, variable) ↔ CJA (15 membres: 13 electius 6a + 2 nats)',
+                'Defensor del Poble (Congrés 3/5 + Senat 3/5 · 5a) ↔ Síndic de Greuges (Parlament 3/5 · 6a)',
+                'TC (12 membres · 9a · 1/3 cada 3) ↔ CGE (9 membres: 6 Parl. + 3 Gov. · 6a Llei 3/2022, NO vinculant)',
+                'Tribunal de Comptes (Corts) ↔ Sindicatura de Comptes (7 síndics · Parlament 3/5 · 6a; Síndic Major 3a)'
+              ]
             }
           ]
         }
@@ -516,6 +526,15 @@ export const OUTLINES_PART1 = {
               children: [
                 'Text Únic i Decret 243/1995: Molt greus = 6 anys · Greus = 2 anys · Lleus = 2 mesos',
                 'EBEP (art. 97): Molt greus = 3 anys · Greus = 2 anys · Lleus = 6 mesos'
+              ]
+            },
+            {
+              title: 'Qui sanciona (TU/D.243/95) i Incompatibilitats (Llei 21/1987)',
+              bullets: [
+                'Lleus: SG/DG (sumari 5+5+3 dies) · Greus: SG (ordinari màx. 6m) · Molt greus: Conseller · Separació: informe previ Comissió Tècnica FP',
+                'Suspensió: EBEP art. 90 (funcions) vs TU art. 89 (ocupació, perd lloc > 6m)',
+                'TU NO s\'aplica a Parlament, Síndic de Greuges ni Sindicatura · Directiu Professional (art. 13 EBEP) NO és empleat públic',
+                'Llei 21/1987: art. 2 compatibles (patrimoni, ≤75h/any, tribunals, creació) · art. 4 (docència) · art. 11 (2 anys previs, >10% capital)'
               ]
             }
           ]
@@ -1142,6 +1161,14 @@ export const OUTLINES_PART1 = {
                 'Molt greus: Alcalde <20.000 (2M), 20.000–50.000 (10M), >50.000 (25M) · Conseller (25M) · Govern (100M)',
                 'Greus: fins al 50% del màxim · Lleus: fins al 10% del màxim'
               ]
+            },
+            {
+              title: 'Autoritats PC (Conseller vs Alcalde) i Accés 4 Escales',
+              bullets: [
+                'Conseller/a (Llei 5/1994): direcció superior i potestat disciplinària · Escales: Superior (A1, PI 65%, 3a) · Executiva (A2, PI 65%, 3a) · Tècnica (C1) · Suport (DL 14/2025, NO promociona)',
+                'PC (Llei 4/1997): només 2 autoritats (Conseller i Alcalde; el Govern NO ho és!). Conseller presideix CPCC i dirigeix CECAT',
+                'Alcalde delegables: disposicions, activar plans municipals, CECOPAL, inspecció i CMPC (art. 40.3) · Indelegables: sotmetre plans al Ple, catàleg i comandament superior local'
+              ]
             }
           ]
         }
@@ -1300,6 +1327,15 @@ export const OUTLINES_PART1 = {
                 '8 Regions d\'Emergències (inclou Pirineus; cadascuna amb Àrea Operacions, Àrea Gestió i Servei Administració)',
                 '19 Unitats Territorials (3 a Metro Nord, Metro Sud i Girona; 2 a la resta · inspeccionen parcs, però els parcs pengen d\'Àrea Operacions)',
                 '6 Sales Territorials (Terres de l\'Ebre → Tarragona; Pirineus → Lleida) · 7 Unitats de Prevenció (orgànicament SG Tècnica, funcionalment Regió; Pirineus → Lleida)'
+              ]
+            },
+            {
+              title: 'Àmbit de Coordinació i Àmbit de Suport / Logístic (D. 276/2016)',
+              bullets: [
+                '3 Centres (DI): SCB (torn I, TRI i CCB, 9 func. comunes + pròpies) · SCT (torn I-SI, depèn operat. SCB i func. Divisió, fixa nivell art. 22) · Parcs (Cap torn S-C-B1, B1 més antic, 7 func., depèn func. Cap coord. SCT)',
+                'Caps de coordinació SCB/SCT: 14 func. comunes + habilitació Ordre Conseller (curs ISPC, pràctiques i aval)',
+                'Àmbit de Suport (art. 19 · DI o DLMI): activat per instrucció DG o per l\'SCB (a petició cap intervenció/SCT/SCB) · 6 funcions (suport tècnic/logístic, sector funcional, riscos, pronòstic avançat, brífings SCB, informes)',
+                'Equivalència 2026: GRIT → Unitat Riscos Tecnològics · GREC → Unitat Col·lapses Estructurals · GROS → Àrea de Logística (2026) / USO'
               ]
             }
           ]
@@ -1465,6 +1501,13 @@ export const OUTLINES_PART1 = {
               children: [
                 'CO₂: liquat a ~60 bar (20 °C); surt a -78,5 °C ("neu carbònica"); dielèctric i net; ineficaç a l\'exterior i asfixiant en tancats',
                 'Gasos Nets (Inergen, Argonite, FM-200, Novec 1230): dielèctrics sense residu per a CPD i museus'
+              ]
+            },
+            {
+              title: 'Mètode Principal vs Secundari i Classe F (RIPCI RD 513/2017)',
+              bullets: [
+                'Aigua: refredament / sufocació · Escuma: sufocació / refredament · CO₂: sufocació / refredament · Pols ABC: inhibició / sufocació',
+                'Halons/substituts (FK-5-1-12, HFC): inhibició / sufocació · Acetat de potassi (sals, Classe F): sufocació (capa sabonosa) / refredament (RD 513/2017 vigent, NO RD 1942/1993!)'
               ]
             }
           ]
