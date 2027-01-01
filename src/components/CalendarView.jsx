@@ -158,8 +158,8 @@ export default function CalendarView({
       (new Date(`${examISO}T12:00:00Z`).getTime() - new Date(`${isoDate}T12:00:00Z`).getTime()) / 86400000
     );
     const weekdayIdx = (new Date(`${isoDate}T12:00:00`).getDay() + 6) % 7; // 0=Dl .. 6=Dg
-    const isInLast30Days = diff >= 1 && diff <= 30;
-    const isPhase1 = diff >= 10 && diff <= 30;
+    const isInLast30Days = diff >= 1 && diff <= 29;
+    const isPhase1 = diff >= 10 && diff <= 29;
     const isPhase2Paper = diff >= 3 && diff <= 9;
     const isPhase3Taper = diff >= 1 && diff <= 2;
     const isInLast9Days = diff >= 1 && diff <= 9;
@@ -261,10 +261,31 @@ export default function CalendarView({
           { label: '35 min · 15 min deducció mental + 20 min fallades', action: 'tricks' },
           { label: '20 min · Imprimir i deixar llestos els 9 simulacres en paper (Fase 2)', action: null }
         ]
+      },
+      '2026-12-31': {
+        tag: 'Cap d’Any',
+        cellLine: 'Mogut → 1 gen',
+        cellBadge: '🥂 Descans',
+        title: '🥂 Cap d’Any (31/12) · Reorganitzat a l’1 de gener',
+        subtitle: 'Els 4 temes (T6, T12, T29, T34) passen nets a l’1 de gener (D29). Així la Fase 1 queda en 20 dies exactes (1 gen → 20 gen = 2 voltes completes als 34 temes).',
+        reviewTopicNums: [],
+        extraTopicNums: [],
+        tasks: [
+          { label: 'T6, T12, T29, T34 recuperats el dv 1 gen (sense simulacre · 4 h exactes)', action: null },
+          { label: 'Simulacre desplaçat al ds 2 gen (en paper si arriba el material, o a l’app)', action: null }
+        ]
       }
     }),
     []
   );
+
+  const getSprintTopicsForDate = (isoDate) => {
+    const meta = getSprintDayMeta(isoDate);
+    if (meta.isExamDay || meta.isPhase3Taper || !meta.isInLast30Days) return [];
+    const cycleIdx = Math.max(0, 29 - meta.daysLeft) % 10;
+    const dayTopics = tenDaySprintSchedule[cycleIdx] || [];
+    return meta.isPhase2Paper ? dayTopics.slice(0, 2) : dayTopics;
+  };
 
   const getReviewsForDate = (isoDate) => {
     const bridge = BRIDGE_DAYS_PLAN[isoDate];
@@ -279,7 +300,7 @@ export default function CalendarView({
     }
     if ((isSprintActive || meta.isInLast30Days) && isoDate >= todayISO) {
       const cycleIdx = meta.isInLast30Days
-        ? Math.max(0, 30 - meta.daysLeft) % 10
+        ? Math.max(0, 29 - meta.daysLeft) % 10
         : Math.abs(Math.floor(new Date(`${isoDate}T12:00:00Z`).getTime() / 86400000)) % 10;
       const dayTopics = tenDaySprintSchedule[cycleIdx] || [];
       const activeList = meta.isPhase2Paper ? dayTopics.slice(0, 2) : dayTopics;
@@ -820,6 +841,8 @@ export default function CalendarView({
                 .filter(Boolean)
             : meta.isExamDay || meta.isPhase3Taper
             ? []
+            : meta.isInLast30Days
+            ? getSprintTopicsForDate(iso)
             : getReviewsForDate(iso);
           rows.push({ iso, label: `${dayNum} ${monthShort}`, wd, bridge, meta, revTopics });
         }
@@ -875,7 +898,9 @@ export default function CalendarView({
                     const taskText = bridge
                       ? iso === '2026-12-29'
                         ? '📝 Simulacre diagnòstic 77 + Auditoria 4 caixes + fallades'
-                        : '⚡ Parells trampa + Lleis T1–T7 + imprimir 9 simulacres'
+                        : iso === '2026-12-30'
+                        ? '⚡ Parells trampa + Lleis T1–T7 + imprimir 9 simulacres'
+                        : '🥂 Cap d’Any · T6, T12, T29, T34 moguts a l’1 gen (2 voltes D29–D10)'
                       : meta.isExamDay
                       ? '🎯 Examen oficial Bombers Generalitat'
                       : meta.isPhase3Taper
@@ -884,6 +909,8 @@ export default function CalendarView({
                       ? `📄 Simulacre IMPRÈS en paper + Auditoria + subapartats${meta.isCalcDay ? ' + 🧮 15m' : ''}`
                       : meta.isSundayReview
                       ? '🌿 Consolidació errors + subapartats + descans (0 sim)'
+                      : iso === '2027-01-02'
+                      ? '📝 Sim 77 (en paper si arriba el material, o app) + 10m fórmules'
                       : `${meta.isSimDay ? '📝 Sim 77' : '🔍 Errors ampliat'}${meta.isCalcDay ? ' + 🧮 Càlcul 20m' : ''} + 5m fórmules`;
                     return (
                       <tr
@@ -1279,7 +1306,7 @@ export default function CalendarView({
                           : meta.isPhase2Paper
                           ? `📄 FASE 2 · D9–D3 (Falten ${meta.daysLeft} dies) · Simulacre Imprès Diari + Cirurgia de Subapartats`
                           : meta.isPhase1
-                          ? `🔥 FASE 1 · D30–D10 (Falten ${meta.daysLeft} dies) · Precisió 7,5 → 9/10`
+                          ? `🔥 FASE 1 · D29–D10 (Falten ${meta.daysLeft} dies) · Precisió 7,5 → 9/10`
                           : `🔥 Mode Cicle 10 Dies · 34 Temes`}
                       </span>
                       <span className="text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-amber-200/80 dark:bg-amber-900/60">
@@ -1293,7 +1320,7 @@ export default function CalendarView({
                     {meta.isInLast30Days && (
                       <div className="flex flex-wrap gap-1.5 text-[10px] font-semibold">
                         <span className={`px-2 py-0.5 rounded-md ${meta.isPhase1 ? 'bg-purple-600 text-white' : 'bg-white/70 dark:bg-slate-900/60 text-slate-600 dark:text-slate-300'}`}>
-                          Fase 1 · D30–10: 3–4 temes + 5 Sim/set + 2 Càlc/set
+                          Fase 1 · D29–10: 3–4 temes + 5 Sim/set + 2 Càlc/set
                         </span>
                         <span className={`px-2 py-0.5 rounded-md ${meta.isPhase2Paper ? 'bg-rose-600 text-white' : 'bg-white/70 dark:bg-slate-900/60 text-slate-600 dark:text-slate-300'}`}>
                           Fase 2 · D9–3: Paper diari + 2 temes + Subapartats
@@ -1326,7 +1353,9 @@ export default function CalendarView({
                         <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl bg-white dark:bg-slate-900 border border-purple-200 dark:border-purple-900/60 px-3 py-2.5">
                           <div>
                             <div className="text-xs font-extrabold text-purple-700 dark:text-purple-300">
-                              📝 75 min · Simulacre 77 preguntes (-0,25/error · 5/setmana)
+                              {selectedDate === '2027-01-02'
+                                ? '📝 75 min · Simulacre 77 (en paper si t’arriba el material, o a l’app · -0,25)'
+                                : '📝 75 min · Simulacre 77 preguntes (-0,25/error · 5/setmana)'}
                             </div>
                             <div className="text-[11px] text-slate-500 dark:text-slate-400">
                               Regla EV: 0 descartades = en blanc · 2 descartades (50/50) = contesta sempre!
