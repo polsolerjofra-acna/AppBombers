@@ -158,8 +158,8 @@ export default function CalendarView({
       (new Date(`${examISO}T12:00:00Z`).getTime() - new Date(`${isoDate}T12:00:00Z`).getTime()) / 86400000
     );
     const weekdayIdx = (new Date(`${isoDate}T12:00:00`).getDay() + 6) % 7; // 0=Dl .. 6=Dg
-    const isInLast30Days = diff >= 1 && diff <= 29;
-    const isPhase1 = diff >= 10 && diff <= 29;
+    const isInLast30Days = diff >= 1 && diff <= 30;
+    const isPhase1 = diff >= 10 && diff <= 30;
     const isPhase2Paper = diff >= 3 && diff <= 9;
     const isPhase3Taper = diff >= 1 && diff <= 2;
     const isInLast9Days = diff >= 1 && diff <= 9;
@@ -264,25 +264,41 @@ export default function CalendarView({
       },
       '2026-12-31': {
         tag: 'Cap d’Any',
-        cellLine: 'Mogut → 1 gen',
+        cellLine: 'Recuperat 1–3 gen',
         cellBadge: '🥂 Descans',
-        title: '🥂 Cap d’Any (31/12) · Reorganitzat a l’1 de gener',
-        subtitle: 'Els 4 temes (T6, T12, T29, T34) passen nets a l’1 de gener (D29). Així la Fase 1 queda en 20 dies exactes (1 gen → 20 gen = 2 voltes completes als 34 temes).',
+        title: '🥂 Cap d’Any (31/12) · Redistribuït entre l’1 i el 3 de gener',
+        subtitle: 'T12 fet l’1 gen · T29 passa al ds 2 gen · T34 passa al dg 3 gen (i T30 al dl 4 gen per mantenir màx. 4 temes/dia).',
         reviewTopicNums: [],
         extraTopicNums: [],
         tasks: [
-          { label: 'T6, T12, T29, T34 recuperats el dv 1 gen (sense simulacre · 4 h exactes)', action: null },
-          { label: 'Simulacre desplaçat al ds 2 gen (en paper si arriba el material, o a l’app)', action: null }
+          { label: '1 gen: T11, T20, T31 + T12 i T7 ja fets ✓', action: null },
+          { label: '2 gen (Avui): T8, T15, T26 + T29 (recuperat) + Simulacre si arriba material', action: null },
+          { label: '3 gen (Demà): T1, T10, T24 + T34 (recuperat · diumenge sense simulacre)', action: null }
         ]
       }
     }),
     []
   );
 
+  const SPRINT_DATE_OVERRIDES = React.useMemo(
+    () => ({
+      '2027-01-02': [8, 15, 26, 29],
+      '2027-01-03': [1, 10, 24, 34],
+      '2027-01-04': [5, 14, 23, 30]
+    }),
+    []
+  );
+
   const getSprintTopicsForDate = (isoDate) => {
+    const overrideNums = SPRINT_DATE_OVERRIDES[isoDate];
+    if (overrideNums) {
+      return overrideNums
+        .map((num) => topics.find((t) => t.number === num))
+        .filter(Boolean);
+    }
     const meta = getSprintDayMeta(isoDate);
     if (meta.isExamDay || meta.isPhase3Taper || !meta.isInLast30Days) return [];
-    const cycleIdx = Math.max(0, 29 - meta.daysLeft) % 10;
+    const cycleIdx = Math.max(0, 30 - meta.daysLeft) % 10;
     const dayTopics = tenDaySprintSchedule[cycleIdx] || [];
     return meta.isPhase2Paper ? dayTopics.slice(0, 2) : dayTopics;
   };
@@ -298,9 +314,14 @@ export default function CalendarView({
     if (meta.isExamDay || meta.isPhase3Taper) {
       return [];
     }
+    if (SPRINT_DATE_OVERRIDES[isoDate] && isoDate >= todayISO) {
+      return SPRINT_DATE_OVERRIDES[isoDate]
+        .map((num) => topics.find((t) => t.number === num))
+        .filter((t) => t && !isDoneOnDate(t.id, isoDate));
+    }
     if ((isSprintActive || meta.isInLast30Days) && isoDate >= todayISO) {
       const cycleIdx = meta.isInLast30Days
-        ? Math.max(0, 29 - meta.daysLeft) % 10
+        ? Math.max(0, 30 - meta.daysLeft) % 10
         : Math.abs(Math.floor(new Date(`${isoDate}T12:00:00Z`).getTime() / 86400000)) % 10;
       const dayTopics = tenDaySprintSchedule[cycleIdx] || [];
       const activeList = meta.isPhase2Paper ? dayTopics.slice(0, 2) : dayTopics;
@@ -900,7 +921,7 @@ export default function CalendarView({
                         ? '📝 Simulacre diagnòstic 77 + Auditoria 4 caixes + fallades'
                         : iso === '2026-12-30'
                         ? '⚡ Parells trampa + Lleis T1–T7 + imprimir 9 simulacres'
-                        : '🥂 Cap d’Any · T6, T12, T29, T34 moguts a l’1 gen (2 voltes D29–D10)'
+                        : '🥂 Cap d’Any · T12 fet 1 gen · T29→2 gen · T34→3 gen'
                       : meta.isExamDay
                       ? '🎯 Examen oficial Bombers Generalitat'
                       : meta.isPhase3Taper
@@ -1306,7 +1327,7 @@ export default function CalendarView({
                           : meta.isPhase2Paper
                           ? `📄 FASE 2 · D9–D3 (Falten ${meta.daysLeft} dies) · Simulacre Imprès Diari + Cirurgia de Subapartats`
                           : meta.isPhase1
-                          ? `🔥 FASE 1 · D29–D10 (Falten ${meta.daysLeft} dies) · Precisió 7,5 → 9/10`
+                          ? `🔥 FASE 1 · D30–D10 (Falten ${meta.daysLeft} dies) · Precisió 7,5 → 9/10`
                           : `🔥 Mode Cicle 10 Dies · 34 Temes`}
                       </span>
                       <span className="text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-amber-200/80 dark:bg-amber-900/60">
@@ -1320,7 +1341,7 @@ export default function CalendarView({
                     {meta.isInLast30Days && (
                       <div className="flex flex-wrap gap-1.5 text-[10px] font-semibold">
                         <span className={`px-2 py-0.5 rounded-md ${meta.isPhase1 ? 'bg-purple-600 text-white' : 'bg-white/70 dark:bg-slate-900/60 text-slate-600 dark:text-slate-300'}`}>
-                          Fase 1 · D29–10: 3–4 temes + 5 Sim/set + 2 Càlc/set
+                          Fase 1 · D30–10: 3–4 temes + 5 Sim/set + 2 Càlc/set
                         </span>
                         <span className={`px-2 py-0.5 rounded-md ${meta.isPhase2Paper ? 'bg-rose-600 text-white' : 'bg-white/70 dark:bg-slate-900/60 text-slate-600 dark:text-slate-300'}`}>
                           Fase 2 · D9–3: Paper diari + 2 temes + Subapartats
