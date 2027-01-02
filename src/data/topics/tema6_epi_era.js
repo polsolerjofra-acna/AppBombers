@@ -127,6 +127,21 @@ export const tema6EpiEra = {
             ['3.5. Caputxa de rescat', 'Connectada a l’ERA del bomber', 'Evacuació ràpida de víctimes en fum/manca d’O₂; en compartir el subministrament d’aire, el temps disponible es redueix (no pensada per a ús prolongat).']
           ],
           footnote: 'Memoritza literalment: 170 bar = "Bip-bip" (meitat temps) · 110 bar = "Bip-bip" + "Bip-bip" (iniciar sortida) · 60 bar = so continu fins a 0 bar (reserva ~25%). Home mort: 30" + 10" (desactivació manual!).'
+        },
+        {
+          type: 'visualGuide',
+          code: 'MAN.SEGU.000 · §3.2',
+          title: 'Les 4 Parts Principals d’un Equip ERA',
+          imageSrc: '/manual-figures/t20_parts_era.jpg',
+          imageAlt: 'Parts d’un equip ERA: ampolla, reductor de pressió, manòmetre i regulador a demanda',
+          sourceLabel: 'Imatge oficial: MAN.SEGU.000 v.1 (pàg. 19) — EPI i ERA',
+          metrics: [
+            { value: '300 bar', label: 'Ampolla d’aire comprimit' },
+            { value: 'Reductor', label: 'Alta → mitja pressió + xiulet' },
+            { value: 'Regulador', label: 'A demanda a la màscara' }
+          ],
+          example: 'El reductor baixa la pressió de 300 bar de l’ampolla a mitja pressió de treball; el regulador subministra aire a demanda quan el bomber inspira.',
+          keyPoint: 'El manòmetre permet controlar l’autonomia i la reserva del 25% — la vàlvula a demanda manté pressió positiva dins la màscara!'
         }
       ]
     },

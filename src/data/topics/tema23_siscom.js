@@ -138,6 +138,21 @@ export const tema23Siscom = {
             'Memoritza la frase "El Meu Gos Salta Zones Amb Comandament" per recordar l’ordre exacte de menor (1) a major (7):\n1. E-quip (1 binomi o 1 dotació → fa Tasques)\n2. M-aniobra (conjunt d’accions tàctiques)\n3. G-rup (diversos equips fent una maniobra)\n4. S-ector (divisió geogràfica o funcional)\n5. Z-ona (agrupa diversos sectors quan n’hi ha > 5)\n6. À-rea Funcional (Operacions / Suport)\n7. C-omandament de la Intervenció (CI).',
           example:
             'Pregunta clàssica d’examen: Què inclou una Zona? Diversos Sectors (Equip → Maniobra → Grup → Sector → Zona → Àrees Funcionals → CI)!'
+        },
+        {
+          type: 'visualGuide',
+          code: 'MAN.COMD.001 · §5',
+          title: 'Organigrama SISCOM Bombers de la Generalitat',
+          imageSrc: '/manual-figures/t22_organigrama_siscom.jpg',
+          imageAlt: 'Organigrama modular del sistema de comandament SISCOM',
+          sourceLabel: 'Imatge oficial: MAN.COMD.001 v.2 (pàg. 11) — SISCOM',
+          metrics: [
+            { value: 'Cap d’Intervenció', label: 'Comandament únic' },
+            { value: 'Operacions', label: 'Executa el PAI' },
+            { value: 'Suport · Plan. · Log.', label: 'Staff, informació i recursos' }
+          ],
+          example: 'Quan l’incident creix, el Cap d’Intervenció delega les àrees funcionals (Operacions, Suport, Planificació i Logística) mantenint un tram de control curt i simple.',
+          keyPoint: 'En incidents quotidians (SISCOM 1) el Cap d’Intervenció assumeix totes les funcions; l’estructura és modular i escalable!'
         }
       ]
     },

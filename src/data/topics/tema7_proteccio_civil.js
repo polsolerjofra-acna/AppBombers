@@ -127,6 +127,21 @@ export const tema7ProteccioCivil = {
           trick:
             "• 5 fases del cicle de vida (R-A-I-M-S): 1. Redacció → 2. Aprovació → 3. Implantació → 4. Manteniment (mínim cada 4 anys) → 5. Simulacres i avaluació.\n• 4 blocs: 1. Identificació del risc, 2. Organització operativa, 3. Operativitat del pla, 4. Inventari de recursos i infraestructures.\n• PLEGEM: pla estatal que integra plans estatals i autonòmics (emergències multirisc).",
           example: 'La 5a fase del cicle de vida és Simulacres i avaluació (proves de funcionament i millores posteriors).'
+        },
+        {
+          type: 'visualGuide',
+          code: 'MAN.GRAL.001 · §4–5',
+          title: 'Situacions PLEGEM i Estructura del Pla PROCICAT',
+          imageSrc: '/manual-figures/t21_estructura_procicat.jpg',
+          imageAlt: 'Diagrama de fases i situacions operatives PLEGEM i organigrama del pla PROCICAT',
+          sourceLabel: 'Imatge oficial: MAN.GRAL.001 v.1 (pàg. 22) — Protecció Civil',
+          metrics: [
+            { value: 'Comitè d’Emerg.', label: 'Director + Consell + Gabinet' },
+            { value: 'CECAT / CCA', label: 'Coordinació i terreny' },
+            { value: '4 Grups', label: 'Interv. · Ordre · Sanit. · Logíst.' }
+          ],
+          example: 'Sota el Director del Pla hi actuen el Consell Assessor i el Gabinet d’Informació, coordinant els 4 Grups Actuants mitjançant el CECAT i el CCA.',
+          keyPoint: 'El Director del Pla té el Consell Assessor i el Gabinet d’Informació, i coordina els 4 Grups Actuants mitjançant CECAT i CCA!'
         }
       ]
     },

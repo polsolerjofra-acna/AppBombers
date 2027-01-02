@@ -64,6 +64,22 @@ export const tema5Vehicles = {
             "• BUP vs. BRP: Totes dues porten 3.000–4.000 L d'aigua, però la BUP és 4×2 (alguns 4×4) urbana, mentre que la BRP és 4×4 reforçada amb mànegues especialment de 25 mm, ruixadors d'autoprotecció i barres de protecció per bolcada.",
             "• BUL vs. BNP: La BUL és compacta (1.000–1.650 L, 3–6 bombers) per a carrers estrets; la BNP és pesant (7.000–10.000 L, 2–3 bombers, 4×2 o 6×4) amb bomba fins a 5.000 L/min a 10 bar i 500–1.000 L d'escumogen multiexpansió i AR."
           ]
+        },
+        {
+          type: 'visualGuide',
+          code: 'MAN.EQIP.000 · §2.1',
+          title: 'Tipologia i Capacitats de Vehicles Terrestres',
+          imageSrc: '/manual-figures/t18_vehicles_terrestres.jpg',
+          imageAlt: 'Taula resum i imatges dels principals vehicles terrestres de Bombers: BUL, BUP, BRP, BNP, FSV, FRQ, AEA, UPC i AMB',
+          sourceLabel: 'Imatge oficial: MAN.EQIP.000 v.1 (pàg. 7) — Vehicles',
+          metrics: [
+            { value: 'BUL: 1.000 L', label: 'Urbana lleugera' },
+            { value: 'BRP: 3.000 L', label: 'Rural pesant 4×4' },
+            { value: 'BUP: 4.000 L', label: 'Urbana pesada' },
+            { value: 'BNP: 10.000 L', label: 'Nodrissa pesada' }
+          ],
+          example: 'La BUP està pensada per a urbà amb 4.000 L; la BRP combina 3.000 L amb tracció 4×4 per a àmbit urbà i forestal; la BNP reforça l’aigua en grans sinistres.',
+          keyPoint: 'Memoritza les 4 capacitats de referència: BUL 1.000 · BRP 3.000 · BUP 4.000 · BNP 10.000 L!'
         }
       ]
     },

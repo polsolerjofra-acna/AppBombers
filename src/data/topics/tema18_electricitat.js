@@ -192,6 +192,21 @@ export const tema18Electricitat = {
             "1) SÈRIE (peatges un darrere l'altre): tots els electrons passen obligatòriament per totes les barreres (mateixa I), i les resistències se SUMEN (R_tot = R₁ + R₂). Quan et poses guants + botes + banqueta dielèctrics, els poses en SÈRIE amb el teu cos: sumes milions d'Ohms al camí i el corrent no pot travessar-te!\n\n2) PARAL·LEL (endollar coses a un lladre): cada aparell que endolles a 230 V obre un carril nou en paral·lel. Com que hi ha més camins per passar, la resistència total BAIXA i el cabal total (I_tot = I₁ + I₂ + I₃) PUJA per l'únic cable de la paret... fins que el cable es sobreescalfa i crema!\n\n3) TRAMPA HIDRÀULICA: perquè passi l'aigua has d'OBRIR la vàlvula; però perquè passin els electrons has de TANCAR el pont llevadís (circuit TANCAT = passa corrent; circuit OBERT = no passa!).",
           takeaway:
             'Sèrie = 1 sol camí, R se suma (EPIs dielèctrics). Paral·lel = múltiples camins, R baixa i puja I_tot (endolls). Vàlvula OBERTA = Circuit TANCAT!'
+        },
+        {
+          type: 'visualGuide',
+          code: 'MAN.GRAL.005 · §5.2',
+          title: 'Reducció de Circuits Mixtos (Sèrie–Paral·lel)',
+          imageSrc: '/manual-figures/t11_circuits_mixtos.jpg',
+          imageAlt: 'Esquema pas a pas de simplificació d’un circuit mixt sèrie-paral·lel',
+          sourceLabel: 'Imatge oficial: MAN.GRAL.005 v.1 (pàg. 14) — Electricitat',
+          metrics: [
+            { value: 'Sèrie', label: 'I igual · R suma' },
+            { value: 'Paral·lel', label: 'V igual · 1/Req = ∑ 1/Ri' },
+            { value: 'Req paral·lel', label: 'Sempre < R més petita' }
+          ],
+          example: 'Primer se sumen R3+R4 en sèrie, després es combina el resultat en paral·lel amb R2 i finalment se suma R1 en sèrie per obtenir la R total.',
+          keyPoint: 'Resol sempre primer els blocs interns en paral·lel o sèrie i ves simplificant fins a una única R_total!'
         }
       ]
     },

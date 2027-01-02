@@ -142,6 +142,36 @@ export const tema17Fisica = {
             "1) Regla 3-4-5 sense calculadora: si muntes un apuntalament i vols saber si fa 90° exactes sense escaire, marca 3 pams (60 cm) a terra, 4 pams (80 cm) a la paret i la diagonal ha de mesurar exactament 5 pams (100 cm).\n\n2) El truc de 'CO-sinus = CO-stat': en el triangle de l'Autoescala, el COSINUS va sempre amb el costat que està a-CO-stat o CO-ntigu al terra (distància horitzontal d = L · cos α). El SINUS és el que puja cap al cel (Sostre / alçada h = L · sin α).\n\n3) Càlcul mental a 60°: 30 m × 0,5 = 15 m a terra, i 30 m × 0,866 ≈ 26 m amunt!",
           takeaway:
             'COS = al COstat per terra (distància a la façana). SIN = puja al Sostre (alçada). Regla 3-4-5 = angle recte perfecte de 90°.'
+        },
+        {
+          type: 'visualGuide',
+          code: 'MAN.GRAL.003 · §3.1',
+          title: 'Àrees de Figures Planes (2D)',
+          imageSrc: '/manual-figures/t09_arees_2d.jpg',
+          imageAlt: 'Taula de fórmules d’àrees de figures planes: rectangle, paral·lelogram, trapezi, triangle, cercle i corona',
+          sourceLabel: 'Imatge oficial: MAN.GRAL.003 v.1 (pàg. 11) — Física',
+          metrics: [
+            { value: 'Triangle', label: 'S = b · h / 2' },
+            { value: 'Cercle', label: 'S = π · R² = π · D² / 4' },
+            { value: 'Trapezi', label: 'S = (a + b) · h / 2' }
+          ],
+          example: 'La secció d’una mànega de Ø 70 mm és gairebé el quàdruple que una de Ø 35 mm perquè el diàmetre va al quadrat dins π·D²/4.',
+          keyPoint: 'Si el diàmetre d’una mànega es duplica (×2), la secció/àrea es multiplica per 4!'
+        },
+        {
+          type: 'visualGuide',
+          code: 'MAN.GRAL.003 · §3.2',
+          title: 'Trigonometria Aplicada a l’Autoescala',
+          imageSrc: '/manual-figures/t09_autoescala_trigo.jpg',
+          imageAlt: 'Triangle rectangle aplicat a una autoescala de 30 metres a 60 graus',
+          sourceLabel: 'Imatge oficial: MAN.GRAL.003 v.1 (pàg. 14) — Física',
+          metrics: [
+            { value: 'L = 30 m', label: 'Hipotenusa (braç)' },
+            { value: '26 m', label: 'Alçada (30 · sin 60°)' },
+            { value: '15 m', label: 'Distància façana (30 · cos 60°)' }
+          ],
+          example: 'Amb l’autoescala de 30 m inclinada a 60°, l’emplaçament queda a 15 m de la façana (30 × 0,5) i arriba a 26 m d’alçada (30 × 0,866).',
+          keyPoint: 'Recorda cos 60° = 0,5 (la meitat!) i sin 60° ≈ 0,866 — no confonguis sinus (vertical) amb cosinus (horitzontal)!'
         }
       ]
     },

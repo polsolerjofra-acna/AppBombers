@@ -61,6 +61,21 @@ export const tema20Cartografia = {
             '• Càlcul d’escala en 2 segons: Treu els dos últims zeros del denominador i tindràs els metres que equivalen a 1 cm! (A 1:25.000 → treus dos zeros = 250 m per cada cm; a 1:50.000 → 1 cm = 500 m; a 1:10.000 → 1 cm = 100 m).\n• Carena vs. Fondalada (Vall): En un torrent o vall, el "bec" de la V de les corbes de nivell apunta sempre AIGÜES AMUNT (cap al cim, cotes més altes).',
           example:
             'Problema resolt: En un mapa COE a escala 1:25.000, la distància entre el parc de bombers i l’incendi és de 6 cm. Quina distància real hi ha?\n• 6 cm × 250 m/cm = 1.500 metres (1,5 km).'
+        },
+        {
+          type: 'visualGuide',
+          code: 'MAN.GRAL.002 · §2.3.3',
+          title: 'Corbes de Nivell (Isohipses) i Equidistància',
+          imageSrc: '/manual-figures/t14_corbes_nivell.jpg',
+          imageAlt: 'Representació 3D del relleu comparada amb les corbes de nivell al mapa',
+          sourceLabel: 'Imatge oficial: MAN.GRAL.002 v.1 (pàg. 12) — Cartografia',
+          metrics: [
+            { value: 'Juntes', label: 'Pendent fort' },
+            { value: 'Separades', label: 'Terreny pla' },
+            { value: 'Mestra', label: 'Cada 5 corbes (traç gruixut)' }
+          ],
+          example: 'Les línies tancades concèntriques indiquen un turó o cim; si estan molt juntes, l’accés amb vehicles pesants tindrà un pendent pronunciat.',
+          keyPoint: 'Els cursos d’aigua tallen les corbes en forma de «V» amb el vèrtex apuntant sempre aigües amunt!'
         }
       ]
     },

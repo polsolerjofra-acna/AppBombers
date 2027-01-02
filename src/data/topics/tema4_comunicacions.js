@@ -152,6 +152,21 @@ export const tema4Comunicacions = {
             "• Pont Ràdio (§5.4.1): connecta mode directe ↔ mode xarxa (permetre parlar des d'un interior sense cobertura amb la sala o altres unitats allunyades). Limitacions: NO pot participar activament en la conversa, màx. 1 per canal i zona, i incompatible amb repetidor.",
             "• Mode Repetidor (§5.4.2): connecta mode directe ↔ mode directe (no enllaça amb la xarxa ni amb la sala). Diferència clau: SÍ pot parlar i escoltar! Màx. 1 per canal directe i zona, i incompatible amb Pont Ràdio."
           ]
+        },
+        {
+          type: 'visualGuide',
+          code: 'MAN.COMU.000 · §5.2',
+          title: 'Arquitectura Xarxa RESCAT (Mode Xarxa TMO)',
+          imageSrc: '/manual-figures/t17_xarxa_rescat.jpg',
+          imageAlt: 'Esquema de comunicació en mode xarxa TMO amb repetidors TBS i sales Bombers, SEM i Mossos',
+          sourceLabel: 'Imatge oficial: MAN.COMU.000 v.1 (pàg. 20) — Comunicacions',
+          metrics: [
+            { value: 'TMO (Xarxa)', label: 'Via repetidors TBS' },
+            { value: 'DMO (Directe)', label: '~500 m – 1 km sense xarxa' },
+            { value: 'Multiagència', label: 'SCB · SEM · Mossos · 112' }
+          ],
+          example: 'Quan un terminal treballa en TMO, passa sempre per les estacions base (TBS) i connecta sales de Bombers, SEM i Mossos amb suport GPS.',
+          keyPoint: 'En Mode Xarxa (TMO) totes les comunicacions passen pels repetidors (TBS) i permeten GPS, trucades individuals i emergència!'
         }
       ]
     },

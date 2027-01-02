@@ -142,6 +142,21 @@ export const tema26MediNatural = {
             ['5.4. Recerca per Contenció', 'En moviment dins d’una àrea concreta', 'Gran volum de personal en poc temps', 'Perímetre exterior cap a l’interior (ex. desaparició de NENS PETITS)'],
             ['5.6. Canina: Rastreig vs. Venteig', 'Rastreig = olor terra/suspensió/contacte | Venteig = aire', 'Binomi guia + gos GRCR', '5.6.1 Rastreig: mostra d’olor + UPA protegit | 5.6.2 Venteig: zona lliure de gent']
           ]
+        },
+        {
+          type: 'visualGuide',
+          code: 'MAN.SVMN.000 · §5.2–5.3',
+          title: 'Recerca Intensiva per Sectors vs Punts Probables',
+          imageSrc: '/manual-figures/t31_recerca_sectors.jpg',
+          imageAlt: 'Mapa aeri de recerca intensiva per sectors en medi natural',
+          sourceLabel: 'Imatge oficial: MAN.SVMN.000 v.1 (pàg. 21) — Medi Natural',
+          metrics: [
+            { value: 'Intensiva', label: 'Batuda paral·lela · alta precisió' },
+            { value: 'Punts probables', label: 'Masies, refugis · útil de nit' },
+            { value: 'Solapament', label: 'Evita zones sense cobrir' }
+          ],
+          example: 'La recerca intensiva escombra el sector en paral·lel marcant els extrems amb cintes visibles i solapant franges per no deixar zones fosques.',
+          keyPoint: 'La recerca intensiva requereix molt personal i té baixa velocitat, però garanteix la màxima cobertura solapant sectors!'
         }
       ]
     },

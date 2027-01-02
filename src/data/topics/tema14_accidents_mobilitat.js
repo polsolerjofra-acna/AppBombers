@@ -69,6 +69,21 @@ export const tema14AccidentsMobilitat = {
             ['2.4. Ferrocarril i TAV', '• TAV: pot assolir més de 300 km/h en infraestructures específiques.\n• Estructura: sota cada cotxe hi ha UN O DOS BOGIS (cada bogi conté dues rodes solidàries / un eix).\n• Sistemes elèctrics: alta tensió (catenària o tercer rail) amb risc mortal.', 'REGLA MORTAL FERROVIÀRIA (§2.4.5.d): Abans d’intervenir a la via cal coordinació i CONFIRMACIÓ OFICIAL DEL CENTRE DE CONTROL FERROVIARI que la circulació ha estat tallada i el sistema de tracció elèctrica desconnectat.']
           ],
           footnote: 'Memoritza §2.3.2 (camions per eixos: 2 eixos 4×2 · 3 eixos 6×2/6×4 · 4+ eixos 8×4+, sistema elèctric 24 V) i §2.2.3 (autocar 55 places / 18 t PMA, ample 2,55 m o 2,60 m especials).'
+        },
+        {
+          type: 'visualGuide',
+          code: 'MAN.SVVH.000 · §2.1',
+          title: 'Anatomia Estructural del Vehicle: Muntants A, B, C i D',
+          imageSrc: '/manual-figures/t32_muntants_vehicle.jpg',
+          imageAlt: 'Anatomia estructural d’un turisme amb muntants A, B, C, D, talonera i túnel de transmissió',
+          sourceLabel: 'Imatge oficial: MAN.SVVH.000 v.1 (pàg. 7) — Accidents de Mobilitat',
+          metrics: [
+            { value: 'Muntants A–D', label: 'De davant cap enrere' },
+            { value: 'Talonera', label: 'Reforç lateral inferior' },
+            { value: 'Túnel transm.', label: 'Eix estructural central' }
+          ],
+          example: 'La identificació ordenada A (parabrisa), B (central), C (posterior) i D (familiars/SUV) és clau per coordinar els talls d’excarceració sense ambigüitat.',
+          keyPoint: 'Abans de tallar un muntant, retira guarneixements (peel & peek) per localitzar pretensors, bombones d’airbag i cablejat d’alta tensió!'
         }
       ]
     },

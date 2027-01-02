@@ -264,6 +264,36 @@ export const tema2Quimica = {
         {
           type: 'gasLawsSimulator',
           initialLaw: 'boyle'
+        },
+        {
+          type: 'visualGuide',
+          code: 'MAN.GRAL.004 · §6.2',
+          title: 'Diagrama de Canvis d’Estat (Endotèrmics vs Exotèrmics)',
+          imageSrc: '/manual-figures/t10_canvis_estat.jpg',
+          imageAlt: 'Diagrama de canvis d’estat entre sòlid, líquid i gas indicant absorció i cessió d’energia tèrmica',
+          sourceLabel: 'Imatge oficial: MAN.GRAL.004 v.1 (pàg. 16) — Química',
+          metrics: [
+            { value: 'Absorbeix calor', label: 'Fusió · vaporització · sublimació' },
+            { value: 'Allibera calor', label: 'Solidificació · condensació' },
+            { value: 'Calor latent', label: 'Tª constant en el canvi' }
+          ],
+          example: 'Quan 1 L d’aigua a 100 °C passa a vapor, absorbeix 540 kcal del foc sense augmentar la seva temperatura (procés endotèrmic).',
+          keyPoint: 'L’evaporació de l’aigua és ENDOTÈRMICA — roba 540 kcal/kg al foc sense pujar de 100 °C!'
+        },
+        {
+          type: 'visualGuide',
+          code: 'MAN.GRAL.004 · §6.2',
+          title: 'Diagrames de Fases P–T (Aigua vs CO₂)',
+          imageSrc: '/manual-figures/t10_diagrama_fases.jpg',
+          imageAlt: 'Diagrames de fases pressió-temperatura de l’aigua i del diòxid de carboni',
+          sourceLabel: 'Imatge oficial: MAN.GRAL.004 v.1 (pàg. 18) — Química',
+          metrics: [
+            { value: 'Punt triple', label: 'Coexisteixen S – L – G' },
+            { value: 'CO₂: 30,1 °C', label: 'Temp. crítica (72,9 atm)' },
+            { value: 'Aigua: 374,4 °C', label: 'Temp. crítica (218,3 atm)' }
+          ],
+          example: 'A pressió atmosfèrica (1 atm), el CO₂ passa directament de sòlid a gas (sublimació) perquè el seu punt triple està a 5,11 atm.',
+          keyPoint: 'Per sobre de la temperatura crítica un gas NO es pot liquar per molt que augmenti la pressió!'
         }
       ]
     },

@@ -127,6 +127,21 @@ export const tema22ConduccioMecanica = {
             ['Reposacaps (§6.1)', 'El centre del reposacaps ha de quedar a l’alçada de les orelles i en posició vertical (Seguretat Passiva)', 'Protegeix de la fuetada cervical en impactes frontals i posteriors'],
             ['Mans al volant, Oïda i Cotxera (§6.2)', 'Mans a "les 9 i les 3" · Prohibit taps auditius · Vehicles de nova generació endollats a la cotxera!', 'Cinturó cordat sempre (molts accidents a Bombers passen en trajectes NO urgents!)']
           ]
+        },
+        {
+          type: 'visualGuide',
+          code: 'MAN.EQIP.002 · §5.6',
+          title: 'Angles Tot Terreny i Dimensions d’un BUP',
+          imageSrc: '/manual-figures/t19_angles_bup.jpg',
+          imageAlt: 'Dimensions i angles d’atac (13°), sortida (12°) i ventral d’un camió BUP',
+          sourceLabel: 'Imatge oficial: MAN.EQIP.002 v.1 (pàg. 20) — Conducció i Mecànica',
+          metrics: [
+            { value: '7.350 mm', label: 'Longitud total BUP' },
+            { value: '13° / 12°', label: 'Angles d’atac i sortida' },
+            { value: 'Angle ventral', label: 'Obstacle central sota xassís' }
+          ],
+          example: 'Abans de superar un canvi de rasant o pista irregular, els angles d’atac (13°), sortida (12°) i ventral determinen si el xassís o el para-xocs picaran a terra.',
+          keyPoint: 'Bloqueja els diferencials NOMÉS en baixa adherència i mai en asfalt sec — en asfalt pot trencar palieres!'
         }
       ]
     },

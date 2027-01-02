@@ -130,6 +130,21 @@ export const tema1TeoriaFoc = {
             "6. Comburents: L'aire sec conté aproximadament un 21% d'O₂. La majoria de materials necessiten almenys un 16% d'oxigen per mantenir una flama. Alguns compostos porten oxigen integrat a la seva estructura química (càtodes de bateries d'ió liti en Thermal Runaway, nitrats com nitrat d'amoni, clorats, peròxids) i existeixen altres comburents gasosos (clor Cl₂, o nitrogen N₂ amb alumini/magnesi).",
             "7. Fonts d'ignició: Es classifiquen en 4 orígens: 1) Tèrmiques (flames obertes, materials incandescents, superfícies calentes, soldadura/oxitall i fenòmens naturals: radiació solar concentrada i els llamps), 2) Mecàniques (fricció/fregament i guspires mecàniques per impacte), 3) Elèctriques (sobrecàrregues, curtcircuits, guspires elèctriques, arcs voltaics i descàrregues d'electricitat estàtica) i 4) Químiques (reaccions exotèrmiques i combustió espontània)."
           ]
+        },
+        {
+          type: 'visualGuide',
+          code: 'MAN.GRAL.008 · §5.3',
+          title: 'Rang d’Inflamabilitat (LII / LSI)',
+          imageSrc: '/manual-figures/t08_rang_inflamabilitat.jpg',
+          imageAlt: 'Corba d’intensitat de combustió en funció de la concentració de gasos entre LII i LSI',
+          sourceLabel: 'Imatge oficial: MAN.GRAL.008 v.1 (pàg. 12) — Teoria del Foc',
+          metrics: [
+            { value: '< LII', label: 'Mescla massa pobra (no crema)' },
+            { value: 'LII – LSI', label: 'Rang inflamable / explosiu' },
+            { value: '> LSI', label: 'Mescla massa rica (falta O₂)' }
+          ],
+          example: 'El metà té un rang del 5% al 15% en aire; una concentració del 2% no crema per manca de combustible, i una del 25% no crema per excés de gas (fins que entri aire!).',
+          keyPoint: 'Si puja la temperatura, el LII baixa i el LSI puja → el rang d’inflamabilitat s’amplia!'
         }
       ]
     },

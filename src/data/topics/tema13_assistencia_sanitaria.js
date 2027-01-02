@@ -198,6 +198,21 @@ export const tema13AssistenciaSanitaria = {
             "• PULSIOXÍMETRE vs. PULSICOOXÍMETRE (§4.8 i §4.11): El pulsioxímetre normal no és fiable ni en intoxicació per CO (cal pulsicooxímetre) ni en hipotèrmia severa.",
             "• RCP ADULT vs. PED./OFEGATS/ALLAUS (§4.5): En pediatria, ofegats i allaus s'inicia amb 5 ventilacions de rescat. A més, ofegats i hipotèrmics es consideren víctimes traumàtiques."
           ]
+        },
+        {
+          type: 'visualGuide',
+          code: 'MAN.SANI.000 · §4.6–4.7',
+          title: 'Seqüència RCP + DEA i Posició Lateral de Seguretat (PLS)',
+          imageSrc: '/manual-figures/t28_rcp_pls.jpg',
+          imageAlt: 'Il·lustracions oficials de col·locació de pegats DEA i passos de la Posició Lateral de Seguretat PLS',
+          sourceLabel: 'Imatge oficial: MAN.SANI.000 v.3 (pàg. 26) — Assistència Sanitària',
+          metrics: [
+            { value: '30 : 2', label: 'Compressions : ventilacions' },
+            { value: 'DEA', label: 'Aturar només anàlisi/descàrrega' },
+            { value: 'PLS', label: 'Inconscient que respira' }
+          ],
+          example: 'La PLS manté la via aèria oberta i evita l’aspiració de secrecions en víctimes inconscients amb respiració espontània i sense sospita de traumatisme.',
+          keyPoint: 'En víctimes embarassades en PLS, prioritza recolzar-les sobre el costat ESQUERRE per afavorir la circulació sanguínia!'
         }
       ]
     },
