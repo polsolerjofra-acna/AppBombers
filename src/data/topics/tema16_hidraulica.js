@@ -236,7 +236,7 @@ export const tema16Hidraulica = {
             { symbol: 'v = √(2·g·h)', meaning: 'Teorema de Torricelli: velocitat de sortida per un orifici a profunditat h (o per una llança a pressió P: v = √(2·P/ρ))' }
           ],
           trick:
-            'Truc ràpid per a la velocitat d’hidratació en llança: a la pressió nominal de treball d’una llança (P = 6 bar = 600.000 Pa ≈ 60 m.c.a.), la velocitat teòrica de sortida del doll és v = √(2 · 600.000 / 1.000) = √1.200 ≈ 34,6 m/s (≈ 125 km/h!).',
+            'ALERTA SIGNE BERNOULLI (trampa clàssica!): si el diàmetre baixa a la meitat (Ø50→25 mm), v puja ×4 (2→8 m/s) i la pressió estàtica SEMPRE BAIXA (MAI sumar!): ΔP = ½·ρ·(v₂² − v₁²) = 500·(64 − 4) = 30.000 Pa = 0,3 bar ⇒ P₂ = 4 − 0,3 = 3,7 bar.\n• Velocitat teòrica de sortida a P = 6 bar (600.000 Pa): v = √(2 · 600.000 / 1.000) = √1.200 ≈ 34,6 m/s (≈ 125 km/h!).',
           example:
             'Problema resolt: L’aigua circula per una mànega de Ø70 mm a v₁ = 2 m/s i passa a una reducció de Ø35 mm (la meitat de diàmetre). Quina serà la velocitat v₂?\n• Relació de diàmetres: D₁ / D₂ = 70 / 35 = 2.\n• Com que la superfície va amb el quadrat del diàmetre: v₂ = v₁ · 2² = 2 · 4 = 8 m/s.'
         }

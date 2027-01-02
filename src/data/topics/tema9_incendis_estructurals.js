@@ -140,7 +140,7 @@ export const tema9IncendisEstructurals = {
             ['4.1.6. Maniobra transicional', 'Atac ofensiu exterior directe a nivell de terra (finestres, portes obertes o façanes trencades) abans d’entrar.', 'Reduir la temperatura i energia del motor de l’incendi i augmentar la supervivència. NO substitueix l’atac interior: el prepara i el fa més segur.'],
             ['4.1.7. Monitors i cabals elevats', 'Monitors portàtils/fixos o autoescales amb canó.', 'Quan l’incendi està molt desenvolupat o hi ha risc d’esfondrament.']
           ],
-          footnote: 'Un cabal excessiu pot provocar efecte pistó (desplaçar fums), danys innecessaris i dificultar la maniobrabilitat.'
+          footnote: 'TRAMPA EFECTE PISTÓ: un cabal d’aigua excessiu satura l’espai i DESPLAÇA els fums cap a altres zones (no els concentra al focus!), a més de generar danys innecessaris i dificultar la maniobrabilitat.'
         },
         {
           type: 'visualGuide',

@@ -222,7 +222,7 @@ function buildWeightedExamQuestions(
   const getEffectiveTopicWeight = (t) => {
     const base = getTopicWeight(t.number, includeExtension);
     const mCount = mistakesByTopic[t.id] || 0;
-    const mistakeBoost = 1 + Math.min(2.0, mCount * 0.4);
+    const mistakeBoost = 1 + Math.min(2.5, mCount * 0.55);
 
     // Estadística interna: % d'encert per tema i freqüència d'estudi/pràctica
     const qRes = quizResults?.[t.id];
@@ -265,11 +265,11 @@ function buildWeightedExamQuestions(
     }
   });
 
-  // Segona passada: completar fins a `count` prioritzant temes amb més pes
+  // Segona passada: completar fins a `count` prioritzant temes amb més pes efectiu (incloent fallades actives)
   if (picked.length < count) {
     const remaining = [];
     const sortedTopics = [...poolTopics].sort(
-      (a, b) => getTopicWeight(b.number, includeExtension) - getTopicWeight(a.number, includeExtension)
+      (a, b) => getEffectiveTopicWeight(b) - getEffectiveTopicWeight(a)
     );
     sortedTopics.forEach((t) => {
       (byTopicShuffled[t.id] || []).forEach((q) => {

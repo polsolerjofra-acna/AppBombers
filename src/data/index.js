@@ -95,6 +95,7 @@ import { QUESTIONS_EXTRA_MIL_07 } from './questions_extra_mil_07';
 import { QUESTIONS_EXTRA_MIL_08 } from './questions_extra_mil_08';
 import { QUESTIONS_EXTRA_MIL_09 } from './questions_extra_mil_09';
 import { QUESTIONS_EXTRA_MIL_10 } from './questions_extra_mil_10';
+import { QUESTIONS_OPTIM_D26_PAPER } from './questions_optim_d26_paper';
 
 const ALL_SIMULACRE_ACAD_QUESTIONS = [
   ...QUESTIONS_SIM_125,
@@ -157,7 +158,8 @@ const ALL_SIMULACRE_ACAD_QUESTIONS = [
   ...QUESTIONS_EXTRA_MIL_07,
   ...QUESTIONS_EXTRA_MIL_08,
   ...QUESTIONS_EXTRA_MIL_09,
-  ...QUESTIONS_EXTRA_MIL_10
+  ...QUESTIONS_EXTRA_MIL_10,
+  ...QUESTIONS_OPTIM_D26_PAPER
 ].map((q, idx) => ({
   ...q,
   id: q.id || `sim-acad-${idx + 1}`

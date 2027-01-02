@@ -1178,6 +1178,7 @@ export default function App() {
             <CalculationsView
               initialMode={calcInitialMode}
               fridayHistory={progress.fridayCalcHistory || []}
+              userMistakes={progress.quizResults?.__mistakes || {}}
               onSaveFridaySession={saveFridayCalcSession}
               onOpenOfficialManual={(topicNum, searchQuery = '') => {
                 setManualOverlayTarget({ topicNumber: topicNum, searchQuery, _ts: Date.now() });

@@ -490,6 +490,18 @@ const BASE_CALCULATION_SECTIONS = [
           '1. Massa = 1 m³ × 1.000 kg/m³ = 1.000 kg.',
           '2. Ep = 1.000 × 10 × 15 = 150.000 J = 150 kJ.'
         ]
+      },
+      {
+        id: 'p-t9-rend',
+        title: 'Rendiment global en etapes successives (Simulacre Òptim D\'26)',
+        statement: 'Un sistema mecànic de transmissió té tres etapes successives amb rendiments del 80%, 90% i 75%. Quin és el rendiment global del sistema?',
+        hint: 'En etapes en sèrie, passa a decimal i MULTIPLICA (mai sumis!).',
+        options: ['54%', '81,7%', '245%', '65%'],
+        correctIndex: 0,
+        solutionSteps: [
+          '1. Expressa cada rendiment en decimal: 0,80 · 0,90 · 0,75.',
+          '2. Multiplica: 0,80 × 0,90 = 0,72 → 0,72 × 0,75 = 0,54 = 54% (sempre inferior al menor rendiment parcial!).'
+        ]
       }
     ]
   },
@@ -653,6 +665,18 @@ const BASE_CALCULATION_SECTIONS = [
         solutionSteps: [
           '1. Refredament a P constant: V\' = 12 × (225 ÷ 300) = 9 L.',
           '2. Reducció de pressió a T constant (P₂ = ¾·P₁): V₂ = 9 × (4/3) = 12,0 L.'
+        ]
+      },
+      {
+        id: 'p-t10-boyle',
+        title: 'Compressió isotèrmica en CN · Boyle-Mariotte (Simulacre Òptim D\'26)',
+        statement: 'Un mol d\'un gas ideal es troba a 0 °C i 1 atm (volum molar 22,4 L). Sense variar la temperatura, es comprimeix fins a 4 atm. Quin volum ocuparà finalment?',
+        hint: 'Boyle-Mariotte: ↑P implica ↓V (DIVIDEIX, mai multipliquis!).',
+        options: ['5,6 L', '11,2 L', '89,6 L', '22,4 L'],
+        correctIndex: 0,
+        solutionSteps: [
+          '1. En Condicions Normals (0 °C, 1 atm), 1 mol ocupa V₁ = 22,4 L.',
+          '2. P₁·V₁ = P₂·V₂ → 1 × 22,4 = 4 × V₂ → V₂ = 22,4 ÷ 4 = 5,6 L (comprovació lògica: més pressió = menys volum!).'
         ]
       }
     ]
@@ -1033,6 +1057,19 @@ const BASE_CALCULATION_SECTIONS = [
           '1. Ø25 mm: 40 m × 0,49 L/m = 19,6 L (≈ 20 L).',
           '2. Ø40 mm: 40 m × 1,26 L/m = 50,3 L (≈ 50 L).',
           '3. Total ≈ 20 + 50 = 70 L.'
+        ]
+      },
+      {
+        id: 'p-t13-bernoulli',
+        title: 'Continuïtat + Bernoulli en estrenyiment (Simulacre Òptim D\'26)',
+        statement: 'Per una conducció horitzontal circula aigua a 2 m/s i 4 bar. El diàmetre es redueix de 50 mm a 25 mm (sense pèrdues). Quina velocitat i pressió tindrà al tram estret?',
+        hint: 'D ÷ 2 → A ÷ 4 → v × 4. Per Bernoulli, ↑v SEMPRE RESTA pressió estàtica!',
+        options: ['8 m/s i 3,7 bar', '8 m/s i 4,3 bar', '1,5 m/s i 3,7 bar', '4 m/s i 3,9 bar'],
+        correctIndex: 0,
+        solutionSteps: [
+          '1. Continuïtat: el diàmetre baixa a la meitat (÷2), l’àrea baixa ÷4 i la velocitat puja ×4 → v₂ = 2 × 4 = 8 m/s.',
+          '2. Bernoulli (horitzontal): ΔP = ½·ρ·(v₂² − v₁²) = 500 × (64 − 4) = 30.000 Pa = 0,3 bar.',
+          '3. Signe: com que la velocitat puja, la pressió BAIXA → P₂ = 4 − 0,3 = 3,7 bar (mai sumar!).'
         ]
       }
     ]

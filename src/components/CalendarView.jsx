@@ -273,7 +273,35 @@ export default function CalendarView({
         tasks: [
           { label: '1 gen: T11, T20, T31 + T12 i T7 ja fets ✓', action: null },
           { label: '2 gen (Avui): T8, T15, T26 + T29 (recuperat) + Simulacre si arriba material', action: null },
-          { label: '3 gen (Demà): T1, T10, T24 + T34 (recuperat · diumenge sense simulacre)', action: null }
+          { label: '3 gen (Demà): Dia no disponible — T24→6 gen · T10→8 gen · T34→10 gen · T1→11 gen', action: null }
+        ]
+      },
+      '2027-01-03': {
+        tag: 'D27 · Off',
+        cellLine: 'Redistrib. 6–11',
+        cellBadge: '🛌 Descans',
+        title: '🛌 Diumenge 03/01 (D27) · Dia no disponible (Temes redistribuïts)',
+        subtitle: 'Cap tema perdut: T24 → dc 6 gen · T10 → dv 8 gen · T34 → dg 10 gen · T1 → dl 11 gen (màx. 4 temes/dia, 1 llei, 1 càlc).',
+        reviewTopicNums: [],
+        extraTopicNums: [],
+        tasks: [
+          { label: 'Descans total sense culpa (ja has fet simulacre paper Òptim D\'26 el 2 gen: 8,21/10 ✓)', action: null },
+          { label: 'Opcional (10 min al mòbil si tens una estona): 10 fallades d’ahir a Repassar Fallades', action: 'mistakes' },
+          { label: 'Dc 6 gen absorbeix T24 · Dv 8 gen absorbeix T10 · Dg 10 gen fa T34 · Dl 11 gen absorbeix T1', action: null }
+        ]
+      },
+      '2027-01-23': {
+        tag: 'D7 · Nit',
+        cellLine: 'Nit suau (0 sim)',
+        cellBadge: '🌙 30–45m',
+        title: '🌙 Dissabte 23/01 (D7 · Fase 2) · Només nit tard, baixa qualitat (30–45 min)',
+        subtitle: '0 simulacres en paper (un simulacre cansat genera errors falsos!). T1 → dj 21 gen · T10 → dv 22 gen. Mantens 6 simulacres en paper a Fase 2 (21, 22, 24, 25, 26, 27 gen).',
+        reviewTopicNums: [],
+        extraTopicNums: [],
+        tasks: [
+          { label: '20 min · Repàs suau de Preguntes Fallades (sense cronòmetre, zero estrès)', action: 'mistakes' },
+          { label: '15–20 min · Lectura ràpida de Punts Clau / trampes (T22 SISCOM, T23 RSCIEI, T6 >20.000, signes T9/T10/T13)', action: 'keypoints' },
+          { label: 'A dormir aviat per clavar el simulacre imprès de diumenge 24 gen!', action: null }
         ]
       }
     }),
@@ -283,8 +311,14 @@ export default function CalendarView({
   const SPRINT_DATE_OVERRIDES = React.useMemo(
     () => ({
       '2027-01-02': [8, 15, 26, 29],
-      '2027-01-03': [1, 10, 24, 34],
-      '2027-01-04': [5, 14, 23, 30]
+      '2027-01-03': [], // Dia no disponible — redistribuït entre 6 i 11 gen
+      '2027-01-04': [5, 14, 23, 30],
+      '2027-01-06': [2, 13, 21, 24], // Absorbeix T24 del 3 gen (4 temes, 1 llei, 1 càlc)
+      '2027-01-08': [10, 18, 19, 25], // Absorbeix T10 del 3 gen (4 temes, 0 lleis, 1 càlc, divendres càlcul!)
+      '2027-01-11': [1, 11, 20, 31], // Absorbeix T1 del 3 gen (4 temes, 1 llei, 1 càlc; T34 ja cau el 10 gen!)
+      '2027-01-21': [1, 11, 20], // Absorbeix T1 del 23 gen (Fase 2)
+      '2027-01-22': [8, 10, 15], // Absorbeix T10 del 23 gen (Fase 2, dia sense microcàlcul)
+      '2027-01-23': [] // Nit tard baixa qualitat — 0 simulacre, 0 temes pesats
     }),
     []
   );
@@ -921,6 +955,10 @@ export default function CalendarView({
                         ? '📝 Simulacre diagnòstic 77 + Auditoria 4 caixes + fallades'
                         : iso === '2026-12-30'
                         ? '⚡ Parells trampa + Lleis T1–T7 + imprimir 9 simulacres'
+                        : iso === '2027-01-03'
+                        ? '🛌 Dia no disponible · T24→6 gen, T10→8 gen, T34→10 gen, T1→11 gen (opcional 10m fallades)'
+                        : iso === '2027-01-23'
+                        ? '🌙 Nit tard (30–45m): 0 sim · Fallades + Punts Clau · T1→21 gen, T10→22 gen'
                         : '🥂 Cap d’Any · T12 fet 1 gen · T29→2 gen · T34→3 gen'
                       : meta.isExamDay
                       ? '🎯 Examen oficial Bombers Generalitat'
@@ -967,6 +1005,10 @@ export default function CalendarView({
                             <span className="text-red-600 font-bold">Tot el temari</span>
                           ) : meta.isPhase3Taper ? (
                             <span className="text-teal-700 dark:text-teal-300 font-semibold">Només taules mestres i febles</span>
+                          ) : bridge && revTopics.length === 0 ? (
+                            <span className="px-1.5 py-0.5 rounded bg-sky-100 dark:bg-sky-900/50 text-sky-800 dark:text-sky-200 text-[10px] font-bold">
+                              {iso === '2027-01-23' ? 'Nit suau (0 temes pesats)' : 'Redistribuït'}
+                            </span>
                           ) : (
                             <div className="flex flex-wrap gap-1">
                               {revTopics.map((t) => (

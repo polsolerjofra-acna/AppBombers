@@ -64,7 +64,7 @@ export const tema23Siscom = {
           paragraphs: [
             "1) Comandament Únic (Unitat de Comandament): En tota intervenció de Bombers hi ha un únic Cap d'Intervenció (CI) identificat, regulat pel Decret 276/2016, de 19 de juliol (i el relleu per INT.COMD.000 i GUI.ORGO.001).",
             "2) No confondre! Comandament Integrat (4.1.2) vs. Comandament Unificat (4.1.3): En el Comandament INTEGRAT, diferents agències (Bombers, SEM, Mossos, ADF) operen conjuntament al CCA sota la direcció del comandament que té assignada la responsabilitat, compartint un Pla d'Acció. En el Comandament UNIFICAT (grans emergències amb afectació important de territoris limítrofs), les diferents agències comparteixen l'autoritat i consensuen estratègies i objectius comuns.",
-            "3) Cadena i Línia de Comandament (4.2, regla +1 / -1): Les ordres i informes segueixen estrictament el nivell immediat superior (+1) i inferior (-1), evitant confusions. Això NO impedeix la comunicació directa entre personal per demanar o compartir informació.",
+            "3) Cadena i Línia de Comandament (4.2, regla +1 / -1): No les confonguis! La CADENA de comandament ordena jeràrquicament l'autoritat (els esglaons); la LÍNIA de comandament estableix la dependència de cada unitat respecte d'un únic superior. La regla «+1 / -1» implica que cada comandament supervisa els seus subordinats directes (-1) i cada unitat respon únicament davant d'un sol superior jeràrquic (+1), sense impedir comunicació directa per compartir informació.",
             "4) Tram de Control (Span of Control): Nombre de subordinats o línies directes que un comandament pot supervisar amb seguretat. Al SISCOM és d'entre 3 i 5 línies directes; si se superen les 5, cal crear un esglaó intermedi."
           ]
         },
@@ -77,7 +77,7 @@ export const tema23Siscom = {
             ['Comandament Únic', 'Decret 276/2016, de 19 de juliol (Relleu: INT.COMD.000 / GUI.ORGO.001)', 'Sempre hi ha 1 sol Cap d’Intervenció (CI) al capdavant de l’operatiu de Bombers'],
             ['Comandament Integrat (4.1.2)', 'Coordinació multiagència al CCA', 'Diferents agències treballen conjuntament sota la direcció del comandament responsable'],
             ['Comandament Unificat (4.1.3)', 'Grans emergències en territoris limítrofs', 'Diverses agències comparteixen l’autoritat i decideixen estratègies i objectius comuns (Centre de Comandament Unificat)'],
-            ['Cadena i Línia (4.2, +1 / -1)', 'Principi jeràrquic de comunicació', 'Cada membre respon davant d’un únic superior (+1) i controla el seu nivell (-1), sense impedir comunicació directa d’informació'],
+            ['Cadena i Línia (4.2, +1 / -1)', 'Principi jeràrquic (trampa clàssica!)', 'CADENA = ordena jeràrquicament l’autoritat | LÍNIA = dependència d’un únic superior | +1/-1: cada comandament supervisa subordinats directes (-1) i cada unitat respon davant d’1 sol superior (+1)'],
             ['PAI (Pla d’Acció de la Intervenció, 4.3)', 'MAN.COMD.003', 'Elaborat pel CI per resoldre l’incident amb el mínim risc possible; orienta tots els recursos actuants'],
             ['Tram de Control', 'Entre 3 i 5 línies directes (òptim: 3 a 5)', 'Nombre màxim de subordinats o unitats que un comandament pot controlar directament']
           ]

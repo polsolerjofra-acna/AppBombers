@@ -104,7 +104,7 @@ export const tema1TeoriaFoc = {
             ['Classe B', 'Líquids inflamables o sòlids liquables', 'Gasolina, gasoil, olis, dissolvents, alcohols, pintures, vernissos, quitrà, ceres', 'Escuma física, pols ABC/BC, gasos (CO₂/agents nets)'],
             ['Classe C', 'Gasos inflamables', 'Propà, butà, gas natural (metà), acetilè, hidrogen', 'Tallar subministrament / pols ABC o BC / gasos'],
             ['Classe D', 'Metalls combustibles', 'Magnesi, alumini, sodi, potassi, titani, zirconi', 'Pols química especial Classe D. MAI aigua!'],
-            ['Classe F (abans K)', 'Olis i greixos d’origen animal o vegetal en aparells de cuina', 'Restaurants i cuines industrials (alt punt d’autoignició)', 'Agents que actuen per saponificació (transformen el greix en sabó)']
+            ['Classe F (abans K)', 'Olis i greixos d’origen animal o vegetal en aparells de cuina', 'Restaurants i cuines industrials (alt punt d’autoignició)', 'Agents per saponificació: transformen el greix en SABÓ no combustible (trampa: no és «solidificar» ni emulsió aquosa!)']
           ],
           footnote: 'Nota literal del manual (§13.2): NO existeix una Classe E de focs elèctrics (l’electricitat no crema; hi ha focs A, B, C... amb presència d’electricitat). La norma UNE-EN 2 tampoc defineix cap Classe L.'
         },

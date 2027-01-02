@@ -44,7 +44,7 @@ export const tema6LleiBombersPc = {
           heading: '1.2 Funcions (art. 13), organització territorial i municipis > 20.000 hab.',
           paragraphs: [
             'L\'art. 13 enumera 10 funcions (salvament marítim a requeriment). El comandament superior correspon al titular del Departament; en el sinistre mana el Cos llevat que s\'activi un pla de protecció civil.',
-            'L\'organització territorial bàsica és Parc → Zona (comarcal) → Brigada. Els municipis de més de 20.000 habitants tenen servei mínim obligatori (o dispensa / actuació subsidiària de la Generalitat).',
+            'L\'organització territorial bàsica és Parc → Zona (comarcal) → Brigada. TRAMPA LITERAL: els municipis de MÉS de 20.000 habitants (> 20.000, NO «a partir de 20.000»!) tenen servei mínim obligatori (o dispensa / actuació subsidiària de la Generalitat).',
             'Jubilació forçosa: 65 anys (DA 7a); l\'escala bàsica està declarada en extinció des de l\'1-1-2024 (DT 12a).'
           ]
         },

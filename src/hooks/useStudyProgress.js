@@ -1,4 +1,8 @@
 import { useState, useEffect } from 'react';
+import {
+  OPTIM_D26_PAPER_MISTAKES,
+  OPTIM_D26_WEAK_SUBTOPICS
+} from '../data/questions_optim_d26_paper';
 
 const STORAGE_KEY = 'bombers_edtech_progress_v2';
 export const STATS_RESET_EPOCH = '2026-11-21-v1';
@@ -95,15 +99,58 @@ const defaultState = {
   statsResetEpoch: STATS_RESET_EPOCH
 };
 
+function applySeededPaperMistakes(state) {
+  if (!state || typeof state !== 'object') return state;
+  const prevQuiz = state.quizResults || {};
+  const prevBatches = prevQuiz.__importedBatches || {};
+  if (prevBatches.optim_d26_2027_01_02) return state;
+
+  const prevMistakes = prevQuiz.__mistakes || {};
+  const nextMistakes = { ...prevMistakes };
+  Object.entries(OPTIM_D26_PAPER_MISTAKES).forEach(([id, entry]) => {
+    if (!nextMistakes[id]) {
+      nextMistakes[id] = { ...entry };
+    }
+  });
+
+  const prevPlan = state.studyPlan || {};
+  const prevWeak = Array.isArray(prevPlan.__weakSubtopics) ? prevPlan.__weakSubtopics : [];
+  const weakMap = new Map();
+  prevWeak.forEach((item) => {
+    if (item && item.id) weakMap.set(item.id, item);
+  });
+  OPTIM_D26_WEAK_SUBTOPICS.forEach((item) => {
+    if (item && item.id && !weakMap.has(item.id)) {
+      weakMap.set(item.id, { ...item });
+    }
+  });
+
+  return {
+    ...state,
+    quizResults: {
+      ...prevQuiz,
+      __mistakes: nextMistakes,
+      __importedBatches: {
+        ...prevBatches,
+        optim_d26_2027_01_02: true
+      }
+    },
+    studyPlan: {
+      ...prevPlan,
+      __weakSubtopics: Array.from(weakMap.values()).slice(0, 80)
+    }
+  };
+}
+
 function applyDailyReadResetIfNeeded(state) {
   if (!state || typeof state !== 'object') return state;
   const today = getTodayISO();
   const rebalancedSpaced = rebalanceSpacedMap(state.spacedRepetition || {}, today);
   if (state.dailyReadResetDate === today) {
-    return {
+    return applySeededPaperMistakes({
       ...state,
       spacedRepetition: rebalancedSpaced
-    };
+    });
   }
   // Cada nou dia es reinicia el color verd dels temes i pàgines llegides (implica que avui encara no s'han llegit)
   const nextTopicStatus = {};
@@ -124,13 +171,13 @@ function applyDailyReadResetIfNeeded(state) {
       nextPageStatus[tid] = cleaned;
     }
   });
-  return {
+  return applySeededPaperMistakes({
     ...state,
     topicStatus: nextTopicStatus,
     pageStatus: nextPageStatus,
     spacedRepetition: rebalancedSpaced,
     dailyReadResetDate: today
-  };
+  });
 }
 
 function applyStatsResetIfNeeded(state) {
@@ -541,15 +588,44 @@ export function useStudyProgress() {
         mergedStudyPlan.__printedSims = { ...cloudSims, ...localSims };
       }
 
-      return {
+      // Fusiona quizResults conservant __mistakes més recents i __importedBatches entre dispositius
+      const localQuiz = localPrev.quizResults || {};
+      const cloudQuiz = normalizedCloud.quizResults || {};
+      const mergedMistakes = { ...(cloudQuiz.__mistakes || {}) };
+      Object.entries(localQuiz.__mistakes || {}).forEach(([qId, localM]) => {
+        if (!localM) return;
+        const cloudM = mergedMistakes[qId];
+        if (!cloudM) {
+          mergedMistakes[qId] = localM;
+          return;
+        }
+        const localRev = localM.lastReviewedAt || '';
+        const cloudRev = cloudM.lastReviewedAt || '';
+        const localStage = localM.reviewStage ?? 0;
+        const cloudStage = cloudM.reviewStage ?? 0;
+        if (localRev > cloudRev || (localRev === cloudRev && localStage > cloudStage)) {
+          mergedMistakes[qId] = localM;
+        }
+      });
+      const mergedQuizResults = {
+        ...cloudQuiz,
+        __mistakes: mergedMistakes,
+        __importedBatches: {
+          ...(cloudQuiz.__importedBatches || {}),
+          ...(localQuiz.__importedBatches || {})
+        }
+      };
+
+      return applySeededPaperMistakes({
         ...normalizedCloud,
+        quizResults: mergedQuizResults,
         studyPlan: mergedStudyPlan,
         topicStatus: mergedTopicStatus,
         pageStatus: mergedPageStatus,
         topicRounds: mergedTopicRounds,
         spacedRepetition: mergedSpaced,
         reviewHistory: mergedHist
-      };
+      });
     });
   };
 

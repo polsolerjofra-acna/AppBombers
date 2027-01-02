@@ -45,7 +45,7 @@ export const tema26MediNatural = {
           headers: ['Tipus d’Intervenció (ap. 2.2)', 'Definició Oficial al Manual MAN.SVMN.000', 'Exemple / Detall Clau d’Examen'],
           rows: [
             ['2.2.1. Rescats', 'Extracció i assistència a persones FERIDES, atrapades o en situació de risc (hipotèrmia, esgotament, bloqueig)', 'A peu/vehicle, parets/cingleres, barrancs/rius, coves o condicions hivernals'],
-            ['2.2.2. Evacuacions', 'Treure persones d’una zona amb risc (esllavissades, tempestes, incendis forestals) abans o quan el perill ja és imminent', 'Segons nombre (1, petits grups, col·lectius) o recurs (autònoma/assistida, llitera, 4x4, helicòpter)'],
+            ['2.2.2. Evacuacions', 'Treure persones d’una zona amb risc (esllavissades, tempestes, incendis forestals) abans o quan el perill ja és imminent', 'Segons nombre (1, petits grups, col·lectius) o recurs físic: autònoma/assistida (caminen amb suport puntual, sense llitera ni vehicle), transport manual (llitera/a coll), mitjans terrestres (4×4), aeris o combinada'],
             ['2.2.3. Guiatges i acompanyaments', 'Persona perduda IL·LESA que pot contactar amb Bombers: es dirigeix remotament (guiatge) o amb una dotació presencial sense maniobres tècniques (acompanyament)', 'Guiatge = remot | Acompanyament = presencial amb coneixement de l’entorn i comunicació'],
             ['2.2.4. Recerques de persones', 'Localitzar persones DESAPAREGUDES, desorientades o que no han tornat, i amb les quals NO es pot establir comunicació', 'S’activa l’UPA (6.1) i les metodologies extensiva, intensiva, punts probables, contenció, aèria i canina']
           ]

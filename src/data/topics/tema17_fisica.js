@@ -290,14 +290,14 @@ export const tema17Fisica = {
           type: 'mnemonic',
           variant: 'formula',
           title: 'Càlcul 5: Treball, Energies, Fregament, Potència i Rendiment (η)',
-          formula: 'W = F·d·cos(α)  |  E_c = ½·m·v²  |  E_p = m·g·h  |  F_f = μ·F_N  |  P = W/t = F·v  |  η = (P_útil / P_abs)·100',
+          formula: 'W = F·d·cos(α)  |  E_c = ½·m·v²  |  E_p = m·g·h  |  F_f = μ·F_N  |  P = W/t = F·v  |  η = (P_útil / P_abs)·100  |  η_total = η₁ · η₂ · …',
           variables: [
             { symbol: 'E_c = ½·m·v²', meaning: 'Energia cinètica (J). Si la velocitat es duplica (×2), l’energia cinètica i la distància de frenada es multipliquen per 4!' },
             { symbol: 'E_p = m·g·h', meaning: 'Energia potencial gravitatòria (J). Es transforma en E_c en caure (E_total = E_c + E_p)' },
             { symbol: 'P = W / t = F · v', meaning: 'Potència en Watts (W = J/s). 1 kW = 1.000 W | 1 CV = 735,5 W' }
           ],
           trick:
-            'Per calcular la potència que necessita una grua o un cabrestant per pujar una càrrega a velocitat constant v, no facis dos passos: aplica directament P = F · v (Pes en Newtons × velocitat en m/s = Watts)!',
+            '1) Rendiment global en etapes successives (TRAMPA!): η_total = η₁ · η₂ · … — els rendiments parcials en forma decimal SEMPRE ES MULTIPLIQUEN, MAI es sumen ni es fa la mitjana! (Ex: 0,80 × 0,90 = 0,72 = 72%).\n2) Per calcular la potència que necessita una grua o un cabrestant per pujar una càrrega a velocitat constant v, aplica directament P = F · v (Pes en Newtons × velocitat en m/s = Watts)!',
           example:
             'Problema resolt: Una grua aixeca un bloc de 500 kg (Pes ≈ 5.000 N) fins a 12 m d’alçada en 10 segons. Quina potència útil desenvolupa i quina potència absorbeix si el seu rendiment és del 80%?\n• Treball útil W = m·g·h = 5.000 N × 12 m = 60.000 J.\n• Potència útil P_útil = 60.000 J / 10 s = 6.000 W (6 kW).\n• Potència absorbida P_abs = 6.000 / 0,80 = 7.500 W (7,5 kW ≈ 10,2 CV).'
         },

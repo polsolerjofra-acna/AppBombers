@@ -247,7 +247,7 @@ export const tema2Quimica = {
             { symbol: 'T = cte', meaning: 'Temperatura absoluta constant durant tot el procés' }
           ],
           trick:
-            "És la fórmula amb què calculem quant d'aire cap en una ampolla d'ERA! Si comprimir l'aire a 300 vegades la pressió atmosfèrica (300 bar) dins d'una ampolla de 6,8 L, a fora a 1 bar ocuparia 300 × 6,8 = 2.040 litres!",
+            "TRAMPA DE SIGNE! Si augmentes la pressió (↑P), el volum SEMPRE baixa (↓V): 1 mol a 0 °C i 1 atm ocupa 22,4 L → si el comprimeixes a 4 atm, DIVIDEIX: 22,4 ÷ 4 = 5,6 L (MAI 22,4 × 4 = 89,6 L!). Igualment amb ERA: 6,8 L a 300 bar ⇒ 300 × 6,8 = 2.040 L a 1 bar.",
           example:
             'Problema resolt: Una ampolla d’ERA de V₁ = 6 litres està carregada a P₁ = 300 bar a temperatura constant. Quin volum (V₂) ocuparà aquest aire quan es descarregui a la pressió atmosfèrica exterior (P₂ = 1 bar)?\n• V₂ = (300 bar · 6 L) / 1 bar = 1.800 litres d’aire.'
         },

@@ -303,15 +303,112 @@ function generateVariedProblem(prob) {
       explanation: `Multipliquem per 3,6 (o cada 5 m/s = 18 km/h): ${ms} × 3,6 = ${kmh} km/h.`
     };
   }
+  if (id === 'p-t9-rend') {
+    const e1 = pick([70, 75, 80, 85, 90]);
+    const e2 = pick([60, 70, 80, 90]);
+    const e3 = pick([50, 75, 80]);
+    const useThree = Math.random() > 0.35;
+    const prod = useThree ? (e1 / 100) * (e2 / 100) * (e3 / 100) : (e1 / 100) * (e2 / 100);
+    const pct = Math.round(prod * 1000) / 10;
+    const avg = Math.round(((useThree ? e1 + e2 + e3 : e1 + e2) / (useThree ? 3 : 2)) * 10) / 10;
+    const sumPct = useThree ? e1 + e2 + e3 : e1 + e2;
+    const { options, correctIndex } = makeNumericOptions(pct, '%', [
+      avg,
+      sumPct,
+      Math.min(e1, e2, useThree ? e3 : 100)
+    ]);
+    return {
+      ...prob,
+      isVariedVariant: true,
+      title: `${prob.title} · Variant`,
+      statement: useThree
+        ? `Un sistema mecànic en sèrie té tres etapes amb rendiments del ${e1}%, ${e2}% i ${e3}%. Quin és el rendiment global del sistema?`
+        : `Un sistema mecànic en sèrie té dues etapes successives amb rendiments del ${e1}% i ${e2}%. Quin és el rendiment global?`,
+      options,
+      correctIndex,
+      explanation: `MULTIPLICA decimals (mai sumis ni facis mitjana!): ${useThree ? `${(e1 / 100).toFixed(2)} × ${(e2 / 100).toFixed(2)} × ${(e3 / 100).toFixed(2)}` : `${(e1 / 100).toFixed(2)} × ${(e2 / 100).toFixed(2)}`} = ${prod.toFixed(3).replace('.', ',')} → ${String(pct).replace('.', ',')}%.`
+    };
+  }
+  if (id === 'p-t10-boyle') {
+    const p2 = pick([2, 4, 5, 8]);
+    const v2 = Math.round((22.4 / p2) * 100) / 100;
+    const wrongMult = Math.round(22.4 * p2 * 10) / 10;
+    const { options, correctIndex } = makeNumericOptions(v2, 'L', [
+      wrongMult,
+      22.4,
+      Math.round((22.4 / (p2 / 2)) * 10) / 10
+    ]);
+    return {
+      ...prob,
+      isVariedVariant: true,
+      title: `${prob.title} · Variant`,
+      statement: `Un mol d'un gas ideal a 0 °C i 1 atm (22,4 L) es comprimeix a temperatura constant fins a ${p2} atm. Quin volum ocuparà finalment?`,
+      options,
+      correctIndex,
+      explanation: `Boyle-Mariotte (T=cte): ↑P sempre DIVIDEIX volum! V₂ = 22,4 ÷ ${p2} = ${String(v2).replace('.', ',')} L (MAI multiplicar: ${String(wrongMult).replace('.', ',')} L és la trampa!).`
+    };
+  }
+  if (id === 'p-t13-bernoulli') {
+    const v1 = pick([1, 2, 3]);
+    const p1 = pick([4, 5, 6]);
+    const v2 = v1 * 4;
+    const deltaBar = Math.round(((500 * (v2 * v2 - v1 * v1)) / 100000) * 100) / 100;
+    const p2 = Math.round((p1 - deltaBar) * 100) / 100;
+    const wrongAdd = Math.round((p1 + deltaBar) * 100) / 100;
+    const all = shuffleArr([
+      { label: `${v2} m/s i ${String(p2).replace('.', ',')} bar`, ok: true },
+      { label: `${v2} m/s i ${String(wrongAdd).replace('.', ',')} bar`, ok: false },
+      { label: `${v1 * 2} m/s i ${String(p2).replace('.', ',')} bar`, ok: false },
+      { label: `${v1 * 2} m/s i ${String(wrongAdd).replace('.', ',')} bar`, ok: false }
+    ]);
+    return {
+      ...prob,
+      isVariedVariant: true,
+      title: `${prob.title} · Variant`,
+      statement: `Aigua a ${v1} m/s i ${p1} bar circula per un tub horitzontal que redueix el diàmetre a la meitat (ex. Ø50 → Ø25 mm). Negligint pèrdues, quina velocitat i pressió tindrà al tram estret?`,
+      options: all.map((x) => x.label),
+      correctIndex: all.findIndex((x) => x.ok),
+      explanation: `1) D ÷ 2 ⇒ A ÷ 4 ⇒ v₂ = ${v1} × 4 = ${v2} m/s. 2) ΔP = 500 × (${v2}² − ${v1}²) = ${500 * (v2 * v2 - v1 * v1)} Pa = ${String(deltaBar).replace('.', ',')} bar. 3) Signe Bernoulli (↑v ⇒ ↓P): ${p1} − ${String(deltaBar).replace('.', ',')} = ${String(p2).replace('.', ',')} bar (MAI sumar!).`
+    };
+  }
   return prob;
 }
 
-function buildAdaptiveMathProblems(failedIds = [], failCounts = {}, count = 8) {
+const DIRECT_MISTAKE_PROBLEM_BOOST = {
+  'optim-d26-q7': 'p-t9-rend',
+  'optim-d26-q28': 'p-t10-boyle',
+  'optim-d26-q53': 'p-t13-bernoulli'
+};
+
+function buildAdaptiveMathProblems(failedIds = [], failCounts = {}, count = 8, userMistakes = {}) {
   const failedSet = new Set(failedIds);
+  const mistakesByTopicNum = {};
+  const directBoostIds = new Set();
+  Object.values(userMistakes || {}).forEach((m) => {
+    if (!m) return;
+    if (m.topicNumber) {
+      mistakesByTopicNum[m.topicNumber] = (mistakesByTopicNum[m.topicNumber] || 0) + (m.count || 1);
+    }
+    if (DIRECT_MISTAKE_PROBLEM_BOOST[m.id]) {
+      directBoostIds.add(DIRECT_MISTAKE_PROBLEM_BOOST[m.id]);
+    }
+  });
+
   const scored = ALL_CALC_PROBLEMS.map((p) => {
     const countFail = Number(failCounts[p.id] || 0);
-    const baseWeight = (failedSet.has(p.id) ? 50 : 0) + countFail * 20 + Math.random() * 15;
-    return { prob: p, weight: baseWeight, isFailed: failedSet.has(p.id) || countFail > 0 };
+    const topicMistakes = mistakesByTopicNum[p.topicNumber] || 0;
+    const directBoost = directBoostIds.has(p.id) ? 80 : 0;
+    const baseWeight =
+      (failedSet.has(p.id) ? 50 : 0) +
+      countFail * 20 +
+      directBoost +
+      Math.min(70, topicMistakes * 35) +
+      Math.random() * 15;
+    return {
+      prob: p,
+      weight: baseWeight,
+      isFailed: failedSet.has(p.id) || countFail > 0 || directBoost > 0
+    };
   }).sort((a, b) => b.weight - a.weight);
 
   return scored.slice(0, Math.min(count, scored.length)).map((item, idx) => {
@@ -350,6 +447,10 @@ const QUICK_TRICKS_BY_ID = {
   'p-t13-5': 'Suma cabals en L/min i divideix la cisterna directament: 3.000 ÷ 500 = 30 ÷ 5 = 6 minuts.',
   'p-t13-6': 'Per calcular un % de 1.000, només multiplica el % per 10! (2% de 1.000 = 20 L/min → 200 ÷ 20 = 10 min).',
   'p-t13-7': 'Truc ràpid d’escuma: L_escumogen × (100 ÷ %) × Expansió → 6 × (100÷3) × 10 = 200 × 10 = 2.000 L!',
+  'p-t9-rend': 'En etapes en sèrie MAI es sumen els rendiments: passa a decimal i MULTIPLICA (0,8 × 0,9 = 0,72). El resultat sempre és més baix que el menor rendiment parcial!',
+  'p-t9-m24': 'Ep = m·g·h amb g ≈ 10 m/s². 1 m³ d’aigua = 1.000 kg → 1.000 × 10 × 15 = 150.000 J (150 kJ).',
+  'p-t10-boyle': 'Boyle (T=cte): ↑P ⇒ ↓V! Com que 1 mol en CN = 22,4 L, si la pressió puja ×4 (4 atm), DIVIDEIX: 22,4 ÷ 4 = 5,6 L (mai ×4 = 89,6!).',
+  'p-t13-bernoulli': 'Signe Bernoulli: si el diàmetre baixa ÷2, la velocitat puja ×4 i la pressió estàtica SEMPRE BAIXA (P₂ = P₁ − ΔP). ΔP = 500·(v₂² − v₁²) en Pa.',
   'p-t19-1': 'Múltiples de 18 km/h = 5 m/s: 18→5, 36→10, 54→15, 72→20, 90→25, 108→30 m/s!',
   'p-t19-2': 'Pendent % = metres que puges cada 100 m horitzontals. Divideix els dos números per 3: 36 ÷ 3 = 12%!',
   'p-t19-3': 'Sempre que es dupliqui la velocitat (×2) en una fórmula amb v², el resultat es multiplica per 4!'
@@ -417,6 +518,7 @@ function restoreFridaySession(failedIds) {
 export default function CalculationsView({
   initialMode = 'all',
   fridayHistory = [],
+  userMistakes = {},
   onSaveFridaySession,
   onOpenOfficialManual = null
 }) {
@@ -433,7 +535,12 @@ export default function CalculationsView({
   ); // 'all' | 'friday' | 'adaptive'
   const [fridayProblems, setFridayProblems] = useState(() => initialFriday.problems);
   const [adaptiveProblems, setAdaptiveProblems] = useState(() =>
-    buildAdaptiveMathProblems(loadJson(CALC_FAILED_KEY, []), loadJson(CALC_FAIL_COUNTS_KEY, {}), 8)
+    buildAdaptiveMathProblems(
+      loadJson(CALC_FAILED_KEY, []),
+      loadJson(CALC_FAIL_COUNTS_KEY, {}),
+      8,
+      userMistakes
+    )
   );
   const [fridaySaved, setFridaySaved] = useState(() => initialFriday.isSaved);
   const [showWhiteboard, setShowWhiteboard] = useState(false);
@@ -448,7 +555,7 @@ export default function CalculationsView({
       setViewMode('friday');
     } else if (initialMode === 'adaptive') {
       setViewMode('adaptive');
-      setAdaptiveProblems(buildAdaptiveMathProblems(failedCalcIds, failCounts, 8));
+      setAdaptiveProblems(buildAdaptiveMathProblems(failedCalcIds, failCounts, 8, userMistakes));
     }
   }, [initialMode]);
 
@@ -528,7 +635,7 @@ export default function CalculationsView({
   };
 
   const regenerateAdaptiveTest = () => {
-    const fresh = buildAdaptiveMathProblems(failedCalcIds, failCounts, 8);
+    const fresh = buildAdaptiveMathProblems(failedCalcIds, failCounts, 8, userMistakes);
     setSelectedAnswers((prev) => {
       const cleaned = { ...prev };
       adaptiveProblems.forEach((p) => delete cleaned[p.id]);
