@@ -112,6 +112,21 @@ export const tema10IncendisForestals = {
             ['2.5. Segons l’afectació (extensió)', '• Conat: no supera 1 ha.\n• Incendi forestal: desenes o centenars d’ha controlables amb recursos locals/regionals.\n• GIF (Gran Incendi Forestal): supera capacitat d’extinció, pot afectar població o afecta > 500 ha.', 'Memoritza els llindars exactes: Conat ≤ 1 ha (< 1 ha) | GIF > 500 ha.']
           ],
           footnote: 'Superfície (§2.4.2): Baixa <1 m · Mitjana fins a 3 m · Alta >5 m. Capçades (§2.4.3): Antorxeig · Passiu · Actiu.'
+        },
+        {
+          type: 'visualGuide',
+          code: 'MAN.INVE.000 · §2.1',
+          title: 'Parts d’un Incendi Forestal i Forces d’Alineació',
+          imageSrc: '/manual-figures/t25_parts_incendi.jpg',
+          imageAlt: 'Esquema de les parts d’un incendi forestal: cua, flanc, cap i focus secundari',
+          sourceLabel: 'Imatge oficial: MAN.INVE.000 v.1 (pàg. 10) — Incendis Forestals',
+          metrics: [
+            { value: 'Cap', label: 'Màxima velocitat i risc' },
+            { value: 'Flancs', label: 'Atac directe o combinat' },
+            { value: 'Cua + Focus sec.', label: 'Ancoratge i vigilància' }
+          ],
+          example: 'El vent, el combustible i el pendent empenyen el front des de la cua cap al cap, on es concentra la màxima radiació i poden saltar focus secundaris.',
+          keyPoint: 'Els flancs es nomenen mirant des de la cua cap al cap; mai s’ataca frontalment un cap plenament alineat!'
         }
       ]
     },
@@ -153,6 +168,21 @@ export const tema10IncendisForestals = {
             "El CPS (Doug Campbell, finals anys 80) valora 3 factors: Orientació (solell/orientació calenta = +1), Pendent (ascendent = +1) i Vent (a favor = +1). Suma: 0/3 fora d'alineació · 1/3 poca · 2/3 mitja · 3/3 plena alineació.",
             "Els 5 passos oficials (§3.3.3) són: 1) Identificar la tipologia d'incendi → 2) Determinar l'alineació de forces actual → 3) Localitzar els punts de canvi d'alineació (a millor o a pitjor) → 4) Interpretar l'efecte del canvi (a millor/pitjor) → 5) Planificar l'actuació en funció del comportament previst (oportunitat, punt crític, finestra d'actuació)."
           ]
+        },
+        {
+          type: 'visualGuide',
+          code: 'MAN.INVE.000 · §3.3',
+          title: 'Corbes d’Inflamabilitat CPS segons Orientació i Hora',
+          imageSrc: '/manual-figures/t25_corbes_cps.jpg',
+          imageAlt: 'Corbes d’inflamabilitat horàries del sistema CPS per orientació',
+          sourceLabel: 'Imatge oficial: MAN.INVE.000 v.1 (pàg. 25) — Incendis Forestals',
+          metrics: [
+            { value: 'Est', label: 'Pic de calor al matí' },
+            { value: 'Sud / Oest', label: 'Pic migdia i tarda' },
+            { value: '0/3 – 3/3', label: 'Alineació Vent + Pendent + Sol' }
+          ],
+          example: 'Al matí un vessant Est amb vent a favor i pendent ascendent suma 3/3; quan el foc traspassa la carena cap a l’Oest i baixa pendent, perd alineació i obre finestra d’atac.',
+          keyPoint: 'Les oportunitats tàctiques s’obren a 0/3 o 1/3, sovint en creuar una carena (trigger point) cap a una orientació freda!'
         }
       ]
     },

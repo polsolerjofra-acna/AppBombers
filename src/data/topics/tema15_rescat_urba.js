@@ -130,6 +130,21 @@ export const tema15RescatUrba = {
             "• HIDRÀULIC (pistó d'oli, generalment sense contrapès, tot i que algun d'indirecte pot dur-ne): Accionant la vàlvula vermella d'emergència, l'oli retorna al dipòsit i la cabina NOMÉS POT BAIXAR per gravetat (mai pujar manualment).",
             "• MRL (Gearless sense cambra de màquines): El motor és dins el forat superior i el quadre a la planta superior o en una planta intermèdia."
           ]
+        },
+        {
+          type: 'visualGuide',
+          code: 'MAN.SVXX.000 · §3.1',
+          title: 'Els 3 Tipus d’Ascensors i Esquema d’Adherència',
+          imageSrc: '/manual-figures/t33_tipus_ascensors.jpg',
+          imageAlt: 'Fotografies dels 3 tipus d’ascensors (adherència, hidràulic i MRL) i esquema de politja amb contrapès',
+          sourceLabel: 'Imatge oficial: MAN.SVXX.000 v.1 (pàg. 15) — Rescat Urbà',
+          metrics: [
+            { value: 'Adherència', label: 'Politja + contrapès' },
+            { value: 'Hidràulic', label: 'Només baixa per gravetat' },
+            { value: 'MRL', label: 'Sense cambra de màquines' }
+          ],
+          example: 'En un ascensor d’adherència, el contrapès pot fer pujar la cabina en alliberar el fre manualment; en canvi, un ascensor hidràulic només baixa accionant la vàlvula de descens.',
+          keyPoint: 'Abans de moure cabina o obrir portes, acciona com a mínim 2 de les 3 sèries elèctriques de seguretat!'
         }
       ]
     },

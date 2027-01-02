@@ -279,6 +279,21 @@ export const tema16Hidraulica = {
             "Mànegues en SÈRIE vs. en PARAL·LEL: En SÈRIE passa el mateix cabal (Q_tot = Q₁ = Q₂) i les pèrdues se SUMEN. En PARAL·LEL la pèrdua és igual a les dues línies (ΔP₁ = ΔP₂) i, en dividir el cabal a la meitat (Q/2), la pèrdua total es redueix a la QUARTA PART (ΔPf / 4)!",
           example:
             'Problema resolt: Volem alimentar una llança a PL = 6 bar situada a un 4t pis (h = +20 m) amb 120 m de mànega Ø45 (pèrdua J = 1,5 bar cada 100 m per al cabal escollit). Quina pressió PB hem de posar a la bomba?\n• ΔP_f = (120 / 100) × 1,5 = 1,2 × 1,5 = 1,8 bar.\n• ΔP_g = +20 m / 10 = +2,0 bar.\n• P_B = 6 + 1,8 + 2,0 = 9,8 bar.'
+        },
+        {
+          type: 'visualGuide',
+          code: 'MAN.GRAL.009 · §4.5',
+          title: 'Lectura de la Corba Característica d’una Bomba (Godiva 2010)',
+          imageSrc: '/manual-figures/t13_bomba_godiva.jpg',
+          imageAlt: 'Corbes característiques pressió-cabal d’una bomba Godiva 2010',
+          sourceLabel: 'Imatge oficial: MAN.GRAL.009 v.2 (pàg. 35) — Hidràulica',
+          metrics: [
+            { value: 'P ↑ → Q ↓', label: 'Relació inversa pressió-cabal' },
+            { value: '7,5 m', label: 'Aspiració màx. pràctica' },
+            { value: 'rpm ↑', label: 'Puja pressió i cabal' }
+          ],
+          example: 'Seguint la corba blava de 2800 rpm: a cabal baix pots rondar els 10 bar, però si l’alçada d’aspiració augmenta (de 1,5 m a 7,5 m) el cabal màxim disponible cau dràsticament.',
+          keyPoint: 'Llegeix sempre les corbes BLAVES (P/Q a diferents rpm). Les corbes taronges són potència (kW) i les escales superiors/dretes són unitats anglosaxones!'
         }
       ]
     },

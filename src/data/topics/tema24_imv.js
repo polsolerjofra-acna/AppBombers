@@ -100,6 +100,21 @@ export const tema24Imv = {
             ['NEGRE (Prioritat 4)', 'Exitus (Mort) o Expectant sense possibilitat', '• NO RESPIRA fins i tot després d’haver-li obert manualment la via aèria', 'No es mou ni es fa RCP en IMV; custòdia per a Policia Judicial']
           ],
           footnote: 'Nota clau del manual MAN.SANI.001 (pàg. 9): Tot i que el mètode START clàssic valorava el reompliment capil·lar (> 2 s), actualment a Bombers es prioritza la palpació del POLS RADIAL perquè en ambients freds, foscos o amb fum el reompliment capil·lar a les ungles és poc fiable!'
+        },
+        {
+          type: 'visualGuide',
+          code: 'MAN.SANI.001 · §2.3',
+          title: 'Triatge Bàsic START vs Triatge Avançat META',
+          imageSrc: '/manual-figures/t29_triatge_start_meta.jpg',
+          imageAlt: 'Esquema general del triatge bàsic START a l’àrea de rescat i avançat META a l’àrea sanitària',
+          sourceLabel: 'Imatge oficial: MAN.SANI.001 v.1 (pàg. 13) — Incidents de Múltiples Víctimes',
+          metrics: [
+            { value: 'START · ≤ 1 min', label: 'Àrea de Rescat (bàsic)' },
+            { value: 'META', label: 'Àrea Sanitària (avançat)' },
+            { value: '4 colors', label: 'Vermell · Groc · Verd · Negre' }
+          ],
+          example: 'Primer es classifica ràpidament cada víctima al lloc (START) per prioritzar l’extracció; després, a l’àrea sanitària, el personal mèdic fa el triatge d’estabilització i evacuació (META).',
+          keyPoint: 'START és bàsic i ràpid a l’Àrea de Rescat (sense diagnòstics complexos); META és mèdic avançat a l’Àrea Sanitària!'
         }
       ]
     },

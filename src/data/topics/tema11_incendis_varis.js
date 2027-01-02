@@ -62,6 +62,21 @@ export const tema11IncendisVaris = {
             "• PENDENTS (§2.6.1): posicionar els vehicles de bombers a la PART SUPERIOR del pendent (mai per sota!), estabilitzar el vehicle afectat si és segur i utilitzar absorbents o terra per contenir líquids.",
             "• COL·LOCACIÓ I EXTINCIÓ (§2.7.1): vehicles fora del radi de risc (habitualment per darrera del sentit de circulació i en diagonal). Línia recomanada: Ø25 en alta pressió (raig directe inicial a màxima distància efectiva; con d'atac per autoprotecció/refredament). Vessaments: escuma de baixa expansió (o absorbents)."
           ]
+        },
+        {
+          type: 'visualGuide',
+          code: 'MAN.INXX.000 · §2.6–2.7',
+          title: 'Intervenció en Vehicle i Vessament en Pendent',
+          imageSrc: '/manual-figures/t26_vessament_pendent.jpg',
+          imageAlt: 'Esquema d’aproximació a 45 graus i contenció de vessament en pendent',
+          sourceLabel: 'Imatge oficial: MAN.INXX.000 v.2 (pàg. 13) — Incendis Varis',
+          metrics: [
+            { value: '45°', label: 'Aproximació diagonal segura' },
+            { value: 'Sobrevent', label: 'Evita fum, calor i vapors' },
+            { value: 'Escuma + Contenció', label: 'Atura vessament pendent avall' }
+          ],
+          example: 'En un turisme incendiat en pendent, s’ataca en diagonal (45°) i des de sobrevent mentre es conté i s’ofega el vessament combustible aigües avall amb escuma.',
+          keyPoint: 'Aproxima’t sempre en diagonal a 45° per evitar l’impacte frontal/posterior de para-xocs o pistons projectats!'
         }
       ]
     },

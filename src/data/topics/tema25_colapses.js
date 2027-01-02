@@ -128,6 +128,36 @@ export const tema25Colapses = {
             ['▶ REPRENEM LES OPERACIONS', '1 toc llarg + 1 toc curt', 'Situació estabilitzada; es reprenen les operacions'],
             ['🆘 SOCORS', 'Tocs curts repetitius', 'Activació immediata d’ajuda cap al punt d’emissió del so']
           ]
+        },
+        {
+          type: 'visualGuide',
+          code: 'MAN.SVES.000 · §5',
+          title: 'Marcatge INSARAG de Víctimes',
+          imageSrc: '/manual-figures/t30_marcatge_insarag.jpg',
+          imageAlt: 'Taula oficial INSARAG amb exemples de marcatge de víctimes V, L i D',
+          sourceLabel: 'Imatge oficial: MAN.SVES.000 v.1 (pàg. 20) — Estructures Col·lapsades',
+          metrics: [
+            { value: 'V · ~50 cm', label: 'Víctimes potencials' },
+            { value: 'L - n', label: 'Vives confirmades' },
+            { value: 'D - n', label: 'Mortes confirmades' }
+          ],
+          example: 'Si hi ha 2 víctimes vives detectades (L-2) i se’n rescata 1, es ratlla L-2 i s’escriu L-1 a sota. Quan totes les línies L i D queden ratllades, no queda cap víctima pendent.',
+          keyPoint: 'No esborris mai el marcatge anterior: es RATLLA la xifra antiga i s’escriu la restant perquè quedi traçabilitat completa!'
+        },
+        {
+          type: 'visualGuide',
+          code: 'MAN.SVES.000 · §6.1',
+          title: 'Emplaçament Segur de Vehicles en Col·lapses',
+          imageSrc: '/manual-figures/t30_emplacament_2h.jpg',
+          imageAlt: 'Distància segura de vehicles igual o superior a 2 vegades l’alçada de l’edifici',
+          sourceLabel: 'Imatge oficial: MAN.SVES.000 v.1 (pàg. 20) — Estructures Col·lapsades',
+          metrics: [
+            { value: '≥ 2 × h', label: 'Distància segura mínima' },
+            { value: 'h', label: 'Alçada de l’edifici afectat' },
+            { value: 'Via lliure', label: 'Sortida immediata' }
+          ],
+          example: 'Davant d’un edifici inestable de 12 m d’alçada, la zona d’exclusió i emplaçament segur per als vehicles s’estableix com a mínim a 24 m (2 × 12 m) de la façana.',
+          keyPoint: 'Mai aparquis dins el radi de caiguda de façana — mantén una distància mínima de 2 vegades l’alçada h!'
         }
       ]
     },

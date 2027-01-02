@@ -236,6 +236,21 @@ export const tema21Construccio = {
             "• Regla Jenga: com més avall falli la cadena Bi-Bi-Jà-Pi-Fo (jàssera o pilar de planta baixa), més pisos arrossega.\n• Sistema Unitari (fins anys 60–70): el mur tanca i aguanta l'edifici alhora (casa de cos catalana = 3,5–4,5 m d'ample).\n• Sistema Separat (des dels 70): esquelet independent de la façana; en naus (> 8 m) s'usen pòrtics.",
           takeaway:
             'Com més avall a Bi-Bi-Jà-Pi-Fo, més global és el col·lapse. Fins anys 70 = Unitari (murs = estructura + tancament; casa de cos 3,5–4,5 m). Des dels 70 = Separat (esquelet independent). > 8 m = Pòrtics.'
+        },
+        {
+          type: 'visualGuide',
+          code: 'MAN.GRAL.006 · §5.3',
+          title: 'Principi de Jerarquia Estructural i Transmissió de Càrregues',
+          imageSrc: '/manual-figures/t15_jerarquia_estructura.jpg',
+          imageAlt: 'Diagrama de jerarquia estructural i transmissió de càrregues',
+          sourceLabel: 'Imatge oficial: MAN.GRAL.006 v.1 (pàg. 27) — Construcció',
+          metrics: [
+            { value: 'Bigues → Jàsseres', label: 'Elements horitzontals' },
+            { value: 'Pilars / Murs', label: 'Elements verticals' },
+            { value: 'Més avall = + crític', label: 'Acumula tota la càrrega' }
+          ],
+          example: 'La càrrega d’un forjat baixa de les biguetes a la biga mestra (jàssera), d’aquesta als pilars o murs de càrrega, i finalment es transmet als fonaments del terreny.',
+          keyPoint: 'Com més avall se situa un element en la jerarquia, més càrrega acumula: la fallada d’un pilar o jàssera de planta baixa compromet tots els nivells superiors!'
         }
       ]
     },

@@ -121,6 +121,21 @@ export const tema19Instalacions = {
             ['6. Presa de Terra (PE)', 'Desvia fuites a terra perquè salti el Diferencial', 'Cable aïllat de color GROC-VERD connectat a la pica/anell de fonaments']
           ],
           footnote: 'Pregunta clàssica: Quina part del magnetotèrmic salta en una sobrecàrrega i quina en un curtcircuit? Sobrecàrrega = làmina BIMETÀL·LICA (tèrmica, per dilatació lenta); Curtcircuit = ELECTROIMANT (magnètica, instantània)!'
+        },
+        {
+          type: 'visualGuide',
+          code: 'MAN.GRAL.007 · §2.3',
+          title: 'Proteccions contra Sobretensions (AC vs DC)',
+          imageSrc: '/manual-figures/t12_sobretensions.jpg',
+          imageAlt: 'Dispositius de protecció contra sobretensions transitòries i permanents AC i DC',
+          sourceLabel: 'Imatge oficial: MAN.GRAL.007 v.2 (pàg. 25) — Instal·lacions',
+          metrics: [
+            { value: 'Transitòries', label: 'Pics breus (ms) · deriva a terra' },
+            { value: 'Permanents', label: 'Increments sostinguts · obre IGA' },
+            { value: 'DC Plaques', label: 'Protegeix inversor fotovoltaic' }
+          ],
+          example: 'En una instal·lació fotovoltaica, els protectors transitoris de corrent continu (DC) es col·loquen als cables que vénen de les plaques per protegir l’inversor davant pics induïts per llamps.',
+          keyPoint: 'Aquests dispositius NO protegeixen contra l’impacte directe d’un llamp: per a això cal instal·lar un parallamps específic.'
         }
       ]
     },

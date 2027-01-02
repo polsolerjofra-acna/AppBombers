@@ -65,6 +65,21 @@ export const tema27Inundacions = {
             ['T = 500 anys (T500)', '0,2% anual (1 / 500)', 'Zona d’inundació EXCEPCIONAL (màxima extensió cartografiada a l’INUNCAT)']
           ],
           footnote: 'Truc matemàtic: Divideix sempre 100 entre els anys T! T10 → 100/10 = 10%; T50 → 100/50 = 2%; T100 → 100/100 = 1%; T500 → 100/500 = 0,2%.'
+        },
+        {
+          type: 'visualGuide',
+          code: 'MAN.SVMN.001 · §2.2',
+          title: 'Parts d’un Riu i Punts Crítics d’Inundació',
+          imageSrc: '/manual-figures/t34_parts_riu.jpg',
+          imageAlt: 'Esquema dels trams alt, mitjà i baix d’un riu amb meandre, delta i desembocadura',
+          sourceLabel: 'Imatge oficial: MAN.SVMN.001 v.1 (pàg. 9) — Inundacions',
+          metrics: [
+            { value: 'Tram Alt', label: 'Màxima velocitat i erosió' },
+            { value: 'Meandre', label: 'Erosió a la part exterior' },
+            { value: 'Aiguabarreig', label: 'Suma cabals (punt crític)' }
+          ],
+          example: 'Als aiguabarreigs conflueixen dos cursos i el cabal es pot multiplicar de cop; en un meandre, la corba exterior rep la màxima força de l’aigua i pot col·lapsar.',
+          keyPoint: 'Les rieres urbanes canalitzades generen una falsa sensació de seguretat, però són zones de risc altíssim de riuades flash (flash floods)!'
         }
       ]
     },

@@ -101,6 +101,21 @@ export const tema3AssistenciesTecniques = {
             "L'EPI específic per operar amb motoserra (secció 3.5 de MAN.ATXX.000) inclou pantalons antitall i canyalleres, guants específics (també antivibració), protectors de sabates, casc amb pantalla facial i protecció ocular, protecció auditiva (integrada o taps) i màscara filtrant tipus FFP3 davant la pols de fusta.",
             "Treballs en alçada (§3.5): sempre s'ha de prioritzar l'ús d'autoescala i, en treballs a partir de 2 metres, utilitzar tècniques i equips de protecció contra caigudes. L'escala colissa només es pot emprar com a mitjà d'accés a l'arbre i mai per treballar-hi (tret d'estabilitat absoluta garantida). Prop de línies elèctriques: no iniciar l'actuació fins a confirmar el tall del subministrament."
           ]
+        },
+        {
+          type: 'visualGuide',
+          code: 'MAN.ATXX.000 · §3.4',
+          title: 'Talls de Troncs en Recolzament i Gran Diàmetre',
+          imageSrc: '/manual-figures/t16_talls_troncs.jpg',
+          imageAlt: 'Seqüència de tall de troncs amb punt de recolzament i gran diàmetre',
+          sourceLabel: 'Imatge oficial: MAN.ATXX.000 v.1 (pàg. 18) — Assistències Tècniques',
+          metrics: [
+            { value: '1r Baix · 2n Dalt', label: 'Recolzat a un punt (voladís)' },
+            { value: '1/3 Compressió', label: 'Tall d’alleujament' },
+            { value: '2/3 Tracció', label: 'Tall definitiu' }
+          ],
+          example: 'Quan un tronc recolza sobre un punt (voladís), la cara inferior queda comprimida i la superior en tracció: es comença per sota (1/3) per evitar pinçar l’espasa i es remata per dalt.',
+          keyPoint: 'En pont (2 suports) la compressió és a DALT; en voladís (1 suport) la compressió és a BAIX — sempre el 1r tall d’alleujament a la zona de COMPRESSIÓ!'
         }
       ]
     },

@@ -14,6 +14,7 @@ import EasyExplanationCard from './content/EasyExplanationCard';
 import NumericTable from './content/NumericTable';
 import MnemonicCard from './content/MnemonicCard';
 import DiagramContainer from './content/DiagramContainer';
+import VisualGuideCard from './content/VisualGuideCard';
 import PageMnemonicsBox from './PageMnemonicsBox';
 
 // Calcula quants minuts aproximats porta llegir una pàgina de teoria segons paraules i blocs
@@ -548,6 +549,22 @@ export default function QuickStudyView({
                       caption={block.caption}
                       diagramType={block.diagramType}
                       customSvg={block.customSvg}
+                    />
+                  );
+                }
+                if (block.type === 'visualGuide') {
+                  return (
+                    <VisualGuideCard
+                      key={idx}
+                      badge={block.badge}
+                      code={block.code}
+                      title={block.title}
+                      imageSrc={block.imageSrc}
+                      imageAlt={block.imageAlt}
+                      sourceLabel={block.sourceLabel}
+                      metrics={block.metrics}
+                      example={block.example}
+                      keyPoint={block.keyPoint}
                     />
                   );
                 }

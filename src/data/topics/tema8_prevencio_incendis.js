@@ -140,6 +140,21 @@ export const tema8PrevencioIncendis = {
             ['3.3. Coberta i mur tallafocs', 'Franja de separació EI o prolongació de la paret mitgera per sobre de la coberta (mur tallafocs) o franja longitudinal sota coberta resistent al foc.', 'Dimensions i resistència depenen de la normativa aplicable i de la solució constructiva adoptada.']
           ],
           footnote: 'Memoritza: Paret mitgera CTE = EI 120 | RSCIEI façana 180° / trobada forjat-façana = franja ≥ 1 m amb resistència EI t/2.'
+        },
+        {
+          type: 'visualGuide',
+          code: 'MAN.SP.000 · §3.3',
+          title: 'Propagació Exterior per Façana (180°) i Trobada Forjat–Façana',
+          imageSrc: '/manual-figures/t23_propagacio_facana.jpg',
+          imageAlt: 'Esquemes CTE DB SI de propagació exterior per façana a 180 graus i trobada forjat-façana',
+          sourceLabel: 'Imatge oficial: MAN.SP.000 v.2 (pàg. 14) — Prevenció d’Incendis (CTE DB SI)',
+          metrics: [
+            { value: 'd ≥ 0,50 m', label: 'CTE façana 180° (EI < 60)' },
+            { value: '≥ 1 m', label: 'RSCIEI franja façana / forjat' },
+            { value: 'EI t/2', label: 'Resistència mínima franja' }
+          ],
+          example: 'Si dues obertures no resistents al foc (EI < 60) queden en una mateixa façana a 180°, el CTE exigeix una separació horitzontal mínima de 0,50 m; en edificis industrials (RSCIEI) puja a 1 m amb EI t/2.',
+          keyPoint: 'Memoritza el contrast CTE (d ≥ 0,50 m) vs RSCIEI (≥ 1 m amb EI t/2), tant en horitzontal (180°) com en vertical (trobada forjat–façana)!'
         }
       ]
     },

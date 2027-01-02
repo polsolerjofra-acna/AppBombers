@@ -19,6 +19,7 @@ import EasyExplanationCard from './content/EasyExplanationCard';
 import NumericTable from './content/NumericTable';
 import MnemonicCard from './content/MnemonicCard';
 import DiagramContainer from './content/DiagramContainer';
+import VisualGuideCard from './content/VisualGuideCard';
 import TopicOutlineCard from './content/TopicOutlineCard';
 import IdealGasLawsDiagram from './content/IdealGasLawsDiagram';
 import QuizView from './quiz/QuizView';
@@ -815,6 +816,22 @@ export default function TopicView({
                         caption={block.caption}
                         diagramType={block.diagramType}
                         customSvg={block.customSvg}
+                      />
+                    );
+
+                  case 'visualGuide':
+                    return (
+                      <VisualGuideCard
+                        key={bIdx}
+                        badge={block.badge}
+                        code={block.code}
+                        title={block.title}
+                        imageSrc={block.imageSrc}
+                        imageAlt={block.imageAlt}
+                        sourceLabel={block.sourceLabel}
+                        metrics={block.metrics}
+                        example={block.example}
+                        keyPoint={block.keyPoint}
                       />
                     );
 

@@ -231,6 +231,21 @@ export const tema12RiscosNrbq = {
             "• ABD (Àrea Bàsica de Descontaminació): No es munta a la Zona Tèbia ni al final, sinó obligatòriament DINS la Zona Calenta (com a pas de sortida a la Tèbia) i operativa ABANS que entri el primer binomi.",
             "• IRRADIACIÓ vs. CONTAMINACIÓ (concepte complementari de radioprotecció, no inclòs a §5.2): La irradiació és rebre radiació externa (cessa en allunyar-se; es combat amb Distància, Temps i Blindatge). La contaminació implica partícules o líquid radioactiu adherit o inhalat (persisteix fins a descontaminar; es prevé amb protecció estanca + ERA)."
           ]
+        },
+        {
+          type: 'visualGuide',
+          code: 'MAN.RRTT.000 · §5.2',
+          title: 'Esquema de Muntatge de l’ABD (Àrea Bàsica de Descontaminació)',
+          imageSrc: '/manual-figures/t27_muntatge_abd.jpg',
+          imageAlt: 'Esquema de muntatge de l’Àrea Bàsica de Descontaminació ABD entre Zona Calenta i Zona Tèbia',
+          sourceLabel: 'Imatge oficial: MAN.RRTT.000 v.1 (pàg. 34) — Riscos NRBQ',
+          metrics: [
+            { value: 'Dins Zona Calenta', label: 'Al límit amb la Zona Tèbia' },
+            { value: 'Abans d’entrar', label: 'Operativa abans del 1r equip' },
+            { value: 'CACE', label: 'Control d’accés a l’entrada' }
+          ],
+          example: 'Els intervinents entren per la zona de control (CACE) cap a la Zona Calenta i, en acabar, surten obligatòriament passant per l’ABD abans d’accedir a la Zona Tèbia.',
+          keyPoint: 'L’ABD ha d’estar operativa ABANS que entri el primer equip i ubicada DINS la Zona Calenta com a pas de sortida cap a la Zona Tèbia!'
         }
       ]
     },

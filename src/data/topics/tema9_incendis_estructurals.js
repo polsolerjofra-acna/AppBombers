@@ -141,6 +141,21 @@ export const tema9IncendisEstructurals = {
             ['4.1.7. Monitors i cabals elevats', 'Monitors portàtils/fixos o autoescales amb canó.', 'Quan l’incendi està molt desenvolupat o hi ha risc d’esfondrament.']
           ],
           footnote: 'Un cabal excessiu pot provocar efecte pistó (desplaçar fums), danys innecessaris i dificultar la maniobrabilitat.'
+        },
+        {
+          type: 'visualGuide',
+          code: 'MAN.INES.000 · §4.1',
+          title: 'Maniobra d’Atac Transicional Exterior',
+          imageSrc: '/manual-figures/t24_atac_transicional.jpg',
+          imageAlt: 'Esquema de maniobra d’atac transicional exterior i rangs d’atac',
+          sourceLabel: 'Imatge oficial: MAN.INES.000 v.1 (pàg. 21) — Incendis Estructurals',
+          metrics: [
+            { value: 'Des de fora', label: 'Raig directe al sostre' },
+            { value: 'Refreda gasos', label: 'Baixa Tª abans d’entrar' },
+            { value: 'Accés segur', label: 'Prepara l’atac interior' }
+          ],
+          example: 'Abans de penetrar a una planta superior amb flama sortint per finestra, un raig exterior curt dirigit contra el sostre rebaixa de sobte la temperatura i frena la propagació.',
+          keyPoint: 'L’atac transicional NO substitueix l’extinció interior, però redueix ràpidament la potència del motor abans de l’entrada!'
         }
       ]
     },
@@ -206,6 +221,21 @@ export const tema9IncendisEstructurals = {
             ['4.4.4. VPN (Pressió negativa)', 'Mitjans mecànics o hidràulics dins el recinte prop de la sortida que extreuen fum per depressió.', 'Sense dispersió a locals no afectats; bona amb gasos més pesants que l’aire; aplicable a soterranis.']
           ],
           footnote: '4.5. Control de serveis: localitzar i tallar electricitat (atenció a plaques fotovoltaiques!) i gas preventivament; controlar escomesa d’aigua per tallar fuites o supervisar BIE/ruixadors/hidrants.'
+        },
+        {
+          type: 'visualGuide',
+          code: 'MAN.INES.000 · §4.4',
+          title: 'Ventilació per Pressió Negativa (Mecànica vs Hidràulica)',
+          imageSrc: '/manual-figures/t24_ventilacio_hidraulica.jpg',
+          imageAlt: 'Esquema de diferència de pressions i ventilació hidràulica',
+          sourceLabel: 'Imatge oficial: MAN.INES.000 v.1 (pàg. 29) — Incendis Estructurals',
+          metrics: [
+            { value: 'Sense dispersió', label: 'No envia fum a locals sans' },
+            { value: 'Gasos pesants', label: 'Bona extracció en soterranis' },
+            { value: 'Subordinada', label: 'Autoritzada pel Cap d’Intervenció' }
+          ],
+          example: 'Amb la llança en con buit orientada cap a fora des de l’interior d’una finestra, el raig arrossega els fums i crea pressió negativa per evacuar el recinte.',
+          keyPoint: 'En cas de dubte, espera o aplica antiventilació fins que tinguis el control de l’incendi!'
         }
       ]
     },
